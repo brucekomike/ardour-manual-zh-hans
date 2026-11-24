@@ -1,0 +1,3 @@
+[submodule "tools/ardour-manual-converter"]
+	path = tools/ardour-manual-converter
+	url = https://github.com/brucekomike/ardour-manual-converter.git

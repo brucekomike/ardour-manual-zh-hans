@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "latest",
+    "branch": "master",
+    "title": "Latest (master)",
+    "aliases": ["latest"]
+  },
+  {
+    "slug": "9.0",
+    "branch": "ardour_9_0",
+    "title": "Ardour 9.0",
+    "aliases": []
+  },
+  {
+    "slug": "8.7",
+    "branch": "ardour_8_7",
+    "title": "Ardour 8.7",
+    "aliases": []
+  }
+]
