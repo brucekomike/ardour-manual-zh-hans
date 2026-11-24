@@ -66,10 +66,6 @@ def build_version(
     languages: tuple[str, ...],
     gettext_only: bool,
 ) -> None:
-    if version["slug"] == "latest":
-        render_source(version, ROOT / "docs" / "source", output, base_path, languages, gettext_only)
-        return
-
     branch = version["branch"]
     with tempfile.TemporaryDirectory(prefix=f"ardour-manual-{version['slug']}-") as temp:
         work = Path(temp)

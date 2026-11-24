@@ -23,8 +23,8 @@ manual version and language.
 
 ## Source and translation
 
-The current English manual source is in `docs/source/`. Historical manual
-branches are generated from upstream by the
+The checked-in Sphinx preview is in `docs/source/`. CI re-fetches each configured
+branch from upstream and converts it with the
 [`ardour-manual-converter`](tools/ardour-manual-converter) submodule. Chinese
 translations use Sphinx gettext catalogs under `locale/zh_CN/LC_MESSAGES/`.
 Catalogs have not been populated yet; until translated, the Chinese build falls

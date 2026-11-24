@@ -7,6 +7,8 @@ import importlib.util
 import sys
 from pathlib import Path
 
+import html5lib
+
 
 def main() -> int:
     if len(sys.argv) != 3:
@@ -23,6 +25,20 @@ def main() -> int:
     converter.RAW_IMAGE_BASE_URL = (
         f"https://raw.githubusercontent.com/Ardour/manual/refs/heads/{branch}/source/images/"
     )
+
+    # Some older upstream pages have malformed nested lists or unclosed tags.
+    # Normalize HTML fragments before Pandoc parses them.
+    original_sanitizer = converter.sanitize_html_for_pandoc
+
+    def normalize_html_fragment(text: str) -> str:
+        fragment = html5lib.parseFragment(
+            original_sanitizer(text), namespaceHTMLElements=False
+        )
+        return html5lib.serialize(
+            fragment, tree="etree", omit_optional_tags=False, quote_attr_values="always"
+        )
+
+    converter.sanitize_html_for_pandoc = normalize_html_fragment
     converter.main()
     return 0
 

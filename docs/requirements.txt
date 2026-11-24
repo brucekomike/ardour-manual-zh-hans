@@ -9,3 +9,4 @@ sphinx-design
 sphinxcontrib-mermaid
 sphinx-immaterial
 sphinx-intl
+html5lib
