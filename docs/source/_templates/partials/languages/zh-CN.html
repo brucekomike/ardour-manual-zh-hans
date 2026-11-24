@@ -1,0 +1,7 @@
+{#
+Sphinx normalizes `zh_CN` to `zh-CN` when selecting the Sphinx-Immaterial
+language partial. The theme provides the Simplified Chinese strings as `zh`,
+so alias that catalog for the regional locale used by Sphinx gettext.
+#}
+{% import "partials/languages/zh.html" as zh %}
+{% macro t(key) %}{{ zh.t(key) }}{% endmacro %}
