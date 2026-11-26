@@ -30,17 +30,20 @@ release = _current_version["title"]
 language = DOCS_LANGUAGE
 _language_title = "简体中文" if DOCS_LANGUAGE == "zh_CN" else "English"
 
+
+def _site_path(version_slug: str, locale: str) -> str:
+    return f"{DOCS_BASE_PATH}/{version_slug}/{locale}/"
+
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
 
 extensions = [
-    "sphinx_immaterial",
+    "sphinx_copybutton",
+    "sphinx_design",
     "sphinx_inline_tabs",
     "sphinxext.opengraph",
-    "sphinx_copybutton",
     "myst_parser",
     "sphinx.ext.githubpages",
-    "sphinx_design",
 ]
 
 myst_enable_extensions = [
@@ -77,8 +80,9 @@ exclude_patterns = [
 # -- Options for HTML output -------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
 
-html_theme = "sphinx_immaterial"
+html_theme = "furo"
 html_static_path = ["_static"]
+html_css_files = ["footer.css"]
 html_title = f"Ardour Manual — {_current_version['title']} — {_language_title}"
 html_last_updated_fmt = ""
 highlight_language = "text"
@@ -86,35 +90,31 @@ ogp_site_url = DOCS_SITE_URL
 ogp_site_name = "Ardour Manual — 简体中文"
 ogp_use_first_image = True
 
-def _site_path(version_slug: str, locale: str) -> str:
-    return f"{DOCS_BASE_PATH}/{version_slug}/{locale}/"
-
-
-html_theme_options = {
-    "site_url": DOCS_SITE_URL,
-    "repo_url": "https://github.com/brucekomike/ardour-manual-zh-hans",
-    "repo_name": "Ardour Manual i18n",
-    "edit_uri": "blob/main/docs/source/",
-    "features": [
-        "navigation.expand",
-        "navigation.sections",
-        "navigation.footer",
-        "navigation.top",
-        "toc.follow",
-        "content.code.copy",
-    ],
-    "palette": {"scheme": "default", "primary": "deep-orange", "accent": "amber"},
-    "languages": [
-        {"name": "English", "link": _site_path(DOCS_VERSION, "en"), "lang": "en"},
-        {"name": "简体中文", "link": _site_path(DOCS_VERSION, "zh_CN"), "lang": "zh"},
-    ],
-    "version_dropdown": True,
-    "version_info": [
+html_context = {
+    "docs_base_path": DOCS_BASE_PATH,
+    "docs_language_links": [
         {
-            "version": _site_path(item["slug"], DOCS_LANGUAGE),
-            "title": item["title"],
-            "aliases": item.get("aliases", []),
+            "name": "English",
+            "href_prefix": _site_path(DOCS_VERSION, "en"),
+            "current": DOCS_LANGUAGE == "en",
+        },
+        {
+            "name": "简体中文",
+            "href_prefix": _site_path(DOCS_VERSION, "zh_CN"),
+            "current": DOCS_LANGUAGE == "zh_CN",
+        },
+    ],
+    "docs_version_links": [
+        {
+            "name": item["title"],
+            "href": _site_path(item["slug"], DOCS_LANGUAGE) + "index.html",
+            "current": item["slug"] == DOCS_VERSION,
         }
         for item in DOCS_VERSIONS
     ],
+    "docs_source_url": f"https://github.com/Ardour/manual/tree/{_current_version['branch']}",
+}
+
+html_theme_options = {
+    "navigation_with_keys": True,
 }

@@ -1,0 +1,33 @@
+{%- extends "!page.html" -%}
+
+{%- block footer -%}
+{{ super() }}
+<nav class="footer-contribute" aria-label="Documentation navigation">
+  <ul>
+    <li class="footer-label">Language</li>
+    {% for item in docs_language_links %}
+    <li>
+      {% if item.current %}
+      <span aria-current="page">{{ item.name }}</span>
+      {% else %}
+      <a href="{{ item.href_prefix }}{{ pagename }}.html">{{ item.name }}</a>
+      {% endif %}
+    </li>
+    {% endfor %}
+    <li class="footer-label">Version</li>
+    {% for item in docs_version_links %}
+    <li>
+      {% if item.current %}
+      <span aria-current="page">{{ item.name }}</span>
+      {% else %}
+      <a href="{{ item.href }}">{{ item.name }}</a>
+      {% endif %}
+    </li>
+    {% endfor %}
+    {% if docs_source_url %}
+    <li><a href="{{ docs_source_url }}">Upstream source</a></li>
+    <li><a href="https://github.com/brucekomike/furo-embeded">Furo template</a></li>
+    {% endif %}
+  </ul>
+</nav>
+{%- endblock footer -%}

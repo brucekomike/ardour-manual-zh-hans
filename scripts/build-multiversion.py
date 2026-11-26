@@ -53,7 +53,7 @@ def render_source(
         env["ARDOUR_DOCS_LANGUAGE"] = language
         env["ARDOUR_DOCS_BASE_PATH"] = base_path
         command = [
-            "sphinx-build", "-E", "-a", "-b", builder, "-c", str(CONF_DIRECTORY),
+            sys.executable, "-m", "sphinx", "-E", "-a", "-b", builder, "-c", str(CONF_DIRECTORY),
             "-D", f"language={language}", str(source), str(destination),
         ]
         run(command, env=env)

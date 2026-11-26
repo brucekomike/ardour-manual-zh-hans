@@ -15,6 +15,8 @@ def main() -> int:
         print(f"Usage: {sys.argv[0]} <converterv2.py> <manual-branch>", file=sys.stderr)
         return 2
 
+    # Avoid mutating the tracked converter submodule's __pycache__ entry.
+    sys.dont_write_bytecode = True
     converter_path = Path(sys.argv[1]).resolve()
     branch = sys.argv[2]
     spec = importlib.util.spec_from_file_location("ardour_manual_converter", converter_path)

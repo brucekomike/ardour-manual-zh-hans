@@ -1,11 +1,11 @@
 # Ardour Manual — 简体中文与多语言文档
 
 Private work-in-progress for the Simplified Chinese Ardour manual, a
-pro-audio terminology reference, and translation guidance. The site uses
-Sphinx-Immaterial's built-in language and version selectors, following the
-toolbar pattern used by Blender and Krita documentation.
+pro-audio terminology reference, and translation guidance. The site uses the
+Furo Sphinx theme (based on `brucekomike/furo-embeded`) with custom footer
+language and version navigation links.
 
-## Language and version toolbar
+## Language and version navigation
 
 The language selector offers English and 简体中文. The version selector is based
 on the current branches in [`Ardour/manual`](https://github.com/Ardour/manual):

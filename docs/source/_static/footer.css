@@ -1,0 +1,36 @@
+.footer-contribute {
+  display: block;
+  font-size: var(--font-size--small);
+}
+
+.bottom-of-page {
+  padding-bottom: 0;
+}
+
+.footer-contribute ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.5rem;
+  margin: 0;
+  padding: 0 0 1rem;
+}
+
+.footer-contribute li {
+  list-style: none;
+}
+
+.footer-label {
+  font-weight: 600;
+}
+
+@media (max-width: 46em) {
+  .footer-contribute ul {
+    justify-content: center;
+  }
+}
+
+@media print {
+  .footer-contribute {
+    display: none;
+  }
+}
