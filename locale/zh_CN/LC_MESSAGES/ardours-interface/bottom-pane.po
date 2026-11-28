@@ -1,0 +1,119 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:1
+msgid "Bottom pane"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:2
+msgid ""
+"The bottom pane is available on the Editor and Cue windows and can be "
+"toggled from the application bar on the right. The functionality it provides"
+" depends on which window you are on."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:6
+msgid "Bottom pane in the Editor window"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:7
+#, python-brace-format
+msgid "{#editor-window}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:9
+msgid ""
+"The bottom pane of the Editor window can display one of the two things:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:11
+msgid "Pianoroll editor for a selected MIDI region"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:12
+msgid "Generic plugin UI for all plugins in the selected track"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:14
+#, python-brace-format
+msgid ""
+"![The bottom pane in the Editor "
+"window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bottom-"
+"pane-editor.png){style=\"width:75%\"}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:14
+msgid "The bottom pane in the Editorwindow"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:17
+msgid ""
+"For documentation on using the bottom MIDI region editor, please refer to "
+"the [Pianoroll Window](@@pianoroll-window) chapter that covers the user "
+"interface and functionality."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:21
+msgid ""
+"For documentation on using the bottom pane plugin views, please refer to the"
+" [Working with Ardour-built Plugin Editors](@@working-with-ardour-built-"
+"plugin-editors) chapter."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:25
+msgid "Bottom pane in the Cue window"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:26
+#, python-brace-format
+msgid "{#cue-window}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:28
+msgid ""
+"The bottom pane in the Cue window always displays clip properties and the "
+"editor for the selected audio or MIDI clip:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:31
+#, python-brace-format
+msgid ""
+"![The bottom pane in the Cue "
+"window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bottom-"
+"pane-cue.png){style=\"width:75%\"}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:31
+msgid "The bottom pane in the Cuewindow"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:34
+msgid ""
+"For details on setting clip properties, launch styles, etc., please read "
+"[the relevant documentation section](@@cue-window-elements)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/bottom-pane.md:37
+msgid ""
+"For details on editing clip contents, please read [Editing Cues](@@cue-"
+"editing)."
+msgstr ""

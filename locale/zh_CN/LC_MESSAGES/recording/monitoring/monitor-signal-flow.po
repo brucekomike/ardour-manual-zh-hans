@@ -1,0 +1,84 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:1
+msgid "Monitor Signal Flow"
+msgstr ""
+
+#: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:2
+msgid "There are three basic ways to approach monitoring:"
+msgstr ""
+
+#: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:4
+msgid "External Monitoring"
+msgstr ""
+
+#: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:12
+#, python-brace-format
+msgid ""
+"When using [external monitoring]{.dfn}, Ardour plays no role in monitoring "
+"at all. Perhaps the recording set-up has an external mixer which can be used"
+" to set up monitor mixes, or perhaps the sound-card being used has a "
+"\\\"listen to the input\\\" feature. This approach yields zero or near-zero "
+"latency. On the other hand it requires external hardware, and the monitoring"
+" settings are less flexible and not saved with the session."
+msgstr ""
+
+#: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:20
+msgid "Audio driver Hardware Monitoring"
+msgstr ""
+
+#: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:21
+#, python-brace-format
+msgid "{#audio-driver-hardware-monitoring .clear}"
+msgstr ""
+
+#: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:29
+#, python-brace-format
+msgid ""
+"Some sound cards have the ability to mix signals from their inputs to their "
+"outputs with very low or even zero latency, a feature called [hardware "
+"monitoring]{.dfn}. Furthermore, on some cards this function can be "
+"controlled by Ardour. This is a nice arrangement, if the sound card supports"
+" it, as it combines the convenience of having the monitoring controlled by "
+"Ardour with the low latency operation of doing it externally."
+msgstr ""
+
+#: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:37
+msgid "Software Monitoring"
+msgstr ""
+
+#: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:38
+#, python-brace-format
+msgid "{#software-monitoring .clear}"
+msgstr ""
+
+#: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:46
+#, python-brace-format
+msgid ""
+"With the [software monitoring]{.dfn} approach, all monitoring is performed "
+"by Ardour---it makes track inputs available at track outputs, governed by "
+"various controls. This approach will almost always have more routing "
+"flexibility than JACK-based monitoring. The disadvantage is that there will "
+"be some latency between the input and the output, which depends for the most"
+" part on the buffer size that is being used."
+msgstr ""

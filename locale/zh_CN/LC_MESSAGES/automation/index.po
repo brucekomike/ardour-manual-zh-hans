@@ -1,0 +1,81 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/automation/index.md:1
+msgid "Automation"
+msgstr ""
+
+#: ../../../docs/source/automation/index.md:7
+#, python-brace-format
+msgid ""
+"[Automation]{.dfn} is the ability to dynamically control various aspects of "
+"a track\\'s innate attributes and the attributes of any processors attached "
+"to it. In Ardour, automation can be used to make dynamic changes to a "
+"track\\'s:"
+msgstr ""
+
+#: ../../../docs/source/automation/index.md:17
+msgid "Fader (Volume)"
+msgstr ""
+
+#: ../../../docs/source/automation/index.md:18
+msgid "Trim"
+msgstr ""
+
+#: ../../../docs/source/automation/index.md:19
+msgid "Muting"
+msgstr ""
+
+#: ../../../docs/source/automation/index.md:20
+msgid "Panning"
+msgstr ""
+
+#: ../../../docs/source/automation/index.md:21
+msgid "Any attached processor\\'s parameters"
+msgstr ""
+
+#: ../../../docs/source/automation/index.md:23
+msgid ""
+"Any combination of these can be enabled on a single track; as such, it "
+"offers a lot of power and flexibility over how a track will ultimately sound"
+" when played back."
+msgstr ""
+
+#: ../../../docs/source/automation/index.md:27
+#, python-brace-format
+msgid ""
+"Activating automation for a track is done by clicking the [A]{.kbd .menu} "
+"icon on the [track head](@@audio-track-controls) and checking the type of "
+"automation needed. A new \\\"pseudo-track\\\" will appear, showing the "
+"waveform in the background, called an \\\"automation lane\\\", where the "
+"value of the parameter can be edited : the x axis is the time, and the y "
+"axis is the value of the parameter."
+msgstr ""
+
+#: ../../../docs/source/automation/index.md:34
+#, python-brace-format
+msgid ""
+"If the [Edit \\> Show Automation Lane on Touch]{.kbd .option} is checked, "
+"clicking any parameter in a plugin window, a hardware controller, etc\\... "
+"will result in this parameter\\'s automation lane being temporarily shown, "
+"and clicking another parameter will hide this lane to show the new one."
+msgstr ""

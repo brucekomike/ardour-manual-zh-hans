@@ -1,0 +1,411 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:1
+msgid "Foldback Section"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:7
+#, python-brace-format
+msgid ""
+"The [Foldback section]{.dfn} is an optional feature that provides stage "
+"monitoring mixes. Many times the main mix is used for this purpose in a "
+"setup with only the control room. However, for a separate studio and "
+"multiple monitor mixes for in-ear use, a separate set of Foldback buses "
+"provides that flexibility."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:13
+msgid ""
+"These foldback buses may be mono for a stage monitor wedge or stereo to "
+"allow in-ear or headphones to have different mixes for each ear, such as "
+"one\\'s self in one ear and the rest of the music in the other."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:17
+#, python-brace-format
+msgid ""
+"A Foldback bus can be created in the same manner as any other bus is "
+"created, from the [Track \\> Add Track, Bus or VCA]{.kbd .menu} Window. Once"
+" at least one Foldback bus has been created, the Foldback strip will appear "
+"in the mixer window."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:22
+#, python-brace-format
+msgid ""
+"Foldback sends can be created from the processor box context menu by "
+"selecting [New Foldback Send]{.kbd .menu} and then the Foldback bus desired."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:26
+msgid ""
+"![create "
+"send](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/foldbacksend.png)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:26
+msgid "create send"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:28
+#, python-brace-format
+msgid ""
+"A second method is to select all the source channels and then use the "
+"Foldback bus sendbox context menu and select either [Assign Selected "
+"Tracks]{.kbd .menu} or [Assign Selected Tracks and Buses]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:32
+#, python-brace-format
+msgid ""
+"The [View \\> Mixer: Show Foldback Strip]{.kbd .menu} checkbox will "
+"determine if the Foldback strip is visible. The Foldback strip appears just "
+"to the left of the Master strip in the Mixer window. It comprises:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:36
+msgid "Previous and Next buttons"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:37
+msgid "Hide button"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:38
+msgid "Foldback bus name button"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:39
+msgid "Invert button"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:40
+msgid "Show sends button"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:41
+msgid "Send controls"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:42
+msgid "Bus pan control"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:43
+msgid "Processor box"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:44
+msgid "Listen button"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:45
+msgid "Foldback bus level control"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:46
+msgid "Foldback bus output routing"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:47
+msgid "Comments button"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:49
+msgid "Previous and Next"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:51
+msgid ""
+"The Previous button shows the previous Foldback bus in the Foldback strip. "
+"The Next button shows the next Foldback strip. The button will be disabled "
+"if there are no more Foldback buses in that direction."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:55
+msgid "Hide"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:57
+#, python-brace-format
+msgid ""
+"The hide button hides the Foldback strip when not being adjusted. The "
+"Foldback strip can be shown again from the main menu [View \\> Mixer: Show "
+"Foldback Strip]{.kbd .menu} item."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:61
+msgid "Name button"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:63
+msgid ""
+"The name button shows the name of the current Foldback bus. It has two "
+"menus: the Foldback bus selection menu, activated with a mouse button 1 "
+"click, and the context menu, activated with a mouse button 3 click. The "
+"context menu has these items in it:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:68
+#, python-brace-format
+msgid ""
+"[Comments]{.kbd .menu} is the same as the Comments button at the bottom of "
+"the strip"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:70
+#, python-brace-format
+msgid "[Outputs]{.kbd .menu} shows the output routing grid"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:71
+#, python-brace-format
+msgid ""
+"[Save as a template]{.kbd .menu} opens the template save dialog. The "
+"template saved has the same number of channels and the same processors but "
+"does not have any sends selected."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:74
+#, python-brace-format
+msgid ""
+"[Rename]{.kbd .menu} shows a rename dialog that allows the Foldback bus name"
+" to be renamed"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:76
+#, python-brace-format
+msgid ""
+"[Active]{.kbd .menu} toggles The active status of the current Foldback bus"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:78
+#, python-brace-format
+msgid ""
+"[Protect Against Denormals]{.kbd .menu} turns on denormal protection for the"
+" current Foldback bus"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:80
+#, python-brace-format
+msgid "[Remove]{.kbd .menu} will remove the current Foldback bus"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:82
+msgid "Invert Buttons"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:84
+msgid ""
+"The invert buttons (one for each channel) invert the audio signal. This may "
+"be useful in some situations for controlling feedback. However, proper "
+"microphone and monitor placement or the use of head phones or in ear "
+"monitoring will be more effective."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:89
+msgid "Show Sends"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:91
+msgid ""
+"Show sends allows the send levels and pan to be controlled from the "
+"originating track by using the main fader for the track. The fader and pan "
+"controls will change color to indicate this mode and the show sends button "
+"will flash to indicate this mode. Changing the current Foldback bus will "
+"disable this mode."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:97
+msgid "The Send Box"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:99
+msgid ""
+"The send box shows controls for each send. There is a context menu available"
+" by clicking mouse button 3 anywhere in the send box."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:102
+#, python-brace-format
+msgid ""
+"[Assign Selected Tracks]{.kbd .menu} creates Foldback sends on each selected"
+" track that feed the current Foldback bus"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:104
+#, python-brace-format
+msgid ""
+"[Assign Selected Tracks and Buses]{.kbd .menu} creates Foldback sends on "
+"each selected track and bus that feed the current Foldback bus"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:106
+#, python-brace-format
+msgid ""
+"[Copy track/bus gains to sends]{.kbd .menu} Sets the gain on the send to be "
+"the same as the gain of the track or bus the send comes from for the current"
+" Foldback bus"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:109
+#, python-brace-format
+msgid ""
+"[Set sends gain to -inf]{.kbd .menu} sets the gain on all sends for the "
+"current Foldback bus to −∞ (the lowest gain possible)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:111
+#, python-brace-format
+msgid ""
+"[Set sends gain to 0dB]{.kbd .menu} sets the gain on all sends for the "
+"current Foldback bus to 0dB"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:114
+msgid "The Send Control Block"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:116
+msgid ""
+"![The Foldback "
+"send](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/foldback-"
+"send.png)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:116
+msgid "The Foldback send"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:118
+msgid ""
+"There is a send control block for every send to the current Foldback bus. "
+"The Send control block features three controls:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:121
+msgid ""
+"The button which shows the Foldback bus\\' name, has an active \\\"LED\\\" "
+"indicator that can be clicked to enable or disable that send and has a menu "
+"(mouse button 1) with items for that send:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:124
+#, python-brace-format
+msgid ""
+"[Copy track/bus gain to send]{.kbd .menu} Sets the gain on the send to be "
+"the same as the gain of the track or bus the send comes from for the current"
+" Foldback bus"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:127
+#, python-brace-format
+msgid ""
+"[Set send gain to -inf]{.kbd .menu} sets the send gain for the current "
+"Foldback bus to −∞ (the lowest gain possible)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:129
+#, python-brace-format
+msgid ""
+"[Set send gain to 0dB]{.kbd .menu} sets the send gain for the current "
+"Foldback bus to 0dB"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:131
+#, python-brace-format
+msgid ""
+"[Remove This Send]{.kbd .menu} removes the send from the sending track or "
+"bus."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:133
+msgid ""
+"The knob, only present on a stereo Foldback bus, which controls the pan "
+"azimuth"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:135
+msgid "The horizontal slider which control the level input from that channel"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:137
+msgid "The Pan Control"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:139
+msgid ""
+"This is just like every other track or bus strip and works the same way."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:141
+msgid "The Processor Box"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:143
+msgid ""
+"This processor box is the same as on the other tracks and buses and allows "
+"for adding things like reverb to the Foldback mix without writing it to the "
+"track. It would also be possible to add in sound from a reverb bus instead."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:148
+msgid "The Listen Button"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:150
+msgid ""
+"This is only available in PFL or AFL mode as it uses the same code as the "
+"solo on other tracks and buses. It allows the control room monitor or "
+"headphones to hear what the performer will hear in their monitor."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:154
+msgid "The Foldback Level Knob"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:156
+msgid "This controls the output level being sent to the stage monitor."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:158
+msgid "The Output Port Selector"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:160
+msgid ""
+"This is similar to the output selectors on the tracks and buses. It differs "
+"in only a few ways. First it is never automatically connected. A Foldback "
+"bus is always meant to be directly connected to an output device and never "
+"to master or the monitor bus. The choices shown therefore reflect this."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:166
+msgid "The Comment Button"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/foldback-strip.md:168
+msgid ""
+"Just like the track and bus comment button, this allows opening a window to "
+"type in notes about the current Foldback bus for future reference."
+msgstr ""

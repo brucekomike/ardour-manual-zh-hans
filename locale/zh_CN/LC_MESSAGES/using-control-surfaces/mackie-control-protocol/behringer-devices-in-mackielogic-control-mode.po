@@ -1,0 +1,555 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:1
+msgid "Behringer Devices in Mackie/Logic Control Mode"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:2
+msgid "[Behringer BCF-2000](#bcf2000)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:3
+msgid "[Behringer X-Touch](#xtouch)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:4
+msgid "[Behringer X-Touch Compact](#compact)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:5
+msgid "[Behringer X-Touch Mini](#mini)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:7
+msgid "Behringer BCF-2000 Faders Controller"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:8
+#, python-brace-format
+msgid "{#bcf2000}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:17
+msgid ""
+"The Behringer BCF-2000 Fader Controller is a control surface with 8 "
+"motorized faders, 8 rotary encoders and 30 push buttons. The device is a "
+"class compliant USB Midi Interface and also has standard Midi DIN "
+"IN/OUT/THRU ports. The device has included a Mackie/Logic Control Emulation "
+"Mode since firmware v1.06. Any devices with a firmware older than v1.06 will"
+" require an update before Mackie Control Emulation works as described here."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:33
+#, python-brace-format
+msgid ""
+"In order to put the controller into Mackie/Logic control mode, the unit must"
+" be turned on while holding the third button from the left in the top most "
+"row of buttons (under the rotary encoder row). The button must be held down "
+"until [EG]{.kbd .input} or edit global mode is displayed on the LCD screen "
+"of the unit. The global parameters can then be edited using the 8 rotary "
+"encoders in the top row."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:40
+#, python-brace-format
+msgid ""
+"Encoder #1 sets the operating mode and should be set to [U-1]{.kbd .input} "
+"or USB mode 1 if using with a USB cable connection."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:42
+#, python-brace-format
+msgid ""
+"Encoder #3 sets the foot switch mode and should most likely be set to "
+"[Auto]{.kbd .input} to detect how the foot switch is wired."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:44
+#, python-brace-format
+msgid ""
+"Encoder #5 sets the device id, if you are using only 1 device the id should "
+"be set to [ID 1]{.kbd .input}. If you are using multiple BCF/BCR2000 each "
+"device is required to be set up sequentially and one at a time."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:48
+#, python-brace-format
+msgid ""
+"Encoder #7 controls the MIDI [Dead Time]{.dfn} or the amount of milliseconds"
+" after a move has been made that the device ignores further changes, this "
+"should be set to [100]{.kbd .input}."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:51
+#, python-brace-format
+msgid ""
+"Encoder #8 controls the MIDI message [Send Interval]{.dfn} in milliseconds "
+"and should be set to [10]{.kbd .input}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:54
+#, python-brace-format
+msgid ""
+"To exit the [EG]{.kbd .input} mode press the [Exit]{.kbd .button} button. "
+"The device is now ready to use with Ardour."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:57
+msgid "Modes of Operation"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:67
+msgid ""
+"The four buttons arranged in a rectangle and located under the Behringer "
+"logo are the mode selection buttons in Logic Control Emulation Mode, "
+"currently Ardour has implemented support for two of these modes."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:71
+msgid "The surface can be broken into 8 groups of controls:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:73
+msgid "The rotary encoders at the top of the device"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:74
+msgid "The first row of buttons under the encoders"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:75
+msgid "The second row of buttons under the encoders"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:76
+msgid "The row of motorized faders"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:78
+#, python-brace-format
+msgid ""
+"The group of 4 buttons at the top right that will be referred to here as the"
+" [Shift Group]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:80
+#, python-brace-format
+msgid ""
+"The group of 4 buttons under the [Shift Group]{.dfn} referred to here as the"
+" [Mode Group]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:82
+#, python-brace-format
+msgid ""
+"The group of 2 buttons under the [Mode Group]{.dfn} referred to here as the "
+"[Select Group]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:84
+#, python-brace-format
+msgid ""
+"The group of 4 buttons under the [Select Group]{.dfn} referred to here as "
+"the [Transport Group]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:87
+msgid "Mixer Pan Mode"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:97
+msgid ""
+"This is the standard work mode that organizes the control surface to emulate"
+" a standard mixer layout where controls for each track/bus are arranged "
+"vertically. The order of the faders is either controlled by the order of the"
+" tracks in the mixer or can be set manually by the user."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:104
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:214
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
+msgid "Encoders"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:104
+msgid "Mixer Pans. The red LEDs show the amount of pan left or right"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:107
+msgid "First Row of Buttons"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:107
+msgid "Mixer Mutes. The button led lights up if the track is currently muted"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:111
+msgid "Second Row of Buttons"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:111
+msgid ""
+"Select Active Track/Bus. Currently selected track/bus is indicated by the "
+"button led"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:115
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:223
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
+msgid "Faders"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:115
+msgid "Mixer Gains"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:117
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:225
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
+msgid "Shift Group"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:117
+msgid ""
+"The top and bottom left buttons are simply shifts to change the function of "
+"other buttons."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:120
+#, python-brace-format
+msgid ""
+"The top right is the [Fine Control]{.dfn} button that allows the increment "
+"values sent by by rotary encoders and faders to be a small value for more "
+"precise editing. This button can also act as a shift button."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:128
+#, python-brace-format
+msgid ""
+"The bottom right is the [Global Shift]{.dfn} button that allows you to "
+"change back to the standard Mixer Pan view from other views and modes. This "
+"button can also act as a shift button."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:136
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:227
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
+msgid "Mode Group"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:136
+msgid "The top two buttons functions are not currently implemented in Ardour."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:139
+#, python-brace-format
+msgid ""
+"The bottom left button sets the device to [Pan]{.dfn} mode and should "
+"currently be lit"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:142
+#, python-brace-format
+msgid ""
+"The bottom right button sets the device to [Send]{.dfn} mode but will only "
+"allow the switch if the currently selected track/bus has a send or sends to "
+"control."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:149
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:229
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
+msgid "Select Group"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:149
+msgid ""
+"In this mode they function as bank select left and right. If the current "
+"session has more than 8 tracks the next set of 8 tracks is selected with the"
+" right button and the faders will move to match the current gain settings of"
+" that bank of 8 tracks/busses. If the last bank contains less than 8 "
+"tracks/busses the unused faders will move to the bottom and the pan lights "
+"will all turn off. An unlimited amount of tracks can be controlled with the "
+"device."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:164
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:239
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
+msgid "Transport Group"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:164
+#, python-brace-format
+msgid "The upper left button controls [Rewind]{.dfn}."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:166
+#, python-brace-format
+msgid "The upper right button controls [Fast Forward]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:168
+#, python-brace-format
+msgid "The lower left button controls [Stop]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:170
+#, python-brace-format
+msgid "The lower right button controls [Play]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:175
+msgid "Send Mode"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:184
+#, python-brace-format
+msgid ""
+"Send mode allows for the top row of encoders to control the sends for a "
+"selected channel. One interesting option is to flip the controls from the "
+"encoders to the faders by pressing the [shift 1]{.kbd .button} button and "
+"the [global view]{.kbd .button} button at the same time."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
+#, python-brace-format
+msgid ""
+"In send mode, the encoders control sends from left to right instead of mixer"
+" pans. If there are less than 8 sends the behavior of the encoder will be to"
+" continue controlling the mixer pan. Visually it is indicated by the change "
+"in the LED from originating at the 12 o\\'clock position to originating at "
+"the 7 o\\'clock position. If [FLIP]{.kbd .button} is pressed the encoder "
+"will control the mixer gain for the selected track/bus."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:216
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
+msgid "First row of buttons"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:214
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:223
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:227
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
+msgid "No Change"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:220
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
+msgid "Second row of buttons"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
+msgid "No Change."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
+#, python-brace-format
+msgid ""
+"No change unless [FLIP]{.kbd .button}is pressed then it controls the send "
+"for the selected track/bus."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:199
+#, python-brace-format
+msgid "Mixer Pan While Holding [Shift 1]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:209
+#, python-brace-format
+msgid ""
+"The operations of various buttons change while holding down the [Shift "
+"1]{.kbd .button} button:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:216
+msgid "These now control the Soloing of each track/bus in the current bank"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:220
+msgid "These now control the Enable Record for each track"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:225
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
+msgid "No change"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:229
+#, python-brace-format
+msgid ""
+"These now change the current bank of tracks being controlled over by one. So"
+" if tracks 1-8 where controlled, pushing the [right]{.kbd .button} button "
+"will change the controlled tracks to 2-9, and pressing the [left]{.kbd "
+".button} would then shift back to controlling tracks 1-8."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:239
+#, python-brace-format
+msgid "The upper left now controls turning on and off [Loop]{.dfn} mode."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:242
+#, python-brace-format
+msgid "The upper right now toggles [Click]{.dfn}."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:244
+#, python-brace-format
+msgid "The lower left toggles [Replace]{.dfn}."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:246
+#, python-brace-format
+msgid "The lower right toggles [Global Record]{.dfn}."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:251
+#, python-brace-format
+msgid "Mixer Pan While Holding [Shift 2]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:261
+#, python-brace-format
+msgid ""
+"The operations of various buttons change while holding down the [Shift "
+"2]{.kbd .button} button:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
+msgid "FIX ME"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
+#, python-brace-format
+msgid ""
+"These now control setting up different [Views]{.dfn}. See below for more "
+"info"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
+#, python-brace-format
+msgid "Left button controls [Undo]{.dfn}(FIXME: NEEDS VERIFICATION)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:275
+msgid "Views"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:285
+msgid "Behringer X-Touch"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:286
+#, python-brace-format
+msgid "{#xtouch}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:288
+msgid ""
+"The Behringer X-Touch is a direct emulation of the Mackie Control and has "
+"all the buttons the Mackie device does. There is a \\\"Behringer X-Touch\\\""
+" map included with Ardour. The X-Touch can be connected to the computer with"
+" USB or through a MIDI port. Using USB keeps MIDI ports free for other uses."
+" The Ethernet port uses RTP MIDI which should show up as MIDI devices on "
+"MacOS computers."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:295
+msgid "Behringer X-Touch Compact"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:296
+#, python-brace-format
+msgid "{#compact}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:298
+msgid ""
+"The Behringer X-Touch Compact has a Mackie Control mode. From the device "
+"manual:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:301
+msgid ""
+"\\\"To switch between standard operating mode and MC (Mackie Control) mode, "
+"press and hold down the MC button in the bottom left corner, and then turn "
+"on the unit's power switch. Keep holding down the MC button until the MC "
+"MODE LED lights continuously to show that the unit is in MC mode.\\\""
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:307
+msgid ""
+"There is a \\\"Behringer X-Touch Compact\\\" map included with Ardour. The "
+"X-Touch can be connected to the computer with USB or through a MIDI port. "
+"Using USB keeps MIDI ports free for other uses."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:311
+msgid ""
+"The Behringer X-Touch Compact has fewer controls than the Mackie control and"
+" therefore less function as well. See pages 19-21 of the Behringer X-Touch "
+"Compact Quick Start Guide For an explanation of what controls on the Compact"
+" map to which Mackie Control buttons."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:316
+msgid "Behringer X-Touch Mini"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:317
+#, python-brace-format
+msgid "{#mini}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:319
+msgid ""
+"The Behringer X-Touch Mini says it can emulate Mackie control as well. There"
+" is a \\\"Behringer X-Touch Mini\\\" map included with Ardour. The control "
+"layout in Mackie Control mode is shown below."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:323
+#, python-brace-format
+msgid ""
+"![X-Touch Mini MC mode "
+"layout](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/xtouch-"
+"mini-mcp.png){.invert-in-dark}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:323
+msgid "X-Touch Mini MC modelayout"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:326
+msgid "Missing content"
+msgstr ""

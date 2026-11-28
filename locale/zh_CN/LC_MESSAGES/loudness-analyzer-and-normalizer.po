@@ -1,0 +1,542 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:1
+msgid "Loudness Analyzer and Normalizer"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:2
+msgid ""
+"The *Loudness Analyzer and Normalizer* tool is useful at the end of the "
+"mixing process to make the final audio file comply with different specs "
+"regarding loudness."
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:6
+#, python-brace-format
+msgid ""
+"This is a rather advanced mode. When using the *Loudness Analyzer & "
+"Normalizer* (or [LAN]{.dfn}), one has to make sure than normalization is "
+"disabled when exporting.  In general, it is recommended to just use "
+"[automatic export normalization](@@export-format-profiles), in the [Export "
+"dialog](@@export-dialog). This can also produce results for multiple targets"
+" at the same time."
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:15
+#, python-brace-format
+msgid ""
+"It is enabled by checking [Enable master-bus output gain control]{.kbd "
+".option} in the [Preferences](@@preferences#preferences-signal_flow). The "
+"[Master Bus strip](@@master-bus-strip) then shows a [LAN]{.kbd .menu} button"
+" to start the analysis, and a volume slider that is the global gain that can"
+" be set either manually or by the loudness normalizer."
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:22
+#, python-brace-format
+msgid ""
+"The LAN can also be started from the [Session \\> Loudness "
+"assistant...]{.kbd .menu} menu. If the option above is not enabled, Ardour "
+"will link to the relevant page of the Preferences."
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:26
+msgid "Either method show the following window:"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:28
+#, python-brace-format
+msgid ""
+"![The Loudness Analyzer realtime "
+"selector](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/pre_loudness.png){width=\"50%\"}"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:28
+msgid "The Loudness Analyzer realtimeselector"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:31
+#, python-brace-format
+msgid ""
+"This window allows to start the loudness analysis. A choice is offered "
+"between freewheeling (i.e. Ardour renders the session as fast as possible to"
+" measure the loudness), by default, or Realtime, for cases where "
+"freewheeling would not accurately render the session, e.g. if a hardware or "
+"JACK effect is used in the session, by clicking on the [Realtime]{.kbd "
+".menu} toggle button."
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:38
+msgid ""
+"After the analysis is over, the Loudness Analyzer and Normalizer is shown:"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:41
+#, python-brace-format
+msgid ""
+"![The Loudness Analyzer and "
+"Normalizer](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/loudness_analyzer.png){width=\"75%\"}"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:41
+msgid "The Loudness Analyzer andNormalizer"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:44
+msgid "The Loudness Graph"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:45
+#, python-brace-format
+msgid "{#loudness-graph}"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:47
+#, python-brace-format
+msgid ""
+"At the top of the window, a loudness graph visually represents the analysis."
+" The x-axis represents the time, and the y-axis represents the perceived "
+"loudness in [LUFS]{.abbr title=\"Loudness Units referenced to      Full "
+"Scale\"}:"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:52
+#, python-brace-format
+msgid ""
+"[Integrated loudness]{style=\"color:green;\"} averaging the loudness on the "
+"whole session"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:54
+#, python-brace-format
+msgid ""
+"[Short loudness]{style=\"color:red;\"} using a sliding time window of 3 "
+"seconds"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:56
+#, python-brace-format
+msgid ""
+"[Momentary loudness]{style=\"color:blue;\"} using a sliding time window of "
+"400 ms."
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:59
+msgid "Normalization Parameters"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:61
+msgid ""
+"As loudness is a perceived sonic energy, and depends on the level, "
+"frequency, duration and nature of the sound, this window allows to base the "
+"calculation of the loudness normalization on different parameters :"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:65
+#, python-brace-format
+msgid "[Peak :]{.dfn} is the highest signal level value"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:66
+#, python-brace-format
+msgid ""
+"[True Peak :]{.dfn} is the highest signal level value where the signal has "
+"been oversampled to figure out more in-between values between the samples "
+"(interpolation)"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:69
+#, python-brace-format
+msgid ""
+"[Integrated Loudness :]{.dfn} is the loudness computed from the whole "
+"session or range"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:71
+#, python-brace-format
+msgid ""
+"[Max Short Loudness :]{.dfn} is the maximum loudness computed on short time "
+"ranges (3 seconds)"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:73
+#, python-brace-format
+msgid "[Max Momentary Loudness :]{.dfn} is the maximum momentary loudness"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:75
+msgid ""
+"Any combination of these parameters can be taken into account when "
+"determining the gain normalization, by checking its momentary button, and "
+"setting a *Target* value."
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:79
+msgid ""
+"Ardour shows both the *Measured* value of the parameters, and the *Delta* "
+"value, i.e. the difference between the *Target* and *Measured* values, hence"
+" the gain correction."
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:83
+msgid ""
+"The maximum *Delta* value is the Gain correction to apply to fit all the "
+"Target values."
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:86
+msgid "Ardour shows, under the parameters, a summary of the calculation :"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:88
+#, python-brace-format
+msgid "[Gain to normalize:]{.dfn} is the max *Delta* value"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:89
+#, python-brace-format
+msgid "[Previous output gain:]{.dfn} is the current Master track gain"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:90
+#, python-brace-format
+msgid ""
+"[Total Gain:]{.dfn} is the difference between these two values, hence the "
+"correction to apply"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:93
+msgid "Presets"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:95
+msgid ""
+"A selection of presets is offered to simplify the normalization. These "
+"presets apply the relevant parameters and their target values. Below is a "
+"table of these presets:"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "Parameter name:"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "dbFS"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "dBTP"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "LUFS"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "short"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "mom."
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "FS"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "TP"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "int"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "sht"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "mom"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "maxIntg"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "notes"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "EBU R128"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "false"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "true"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-1.0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-23"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-22.5"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-23.5"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "EBU R128 S1"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-18"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "ATSC A/85"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-2.0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-24"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-22.0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-26.0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "AES Streaming"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-16.0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-20.0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "ASWG-R001 HOME"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "Digital Peak"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "0.0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-200.0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "CD/DVD"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-0.1"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-9"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "Amazon Music"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-14"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-9.0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-19.0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "Apple Music"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-16"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-15.0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-17.0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "Deezer"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-15"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-14.0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "Soundcloud"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-10"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-8.0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-13.0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "Spotify"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "Spotify Loud"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-11"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "-5.0"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
+msgid "Youtube"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:116
+#, python-brace-format
+msgid ""
+"New presets can be created at will and saved/removed using the [Save]{.kbd} "
+"and [Remove]{.kbd} buttons next to the preset choice. The Standard presets "
+"listed above can not be removed or edited."
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:120
+#, python-brace-format
+msgid ""
+"The [Analysis Report]{.kbd} button allows to visually represent the analysis"
+" with a graph in a very similar window to the one in the "
+"Post-[Export](@@export-dialog) analysis."
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:124
+#, python-brace-format
+msgid ""
+"![The loudness "
+"report](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-"
+"loudness-report.png){width=\"75%\"}"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:124
+msgid "The loudness report"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:126
+msgid "The Conformity Analysis Panel"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:127
+#, python-brace-format
+msgid "{#conformity-analysis-panel}"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:129
+msgid ""
+"At the lower right end of the window is a *Conformity Analysis* info panel "
+"indicating, for each of the presets above, if the corrected gain would fit "
+"the required values:"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:133
+#, python-brace-format
+msgid "[✖]{style=\"color:red;\"}: the signal is too loud"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:134
+#, python-brace-format
+msgid ""
+"[✔]{style=\"color:orange;\"}: the signal is too quiet, but satisfies the "
+"max. loudness spec"
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:136
+#, python-brace-format
+msgid "[✔]{style=\"color:green;\"}: signal loudness is within the spec."
+msgstr ""
+
+#: ../../../docs/source/loudness-analyzer-and-normalizer.md:138
+#, python-brace-format
+msgid ""
+"Lastly, the gain correction is, by default, applied after all the processors"
+" of the master bus. This can also be changed, either by checking the [Custom"
+" Amplifier Position]{.kbd} temporaty button in this window, or in the Master"
+" strip, by [Right]{.kbd .mouse}-clicking the gain slider and checking "
+"[Custom LAN Amp Position]{.kbd .option}. The gain normalizer then becomes a "
+"processor in the processors box of the Master strip, that can be moved as "
+"needed like any processor/effect."
+msgstr ""

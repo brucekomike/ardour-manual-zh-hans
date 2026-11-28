@@ -1,0 +1,268 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/reference/glossary.md:1
+msgid "Pro Audio Glossary / 专业音频术语表"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:3
+msgid ""
+"Use this glossary to record the intended meaning of Ardour-specific and pro-"
+"audio terms. Prefer the established UI translation in the linked [`zh.po` "
+"glossary](ui-translation-glossary.md) when a term appears in both the manual"
+" and application."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "English term"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "简体中文译法"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "Domain meaning / context"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "Notes / status"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "track"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "音轨"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "A timeline lane and mixer route for audio or MIDI."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "UI term; keep consistent."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "region"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "区域"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "A timeline object referring to a portion of a source."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "Do not conflate with source."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "source"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "An underlying media file or recorded data."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "Distinguish from region."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "playlist"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "播放列表"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "An ordered arrangement of regions for a track."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "bus"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "总线"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "A route used to combine or process signals."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "Not the generic vehicle meaning."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "route"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "A signal path represented by a track or bus."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "Keep distinct from track."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "gain"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "增益"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "Signal level change, distinct from the fader position."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "fader"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "推子"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "A control that adjusts a channel level."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "pan"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "声像"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "Placement of a signal in the stereo field."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "send"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "发送"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "A signal path from a route to another route or bus."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "return"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "返回"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "The route receiving a send or effect signal."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "latency"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "延迟"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "Time taken for audio to pass through a system or process."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "latency compensation"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "延迟补偿"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "Alignment adjustment for processing or I/O delay."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "foldback"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "监听"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "A performer’s monitor mix."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "Usually “监听” in UI compounds."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "cue"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "乐段"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "A triggerable or loopable musical item in Ardour’s Cue system."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "Do not confuse with a marker."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "transient"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "瞬态"
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:8
+msgid "A short, high-energy event in an audio signal."
+msgstr ""
+
+#: ../../../docs/source/reference/glossary.md:27
+msgid ""
+"Add entries with enough context to disambiguate homonyms. If a translation "
+"is uncertain, leave it blank and set the status to `Needs discussion` rather"
+" than inventing a term."
+msgstr ""

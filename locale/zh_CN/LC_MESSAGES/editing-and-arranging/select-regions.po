@@ -1,0 +1,158 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:1
+msgid "Making Selections"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:2
+#, python-brace-format
+msgid ""
+"Many editing operations in Ardour require to first [select one or more "
+"regions]{.dfn} to change them in some way. A single region, or multiple "
+"regions can be selected, including regions in different tracks. When a "
+"region is selected, it will appear in a darker color than unselected "
+"regions."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:8
+#, python-brace-format
+msgid ""
+"If a track is a member of a group that is active and has the [Select]{.kbd "
+".option} property enabled, then Ardour will attempt to match whatever "
+"selections is made in one track across every other track of the group. See "
+"[Corresponding Regions Selection](@@corresponding-regions-selection) for "
+"more information on precisely how selections will be propagated to other "
+"tracks."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:15
+msgid "Track Selection"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:17
+#, python-brace-format
+msgid ""
+"Tracks are [selected]{.dfn} by clicking on the Track header at the left of "
+"the Editor window. Multiple tracks can be selected with [Left]{.kbd .mod1 "
+".mouse} clicks, or a range of consecutive tracks with [Left]{.kbd .mod3 "
+".mouse}."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:22
+msgid "Region Selection"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:24
+#, python-brace-format
+msgid ""
+"Using the [Grab Mode tool](@@toolbox), [left]{.kbd .mouse} clicking on a "
+"region selects it. If [Smart mode](@@toolbox) is enabled, the lower half of "
+"the region must be clicked."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:28
+msgid "Deselecting a Region"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:30
+#, python-brace-format
+msgid ""
+"Still using the [Grab Mode tool](@@toolbox), [Left]{.kbd .mouse "
+".mod1}-clicking the region deselects it. If [Smart mode](@@toolbox) is "
+"enabled, the lower half of the region must be clicked."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:34
+#, python-brace-format
+msgid ""
+"Note that a [left]{.kbd .mouse .mod1} click simply toggles the selected "
+"status of an object, so it can be used to select unselected regions too."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:37
+msgid "Selecting Multiple Regions in a Track"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:39
+msgid "This can be achieved in different ways:"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:41
+#, python-brace-format
+msgid "[Left]{.kbd .mouse .mod1}-clicking each region."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:42
+#, python-brace-format
+msgid ""
+"Dragging a rubberband box from an empty point in a track before the first "
+"region to select to a point within or after the last region to select. Using"
+" [left]{.kbd .mouse .mod1}-drag allows doing it multiple times."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:46
+#, python-brace-format
+msgid ""
+"If the regions are all adjacent to one another, clicking the first region to"
+" select, then [Left]{.kbd .mouse .mod3}-clicking the last one."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:50
+msgid "Selecting All Regions in a Track"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:52
+#, python-brace-format
+msgid ""
+"The [Select \\> Select All In Track]{.kbd .menu} option in the context menu "
+"([Right]{.kbd .mouse} click on the track) selects all the regions in the "
+"track at once."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:56
+msgid ""
+"See the [Track Context Menu](@@track-context-menu) for more information on "
+"other per-track selection operations that are available."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:59
+msgid "Selecting Multiple Regions Across Different Tracks"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:61
+#, python-brace-format
+msgid ""
+"This can be achieved by a [left]{.kbd .mouse .mod1}-click or [Left]{.kbd "
+".mouse .mod3}-click on the regions to select."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:64
+msgid "Selecting a Region From the Region List"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/select-regions.md:66
+msgid ""
+"Clicking the name of the region in the [Region List](@@the-region-list). "
+"selects it. This will do nothing for whole-file regions, since they do not "
+"exist anywhere in a playlist or track."
+msgstr ""

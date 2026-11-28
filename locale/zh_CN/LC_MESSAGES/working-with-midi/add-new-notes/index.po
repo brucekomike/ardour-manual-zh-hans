@@ -1,0 +1,178 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:1
+msgid "Adding New Notes"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:2
+msgid "MIDI notes can be added a few different ways in Ardour:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:4
+msgid "Using the mouse"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:5
+#, python-brace-format
+msgid "{#add-new-notes-using-the-mouse}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:7
+msgid ""
+"Drawing notes with the mouse requires that a MIDI track [exists](@@create-"
+"midi-tracks), and a blank MIDI region has been [created](@@create-midi-"
+"regions) in this track."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:11
+msgid ""
+"In the *Draw* [Mode](@@toolbox) new notes can be added with a click or a "
+"click-and-drag: a mouse *click* creates a note at the pointer location (or "
+"the nearest grid anchor if grid is enabled), and its duration is one [Grid "
+"unit](@@grid-controls). A mouse *drag* creates the note like a click does, "
+"but allows continuously setting the duration of the note until the mouse "
+"button is released."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:18
+#, python-brace-format
+msgid ""
+"It\\'s also possible to *brush notes* by pressing [Shift]{.kbd}, clicking, "
+"and dragging to the right. New notes will be painted at an interval defined "
+"by global quantization ([Edit \\> Snap & Grid \\> Global Quantization]{.kbd "
+".menu}), with the length defined in the editor toolbar (see below)."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:24
+#, python-brace-format
+msgid ""
+"The toolbar available in the [Draw]{.dfn} mode helps drawing notes of exact "
+"length, in a certain MIDI channel, with predefined velocity:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:27
+#, python-brace-format
+msgid ""
+"![MIDI draw "
+"toolbar](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/midi-"
+"draw-toolbar.png){style=\"width:75%\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:27
+msgid "MIDI draw toolbar"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:29
+#, python-brace-format
+msgid ""
+"While the [Velocity]{.dfn} drop-down list only displays presets, you can "
+"hover it and use mouse wheel scrolling to increment the current value by 1. "
+"Scrolling above the other two drop-down lists will cycle through the "
+"presets."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:34
+#, python-brace-format
+msgid ""
+"The [Auto]{.dfn} option in three drop-down lists works differently in all "
+"three cases:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:37
+msgid "Length"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:37
+msgid "The length will be defined by the grid snapping setting"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:37
+msgid "Channel"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:37
+msgid "This value will be inherited from the closest note"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:37
+msgid "Velocity"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:37
+msgid ""
+"The value will be an interpolation between two closest notes, the position "
+"of the newly added note relative to either of the two notes will also be "
+"taken into consideration"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:43
+msgid "Using Step Entry"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:44
+#, python-brace-format
+msgid "{#add-new-notes-using-step-entry}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:46
+msgid ""
+"The [Step Entry editor](@@step-entry) allows to enter a melody in sequence "
+"along time, using a virtual keyboard and specific controls. It can be a very"
+" handy and fast way to create MIDI lines, in a kind of typewriter way, all "
+"the more when using its different keyboard shortcuts."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:52
+#, python-brace-format
+msgid ""
+"The Step Entry window is shown by [right]{.kbd .mouse} clicking the record "
+"button in the [MIDI track header](@@midi-track-controls) and selecting [Step"
+" Entry]{.kbd .menu}. This will automatically create a MIDI region to type "
+"into at the playhead position, which will automatically expand at each step."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:58
+msgid "Using the Virtual Keyboard"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:59
+#, python-brace-format
+msgid "{#add-new-notes-using-the-virtual-keyboard}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:61
+msgid ""
+"The [Virtual MIDI Keyboard](@@virtual-keyboard) --- or a real MIDI keyboard "
+"plugged in as the tracks input --- can be used to record MIDI, as a "
+"microphone would record audio."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/add-new-notes/index.md:65
+#, python-brace-format
+msgid ""
+"It can be started by choosing the [Window \\> Virtual Keyboard]{.kbd .menu} "
+"menu. Exactly like for audio recording, the track(s) must be armed for "
+"recording, the main record engaged, then the transport started. As for the "
+"Step Entry, a MIDI region will be auto-generated at the playhead position, "
+"and expanded as long as the recording lasts."
+msgstr ""

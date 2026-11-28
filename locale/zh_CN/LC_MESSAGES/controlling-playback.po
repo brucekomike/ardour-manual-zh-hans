@@ -1,0 +1,109 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/controlling-playback.md:1
+msgid "Controlling Playback"
+msgstr ""
+
+#: ../../../docs/source/controlling-playback.md:7
+#, python-brace-format
+msgid ""
+"The [playhead]{.dfn} is a red vertical line that indicates the current "
+"position of playback."
+msgstr ""
+
+#: ../../../docs/source/controlling-playback.md:10
+msgid "Positioning the Playhead"
+msgstr ""
+
+#: ../../../docs/source/controlling-playback.md:12
+msgid "Positioning the playhead at the current pointer position"
+msgstr ""
+
+#: ../../../docs/source/controlling-playback.md:14
+#, python-brace-format
+msgid ""
+"Pressing [P]{.kbd} will set the playhead to the current position of the "
+"mouse pointer, if it is within the editor track area."
+msgstr ""
+
+#: ../../../docs/source/controlling-playback.md:17
+msgid "Positioning the playhead on the timeline"
+msgstr ""
+
+#: ../../../docs/source/controlling-playback.md:19
+#, python-brace-format
+msgid ""
+"A [Left]{.kbd .mouse} click anywhere on the [Ruler](@@ruler) will move the "
+"playhead to that position."
+msgstr ""
+
+#: ../../../docs/source/controlling-playback.md:22
+msgid "Positioning the playhead with the transport clocks"
+msgstr ""
+
+#: ../../../docs/source/controlling-playback.md:24
+msgid ""
+"Clicking on either the primary or secondary transport clock and [editing "
+"their value](@@editing-clocks) moves the playhead to a specific position."
+msgstr ""
+
+#: ../../../docs/source/controlling-playback.md:28
+msgid "Positioning the playhead at a marker"
+msgstr ""
+
+#: ../../../docs/source/controlling-playback.md:30
+#, python-brace-format
+msgid ""
+"[Right]{.kbd .mouse} clicking on the marker and selecting either [Locate to "
+"Here]{.kbd .menu} or [Play from Here]{.kbd .menu} will place the playhead at"
+" the marker\\'s position."
+msgstr ""
+
+#: ../../../docs/source/controlling-playback.md:34
+#, python-brace-format
+msgid ""
+"Alternatively, placing the mouse pointer on the marker and pressing "
+"[P]{.kbd} sets the playhead precisely on the marker location."
+msgstr ""
+
+#: ../../../docs/source/controlling-playback.md:37
+msgid "Looping the Transport"
+msgstr ""
+
+#: ../../../docs/source/controlling-playback.md:39
+msgid ""
+"When the [loop transport](@@the-loop-range) button is pressed, the playhead "
+"will jump the start of the loop range, and continue to the end of that range"
+" before returning to the start and repeating."
+msgstr ""
+
+#: ../../../docs/source/controlling-playback.md:43
+msgid ""
+"While looping, a light green area is displayed in the Ruler over the tracks "
+"to show the loop range."
+msgstr ""
+
+#: ../../../docs/source/controlling-playback.md:46
+#, python-brace-format
+msgid "By default, looping is bound to the [l]{.kbd} key."
+msgstr ""

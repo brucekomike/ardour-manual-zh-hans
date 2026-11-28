@@ -1,0 +1,117 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/managing-custom-clips.md:1
+msgid "Managing Custom Clips"
+msgstr ""
+
+#: ../../../docs/source/managing-custom-clips.md:2
+msgid "Managing the custom clips folder"
+msgstr ""
+
+#: ../../../docs/source/managing-custom-clips.md:3
+#, python-brace-format
+msgid "{#managing-custom-clips-folder}"
+msgstr ""
+
+#: ../../../docs/source/managing-custom-clips.md:5
+msgid ""
+"As of version 7.0, Ardour does not provide a way to reorganize clips in the "
+"main custom folder. For the time being, it is suggested to use a file "
+"manager to manage the folder."
+msgstr ""
+
+#: ../../../docs/source/managing-custom-clips.md:9
+msgid ""
+"As all the clips you already added to the project have been copied, you do "
+"not need to close Ardour to reorganize clips in the custom clips folder. "
+"Feel free to create new subfolders and move files around. All the changes "
+"will be reflected in the clips browser after you switch to another folder "
+"and back."
+msgstr ""
+
+#: ../../../docs/source/managing-custom-clips.md:15
+msgid ""
+"You do not need a fast drive for custom clips folders. Playing back a short "
+"clip will have little impact on the performance, and copying a file into the"
+" project should be likewise fast even from a hard disk. You can even use a "
+"network drive to store and access all your clips and loops."
+msgstr ""
+
+#: ../../../docs/source/managing-custom-clips.md:21
+msgid "Adding custom clips"
+msgstr ""
+
+#: ../../../docs/source/managing-custom-clips.md:23
+#, python-brace-format
+msgid ""
+"There are three major ways to add new clips to your custom [Clips]{.dfn} "
+"folder."
+msgstr ""
+
+#: ../../../docs/source/managing-custom-clips.md:26
+msgid ""
+"In the Editor window, drag a region from the list of regions to the Clips "
+"tab. Ardour will automatically switch to the Clips tab, display the main "
+"custom clips library, and let you drop the region there."
+msgstr ""
+
+#: ../../../docs/source/managing-custom-clips.md:30
+msgid ""
+"In the Editor window, use the right-click menu to bounce a region or a range"
+" to the Clips library. You can bounce either processed (with all effects) or"
+" unprocessed (sans all effects) version of the audio data. The option to "
+"bounce to the clips library will be available in the bounce dialog. "
+"Additionally, if the track in question is visible in the Cue window, you can"
+" automatically insert a bounced clip into the slot of a particular scene for"
+" that track."
+msgstr ""
+
+#: ../../../docs/source/managing-custom-clips.md:37
+msgid ""
+"You can use the file manager to navigate to the location of the custom clips"
+" library and place audio and/or MIDI files there."
+msgstr ""
+
+#: ../../../docs/source/managing-custom-clips.md:40
+msgid ""
+"Changes will take effect in Ardour once you switch to another folder and "
+"back."
+msgstr ""
+
+#: ../../../docs/source/managing-custom-clips.md:43
+msgid "Removing custom clips"
+msgstr ""
+
+#: ../../../docs/source/managing-custom-clips.md:45
+msgid "Use a file manager to navigate to your main custom clips folder."
+msgstr ""
+
+#: ../../../docs/source/managing-custom-clips.md:46
+msgid "Locate the file you do not need any more, remove it to the trash bin."
+msgstr ""
+
+#: ../../../docs/source/managing-custom-clips.md:49
+msgid ""
+"Likewise, changes will take effect in Ardour once you switch to another "
+"folder and back."
+msgstr ""

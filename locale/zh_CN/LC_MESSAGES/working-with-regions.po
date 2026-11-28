@@ -1,0 +1,197 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-regions.md:1
+msgid "Working With Regions"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:2
+msgid "What Regions Are"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:4
+#, python-brace-format
+msgid ""
+"[Regions]{.dfn} are the basic elements of editing and composing in Ardour. "
+"In most cases, a region represents a single contiguous section of one or "
+"more media files. Regions are defined by a fixed set of attributes:"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:9
+#, python-brace-format
+msgid ""
+"the audio or [MIDI]{.abbr title=\"Musical Instrument Digital Interface\"} "
+"[source file(s)]{.dfn} they represent,"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:12
+#, python-brace-format
+msgid "an [offset]{.dfn} (the \\\"start point\\\") in the audio or MIDI file(s), and"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:14
+#, python-brace-format
+msgid "a [length]{.dfn}."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:16
+msgid "When placed into a playlist, they gain additional attributes:"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:18
+#, python-brace-format
+msgid "a [position]{.dfn} along the timeline, and"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:19
+#, python-brace-format
+msgid "a [layer]{.dfn}."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:21
+msgid ""
+"There are other attributes as well, but they do not *define* the region. "
+"Things to know about regions:"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:24
+msgid "Regions Are Cheap"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:26
+msgid ""
+"By themselves, regions consume very little in terms of computer\\'s "
+"resources. Each region requires a small amount of memory, and represents a "
+"rather small amount of CPU work if placed into an active track. So, "
+"multiplying regions creation whenever needed should not be much of an issue "
+"CPU wise."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:32
+msgid "Regions Are Not Files"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:34
+#, python-brace-format
+msgid ""
+"Although a region can represent an entire audio file, they are never "
+"equivalent to an audio file. Most regions represent just parts of an audio "
+"file(s) on disk, and removing a region from a track has nothing to do with "
+"removing the audio file(s) from the disk (the [Destroy]{.kbd .menu} "
+"operation, one of Ardour\\'s few destructive operations, can affect this). "
+"Changing the length of a region has no effect on the audio file(s) on disk. "
+"Splitting and copying regions does not alter the audio file in any way, nor "
+"does it create new audio files (only [recording]{.dfn}, and the "
+"[Export]{.kbd .menu}, [Bounce]{.kbd .menu} and [Reverse]{.kbd .menu} "
+"operations create new audio files)."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:45
+msgid "Selecting regions"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:47
+msgid ""
+"Pointing at a region and single-clicking it with the Grab tool selects that "
+"region. Multiple regions can be selected at the same time:"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:50
+#, python-brace-format
+msgid ""
+"[Ctrl]{.kbd}-[left]{.kbd .mouse}-click adds individual regions to the "
+"selection."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:52
+#, python-brace-format
+msgid ""
+"[Shift]{.kbd}-[left]{.kbd .mouse}-click adds consecutive regions to the "
+"selection, Ardour considers all regions of the same track to the right from "
+"the currently selected track as consecutive regions."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:56
+#, python-brace-format
+msgid ""
+"Selection of multiple regions is always temporary and is not preserved once "
+"you click elsewhere or press [Esc]{.kbd}. To make such a selection "
+"permanent, create a group of regions in one of the following ways:"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:60
+#, python-brace-format
+msgid "Press [Ctrl]{.kbd}+[G]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:61
+#, python-brace-format
+msgid "Use [Region \\> Group Selected Regions]{.kbd .menu} in the main menu"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:62
+#, python-brace-format
+msgid ""
+"Use [Selected Regions \\> Group Selected Regions]{.kbd .menu} in the right-"
+"click menu."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:65
+msgid ""
+"To break a group of regions back into individual regions, do one of the "
+"following things:"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:68
+#, python-brace-format
+msgid "Press [Shift]{.kbd}+[Ctrl]{.kbd}+[G]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:69
+#, python-brace-format
+msgid "Use [Region \\> Ungroup Selected Regions]{.kbd .menu} in the main menu"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:70
+#, python-brace-format
+msgid ""
+"Use [Selected Regions \\> Ungroup Selected Regions]{.kbd .menu} in the "
+"right-click menu."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:73
+msgid "Region Operations"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:75
+#, python-brace-format
+msgid ""
+"Selecting a region with a single-click makes it possible to perform various "
+"operations on it. These operations are mostly accessible from the main "
+"[Region]{.kbd .menu} menu on top or from the right-click menu."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions.md:79
+msgid ""
+"Some operations like editing fade in/out are accessible with just the mouse "
+"pointer."
+msgstr ""

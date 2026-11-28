@@ -1,0 +1,351 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:1
+msgid "Monitor Section"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:7
+#, python-brace-format
+msgid ""
+"The [Monitor section]{.dfn} is an optional feature that provides Control "
+"Room/Monitor Speaker outputs. It can be activated for the current session in"
+" the [[Session \\> Properties]{.kbd .menu} window](@@session-"
+"properties#properties-monitoring) by enabling the [Use monitor section in "
+"this session]{.kbd .option} option in the [Monitoring]{.kbd .menu} tab. By "
+"default the Monitor Section is fed with audio from the Master Bus, but "
+"depending on solo mode and other functions such as Auditioning, other audio "
+"sources may be temporarily heard instead."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:17
+msgid ""
+"When you click the \\\"Mon\\\" button on the Master bus, the Monitor section"
+" appears on the right hand side. It comprises:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:20
+msgid ""
+"Detach/attach control. This separates the Monitor section into its own "
+"floating window"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:22
+msgid "Status indicators for important functions"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:23
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:51
+msgid "Solo behaviour selection"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:24
+msgid "Show, hide and status of the Monitor Sections inline processors"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:25
+msgid "Level controls for solo functionality"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:26
+msgid "Level control for Monitor Dim"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:27
+msgid "Individual monitor path controls"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:28
+msgid "Mute, Dim and Mono functions for the monitor outputs"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:29
+msgid "Monitor level control"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:30
+msgid "Monitor output routing"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:32
+msgid "Status Indicators"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:34
+msgid ""
+"The Status indicators, two of which also appear in [the Transport tool "
+"bar](@@about-ardours-interface), flash to indicate when that function is in "
+"operation:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:38
+#, python-brace-format
+msgid ""
+"[Soloing]{.dfn}: This indicates when one or more tracks or busses are "
+"currently being soloed. See [Muting and Soloing](@@muting-and-soloing). "
+"Clicking on this indicator cancels all currently soloed channels or busses"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:42
+#, python-brace-format
+msgid ""
+"[Auditioning]{.dfn}: This indicates when an audio file is being listened to "
+"directly, e.g. when using the import dialogue, or using the [Audition]{.kbd "
+".menu} context menu in the [Regions List](@@the-region-list). Clicking this "
+"indicator cancels the current audition"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:47
+#, python-brace-format
+msgid ""
+"[Isolated]{.dfn}: This indicates when one or more tracks or busses are solo "
+"isolated. See [Muting and Soloing](@@muting-and-soloing). Clicking on this "
+"indicator cancels any current isolation."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:53
+msgid ""
+"The SiP, PFL and AFL controls inter-cancel with each other and select the "
+"desired Solo mode. Excl. Solo and Solo Mute then modify the modes behaviour."
+" See [Muting and Soloing](@@muting-and-soloing). The current mode is "
+"indicated by the illuminated \\'LED\\' on the button."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:58
+msgid "SiP"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:58
+msgid ""
+"This selects *Solo In Place* as the current solo mode and cancels the "
+"previous mode."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:60
+msgid "PFL"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:60
+msgid ""
+"This selects *Pre Fade Listen* as the current solo mode and cancels the "
+"previous mode."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:61
+msgid "AFL"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:61
+msgid ""
+"This selects *After Fade Listen* as the current solo mode and cancels the "
+"previous mode."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:62
+msgid "Excl. Solo"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:62
+msgid "This enables or disables the *Exclusive Solo* option."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:63
+msgid "Solo » Mute"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:63
+msgid "This enables or disables the *Solo Mute* option."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:66
+msgid ""
+"Changing the solo mode (SiP, PFL or AFL) will update the labels on the mixer"
+" strips\\' solo controls accordingly."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:69
+msgid "The Processors button"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:71
+#, python-brace-format
+msgid ""
+"Clicking the [Processors]{.dfn} button show or hides the Monitor Sections "
+"processor box. This is used in the same way as processor boxes present in "
+"[tracks](@@audiomidi-mixer-strips) and [busses](@@audiomidi-busses-mixer-"
+"strips). It can be used to insert plugins, e.g. a room correction EQ or a "
+"specific metering type."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:77
+msgid ""
+"As this processing is local to the Monitor Section it is only applied to "
+"audio that is ultimately available at the monitor outputs."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:80
+msgid "Solo level controls"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:82
+msgid ""
+"These controls set the level of the audio when a channel or bus solo is "
+"engaged."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:85
+msgid "Solo Boost"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:85
+msgid ""
+"This is the level that will be added to the current main monitor level when "
+"a track or bus is soloed, providing a convenient boost in level for the "
+"isolated signal. The rotary control has a range of 0dB to +10dB and can be "
+"set at any point between these two values. A drop down menu with pre-defined"
+" values is also provided for convenience."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:85
+msgid "SiP Cut"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:85
+msgid ""
+"Only relevant to Solo in Place mode. This sets the level that all muted "
+"tracks or busses will be muted by. By default it is −∞ i.e. the non soloed "
+"tracks are totally inaudible. The level can be raised to make the other "
+"tracks audible, though dimmed. This is also sometimes referred to *Solo in "
+"Front*. The rotary control has a range of −∞ to +0dB and can be set at any "
+"point between these two values. A drop down menu with pre-defined values is "
+"also provided for convenience."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:90
+msgid "Dim level control"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:92
+msgid ""
+"The Dim level control sets the amount by which the monitoring will be "
+"reduced when a Dim button is engaged. The rotary control has a range of "
+"-20dB to 0dB and can be set at any point between these two values. A drop "
+"down menu with pre-defined values is also provided for convenience."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:97
+msgid "Monitor path controls"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:99
+#, python-brace-format
+msgid ""
+"Each of the individual paths through the Monitor Section, (e.g. [L]{.kbd "
+".menu} and [R]{.kbd .menu} for stereo), can be controlled individually. Four"
+" functions are available:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:103
+msgid "Mute"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:103
+msgid "Mutes the selected path(s)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:103
+msgid "Dim"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:103
+msgid ""
+"Reduces the selected path(s) level by the amount set with the Dim level "
+"control"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:103
+msgid "Solo"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:103
+msgid "Solos the selected channel(s)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:103
+msgid "Inv"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:103
+msgid "Inverts the selected channel(s) polarity"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:110
+msgid "Global Monitor controls"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:112
+msgid "Those buttons directly affect the output of the monitoring section:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:114
+#, python-brace-format
+msgid ""
+"[Mono]{.dfn}: sums all of the paths to a single mono signal and applies it "
+"to all Monitor Section outputs."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:116
+#, python-brace-format
+msgid ""
+"[Dim]{.dfn}: Reduces overall monitor level by the amount set with the Dim "
+"level control."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:118
+#, python-brace-format
+msgid "[Mute]{.dfn}: Mutes all monitoring."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:120
+msgid "Global Monitor level"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:122
+msgid ""
+"This control sets the level for Monitor Section output. The rotary control "
+"has a range of −∞ to +6dB and can be set at any point between these two "
+"values. A drop down menu with pre-defined values is also provided for "
+"convenience."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:127
+msgid "Monitoring Output routing"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-monitor-section.md:129
+msgid ""
+"Clicking on this button shows a menu that allows quick and convenient "
+"routing of the Monitor Section\\'s outputs to audio hardware outputs, e.g. "
+"to feed control room monitors. It also has an option to open Ardour\\'s "
+"routing matrix, where more detailed connectivity is available if routing to "
+"something other than hardware is required."
+msgstr ""

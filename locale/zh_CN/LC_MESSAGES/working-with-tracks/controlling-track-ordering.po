@@ -1,0 +1,156 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:1
+msgid "Track Ordering"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:2
+msgid ""
+"Ardour does not impose any particular ordering of tracks and busses in "
+"either the editor or mixer windows. The default arrangements are as follows:"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:6
+#, python-brace-format
+msgid ""
+"In the [Editor]{.dfn} window, the Master bus will always be on top unless "
+"hidden. Tracks and busses will appear in their initial order, from top to "
+"bottom. The monitor section (if used) is never visible in the editor window."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:10
+#, python-brace-format
+msgid ""
+"In the [Mixer]{.dfn} window, the tracks and busses will be displayed in "
+"their initial order, from left to right. The Master bus is always on the far"
+" right and occupies its own pane, so that it is always visible no matter how"
+" many other mixer strips are present. If a Monitor section is used, it shows"
+" up at the right edge of the mixer window; it can also be torn off into a "
+"separate window."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:17
+msgid "Reordering Tracks"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:19
+#, python-brace-format
+msgid ""
+"The [track ordering]{.dfn} of the Editor and Mixer is [synchronized]{.dfn}: "
+"if a track is reordered in one window, the ordering in the other window will"
+" follow."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:23
+msgid "Reordering in the Editor Window"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:25
+msgid "There are three ways to reorder tracks/busses in the Editor window:"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:27
+msgid ""
+"Selecting the tracks to be moved, then dragging them up or down with the "
+"mouse (available since Ardour 8.7)."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:29
+#, python-brace-format
+msgid ""
+"Selecting the tracks to be moved, then using [Track \\> Move Selected Tracks"
+" Up]{.kbd .menu} (shortcut: [↑]{.kbd .mod1}) or [Track \\> Move Selected "
+"Tracks Down]{.kbd .menu} (shortcut: [↓]{.kbd .mod1})."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:32
+#, python-brace-format
+msgid ""
+"Selecting the tracks to be moved in the [[Tracks & Busses]{.kbd .menu} panel"
+" of the Editor Lists](@@the-tracks-and-busses-list) dock, then dragging them"
+" up or down."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:36
+msgid "Reordering in the Mixer Window"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:38
+msgid ""
+"Within the [Strips List](@@strips-list) pane at the top left of the Mixer "
+"window, tracks and busses can be freely dragged-and-dropped into any desired"
+" order."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:42
+msgid "\\\"Collecting\\\" Group Members"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:44
+#, python-brace-format
+msgid ""
+"Tracks and Busses that are members of a group can be reordered so that they "
+"display contiguously within the Editor and Mixer windows, by [Right]{.kbd "
+".mouse}-clicking on the group tab and choosing [Collect]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:49
+msgid "Ordering of New Tracks"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:51
+#, python-brace-format
+msgid ""
+"When [adding new tracks](@@adding-tracks-busses-and-vcas), the "
+"[Insert:]{.kbd .menu} field allows to determine their placement. New tracks "
+"will be placed *Last* by default, so after the rightmost (in the mixer) or "
+"bottom-most (in the editor) selected track. If no tracks are selected, new "
+"tracks will be added at the end, regardless of the choice."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:57
+msgid ""
+"Because new tracks are automatically selected, they can be quickly reordered"
+" in the editor window via the keyboard shortcuts after adding them."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:61
+msgid "Track Ordering and Remote Control IDs"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:63
+#, python-brace-format
+msgid ""
+"Every track and bus in Ardour is assigned a [remote control ID]{.dfn}. When "
+"a [control surface](@@control-surfaces) or any other remote control is used "
+"to control Ardour, these IDs are used to identify which track(s) or buss(es)"
+" are the intended target of incoming commands."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:68
+msgid ""
+"Remote IDs are assigned to tracks and busses in the order that they appear "
+"in the mixer window from left to right, starting from #1; manual assignment "
+"of remote IDs is not possible. The master bus and monitor section can be "
+"accessed by name."
+msgstr ""

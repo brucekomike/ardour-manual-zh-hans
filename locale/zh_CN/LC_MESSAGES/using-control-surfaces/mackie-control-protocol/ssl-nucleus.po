@@ -1,0 +1,355 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:1
+msgid "SSL Nucleus"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:2
+msgid ""
+"The Nucleus, from Solid State Logic, is a 16 fader Mackie Control device "
+"that includes many buttons, separate meters, two LCD displays and other "
+"features. The device is not cheap (around US\\$5000 at the time of writing),"
+" and has some [design features](#design) (or lack thereof) which some Ardour"
+" developers find questionable. Nevertheless, it is a very flexible device, "
+"and makes a nice 16 fader surface without the need to somehow attach an "
+"extender to your main surface."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:10
+msgid "Pre-configuring the Nucleus"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:12
+msgid ""
+"Your Nucleus comes complete with a number of \\\"profiles\\\" for a few "
+"well-known DAWs. At the time of writing it does not include one for Ardour "
+"(or related products such as Harrison Mixbus)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:16
+msgid ""
+"We have prepared a profile in which as many buttons as possible send Mackie "
+"Control messages, which makes the device maximally useful with Ardour (and "
+"Mixbus). You can download [the "
+"profile](https://community.ardour.org/files/ArdourNucleusProfile.zip) and "
+"load it to your Nucleus using the `Edit Profiles` button in SSL\\'s Nucleus "
+"Remote application. Be sure to select it for the active DAW layer in order "
+"to make Ardour work as well as possible. *Note: unfortunately, the Nucleus "
+"Remote application only runs on OS X or Windows, so Linux users will need "
+"access to another system to load the profile. We will provide notes on the "
+"profile settings at a future time.*"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:28
+msgid "Connecting the Nucleus"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:30
+msgid ""
+"Unlike most Mackie Control devices, the Nucleus uses an ethernet connection "
+"to send and receive the MIDI messages that make up the Mackie Control "
+"protocol. Specifically, it uses a technology called \\\"ipMIDI\\\" which "
+"essentially \\\"broadcasts\\\" MIDI messages on a local area network, so "
+"that any connected devices (computers, control surfaces, tablets etc.) can "
+"participate."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:37
+msgid ""
+"All other DAWs so far that support the Nucleus have chosen to do so by using"
+" a 3rd party MIDI driver called \\\"ipMIDI\\\", which creates a number of "
+"\\\"virtual\\\" MIDI ports on your computer. You, the user, tells the DAW "
+"which ports to connect to, and ipMIDI takes care of the rest."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:42
+msgid ""
+"Ardour has builtin ipMIDI support, with no need of any 3rd party packages, "
+"and no need to identify the \\\"ports\\\" to connect to in order to "
+"communicate with the Nucleus. This makes setting it up a bit easier than "
+"most other systems."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:47
+msgid ""
+"Unless ... you already installed the ipMIDI driver in order to use some "
+"other DAW with your Nucleus. If ipMIDI is configured to create any "
+"\\\"ports\\\", it is not possible for Ardour\\'s own ipMIDI support to "
+"function. We decided to offer both methods of communicating with your "
+"Nucleus. If you regularly use other DAWs, and appreciate having ipMIDI "
+"permanently set up to communication with the Nucleus---that\\'s OK, you can "
+"tell Ardour to use the ipMIDI driver you already have. But if you\\'re not "
+"using other DAWs with the Nucleus (and thus have not installed the ipMIDI "
+"driver), then you can ignore the ipMIDI driver entirely, and let Ardour "
+"connect directly with no configuration."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:58
+msgid "Connecting via Ardour\\'s own ipMIDI support"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:60
+msgid ""
+"This is usable only on computers with no 3rd party ipMIDI driver software "
+"installed and configured. If you have the OS X or Windows ipMIDI driver from"
+" nerds.de, it **MUST** be configured to offer **ZERO** ports before using "
+"this method."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:65
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:86
+msgid ""
+"Open `Preferences > Control Surfaces`. Ensure that the Mackie protocol is "
+"enabled, then double-click on it to open the Mackie Control setup dialog."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:69
+msgid ""
+"Ensure that the device selected is \\\"SSL Nucleus\\\". The dialog should "
+"show a single numerical selector control below it, defining the ipMIDI port "
+"number to use (it should almost always be left at the default value of "
+"21928)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:74
+msgid ""
+"Communication is automatically established with the Nucleus and you need do "
+"nothing more."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:77
+msgid ""
+"If this does not work, then make sure your network cables are properly "
+"connected, and that you are **not** running other ipMIDI software on the "
+"computer."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:81
+msgid "Connecting via 3rd party ipMIDI support"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:83
+msgid ""
+"This is usable only on computers with 3rd party ipMIDI driver software "
+"installed and configured for (at least) 2 ports."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:90
+msgid ""
+"Ensure that the device selected is \\\"SSL Nucleus (via platform MIDI)\\\". "
+"The dialog should show four combo/dropdown selectors, labelled "
+"(respectively):"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:94
+msgid "`Main Surface receives via`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:95
+msgid "`Main Surface sends via`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:96
+msgid "`1st extender receives via`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:97
+msgid "`1st extender sends via`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:99
+msgid ""
+"You should choose \\\"ipMIDI port 1\\\", \\\"ipMIDI port 1\\\", \\\"ipMIDI "
+"port 2\\\" and \\\"ipMIDI port 2\\\" for each of the 4 combo/dropdown "
+"selectors."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:102
+msgid "Communication should be automatically established with the Nucleus."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:104
+msgid ""
+"If this does not work, then make sure your network cables are properly "
+"connected, and that you are running the appropriate ipMIDI driver and have "
+"configured it for 2 (or more) ports."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:108
+#, python-brace-format
+msgid "[Nucleus Design Discussion]{#design}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:110
+msgid ""
+"You might be reading this part of the manual seeking some guidance on "
+"whether the Nucleus would make a suitable control surface for your "
+"workflows. We don\\'t want to try to answer that question definitively, "
+"since the real answer depends on the very specific details of your workflow "
+"and situation, but we would like to point out a number of design features of"
+" the Nucleus that might change your opinion."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:117
+msgid "Cons"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
+msgid "No Master Faster"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
+msgid ""
+"It is not possible to control the level of the Master bus or Monitor "
+"section. Really don\\'t know what SSL was thinking here."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
+msgid "No dedicated rec-enable buttons"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
+msgid ""
+"You have to press the \\\"Rec\\\" button and convert the per-strip "
+"\\\"Select\\\" buttons into rec-enables"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
+msgid "No dedicated automation buttons"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
+msgid ""
+"You have to press the \\\"Auto\\\" button and convert the first 4 vpots into"
+" 4 automation-related buttons, losing your current view of the session."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
+msgid "No buttons with Mackie-defined \\\"Marker\\\" functionality"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
+msgid ""
+"Mackie\\'s design intentions for the interoperation of the Marker, rewind "
+"and ffwd buttons requires profile editing in order to function properly."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
+msgid "No \\\"Dyn\\\" button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
+msgid ""
+"This is hard to assign in an edited profile. To be fair, other Mackie "
+"Control devices also lack this button."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:127
+msgid "Pros"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
+msgid "Single cable connectivity"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
+msgid "No need for multiple MIDI cables to get 16 faders"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
+msgid "Broadcast connectivity"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
+msgid "Connecting to multiple computers does not require recabling"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
+msgid "16 faders from a single box"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
+msgid "No need to figure out how to keep extenders together"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
+msgid "Meters separated from displays"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
+msgid ""
+"Contrast with the Mackie Control Universal Pro, where meters interfere with "
+"the display"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
+msgid "DAW profiles"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
+msgid "Easy to flip profiles for use by different DAWs."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:137
+msgid "Ambiguous"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:139
+msgid "Ability to make buttons generate USB keyboard events"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:139
+msgid ""
+"The extent to which this is useful reflects the target DAWs inability to "
+"manage all of its functionality via Mackie Control"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:139
+msgid "Sophisticated \\\"profile\\\" editing"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:139
+msgid ""
+"It is nice to be able to reassign the functionality of most buttons, but "
+"this is only necessary because of the relatively few global buttons on the "
+"surface."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:139
+msgid "Builtin analog signal path"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:139
+msgid ""
+"SSL clearly expects users to route audio back from their computer via the "
+"Nucleus\\' own 2 channel output path, and maybe even use the input path as "
+"well. They take up a significant amount of surface space with the controls "
+"for this signal path, space that could have been used for a master fader or "
+"more Mackie Control buttons. The USB audio device requires a proprietary "
+"driver, so Linux users can\\'t use this, and OS X/Windows users will have to"
+" install a device driver (very odd for a USB audio device these days). The "
+"analog path also no doubt adds notable cost to the Nucleus. There\\'s "
+"nothing wrong with this feature for users that don\\'t already have a "
+"working analog/digital signal path for their computers. But who is going to "
+"spend \\$5000 on a Nucleus that doesn\\'t have this already?"
+msgstr ""

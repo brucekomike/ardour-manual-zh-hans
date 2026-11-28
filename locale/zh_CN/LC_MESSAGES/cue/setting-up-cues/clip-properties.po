@@ -1,0 +1,85 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/cue/setting-up-cues/clip-properties.md:1
+msgid "Setting Up Clip Properties"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-properties.md:2
+msgid ""
+"The contents of this options box partially depends on the type of data in "
+"the clip, audio or MIDI. The common settings are:"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-properties.md:5
+#, python-brace-format
+msgid ""
+"[Name]{.dfn}: the full name of the clip\\'s file, usually visible in its "
+"shortened form."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-properties.md:7
+#, python-brace-format
+msgid ""
+"[Load]{.dfn}: this button allows loading a clip\\'s file into the selected "
+"trigger slot."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-properties.md:9
+#, python-brace-format
+msgid ""
+"[Color]{.dfn}: opens up a color chooser dialog to set the color of the "
+"clip\\'s title inside the trigger slot."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-properties.md:12
+#, python-brace-format
+msgid ""
+"The only audio-specific setting is [Gain (dB)]{.dfn} which adjusts the "
+"output volume of a clip."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-properties.md:15
+msgid "For MIDI clips, there are several specific options:"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-properties.md:17
+#, python-brace-format
+msgid ""
+"[Velocity Adj]{.dfn}: this effectively adjusts the output volume by "
+"increasing the velocity of MIDI notes."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-properties.md:19
+#, python-brace-format
+msgid ""
+"[Send Patches]{.dfn}: this enables sending a control message to load a "
+"particular patch. This is typically used for external MIDI gear such a "
+"hardware synthesizers."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-properties.md:22
+#, python-brace-format
+msgid ""
+"[MIDI Patches]{.dfn}: clicking this button will open a dialog where a patch "
+"can be selected to send when a MIDI clip is triggered."
+msgstr ""

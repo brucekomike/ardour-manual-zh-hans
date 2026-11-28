@@ -1,0 +1,279 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:1
+msgid "The Track Menu"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:2
+#, python-brace-format
+msgid ""
+"The [Track]{.kbd .menu} menu is where one can deal with the tracks, busses "
+"and control masters."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:7
+msgid "Add Track, Bus or VCA..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:7
+#, python-brace-format
+msgid ""
+"Shows the [[Add Track, Bus or VCA...]{.kbd .menu} window](@@adding-tracks-"
+"busses-and-vcas), where one can add one or more tracks, busses or control "
+"masters to the session and define its parameters"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:14
+msgid "Duplicate Tracks/Busses..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:14
+#, python-brace-format
+msgid ""
+"Shows the [Duplicate Tracks and Busses]{.kbd .menu} window, allowing to "
+"duplicate the selected track(s) and optionally, its playlist"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:19
+msgid "Toggle Record Enable"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:19
+msgid ""
+"Sets the Record Enable mode On on the selected track(s). These tracks will "
+"record audio/midi next time the global record is active and playback is "
+"started."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:24
+msgid "Toggle Solo"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:24
+msgid ""
+"Sets the solo On on the selected tracks, so only these tracks will play"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:27
+msgid "Toggle Mute"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:27
+msgid "Mutes the selected tracks, they won\\'t play until unmuted"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:30
+msgid "Playlists"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:32
+msgid "Show Playlist Selector"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:32
+msgid ""
+"Opens the dialog where you can create new playlists or copy existing ones, "
+"as well as switch between playlists immediately"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:36
+msgid "New Playlist For All Tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:36
+msgid "Creates a new playlist that includes all tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:39
+msgid "New Playlist For Rec-Armed Tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:39
+msgid ""
+"Creates a new playlist that includes only the tracks armed for recording"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:42
+msgid "New Playlist For Selected Tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:42
+msgid "Creates a new playlist that includes only the selected tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:45
+msgid "Copy Playlist For All Tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:45
+msgid "Creates a copy of the current playlist that includes all tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:48
+msgid "Copy Playlist For Rec-Armed Tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:48
+msgid ""
+"Creates a copy of the current playlist that includes only the tracks armed "
+"for recording"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:52
+msgid "Copy Playlist For Selected Tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:52
+msgid ""
+"Creates a copy of the current playlist that includes only the selected "
+"tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:55
+msgid "Insert Time"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:55
+#, python-brace-format
+msgid ""
+"Shows the [[Insert Time]{.kbd .menu} window](@@insert-remove-time), allowing"
+" to insert a blank time in the selected tracks\\' playlist"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:60
+msgid "Remove Time"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:60
+msgid "Same as [above](@@insert-remove-time), but to remove time"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:63
+msgid "Remove Gaps"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:63
+msgid ""
+"Locates gaps between regions and minimizes them, both original and final gap"
+" lengths are user-defined"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:67
+msgid "Move Selected Tracks Up"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:67
+msgid ""
+"Changes the position of the selected tracks one track up towards the top. In"
+" the mixer, the tracks will be moved to the left."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:72
+msgid "Move Selected Tracks Down"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:72
+msgid "Same as above, towards the bottom"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:74
+msgid "Height"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:76
+msgid "Fit Selection (Vertical)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:76
+msgid ""
+"Will fit the selected track(s) in the window. If too many tracks are "
+"selected, they\\'ll be reduced to their minimum height."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:81
+msgid "Largest"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:81
+msgid ""
+"Sets the selected tracks height to a very high value, hence making the "
+"tracks wide on screen"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:85
+msgid "Larger"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:85
+msgid "Same as above, but a little less high"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:87
+msgid "Large"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:87
+msgid "Same as above, but again less high"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:89
+msgid "Normal"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:89
+msgid ""
+"Sets the height of the track to its default value which is a trade-off "
+"between readability and number of tracks displayed"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:94
+msgid "Small"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:94
+msgid ""
+"Reduces the size of the tracks to a low value, increasing the number of on "
+"screen tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:98
+msgid "Toggle Active"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:98
+#, python-brace-format
+msgid ""
+"Toggles the active state of a track. An inactive track will be grayed and "
+"won\\'t play any sound. That can be seen in the [A]{.kbd .menu} column of "
+"the [Tracks and Busses List](@@the-tracks-and-busses-list)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:105
+msgid "Remove"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:105
+msgid ""
+"Deletes this track and its playlist (no file is harmed in the process, and "
+"the regions from the playlist stay in the Editor for later use)"
+msgstr ""

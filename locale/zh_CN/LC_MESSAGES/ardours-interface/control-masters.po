@@ -1,0 +1,157 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/control-masters.md:1
+msgid "VCA Mixer Strips"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:7
+#, python-brace-format
+msgid ""
+"Although track/bus [groups](@@the-track-and-bus-group-list) offer a certain "
+"kind of grouped-control over gain, solo, mute and more, traditional mixing "
+"consoles have long had group master channels (\\\"[VCA]{.abbr "
+"title=\"Voltage-Controlled Amplifier\"}s\\\") which allows to combine both a"
+" single fader to control the group level while also allowing to easily "
+"adjust the relative levels inside the group. For large projects, this can "
+"make mixing much easier to control."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:15
+#, python-brace-format
+msgid ""
+"Ardour implements those [VCAs]{.dfn} in a way that allows to use either or "
+"both of the conventions used on different traditional consoles for combining"
+" multiple masters:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:19
+msgid "Nest VCAs (VCA 2 controls VCA 1 etc.)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:20
+msgid "Chain VCAs (VCA 1 and VCA 2 both control track or bus *N*)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:22
+msgid "Description of the VCAs"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:24
+msgid "A VCA strip is made of (from top to bottom in the screenshot):"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:26
+msgid "Number of the VCA"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:27
+#, python-brace-format
+msgid ""
+"[X]{.kbd .menu} button: Allows to hide the VCA strip. Left clicking this "
+"button toggles the exclusive visibility of the tracks connected to this VCA"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:30
+msgid "Name button"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:31
+#, python-brace-format
+msgid "[M]{.kbd .menu}: mutes the VCA, [S]{.kbd .menu}: solos the VCA"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:32
+msgid "Level meter: allows to adjust the level of the VCA"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:33
+#, python-brace-format
+msgid "[\\~vca\\~]{.kbd .menu}: a VCA button to optionally connect to another VCA"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:36
+msgid "Right-clicking the name button shows a context menus comprised of:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:38
+msgid "Rename"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:38
+msgid "Renames the VCA"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:38
+msgid "Color..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:38
+msgid ""
+"Changes the color of the VCA button in the tracks connected to this one"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:38
+msgid "Drop All Slaves"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:38
+msgid ""
+"Deletes all connections to this VCA, i.e. no tracks are controlled by this "
+"VCA anymore"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:38
+msgid "Remove"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:38
+msgid "Deletes this VCA"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:45
+msgid "Connecting to a VCA strip"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:52
+msgid ""
+"Connecting a track/bus/VCA to a VCA is as simple as clicking the VCA button "
+"that appears on any mixer strip under the main fader and choosing the VCA to"
+" connect to."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:56
+msgid ""
+"The VCA button only shows up in mixer strips when at least one VCA exists, "
+"i.e., a VCA must be created *before* connecting tracks to it."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/control-masters.md:59
+#, python-brace-format
+msgid ""
+"Clicking the VCA button shows all the VCAs in the session, and any or all of"
+" this VCA can be checked to link them to the track, making this track "
+"controlled by multiple VCAs. The track will then show multiple buttons. "
+"Disconnecting a VCA from a track is done by unchecking this VCA in the list "
+"that pops up, or clicking [Unassign All]{.kbd .menu} to disconnect from all "
+"VCAs at once."
+msgstr ""

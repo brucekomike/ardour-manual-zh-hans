@@ -1,0 +1,102 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/video-timeline.md:1
+msgid "Video Timeline and Monitoring"
+msgstr ""
+
+#: ../../../docs/source/video-timeline.md:2
+#, python-brace-format
+msgid ""
+"Ardour offers a [video timeline]{.dfn} and [video monitoring]{.dfn} for "
+"convenient audio mixing and editing to video, in order to produce film "
+"soundtracks and music videos, or perform TV post-production tasks."
+msgstr ""
+
+#: ../../../docs/source/video-timeline.md:6
+msgid "The video capabilities are:"
+msgstr ""
+
+#: ../../../docs/source/video-timeline.md:8
+msgid "Import a single video and optionally extract the soundtrack from it."
+msgstr ""
+
+#: ../../../docs/source/video-timeline.md:9
+msgid ""
+"Provide a video monitor window, or full-screen display, of the imported "
+"video in sync with any of the available Ardour timecode sources."
+msgstr ""
+
+#: ../../../docs/source/video-timeline.md:12
+msgid "Display a frame-by-frame (thumbnail) timeline of the video."
+msgstr ""
+
+#: ../../../docs/source/video-timeline.md:13
+msgid "Allow for a configurable timecode offset."
+msgstr ""
+
+#: ../../../docs/source/video-timeline.md:14
+msgid "*Lock* audio regions to the video."
+msgstr ""
+
+#: ../../../docs/source/video-timeline.md:15
+msgid "Move audio regions with the video at video-frame granularity."
+msgstr ""
+
+#: ../../../docs/source/video-timeline.md:16
+msgid ""
+"Export the video, trim start and end, add blank frames and/or multiplex it "
+"with the soundtrack of the current session."
+msgstr ""
+
+#: ../../../docs/source/video-timeline.md:19
+msgid ""
+"The setup of the video subsystem is modular and can be configured in "
+"different ways, including:"
+msgstr ""
+
+#: ../../../docs/source/video-timeline.md:22
+msgid ""
+"One machine for all video decoding, video monitoring and audio editing tasks"
+msgstr ""
+
+#: ../../../docs/source/video-timeline.md:24
+msgid "Two machines, one for video monitoring, one for Ardour"
+msgstr ""
+
+#: ../../../docs/source/video-timeline.md:25
+msgid ""
+"Three machines, separate video server (for timeline decoding and file "
+"archive), dedicated video monitor, and Ardour"
+msgstr ""
+
+#: ../../../docs/source/video-timeline.md:28
+msgid "Ardour does *not*:"
+msgstr ""
+
+#: ../../../docs/source/video-timeline.md:30
+msgid "allow for more than one video to be loaded at a time."
+msgstr ""
+
+#: ../../../docs/source/video-timeline.md:31
+msgid "provide video editing capabilities"
+msgstr ""

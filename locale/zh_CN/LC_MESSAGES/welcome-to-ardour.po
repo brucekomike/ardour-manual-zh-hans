@@ -1,0 +1,213 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+"X-Translation-Status: AI-assisted draft; human review required\n"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:1
+msgid "Ardour Overview"
+msgstr "Ardour 概览"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:2
+#, python-brace-format
+msgid ""
+"[Ardour]{.dfn} is a professional digital workstation for working with audio "
+"and MIDI."
+msgstr "[Ardour]{.dfn} 是一款专业数字音频工作站，用于处理音频和 MIDI。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:5
+msgid "Ardour is meant for..."
+msgstr "Ardour 适用于……"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:7
+msgid "Audio Engineers"
+msgstr "音频工程师"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:9
+msgid ""
+"Ardour\\'s core user group: people who want to record, edit, mix and master "
+"audio and MIDI projects. When you need complete control over your tools, "
+"when the limitations of other designs get in the way, when you plan to spend"
+" hours or days working on a session, Ardour is there to make things work the"
+" way you want them to."
+msgstr ""
+"Ardour 的核心用户是希望录制、编辑、混音和母带处理音频与 MIDI "
+"工程的人。当你需要完全掌控工具、其他软件的设计限制妨碍工作，或计划花数小时乃至数天处理一个会话时，Ardour 能帮助你按自己的方式完成工作。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:15
+msgid "Musicians"
+msgstr "音乐人"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:17
+msgid ""
+"Being the best tool to record talented performers on actual instruments has "
+"always been a top priority for Ardour. Rather than being focused on "
+"electronic and pop music idioms, Ardour steps out of the way to encourage "
+"the creative process to remain where it always has been: a musician playing "
+"a carefully designed and well built instrument."
+msgstr ""
+"为才华横溢的演奏者录制真实乐器，一直是 Ardour 的首要目标。Ardour "
+"不局限于电子音乐和流行音乐的创作方式，而是尽量不干扰创作过程，让创作回归本源：音乐人演奏精心设计、制作精良的乐器。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:23
+msgid "Soundtrack Editors"
+msgstr "影视声音编辑者"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:25
+msgid ""
+"Sample accurate sync and shared transport control with video playback tools "
+"allows Ardour to provide a fast and natural environment for creating and "
+"editing soundtracks for film and video projects."
+msgstr "借助采样精度同步，以及与视频播放工具共享传输控制，Ardour 为影视项目的配乐创作和编辑提供快捷、自然的工作环境。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:29
+msgid "Composers"
+msgstr "作曲者"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:31
+msgid ""
+"Arrange audio and MIDI using the same tools and same workflow. Use external "
+"hardware synthesizers or software instruments as sound sources. From sound "
+"design to electro-acoustic composition to dense multitrack MIDI editing, "
+"Ardour can help."
+msgstr ""
+"使用相同的工具和工作流程编排音频与 MIDI。可以将外部硬件合成器或软件乐器用作声音来源。从声音设计、电声作曲到复杂的多轨 MIDI 编辑，Ardour"
+" 都能提供帮助。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:36
+msgid "Ardour features..."
+msgstr "Ardour 的功能……"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:38
+msgid "Audio and MIDI Multi-Track Recording and Editing"
+msgstr "音频与 MIDI 多轨录制和编辑"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:39
+#, python-brace-format
+msgid "{#multitrack-recording}"
+msgstr "{#multitrack-recording}"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:41
+msgid ""
+"Any number of tracks and busses. Non-linear editing. Non-destructive (and "
+"destructive!) recording. Any bit depth, any sample rate. Dozens of file "
+"formats."
+msgstr "可使用任意数量的音轨和总线。支持非线性编辑、非破坏性（以及破坏性！）录制、各种位深和采样率，以及数十种文件格式。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:45
+msgid "Plugins with Full Sample Accurate Automation"
+msgstr "支持全采样精度自动化的插件"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:46
+#, python-brace-format
+msgid "{#plugins}"
+msgstr "{#plugins}"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:48
+msgid ""
+"AudioUnit, LV2, LinuxVST and LADSPA formats. FX plugins. Software "
+"instruments. MIDI processors. Automate any parameters. Physically manipulate"
+" them via control surfaces. Distribute processing across as many (or as few)"
+" cores as you want."
+msgstr ""
+"支持 AudioUnit、LV2、LinuxVST 和 LADSPA 格式。可使用效果插件、软件乐器和 MIDI "
+"处理器。任何参数都可以自动化，也可以通过控制界面进行实体操作。处理任务可分配到任意数量的 CPU 核心。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:53
+msgid "Transport Sync and External Control Surfaces"
+msgstr "传输同步与外部控制界面"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:54
+#, python-brace-format
+msgid "{#transport-and-control-surfaces}"
+msgstr "{#transport-and-control-surfaces}"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:56
+msgid ""
+"Best-in-industry sync to MIDI timecode and LTC. Send and receive MIDI "
+"Machine Control. Sync with JACK transport and MIDI clock. Dedicated Mackie "
+"Control protocol support, pre-defined mappings for many MIDI controllers "
+"plus dynamic MIDI learn. Use OSC to drive almost any operation in Ardour."
+msgstr ""
+"提供业界领先的 MIDI 时间码和 LTC 同步。支持发送和接收 MIDI Machine Control。可与 JACK 传输和 MIDI "
+"时钟同步。专门支持 Mackie Control 协议，为多种 MIDI 控制器预设映射，并支持动态 MIDI 学习。还可使用 OSC 控制 "
+"Ardour 中几乎所有操作。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:62
+msgid "Powerful Anywhere-to-Anywhere Signal Routing"
+msgstr "强大的任意点信号路由"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:63
+#, python-brace-format
+msgid "{#signal-routing}"
+msgstr "{#signal-routing}"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:65
+msgid ""
+"Complex signal flows are simple and elegant. Inputs and outputs connect to "
+"your hardware and/or other applications. Use sends, inserts and returns "
+"freely. Connections can be one-to-many, many-to-one or many-to-many. Tap "
+"signal flows at any point. If you can\\'t connect in the way you want with "
+"Ardour, it probably can\\'t be done."
+msgstr ""
+"复杂的信号流也能轻松、灵活地构建。输入和输出可连接到硬件和/或其他应用程序。发送、插入和返回均可自由使用。连接支持一对多、多对一和多对多，并可在任意位置监听信号流。如果"
+" Ardour 无法按你需要的方式连接，其他方式大概也很难实现。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:71
+msgid "Video Timeline"
+msgstr "视频时间线"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour.md:73
+msgid ""
+"Import a single video and optionally extract the soundtrack from it. Display"
+" a frame-by-frame (thumbnail) timeline of the video. Use a Video-monitor "
+"window, or full-screen display, of the imported video in sync with any of "
+"the available ardour timecode sources. Lock audio-regions to the video: Move"
+" audio-regions with the video at video-frame granularity. Export the video, "
+"cut start/end, add blank frames and/or mux it with the soundtrack of the "
+"current-session."
+msgstr ""
+"导入单个视频，并可选择从中提取音轨。以逐帧缩略图时间线显示视频。可以在视频监视器窗口或全屏模式中播放导入的视频，并与 Ardour "
+"支持的任意时间码源同步。可将音频区域锁定到视频，使其随视频按帧移动。还可以导出视频、剪切开头或结尾、添加空白帧，和/或将视频与当前会话的音轨复用。"

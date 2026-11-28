@@ -1,0 +1,236 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-midi/chords.md:1
+msgid "Adding and Editing Chords"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:2
+msgid ""
+"The Chord Editing part of the pianoroll sidebar helps insert new chords to "
+"MIDI regions and edit existing chords."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:5
+msgid ""
+"The pianoroll sidebar is hidden by default for both pianoroll windows and "
+"the bottom region editor. To enable it, click on this button in the toolbar:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:9
+#, python-brace-format
+msgid ""
+"![Opening the pianoroll "
+"sidebar](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/midi-"
+"chords-open-sidebar.png){alt=\"Opening pianoroll sidebar\" "
+"style=\"width:75%\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:9
+msgid "Opening the pianorollsidebar"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:13
+msgid "The controls in Chord Editing are separated into the following groups:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:15
+msgid "Group"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:15
+msgid "Can create new chords"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:15
+msgid "Can edit existing chords"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:15
+msgid "3-Note Chords (Triads)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:15
+msgid "Yes"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:15
+msgid "4-Note Chords (Tetrads)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:15
+msgid "Extended Chords"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:15
+msgid "Inversions"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:15
+msgid "No"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:15
+msgid "Drop Notes"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:24
+msgid "Adding chords"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:26
+msgid "To add a new 3-note, 4-note, or an extended chord, follow these steps:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:28
+#: ../../../docs/source/working-with-midi/chords.md:82
+msgid "For an already opened MIDI region, switch to the Draw mode."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:29
+#: ../../../docs/source/working-with-midi/chords.md:83
+msgid "Click on the pencil button next to the chord you want to add."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:30
+#: ../../../docs/source/working-with-midi/chords.md:86
+msgid "Draw the root note in the region."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:32
+msgid ""
+"The rest of the chord\\'s note will be added as soon as you stop drawing the"
+" root note."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:35
+msgid "Editing chords"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:37
+msgid ""
+"Ardour provides three ways to manipulate the existing chords in MIDI "
+"regions: changing them to other chords (swapping), inverting them, and "
+"dropping notes."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:41
+msgid "Swapping chords"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:42
+#, python-brace-format
+msgid "{#changing-chords}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:44
+msgid "To change an existing chord to a different one, follow these steps:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:46
+msgid ""
+"Select all the chord notes. Ardour will attempt to identify the chord and "
+"display it at the top of the Chord Editing section."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:48
+msgid ""
+"Find the chord you want to change it to and click on the respective button."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:51
+msgid ""
+"Note that you can freely switch between 3-note, 4-note, and extended chords,"
+" e.g., go from a 3-note chord to a 5-note chord and vice versa."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:54
+msgid "Inverting chords"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:56
+msgid ""
+"You can invert chords by either moving the lowest pitch up by 1 octave (Move"
+" Up) or moving the highest pitch down by 1 octave (Move Down)."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:59
+msgid "To invert a chord, follow these steps:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:61
+#: ../../../docs/source/working-with-midi/chords.md:75
+msgid "Select all the chord notes."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:62
+msgid "Click on one of the two buttons: Move Up or Move Down."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:64
+msgid "Dropping notes"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:66
+msgid ""
+"You can transform tight, closely-spaced chords into wider, more open ones. "
+"Ardour provides three options to do that:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:69
+msgid "Drop 2: moves the second lowest pitch by 1 octave"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:70
+msgid "Drop 3: moves the thiord lowest pitch by 1 octave"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:71
+msgid "Drop 2+4: moves the second and the fourth pitches by 1 octave"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:73
+msgid "To drop notes, follow these steps:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:76
+msgid "Click on one of the two buttons: Drop 2, Drop 3, or Drop 2+4."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:78
+msgid "Creating arpeggios"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:80
+msgid "To create an arpeggio rather than a chord, follow these steps:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:84
+msgid ""
+"Enable the Arpeggiate checkbox at the bottom of the Chord Editing section."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/chords.md:88
+msgid ""
+"The other notes will be added automatically, with the same length as the "
+"root note."
+msgstr ""

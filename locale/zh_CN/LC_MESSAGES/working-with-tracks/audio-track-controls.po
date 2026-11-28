@@ -1,0 +1,184 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:1
+msgid "Audio Track Controls"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:2
+#, python-brace-format
+msgid ""
+"![An audio track header "
+"section](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/typical-"
+"audio-track-controls.png){alt=\"audio track controls\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:2
+msgid "An audio track headersection"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:5
+#, python-brace-format
+msgid ""
+"Each track shows a [header section]{.dfn}, for settings relevant to this "
+"track only."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:8
+msgid "Changing the height of the track can be done either:"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:10
+#, python-brace-format
+msgid ""
+"By using the [Track \\> Height]{.kbd .menu} menu. The [Fit selection "
+"(Vertical)]{.kbd .menu} (default: [F]{.kbd}) is particularly useful."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:12
+msgid ""
+"By double-clicking an empty space in the track header, to toggle the "
+"track\\'s height between the *Normal* and *Largest* track heights from this "
+"menu."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:15
+#, python-brace-format
+msgid ""
+"Or by grabbing the bottom of the track header with a [ left]{.kbd .mouse} "
+"click and drag."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:18
+msgid ""
+"At the top-left of the controls is the name of the track, which can be "
+"edited by double-clicking on it. The new name must be unique within the "
+"session."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:22
+msgid ""
+"Underneath the name is the track\\'s main level fader. Changing it will "
+"affect the whole track :"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:25
+#, python-brace-format
+msgid ""
+"[dragging]{.kbd .mouse} will change the fader\\'s value as per the mouse\\'s"
+" position"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:27
+#, python-brace-format
+msgid "[clicking]{.kbd .mod1 .mouse} will set the fader to −∞"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:28
+#, python-brace-format
+msgid ""
+"[clicking]{.kbd .mod3 .mouse} will reset the fader to its original 0dB "
+"position."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:31
+msgid ""
+"On the right-hand side of the headers are level meters for the outputs of "
+"the track (1 level per output)."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:34
+msgid "The control buttons are:"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:36
+#, python-brace-format
+msgid "[●]{.kbd style=\"color:red;\"} (Record)"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:36
+#, python-brace-format
+msgid ""
+"The button with the pink circle arms the track for recording. When armed, "
+"the entire button will turn pink, and change to bright red as soon as the "
+"transport is rolling and the track is recording. [Right]{.kbd .mouse} "
+"clicking will allow to en/disable Rec-safe, protecting the track against "
+"accidental recording."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:36
+#, python-brace-format
+msgid "[M]{.kbd} (Mute)"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:36
+#, python-brace-format
+msgid ""
+"Mutes the track. [Right]{.kbd .mouse} clicking displays a menu which "
+"dictates what particular parts of the track should be muted."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:36
+#, python-brace-format
+msgid "[S]{.kbd} (Solo)"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:36
+#, python-brace-format
+msgid ""
+"Soloes the track. The behaviour of the solo system is described in detail in"
+" the section [Muting and Soloing](@@muting-and-soloing). [Right]{.kbd "
+".mouse} clicking will allow to en/disable Solo isolate and Solo safe."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:40
+#, python-brace-format
+msgid "[P]{.kbd} (Playlist)"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:40
+msgid ""
+"Opens a playlist menu when clicked. The menu offers various operations "
+"related to the track\\'s [playlist](@@playlists)."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:41
+#, python-brace-format
+msgid "[A]{.kbd} (Automation)"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:41
+msgid ""
+"Opens the automation menu for the track. For details see "
+"[Automation](@@automation)."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:42
+#, python-brace-format
+msgid "[G]{.kbd} (Group)"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/audio-track-controls.md:42
+msgid ""
+"Allows to assign the track to an existing or a new group. For details see "
+"[Track and bus groups](@@track-and-bus-groups)."
+msgstr ""

@@ -1,0 +1,198 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/insert-remove-time.md:1
+msgid "Insert/Remove Time"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:2
+msgid "Insert Time"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:4
+#, python-brace-format
+msgid ""
+"The [Insert Time]{.dfn} window allows to insert blank space in the timeline,"
+" on the selected track(s). It is accessed through the [Track \\> Insert "
+"Time]{.kbd .menu} menu."
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:8
+#, python-brace-format
+msgid ""
+"![The Insert Time "
+"window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/insert-"
+"time.png){width=\"50%\"}"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:8
+msgid "The Insert Time window"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:10
+msgid ""
+"The Insert Time window not only allows to set the time inserted, but also "
+"some fine-tuning options:"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:13
+msgid "Insert Time starting at:"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:13
+msgid ""
+"Sets the point in the session where the time will be added. By default, it "
+"is the playhead\\'s position"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:13
+msgid "Time to insert:"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:13
+msgid "Duration of the blank space inserted"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:13
+msgid "Intersected regions should:"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:13
+msgid ""
+"A choice as to what happens to regions that exists at the Insert Time set "
+"above. See below."
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:13
+msgid "Apply to all the track\\'s playlists"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:13
+msgid ""
+"As a track can have multiple [playlists](@@understanding-playlists), the "
+"insertion can happen either only on the active playlist or on all the "
+"playlists of this track."
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:18
+msgid "Move markers"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:18
+#, python-brace-format
+msgid ""
+"As a [marker](@@working-with-markers) can be [locked]{.kbd .option}, this "
+"option and the two subjacent ones allow to shift the time position of those "
+"markers."
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:19
+msgid "Move tempo and meter changes"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:19
+msgid ""
+"The [tempo and meter](@@tempo-and-meter) markers, that can be used to change"
+" the tempo along the session, can also be shifted in the process. Though, "
+"moving the tempo markers while e.g. keeping the MIDI regions unaffected can "
+"create oddities."
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:22
+#, python-brace-format
+msgid ""
+"Both the two time fields have a useful context menu, that allows to "
+"copy/paste the time and change the display among one of the [clock "
+"modes](@@editing-clocks). The Insert Time field also has two options to [Set"
+" from Playhead]{.kbd .menu} (to get the insertion time from the playhead, "
+"which is what happens by default) and [Locate to This Time]{.kbd .menu} "
+"which moves the playhead to the time field value, useful if the field has "
+"been manually edited to better visualize the insertion point."
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:31
+msgid ""
+"The \\\"Intersected regions should\\\" dropdown allows to select what "
+"happens to regions that cross the insertion position:"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:34
+#, python-brace-format
+msgid "[stay in position]{.dfn} *(default)*"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:36
+msgid ""
+"The crossed regions are not affected by the time insertion. Only regions "
+"after the insertion point are moved."
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:36
+#, python-brace-format
+msgid "[move]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:36
+msgid "The crossed regions are shifted in time."
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:36
+#, python-brace-format
+msgid "[be split]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:36
+msgid ""
+"The crossed regions are split, and the section after the time insertion "
+"point is shifted in time."
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:40
+msgid ""
+"This last mode allows a *brute force* insertion, creating a blank space in "
+"all the selected tracks, and replacing multiple operations."
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:43
+msgid ""
+"Note: One interesting option is, if a range selection (created with in "
+"[Range Mode](@@toolbox)) exists, it is used as the default parameters in the"
+" window, instead of the playhead, for both the start time and duration."
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:48
+msgid "Remove Time"
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:50
+#, python-brace-format
+msgid ""
+"The [Remove Time]{.dfn} window, accessed through the [Track \\> Remove "
+"Time]{.kbd .menu} menu, is very similar to the previous, and its options are"
+" very similar. Only the *\\\"Intersected regions should\\\"* option is not "
+"present."
+msgstr ""
+
+#: ../../../docs/source/insert-remove-time.md:55
+msgid ""
+"The range selection note above can be especially useful in this context."
+msgstr ""

@@ -1,0 +1,220 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:1
+msgid "Editing Clocks"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:2
+msgid "Clock Modes"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:4
+#, python-brace-format
+msgid ""
+"Every clock in Ardour has multiple different, selectable [clock "
+"modes]{.dfn}. Each mode displays time using different units. The clock mode "
+"can be changed by [Right]{.kbd .mouse}-clicking on the clock and selecting "
+"the desired mode from the menu. Some clocks are entirely independent of any "
+"other clock\\'s mode; others are linked so that changing one changes all "
+"clocks in that group. The different modes are:"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:11
+msgid "Timecode"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:11
+#, python-brace-format
+msgid ""
+"Time is shown as [[SMPTE]{.abbr title=\"Society of Motion Picture and "
+"Television Engineers\"} timecode]{.dfn} in Hours:Minutes:Seconds:Frames, "
+"measured from the timecode zero point on the timeline (which may not "
+"correspond to the session start and/or absolute zero on the timeline, "
+"depending on configurable timecode offsets). The frames value is dictated by"
+" either the Timecode frames-per-second [session property](@@session-"
+"properties#properties-timecode), or, if slaved to an external timecode "
+"master, the master\\'s setting. Under the transport clocks is an indication "
+"of the current timecode source (`INT`{.sample} means that Ardour is its own "
+"timecode source)."
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:13
+msgid "Bars:Beats"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:13
+#, python-brace-format
+msgid "Time is shown as Bars:Beats:Ticks, indicating [musical time]{.dfn}."
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:13
+msgid "Minutes:Seconds"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:13
+msgid "Time is shown as Hours:Minutes:Seconds.Milliseconds."
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:13
+msgid "Seconds"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:13
+msgid "Time is shown as Seconds.Deciseconds."
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:13
+msgid "Samples"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:13
+#, python-brace-format
+msgid ""
+"Time is shown as a [sample count]{.dfn}. The number of samples per second is"
+" given by the current sample rate."
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:19
+msgid "Changing clock values with the keyboard"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:21
+#, python-brace-format
+msgid ""
+"New values for the clock can be typed in after clicking on the relevant "
+"clock. Clicking on the clock will show a thin vertical cursor bar just to "
+"the right of the next character to be overwritten. Time should be typed in "
+"the same order as the current clock mode---if the clock is in Timecode mode,"
+" it should be hours, minutes, seconds, frames. So, to change to a time of "
+"12:15:20:15 one would type [1]{.kbd}[2]{.kbd}[1]{.kbd}[5]{.kbd}[2]{.kbd} "
+"[0]{.kbd}[1]{.kbd}[5]{.kbd}. Freshly typed numbers will appear in a "
+"different color, from right to left, overwriting the existing value. Mid-"
+"edit, after typing [3]{.kbd}[2]{.kbd}[2]{.kbd}[2]{.kbd} the clock might look"
+" like this:"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:33
+msgid ""
+"![A clock being edited in "
+"Ardour](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/clockedit.png)"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:33
+msgid "A clock being edited in Ardour"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:35
+#, python-brace-format
+msgid ""
+"Finishing the edit is done by pressing [ENTER]{.kbd} or [Tab]{.kbd}. The "
+"[ESC]{.kbd} key allows to exit an edit without changing the clock. If an "
+"entry is mis-typed so that the new value would be illegal (for example, "
+"resulting in more than 30 frames when Timecode is set to 30 frames per "
+"second), the clock will reset at the end of the edit, and move the cursor "
+"back to the start to allow for another try."
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:42
+msgid "Avoiding the mouse entirely"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:44
+#, python-brace-format
+msgid ""
+"There is a shortcut available to edit the transport clocks entirely without "
+"the mouse. It can be found in the [Keyboard Shortcuts](@@keyboard-shortcuts)"
+" window, [Global \\> Transport \\> Focus On Clock]{.kbd .menu}. If bound to "
+"a key ([/]{.kbd} by default), then pressing that key is equivalent to "
+"clicking on the primary (left) transport clock, and editing can begin "
+"immediately."
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:51
+msgid "Entering Partial Times"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:53
+msgid ""
+"One detail of the editing design that is not immediately obvious is that it "
+"is possible to enter part of a full time value."
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:56
+#, python-brace-format
+msgid ""
+"As an example, supposing that the clock is in Bars:Beat mode, displaying "
+"`024|03|0029`{.sample}, altering the value to the first beat of the current "
+"bar can be done by clicking on the clock and typing "
+"[0]{.kbd}[1]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd}. Similarly, if it is "
+"in Minutes:Seconds mode, displaying `02:03:04.456`{.sample}, getting to "
+"exactly 2 hours can be achieved by clicking on the clock and typing "
+"[0]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd} to reset the"
+" minutes, seconds and milliseconds fields."
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:65
+msgid "Entering Delta Times"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:67
+#, python-brace-format
+msgid ""
+"Values can also be typed into the clock that are intended as a relative "
+"change, rather than a new absolute value, by *ending* the edit by pressing "
+"[+]{.kbd} or [-]{.kbd} (the ones on any keypad will also work). The plus key"
+" will add the entered value to the current value of the clock, minus will "
+"subtract it. For example, if the clock is in Samples mode and displays "
+"`2917839`{.sample}, moving it back 2000 samples is done by typing "
+"[2]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd} and [-]{.kbd}, rather than ending with "
+"[Enter]{.kbd} or [Tab]{.kbd}."
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:76
+msgid "Changing clock values with the mouse"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:78
+msgid "Using a scroll wheel"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:80
+#, python-brace-format
+msgid ""
+"With the mouse pointer over the clock, moving the scroll wheel changes the "
+"clock values. Moving the scroll wheel up ([⇑]{.kbd .mouse}) increases the "
+"value shown on the clock, moving it down ([⇓]{.kbd .mouse}) decreases it. "
+"The step size is equal to the unit of the field hovered over (seconds, "
+"hours, etc.)."
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:86
+msgid "Dragging the mouse"
+msgstr ""
+
+#: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:88
+msgid ""
+"With the mouse pointer over the clock, pressing the left mouse button and "
+"dragging also affects the clocks: dragging upwards increases the value shown"
+" on the clock, dragging downwards decreases it, again with a step size equal"
+" to the unit of the field where the drag began on."
+msgstr ""

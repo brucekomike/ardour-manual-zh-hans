@@ -1,0 +1,122 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:1
+msgid "The Regions List"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:2
+msgid ""
+"The Regions list shows all the regions in the session, with infos about them"
+" in a tabular form. Any column caption can be clicked to sort the list "
+"according to the clicked value:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
+msgid "Name"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
+msgid "The name of the region, can be modified by double-clicking it"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
+msgid "\\# Ch"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
+msgid "Number of channels for an audio region (0 for MIDI)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
+msgid "Tags"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
+msgid "User-added tag text, can be modified by double clicking it"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
+msgid "Start"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
+msgid "position of the start of the region on the global timeline"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
+msgid "Length"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
+msgid "duration of the region"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:14
+msgid ""
+"The time format used for *Start* and *Length* follows the [Primary "
+"Clock](@@editing-clocks) one."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:17
+msgid ""
+"At the right of the list are three columns of flags that can be altered:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:19
+msgid "□ L"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:19
+msgid "whether the region position is locked, so that it cannot be moved."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:19
+msgid "□ M"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:19
+msgid "whether the region is muted, so that it will not be heard."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:19
+msgid "□ O"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:19
+msgid ""
+"whether the region is opaque; opaque regions 'block' regions below them from"
+" being heard, whereas 'transparent' regions have their contents mixed with "
+"whatever is underneath."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:25
+msgid ""
+"Hovering the mouse pointer over a column heading shows a tool-tip which can "
+"be handy to remember what the columns are for."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/region-list.md:28
+msgid ""
+"A handy feature of the region list is that its regions can be dragged and "
+"dropped into a suitable track in the session."
+msgstr ""

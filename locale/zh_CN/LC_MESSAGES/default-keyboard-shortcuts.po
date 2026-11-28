@@ -1,0 +1,3119 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:1
+msgid "Default Keyboard Shortcuts"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:2
+msgid "Window: Editor"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:6
+msgid "Aligning with the Edit Point"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:8
+#: ../../../docs/source/default-keyboard-shortcuts.md:873
+#, python-brace-format
+msgid "[x]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:8
+msgid "Align Sync Relative"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:10
+#, python-brace-format
+msgid "[]{.kbd .mod3}[a]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:10
+msgid "Align Sync"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:12
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[a]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:12
+msgid "Align Start Relative"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:15
+#, python-brace-format
+msgid "[]{.kbd .mod2}[a]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:15
+msgid "Align End"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:17
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod2}[a]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:17
+msgid "Align Start"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:20
+msgid "Basic Editing"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:22
+#: ../../../docs/source/default-keyboard-shortcuts.md:779
+#, python-brace-format
+msgid "[/]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:22
+msgid "Fade Range Selection"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:24
+#: ../../../docs/source/default-keyboard-shortcuts.md:855
+#, python-brace-format
+msgid "[h]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:24
+msgid "Play Selected Regions"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:26
+#: ../../../docs/source/default-keyboard-shortcuts.md:934
+#, python-brace-format
+msgid "[p]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:26
+msgid "Playhead to Mouse"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:28
+#: ../../../docs/source/default-keyboard-shortcuts.md:879
+#: ../../../docs/source/default-keyboard-shortcuts.md:958
+#, python-brace-format
+msgid "[BackSpace]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:28
+#: ../../../docs/source/default-keyboard-shortcuts.md:30
+#: ../../../docs/source/default-keyboard-shortcuts.md:958
+#: ../../../docs/source/default-keyboard-shortcuts.md:960
+msgid "Delete"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:30
+#: ../../../docs/source/default-keyboard-shortcuts.md:597
+#: ../../../docs/source/default-keyboard-shortcuts.md:781
+#: ../../../docs/source/default-keyboard-shortcuts.md:960
+#, python-brace-format
+msgid "[Delete]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:32
+#, python-brace-format
+msgid "[]{.kbd .mod3}[\\\"]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:32
+msgid "New Playlist For Selected Tracks"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:34
+#, python-brace-format
+msgid "[]{.kbd .mod3}[:]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:34
+msgid "Copy Playlist For Selected Tracks"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:37
+#, python-brace-format
+msgid "[]{.kbd .mod3}[question]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:37
+msgid "Show Playlist Selector"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:39
+#, python-brace-format
+msgid "[]{.kbd .mod3}[f]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:39
+msgid "Stationary Playhead"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:41
+#: ../../../docs/source/default-keyboard-shortcuts.md:793
+#: ../../../docs/source/default-keyboard-shortcuts.md:938
+#, python-brace-format
+msgid "[]{.kbd .mod3}[l]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:41
+msgid "Show Editor List"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:43
+#, python-brace-format
+msgid "[]{.kbd .mod3}[s]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:43
+msgid "Show Summary"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:45
+msgid "[]{.kbd .mod3}[{]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:45
+msgid "Overlaid layer display"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:47
+#: ../../../docs/source/default-keyboard-shortcuts.md:904
+#, python-brace-format
+msgid "[]{.kbd .mod3}[bar]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:47
+msgid "Raise to Top"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:49
+msgid "[]{.kbd .mod3}[}]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:49
+msgid "Stacked layer display"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:51
+#: ../../../docs/source/default-keyboard-shortcuts.md:785
+#, python-brace-format
+msgid "[]{.kbd .mod1}[c]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:51
+msgid "Copy"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:53
+#: ../../../docs/source/default-keyboard-shortcuts.md:614
+#, python-brace-format
+msgid "[]{.kbd .mod1}[d]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:53
+msgid "Duplicate"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:55
+#, python-brace-format
+msgid "[]{.kbd .mod1}[f]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:55
+msgid "Follow Playhead"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:57
+#: ../../../docs/source/default-keyboard-shortcuts.md:682
+#: ../../../docs/source/default-keyboard-shortcuts.md:944
+#, python-brace-format
+msgid "[]{.kbd .mod1}[r]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:57
+#: ../../../docs/source/default-keyboard-shortcuts.md:63
+#: ../../../docs/source/default-keyboard-shortcuts.md:82
+msgid "Redo"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:59
+#: ../../../docs/source/default-keyboard-shortcuts.md:787
+#, python-brace-format
+msgid "[]{.kbd .mod1}[v]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:59
+msgid "Paste"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:61
+#: ../../../docs/source/default-keyboard-shortcuts.md:789
+#, python-brace-format
+msgid "[]{.kbd .mod1}[x]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:61
+msgid "Cut"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:63
+#, python-brace-format
+msgid "[]{.kbd .mod1}[y]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:65
+#, python-brace-format
+msgid "[]{.kbd .mod1}[z]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:65
+msgid "Undo (capture)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:67
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[space]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:67
+msgid "Play from Edit Point and Return"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:70
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[\\\"]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:70
+msgid "New Playlist For All Tracks"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:73
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[:]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:73
+msgid "Copy Playlist For All Tracks"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:76
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[c]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:76
+msgid "Crop"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:79
+#: ../../../docs/source/default-keyboard-shortcuts.md:684
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[r]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:79
+msgid "Set Range to Selected Regions"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:82
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[z]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:85
+#, python-brace-format
+msgid "[]{.kbd .mod2}[d]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:85
+msgid "Multi-Duplicate\\..."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:87
+#, python-brace-format
+msgid "[]{.kbd .mod2}[v]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:87
+msgid "Video Monitor"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:89
+#, python-brace-format
+msgid "[]{.kbd .mod2}[]{.kbd .mod3}[c]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:89
+msgid "Consolidate Range"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:92
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod2}[]{.kbd .mod3}[\\\"]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:92
+msgid "New Playlist For Rec-Armed Tracks"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:95
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod2}[]{.kbd .mod3}[:]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:95
+msgid "Copy Playlist For Rec-Armed Tracks"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:98
+msgid "Changing What\\'s Visible"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:100
+#, python-brace-format
+msgid "[-]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:100
+msgid "Zoom Out"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:102
+#, python-brace-format
+msgid "[=]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:102
+msgid "Zoom In"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:104
+#: ../../../docs/source/default-keyboard-shortcuts.md:851
+#, python-brace-format
+msgid "[f]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:104
+msgid "Fit Selection (Vertical)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:106
+#: ../../../docs/source/default-keyboard-shortcuts.md:591
+#: ../../../docs/source/default-keyboard-shortcuts.md:764
+#: ../../../docs/source/default-keyboard-shortcuts.md:884
+#, python-brace-format
+msgid "[Up]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:106
+msgid "Step Tracks Up"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:108
+#: ../../../docs/source/default-keyboard-shortcuts.md:595
+#: ../../../docs/source/default-keyboard-shortcuts.md:767
+#: ../../../docs/source/default-keyboard-shortcuts.md:886
+#, python-brace-format
+msgid "[Down]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:108
+msgid "Step Tracks Down"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:110
+#, python-brace-format
+msgid "[Page_Up]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:110
+msgid "Scroll Tracks Up"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:112
+#, python-brace-format
+msgid "[Page_Down]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:112
+msgid "Scroll Tracks Down"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:114
+#, python-brace-format
+msgid "[]{.kbd .mod3}[+]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:114
+msgid "Expand Track Height"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:116
+#, python-brace-format
+msgid "[]{.kbd .mod3}[e]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:116
+msgid "Show Editor Mixer"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:118
+#, python-brace-format
+msgid "[]{.kbd .mod3}[z]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:118
+msgid "Toggle Zoom State"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:120
+#: ../../../docs/source/default-keyboard-shortcuts.md:622
+#: ../../../docs/source/default-keyboard-shortcuts.md:910
+#, python-brace-format
+msgid "[]{.kbd .mod1}[Up]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:120
+msgid "Move Selected Tracks Up"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:122
+#: ../../../docs/source/default-keyboard-shortcuts.md:624
+#: ../../../docs/source/default-keyboard-shortcuts.md:912
+#, python-brace-format
+msgid "[]{.kbd .mod1}[Down]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:122
+msgid "Move Selected Tracks Down"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:124
+#, python-brace-format
+msgid "[]{.kbd .mod2}[]{.kbd .mod3}[+]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:124
+msgid "Shrink Track Height"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:127
+#, python-brace-format
+msgid "[]{.kbd .mod2}[]{.kbd .mod3}[underscore]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:127
+msgid "Zoom to Session"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:130
+msgid "Defining Loop, Punch Range and Tempo Changes"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:132
+#: ../../../docs/source/default-keyboard-shortcuts.md:751
+#: ../../../docs/source/default-keyboard-shortcuts.md:819
+#, python-brace-format
+msgid "[0]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:132
+msgid "Set Tempo from Edit Range = Bar"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:134
+#: ../../../docs/source/default-keyboard-shortcuts.md:837
+#, python-brace-format
+msgid "[9]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:134
+msgid "Set Tempo from Region = Bar"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:136
+#, python-brace-format
+msgid "[\\[]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:136
+msgid "Set Punch from Selection"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:138
+#, python-brace-format
+msgid "[\\]]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:138
+msgid "Set Loop from Selection"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:140
+msgid "Editing with Edit Point"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:142
+#: ../../../docs/source/default-keyboard-shortcuts.md:813
+#, python-brace-format
+msgid "[\\']{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:142
+msgid "To Previous Region Sync"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:144
+#: ../../../docs/source/default-keyboard-shortcuts.md:821
+#, python-brace-format
+msgid "[1]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:144
+msgid "Cycle Edit Mode"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:146
+#: ../../../docs/source/default-keyboard-shortcuts.md:823
+#, python-brace-format
+msgid "[2]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:146
+msgid "Change Edit Point"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:148
+#, python-brace-format
+msgid "[;]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:148
+msgid "To Next Region Sync"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:150
+#: ../../../docs/source/default-keyboard-shortcuts.md:756
+#: ../../../docs/source/default-keyboard-shortcuts.md:928
+#, python-brace-format
+msgid "[i]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:150
+msgid "Insert Region from Source List"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:152
+#: ../../../docs/source/default-keyboard-shortcuts.md:857
+#, python-brace-format
+msgid "[j]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:152
+msgid "Trim Start at Edit Point"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:154
+#, python-brace-format
+msgid "[k]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:154
+msgid "Trim End at Edit Point"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:156
+#, python-brace-format
+msgid "[]{.kbd .mod1}[2]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:156
+msgid "Change Edit Point Including Marker"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:159
+msgid "Editor Views"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:161
+#: ../../../docs/source/default-keyboard-shortcuts.md:695
+#: ../../../docs/source/default-keyboard-shortcuts.md:888
+#: ../../../docs/source/default-keyboard-shortcuts.md:970
+#, python-brace-format
+msgid "[F1]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:161
+msgid "Go to View 1"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:163
+#: ../../../docs/source/default-keyboard-shortcuts.md:697
+#: ../../../docs/source/default-keyboard-shortcuts.md:890
+#: ../../../docs/source/default-keyboard-shortcuts.md:972
+#, python-brace-format
+msgid "[F2]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:163
+msgid "Go to View 2"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:165
+#: ../../../docs/source/default-keyboard-shortcuts.md:699
+#: ../../../docs/source/default-keyboard-shortcuts.md:892
+#: ../../../docs/source/default-keyboard-shortcuts.md:974
+#, python-brace-format
+msgid "[F3]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:165
+msgid "Go to View 3"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:167
+#: ../../../docs/source/default-keyboard-shortcuts.md:701
+#: ../../../docs/source/default-keyboard-shortcuts.md:894
+#: ../../../docs/source/default-keyboard-shortcuts.md:976
+#, python-brace-format
+msgid "[F4]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:167
+msgid "Go to View 4"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:169
+#: ../../../docs/source/default-keyboard-shortcuts.md:703
+#: ../../../docs/source/default-keyboard-shortcuts.md:896
+#: ../../../docs/source/default-keyboard-shortcuts.md:978
+#, python-brace-format
+msgid "[F5]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:169
+msgid "Go to View 5"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:171
+#: ../../../docs/source/default-keyboard-shortcuts.md:705
+#: ../../../docs/source/default-keyboard-shortcuts.md:898
+#: ../../../docs/source/default-keyboard-shortcuts.md:980
+#, python-brace-format
+msgid "[F6]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:171
+msgid "Go to View 6"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:173
+#: ../../../docs/source/default-keyboard-shortcuts.md:707
+#: ../../../docs/source/default-keyboard-shortcuts.md:900
+#: ../../../docs/source/default-keyboard-shortcuts.md:982
+#, python-brace-format
+msgid "[F7]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:173
+msgid "Go to View 7"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:175
+#: ../../../docs/source/default-keyboard-shortcuts.md:709
+#: ../../../docs/source/default-keyboard-shortcuts.md:902
+#: ../../../docs/source/default-keyboard-shortcuts.md:984
+#, python-brace-format
+msgid "[F8]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:175
+msgid "Go to View 8"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:177
+#: ../../../docs/source/default-keyboard-shortcuts.md:711
+#, python-brace-format
+msgid "[F9]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:177
+msgid "Go to View 9"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:179
+#: ../../../docs/source/default-keyboard-shortcuts.md:713
+#, python-brace-format
+msgid "[F10]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:179
+msgid "Go to View 10"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:181
+#: ../../../docs/source/default-keyboard-shortcuts.md:715
+#, python-brace-format
+msgid "[F11]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:181
+msgid "Go to View 11"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:183
+#: ../../../docs/source/default-keyboard-shortcuts.md:717
+#, python-brace-format
+msgid "[F12]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:183
+msgid "Go to View 12"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:185
+#: ../../../docs/source/default-keyboard-shortcuts.md:719
+#, python-brace-format
+msgid "[]{.kbd .mod1}[F1]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:185
+msgid "Save View 1"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:187
+#: ../../../docs/source/default-keyboard-shortcuts.md:721
+#, python-brace-format
+msgid "[]{.kbd .mod1}[F2]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:187
+msgid "Save View 2"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:189
+#: ../../../docs/source/default-keyboard-shortcuts.md:723
+#, python-brace-format
+msgid "[]{.kbd .mod1}[F3]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:189
+msgid "Save View 3"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:191
+#: ../../../docs/source/default-keyboard-shortcuts.md:725
+#, python-brace-format
+msgid "[]{.kbd .mod1}[F4]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:191
+msgid "Save View 4"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:193
+#: ../../../docs/source/default-keyboard-shortcuts.md:727
+#, python-brace-format
+msgid "[]{.kbd .mod1}[F5]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:193
+msgid "Save View 5"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:195
+#: ../../../docs/source/default-keyboard-shortcuts.md:729
+#, python-brace-format
+msgid "[]{.kbd .mod1}[F6]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:195
+msgid "Save View 6"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:197
+#: ../../../docs/source/default-keyboard-shortcuts.md:731
+#, python-brace-format
+msgid "[]{.kbd .mod1}[F7]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:197
+msgid "Save View 7"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:199
+#: ../../../docs/source/default-keyboard-shortcuts.md:733
+#, python-brace-format
+msgid "[]{.kbd .mod1}[F8]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:199
+msgid "Save View 8"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:201
+#: ../../../docs/source/default-keyboard-shortcuts.md:735
+#, python-brace-format
+msgid "[]{.kbd .mod1}[F9]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:201
+msgid "Save View 9"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:203
+#: ../../../docs/source/default-keyboard-shortcuts.md:737
+#, python-brace-format
+msgid "[]{.kbd .mod1}[F10]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:203
+msgid "Save View 10"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:205
+#: ../../../docs/source/default-keyboard-shortcuts.md:739
+#, python-brace-format
+msgid "[]{.kbd .mod1}[F11]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:205
+msgid "Save View 11"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:207
+#: ../../../docs/source/default-keyboard-shortcuts.md:741
+#, python-brace-format
+msgid "[]{.kbd .mod1}[F12]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:207
+msgid "Save View 12"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:209
+msgid "Grid Settings + Editor Modes"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:211
+#: ../../../docs/source/default-keyboard-shortcuts.md:827
+#, python-brace-format
+msgid "[4]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:211
+msgid "Toggle Snap"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:213
+#: ../../../docs/source/default-keyboard-shortcuts.md:829
+#, python-brace-format
+msgid "[5]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:213
+msgid "Previous Quantize Grid Choice"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:215
+#: ../../../docs/source/default-keyboard-shortcuts.md:831
+#, python-brace-format
+msgid "[6]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:215
+msgid "Next Quantize Grid Choice"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:217
+msgid "Markers & Locations"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:219
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[Left]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:219
+msgid "To Previous Region Boundary"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:222
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[Right]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:222
+msgid "To Next Region Boundary"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:225
+msgid "Mouse Modes"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:227
+#: ../../../docs/source/default-keyboard-shortcuts.md:825
+#, python-brace-format
+msgid "[3]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:227
+msgid "Smart Mode"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:229
+#: ../../../docs/source/default-keyboard-shortcuts.md:581
+#: ../../../docs/source/default-keyboard-shortcuts.md:845
+#, python-brace-format
+msgid "[c]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:229
+msgid "Cut Tool"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:231
+#: ../../../docs/source/default-keyboard-shortcuts.md:754
+#: ../../../docs/source/default-keyboard-shortcuts.md:847
+#, python-brace-format
+msgid "[d]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:231
+msgid "Note Drawing Tool"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:233
+#: ../../../docs/source/default-keyboard-shortcuts.md:849
+#: ../../../docs/source/default-keyboard-shortcuts.md:926
+#, python-brace-format
+msgid "[e]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:233
+msgid "Content Tool"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:235
+#: ../../../docs/source/default-keyboard-shortcuts.md:853
+#, python-brace-format
+msgid "[g]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:235
+msgid "Object Tool"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:237
+#: ../../../docs/source/default-keyboard-shortcuts.md:761
+#: ../../../docs/source/default-keyboard-shortcuts.md:936
+#, python-brace-format
+msgid "[r]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:237
+msgid "Range Tool"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:239
+#: ../../../docs/source/default-keyboard-shortcuts.md:865
+#, python-brace-format
+msgid "[t]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:239
+msgid "Time FX Tool"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:241
+#: ../../../docs/source/default-keyboard-shortcuts.md:877
+#, python-brace-format
+msgid "[z]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:241
+msgid "Zoom to Selection"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:243
+msgid "Moving the Playhead in the Editor"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:245
+#, python-brace-format
+msgid "[]{.kbd .mod1}[Left]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:245
+msgid "Move to Previous Transient"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:247
+#, python-brace-format
+msgid "[]{.kbd .mod1}[Right]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:247
+msgid "Move to Next Transient"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:249
+#, python-brace-format
+msgid "[]{.kbd .mod2}[]{.kbd .mod3}[Left]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:249
+msgid "Playhead to Previous Region Boundary"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:252
+#, python-brace-format
+msgid "[]{.kbd .mod2}[]{.kbd .mod3}[Right]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:252
+msgid "Playhead to Next Region Boundary"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:255
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod2}[Left]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:255
+msgid "Playhead to Previous Region Sync"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:258
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod2}[Right]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:258
+msgid "Playhead to Next Region Sync"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:261
+msgid "Region Operations"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:263
+#: ../../../docs/source/default-keyboard-shortcuts.md:758
+#: ../../../docs/source/default-keyboard-shortcuts.md:859
+#, python-brace-format
+msgid "[m]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:263
+msgid "Add Region Cue Marker"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:265
+#: ../../../docs/source/default-keyboard-shortcuts.md:863
+#, python-brace-format
+msgid "[s]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:265
+msgid "Split/Separate"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:267
+#: ../../../docs/source/default-keyboard-shortcuts.md:585
+#: ../../../docs/source/default-keyboard-shortcuts.md:869
+#, python-brace-format
+msgid "[v]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:267
+msgid "Set Sync Position"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:269
+#, python-brace-format
+msgid "[]{.kbd .mod3}[u]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:269
+msgid "Unlink from unselected"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:271
+#, python-brace-format
+msgid "[]{.kbd .mod1}[/]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:271
+msgid "Set Fade In Length"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:273
+#, python-brace-format
+msgid "[]{.kbd .mod1}[\\\\]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:273
+msgid "Set Fade Out Length"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:275
+#, python-brace-format
+msgid "[]{.kbd .mod1}[j]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:275
+msgid "Trim to Previous"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:277
+#, python-brace-format
+msgid "[]{.kbd .mod1}[k]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:277
+msgid "Trim to Next"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:279
+#, python-brace-format
+msgid "[]{.kbd .mod2}[0]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:279
+msgid "Opaque"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:281
+#, python-brace-format
+msgid "[]{.kbd .mod2}[1]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:281
+#: ../../../docs/source/default-keyboard-shortcuts.md:400
+msgid "Mute"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:283
+#, python-brace-format
+msgid "[]{.kbd .mod2}[2]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:283
+msgid "Move to Original Position"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:285
+#, python-brace-format
+msgid "[]{.kbd .mod2}[3]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:285
+msgid "Normalize\\..."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:287
+#, python-brace-format
+msgid "[]{.kbd .mod2}[4]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:287
+msgid "Reverse"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:289
+#, python-brace-format
+msgid "[]{.kbd .mod2}[5]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:289
+msgid "Quantize\\..."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:291
+#, python-brace-format
+msgid "[]{.kbd .mod2}[6]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:291
+msgid "Boost Gain"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:293
+#, python-brace-format
+msgid "[]{.kbd .mod2}[7]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:293
+msgid "Cut Gain"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:295
+#, python-brace-format
+msgid "[]{.kbd .mod2}[8]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:295
+msgid "Pitch Shift\\..."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:297
+#, python-brace-format
+msgid "[]{.kbd .mod2}[9]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:297
+msgid "Rename\\..."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:299
+#, python-brace-format
+msgid "[]{.kbd .mod2}[f]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:299
+msgid "Rhythm Ferret\\..."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:301
+#, python-brace-format
+msgid "[]{.kbd .mod2}[]{.kbd .mod3}[r]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:301
+msgid "Add Single Range Marker"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:304
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod2}[e]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:304
+msgid "Export\\..."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:307
+#: ../../../docs/source/default-keyboard-shortcuts.md:562
+msgid "Selecting"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:309
+#: ../../../docs/source/default-keyboard-shortcuts.md:867
+#, python-brace-format
+msgid "[u]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:309
+msgid "Select All Inside Edit Range"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:311
+#, python-brace-format
+msgid "[Numpad +]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:311
+msgid "Nudge Later"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:313
+#: ../../../docs/source/default-keyboard-shortcuts.md:410
+#, python-brace-format
+msgid "[Numpad -]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:313
+msgid "Nudge Earlier"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:315
+#, python-brace-format
+msgid "[]{.kbd .mod3}[d]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:315
+msgid "Select All in Punch Range"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:317
+#: ../../../docs/source/default-keyboard-shortcuts.md:783
+#, python-brace-format
+msgid "[]{.kbd .mod1}[a]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:317
+msgid "Select All Objects"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:319
+#: ../../../docs/source/default-keyboard-shortcuts.md:942
+#, python-brace-format
+msgid "[]{.kbd .mod1}[l]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:319
+msgid "Select All in Loop Range"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:321
+#, python-brace-format
+msgid "[]{.kbd .mod1}[u]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:321
+msgid "Select All Overlapping Edit Range"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:324
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[e]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:324
+msgid "Select All After Edit Point"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:327
+#: ../../../docs/source/default-keyboard-shortcuts.md:644
+#: ../../../docs/source/default-keyboard-shortcuts.md:801
+#, python-brace-format
+msgid "[]{.kbd .mod2}[Up]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:327
+msgid "Select Previous Track or Bus"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:329
+#: ../../../docs/source/default-keyboard-shortcuts.md:648
+#: ../../../docs/source/default-keyboard-shortcuts.md:803
+#, python-brace-format
+msgid "[]{.kbd .mod2}[Down]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:329
+msgid "Select Next Track or Bus"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:331
+#: ../../../docs/source/default-keyboard-shortcuts.md:650
+#, python-brace-format
+msgid "[]{.kbd .mod2}[]{.kbd .mod3}[Up]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:331
+msgid "Select Previous Strip"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:334
+#: ../../../docs/source/default-keyboard-shortcuts.md:653
+#, python-brace-format
+msgid "[]{.kbd .mod2}[]{.kbd .mod3}[Down]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:334
+msgid "Select Next Strip"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:337
+msgid "Track Actions from the Editor"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:339
+#, python-brace-format
+msgid "[]{.kbd .mod3}[b]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:339
+msgid "Toggle Record Enable"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:341
+#: ../../../docs/source/default-keyboard-shortcuts.md:770
+#, python-brace-format
+msgid "[]{.kbd .mod2}[i]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:341
+msgid "Toggle MIDI Input Active for Editor-Selected Tracks/Busses"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:344
+#, python-brace-format
+msgid "[]{.kbd .mod2}[s]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:344
+msgid "Toggle Solo"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:348
+msgid "Window: Global"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:352
+msgid "Global Editing Operations"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:354
+#: ../../../docs/source/default-keyboard-shortcuts.md:577
+#: ../../../docs/source/default-keyboard-shortcuts.md:815
+#, python-brace-format
+msgid "[,]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:354
+#: ../../../docs/source/default-keyboard-shortcuts.md:366
+msgid "Start Range"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:356
+#: ../../../docs/source/default-keyboard-shortcuts.md:579
+#: ../../../docs/source/default-keyboard-shortcuts.md:817
+#, python-brace-format
+msgid "[.]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:356
+#: ../../../docs/source/default-keyboard-shortcuts.md:364
+msgid "Finish Range"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:358
+#, python-brace-format
+msgid "[Escape]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:358
+msgid "Escape (deselect all)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:360
+#: ../../../docs/source/default-keyboard-shortcuts.md:610
+#, python-brace-format
+msgid "[]{.kbd .mod1}[,]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:360
+msgid "Start Punch Range"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:362
+#: ../../../docs/source/default-keyboard-shortcuts.md:612
+#: ../../../docs/source/default-keyboard-shortcuts.md:906
+#, python-brace-format
+msgid "[]{.kbd .mod1}[.]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:362
+msgid "Finish Punch Range"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:364
+#, python-brace-format
+msgid "[]{.kbd .mod1}[Numpad Up]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:366
+#, python-brace-format
+msgid "[]{.kbd .mod1}[Numpad Down]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:369
+#: ../../../docs/source/default-keyboard-shortcuts.md:638
+#, python-brace-format
+msgid "[]{.kbd .mod2}[,]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:369
+msgid "Start Loop Range"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:371
+#: ../../../docs/source/default-keyboard-shortcuts.md:640
+#, python-brace-format
+msgid "[]{.kbd .mod2}[.]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:371
+msgid "Finish Loop Range"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:373
+msgid "Global MIDI commands"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:375
+#, python-brace-format
+msgid "[]{.kbd .mod1}[\\`]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:375
+msgid "Panic (Send MIDI all-notes-off)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:377
+msgid "Global Marker Operations"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:379
+#: ../../../docs/source/default-keyboard-shortcuts.md:583
+#, python-brace-format
+msgid "[q]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:379
+#: ../../../docs/source/default-keyboard-shortcuts.md:392
+msgid "Jump to Previous Mark"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:381
+#: ../../../docs/source/default-keyboard-shortcuts.md:871
+#, python-brace-format
+msgid "[w]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:381
+#: ../../../docs/source/default-keyboard-shortcuts.md:395
+msgid "Jump to Next Mark"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:383
+#: ../../../docs/source/default-keyboard-shortcuts.md:587
+#: ../../../docs/source/default-keyboard-shortcuts.md:882
+#, python-brace-format
+msgid "[Tab]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:383
+#: ../../../docs/source/default-keyboard-shortcuts.md:385
+msgid "Add Mark from Playhead"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:385
+#, python-brace-format
+msgid "[Numpad Enter]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:387
+#: ../../../docs/source/default-keyboard-shortcuts.md:620
+#: ../../../docs/source/default-keyboard-shortcuts.md:908
+#, python-brace-format
+msgid "[]{.kbd .mod1}[Tab]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:387
+#: ../../../docs/source/default-keyboard-shortcuts.md:389
+msgid "Remove Mark at Playhead"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:389
+#, python-brace-format
+msgid "[]{.kbd .mod1}[Numpad Enter]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:392
+#, python-brace-format
+msgid "[]{.kbd .mod1}[Numpad Left]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:395
+#, python-brace-format
+msgid "[]{.kbd .mod1}[Numpad Right]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:398
+msgid "Global Monitor Operations"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:400
+#, python-brace-format
+msgid "[]{.kbd .mod1}[m]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:402
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[m]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:402
+msgid "Dim"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:405
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod2}[m]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:405
+msgid "Mono"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:408
+msgid "Global NumPad Transport Functions"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:410
+#: ../../../docs/source/default-keyboard-shortcuts.md:412
+msgid "Numpad Decimal"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:412
+#, python-brace-format
+msgid "[Numpad .]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:414
+#, python-brace-format
+msgid "[Numpad 0]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:414
+msgid "Numpad 0"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:416
+#, python-brace-format
+msgid "[Numpad 1]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:416
+msgid "Numpad 1"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:418
+#, python-brace-format
+msgid "[Numpad 2]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:418
+msgid "Numpad 2"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:420
+#, python-brace-format
+msgid "[Numpad 3]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:420
+msgid "Numpad 3"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:422
+#, python-brace-format
+msgid "[Numpad 4]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:422
+msgid "Numpad 4"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:424
+#, python-brace-format
+msgid "[Numpad 5]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:424
+msgid "Numpad 5"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:426
+#, python-brace-format
+msgid "[Numpad 6]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:426
+msgid "Numpad 6"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:428
+#, python-brace-format
+msgid "[Numpad 7]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:428
+msgid "Numpad 7"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:430
+#, python-brace-format
+msgid "[Numpad 8]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:430
+msgid "Numpad 8"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:432
+#, python-brace-format
+msgid "[Numpad 9]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:432
+msgid "Numpad 9"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:434
+msgid "Global Playhead Operations"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:436
+#: ../../../docs/source/default-keyboard-shortcuts.md:775
+#, python-brace-format
+msgid "[Return]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:436
+#: ../../../docs/source/default-keyboard-shortcuts.md:438
+#: ../../../docs/source/default-keyboard-shortcuts.md:775
+msgid "Go to Start"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:438
+#, python-brace-format
+msgid "[Home]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:440
+#: ../../../docs/source/default-keyboard-shortcuts.md:589
+#: ../../../docs/source/default-keyboard-shortcuts.md:745
+#, python-brace-format
+msgid "[Left]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:440
+msgid "Playhead to Previous Grid"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:442
+#: ../../../docs/source/default-keyboard-shortcuts.md:593
+#: ../../../docs/source/default-keyboard-shortcuts.md:747
+#, python-brace-format
+msgid "[Right]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:442
+msgid "Playhead to Next Grid"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:444
+#, python-brace-format
+msgid "[End]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:444
+msgid "Go to End"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:446
+#: ../../../docs/source/default-keyboard-shortcuts.md:642
+#, python-brace-format
+msgid "[]{.kbd .mod2}[Left]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:446
+msgid "Nudge Playhead Backward"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:448
+#: ../../../docs/source/default-keyboard-shortcuts.md:646
+#, python-brace-format
+msgid "[]{.kbd .mod2}[Right]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:448
+msgid "Nudge Playhead Forward"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:450
+msgid "Global Session & File Handling"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:452
+#: ../../../docs/source/default-keyboard-shortcuts.md:616
+#, python-brace-format
+msgid "[]{.kbd .mod1}[e]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:452
+msgid "Quick Audio Export\\..."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:454
+#: ../../../docs/source/default-keyboard-shortcuts.md:618
+#, python-brace-format
+msgid "[]{.kbd .mod1}[i]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:454
+msgid "Import"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:456
+#, python-brace-format
+msgid "[]{.kbd .mod1}[n]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:456
+msgid "New\\..."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:458
+#, python-brace-format
+msgid "[]{.kbd .mod1}[o]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:458
+msgid "Open\\..."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:460
+#, python-brace-format
+msgid "[]{.kbd .mod1}[q]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:460
+msgid "Quit"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:462
+#, python-brace-format
+msgid "[]{.kbd .mod1}[s]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:462
+msgid "Save"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:464
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[n]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:464
+msgid "Add Track, Bus or VCA\\..."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:467
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[o]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:467
+msgid "Recent\\..."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:470
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[s]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:470
+msgid "Snapshot (& keep working on current version) \\..."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:473
+#, python-brace-format
+msgid "[]{.kbd .mod2}[e]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:473
+msgid "Export to Audio File(s)\\..."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:475
+#, python-brace-format
+msgid "[]{.kbd .mod2}[]{.kbd .mod3}[e]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:475
+msgid "Stem export\\..."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:478
+msgid "Global Transport & Recording Control"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:480
+#, python-brace-format
+msgid "[space]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:480
+msgid "Start/Stop"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:482
+#: ../../../docs/source/default-keyboard-shortcuts.md:841
+#: ../../../docs/source/default-keyboard-shortcuts.md:922
+#, python-brace-format
+msgid "[a]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:482
+msgid "Solo Selection"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:484
+#: ../../../docs/source/default-keyboard-shortcuts.md:930
+#, python-brace-format
+msgid "[l]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:484
+msgid "Play Loop Range"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:486
+#, python-brace-format
+msgid "[]{.kbd .mod3}[space]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:486
+msgid "Start Recording"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:488
+#, python-brace-format
+msgid "[]{.kbd .mod3}[less]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:488
+msgid "Record w/Preroll"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:490
+#, python-brace-format
+msgid "[]{.kbd .mod3}[greater]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:490
+msgid "Record w/Count-In"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:492
+#: ../../../docs/source/default-keyboard-shortcuts.md:940
+#, python-brace-format
+msgid "[]{.kbd .mod3}[r]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:492
+msgid "Enable Record"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:494
+#, python-brace-format
+msgid "[]{.kbd .mod3}[Left]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:494
+msgid "Rewind"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:496
+#: ../../../docs/source/default-keyboard-shortcuts.md:604
+#, python-brace-format
+msgid "[]{.kbd .mod3}[Up]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:496
+msgid "Transition to Roll"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:498
+#, python-brace-format
+msgid "[]{.kbd .mod3}[Right]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:498
+msgid "Forward"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:500
+#: ../../../docs/source/default-keyboard-shortcuts.md:607
+#, python-brace-format
+msgid "[]{.kbd .mod3}[Down]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:500
+msgid "Transition to Reverse"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:502
+#, python-brace-format
+msgid "[]{.kbd .mod1}[space]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:502
+msgid "Stop and Forget Capture"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:504
+#, python-brace-format
+msgid "[]{.kbd .mod1}[Numpad +]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:504
+msgid "Nudge Next Later"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:506
+#, python-brace-format
+msgid "[]{.kbd .mod1}[Numpad -]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:506
+msgid "Nudge Next Earlier"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:508
+#, python-brace-format
+msgid "[]{.kbd .mod2}[space]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:508
+msgid "Play Selection"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:510
+#, python-brace-format
+msgid "[]{.kbd .mod2}[\\`]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:510
+msgid "Use External Positional Sync Source"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:513
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod2}[space]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:513
+msgid "Start/Continue/Stop"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:516
+msgid "Global Transport Modes"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:518
+#: ../../../docs/source/default-keyboard-shortcuts.md:833
+#, python-brace-format
+msgid "[7]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:518
+msgid "Auto Return"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:520
+#: ../../../docs/source/default-keyboard-shortcuts.md:835
+#, python-brace-format
+msgid "[8]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:520
+msgid "Punch In/Out"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:522
+#: ../../../docs/source/default-keyboard-shortcuts.md:839
+#, python-brace-format
+msgid "[\\`]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:522
+msgid "Click"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:524
+#, python-brace-format
+msgid "[]{.kbd .mod1}[3]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:524
+msgid "Follow Range"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:526
+#, python-brace-format
+msgid "[]{.kbd .mod1}[7]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:526
+msgid "Auto Play"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:528
+msgid "Global Window Visibility"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:530
+#, python-brace-format
+msgid "[Numpad /]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:530
+msgid "Focus On Clock"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:532
+#, python-brace-format
+msgid "[]{.kbd .mod1}[Page_Up]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:532
+msgid "Previous Tab"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:534
+#, python-brace-format
+msgid "[]{.kbd .mod1}[Page_Down]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:534
+msgid "Next Tab"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:536
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[f]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:536
+msgid "Maximise Mixer Space"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:539
+#, python-brace-format
+msgid "[]{.kbd .mod2}[b]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:539
+msgid "Meterbridge"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:541
+#, python-brace-format
+msgid "[]{.kbd .mod2}[c]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:541
+msgid "Show Cues"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:543
+#, python-brace-format
+msgid "[]{.kbd .mod2}[k]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:543
+msgid "Virtual Keyboard"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:545
+#: ../../../docs/source/default-keyboard-shortcuts.md:946
+#, python-brace-format
+msgid "[]{.kbd .mod2}[l]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:545
+msgid "Locations"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:547
+#: ../../../docs/source/default-keyboard-shortcuts.md:799
+#, python-brace-format
+msgid "[]{.kbd .mod2}[m]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:547
+msgid "Show Mixer"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:549
+#, python-brace-format
+msgid "[]{.kbd .mod2}[o]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:549
+msgid "Properties"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:551
+#: ../../../docs/source/default-keyboard-shortcuts.md:948
+#, python-brace-format
+msgid "[]{.kbd .mod2}[r]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:551
+msgid "Show Recorder"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:553
+#, python-brace-format
+msgid "[]{.kbd .mod2}[]{.kbd .mod3}[a]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:553
+msgid "Audio Connections"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:556
+#, python-brace-format
+msgid "[]{.kbd .mod2}[]{.kbd .mod3}[m]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:556
+msgid "MIDI Connections"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:559
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod2}[f]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:559
+msgid "Maximise Editor Space"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:564
+#, python-brace-format
+msgid "[]{.kbd .mod1}[t]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:564
+msgid "Select All Visible Lanes"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:566
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[i]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:566
+msgid "Invert Selection"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:571
+msgid "Window: MIDI"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:575
+msgid "Note Editing"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:577
+msgid "Move Note Start Earlier"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:579
+msgid "Move Note Ends Later"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:581
+msgid "Edit Note Channels"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:583
+msgid "Quantize Selected Notes"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:585
+msgid "Edit Note Velocities"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:587
+msgid "Select Next"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:589
+msgid "Nudge Notes Earlier (grid)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:591
+msgid "Transpose Up (semitone)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:593
+msgid "Nudge Notes Later (grid)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:595
+msgid "Transpose Down (semitone)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:597
+msgid "Delete Selection (alternate)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:599
+#, python-brace-format
+msgid "[]{.kbd .mod3}[ISO_Left_Tab]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:599
+msgid "Add Next to Selection (alternate)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:602
+#, python-brace-format
+msgid "[]{.kbd .mod3}[Tab]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:602
+msgid "Add Next to Selection"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:604
+msgid "Transpose Up (octave, allow mush)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:607
+msgid "Transpose Down (octave, allow mush)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:610
+msgid "Move Note Start Later"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:612
+msgid "Move Note Ends Earlier"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:614
+msgid "Duplicate Note Selection"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:616
+msgid "Extend Note Selection"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:618
+msgid "Invert Note Selection"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:620
+msgid "Select Previous"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:622
+msgid "Increase Velocity"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:624
+msgid "Decrease Velocity"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:626
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[ISO_Left_Tab]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:626
+msgid "Add Previous to Selection (alternate)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:629
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[Tab]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:629
+msgid "Add Previous to Selection"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:632
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[Up]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:632
+msgid "Increase Velocity (allow mush)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:635
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod3}[Down]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:635
+msgid "Decrease Velocity (allow mush)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:638
+msgid "Move Note Start Earlier (fine)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:640
+msgid "Move Note Ends Later (fine)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:642
+msgid "Nudge Notes Earlier (1/4 grid)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:644
+msgid "Transpose Up (octave)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:646
+msgid "Nudge Notes Later (1/4 grid)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:648
+msgid "Transpose Down (octave)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:650
+msgid "Transpose Up (semitone, allow mush)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:653
+msgid "Transpose Down (semitone, allow mush)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:656
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod2}[,]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:656
+msgid "Move Note Start Later (fine)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:659
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod2}[.]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:659
+msgid "Move Note Ends Earlier (fine)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:662
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod2}[Up]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:662
+msgid "Increase Velocity (fine)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:665
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod2}[Down]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:665
+msgid "Decrease Velocity (fine)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:668
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod2}[]{.kbd .mod3}[Up]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:668
+msgid "Increase Velocity (fine, allow mush)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:671
+#, python-brace-format
+msgid "[]{.kbd .mod1}[]{.kbd .mod2}[]{.kbd .mod3}[Down]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:671
+msgid "Decrease Velocity (fine, allow mush)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:676
+msgid "Window: Recorder"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:680
+msgid "Recorder Page"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:682
+msgid "Record Arm All Tracks"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:684
+msgid "Disable Record Arm of All Tracks"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:689
+msgid "Window: Mixer"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:693
+msgid "Mixer Scenes"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:695
+msgid "Recall Mixer Scene #1"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:697
+msgid "Recall Mixer Scene #2"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:699
+msgid "Recall Mixer Scene #3"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:701
+msgid "Recall Mixer Scene #4"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:703
+msgid "Recall Mixer Scene #5"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:705
+msgid "Recall Mixer Scene #6"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:707
+msgid "Recall Mixer Scene #7"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:709
+msgid "Recall Mixer Scene #8"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:711
+msgid "Recall Mixer Scene #9"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:713
+msgid "Recall Mixer Scene #10"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:715
+msgid "Recall Mixer Scene #11"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:717
+msgid "Recall Mixer Scene #12"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:719
+msgid "Store Mixer Scene #1"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:721
+msgid "Store Mixer Scene #2"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:723
+msgid "Store Mixer Scene #3"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:725
+msgid "Store Mixer Scene #4"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:727
+msgid "Store Mixer Scene #5"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:729
+msgid "Store Mixer Scene #6"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:731
+msgid "Store Mixer Scene #7"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:733
+msgid "Store Mixer Scene #8"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:735
+msgid "Store Mixer Scene #9"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:737
+msgid "Store Mixer Scene #10"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:739
+msgid "Store Mixer Scene #11"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:741
+msgid "Store Mixer Scene #12"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:743
+msgid "Navigation operations"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:745
+msgid "Scroll Mixer Window to the left"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:747
+msgid "Scroll Mixer Window to the right"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:749
+msgid "Operations on the selected strip(s)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:751
+msgid "Set Gain to 0dB on Mixer-Selected Tracks/Busses"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:754
+msgid "Toggle Disk Monitoring"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:756
+msgid "Toggle Input Monitoring"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:758
+msgid "Toggle Mute on Mixer-Selected Tracks/Busses"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:761
+msgid "Toggle Rec-enable on Mixer-Selected Tracks/Busses"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:764
+msgid "Increase Gain on Mixer-Selected Tracks/Busses"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:767
+msgid "Decrease Gain on Mixer-Selected Tracks/Busses"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:770
+msgid "Toggle MIDI Input Active for Mixer-Selected Tracks/Busses"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:773
+msgid "Playhead to Start Marker"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:777
+msgid "Processor operations on the selected strip(s)"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:779
+msgid "Toggle Selected Plugins"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:781
+msgid "Delete Selected Processors"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:783
+msgid "Select All (visible) Processors"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:785
+msgid "Copy Selected Processors"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:787
+msgid "Paste Selected Processors"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:789
+msgid "Cut Selected Processors"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:791
+msgid "Window Visibility"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:793
+msgid "Mixer: Show Mixer List"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:795
+#, python-brace-format
+msgid "[]{.kbd .mod3}[m]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:795
+msgid "Mixer: Show Monitor Section"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:797
+#, python-brace-format
+msgid "[]{.kbd .mod3}[v]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:797
+msgid "Mixer: Show VCAs"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:799
+msgid "Show Editor"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:801
+msgid "Select Previous Mixer Strip"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:803
+msgid "Select Next Mixer Strip"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:807
+msgid "Window: Step Editing"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:811
+#: ../../../docs/source/default-keyboard-shortcuts.md:920
+#: ../../../docs/source/default-keyboard-shortcuts.md:956
+#: ../../../docs/source/default-keyboard-shortcuts.md:968
+msgid "Uncategorized"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:813
+msgid "Toggle Triple Notes"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:815
+#: ../../../docs/source/default-keyboard-shortcuts.md:859
+msgid "Set Note Velocity to Fortississimo"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:817
+msgid "Toggled Dotted Notes"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:819
+msgid "Switch to the 11th octave"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:821
+msgid "Switch to the 2nd octave"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:823
+msgid "Switch to the 3rd octave"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:825
+msgid "Switch to the 4th octave"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:827
+msgid "Switch to the 5th octave"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:829
+msgid "Switch to the 6th octave"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:831
+msgid "Switch to the 7th octave"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:833
+msgid "Switch to the 8th octave"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:835
+msgid "Switch to the 9th octave"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:837
+msgid "Switch to the 10th octave"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:839
+msgid "Switch to the 1st octave"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:841
+msgid "Insert Note C"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:843
+#: ../../../docs/source/default-keyboard-shortcuts.md:924
+#, python-brace-format
+msgid "[b]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:843
+msgid "Set Note Velocity to Mezzo-Forte"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:845
+msgid "Set Note Velocity to Piano"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:847
+msgid "Insert Note E"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:849
+msgid "Insert Note D-sharp"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:851
+msgid "Insert Note F"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:853
+msgid "Insert Note G"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:855
+msgid "Insert Note A"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:857
+msgid "Insert Note B"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:861
+#, python-brace-format
+msgid "[n]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:861
+msgid "Set Note Velocity to Forte"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:863
+msgid "Insert Note D"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:865
+msgid "Insert Note F-sharp"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:867
+msgid "Insert Note A-sharp"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:869
+msgid "Set Note Velocity to Mezzo-Piano"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:871
+msgid "Insert Note C-sharp"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:873
+msgid "Set Note Velocity to Pianissimo"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:875
+#, python-brace-format
+msgid "[y]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:875
+msgid "Insert Note G-sharp"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:877
+msgid "Set Note Velocity to Pianississimo"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:879
+msgid "Move Insert Position Back by Note Length"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:882
+msgid "Insert a Note-length Rest"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:884
+msgid "Move to Next Note Velocity"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:886
+msgid "Move to Previous Note Velocity"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:888
+msgid "Set Note Length to Whole"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:890
+msgid "Set Note Length to 1/2"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:892
+msgid "Set Note Length to 1/3"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:894
+msgid "Set Note Length to 1/4"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:896
+msgid "Set Note Length to 1/8"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:898
+msgid "Set Note Length to 1/16"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:900
+msgid "Set Note Length to 1/32"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:902
+msgid "Set Note Length to 1/64"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:904
+msgid "Toggle Chord Entry"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:906
+msgid "No Dotted Notes"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:908
+msgid "Insert a Snap-length Rest"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:910
+msgid "Move to Next Note Length"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:912
+msgid "Move to Previous Note Length"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:916
+msgid "Window: Monitor Section"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:922
+msgid "After Fade Listen (AFL) solo"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:924
+msgid "Toggle Monitor Section Processor Box"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:926
+msgid "Toggle exclusive solo mode"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:928
+msgid "In-place solo"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:930
+msgid "Cut monitor channel 0"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:932
+#, python-brace-format
+msgid "[o]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:932
+msgid "Toggle mute overrides solo mode"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:934
+msgid "Pre Fade Listen (PFL) solo"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:936
+msgid "Cut monitor channel 1"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:938
+msgid "Invert monitor channel 0"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:940
+msgid "Invert monitor channel 1"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:942
+msgid "Solo monitor channel 0"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:944
+msgid "Solo monitor channel 1"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:946
+msgid "Dim monitor channel 0"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:948
+msgid "Dim monitor channel 1"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:952
+msgid "Window: Processor Box"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:964
+msgid "Window: Cues"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:970
+msgid "Trigger Cue A"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:972
+msgid "Trigger Cue B"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:974
+msgid "Trigger Cue C"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:976
+msgid "Trigger Cue D"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:978
+msgid "Trigger Cue E"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:980
+msgid "Trigger Cue F"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:982
+msgid "Trigger Cue G"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-shortcuts.md:984
+msgid "Trigger Cue H"
+msgstr ""

@@ -1,0 +1,161 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:1
+msgid "MIDI on Linux"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:2
+msgid ""
+"It is no longer necessary to use jackd as a backend for Ardour in Linux. In "
+"fact with the spread of LV2 plugins, almost all workflows in Ardour work "
+"well with the ALSA backend. When using the ALSA backend for Ardour, Ardour "
+"will see all MIDI ports that ALSA sees without any user setup. However, "
+"should jackd need to be used, the rest of this page is valid."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:8
+msgid ""
+"The right approach for using MIDI on Linux depends on which version of JACK "
+"is in use. The world divides into:"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:11
+msgid "Systems using JACK 1, versions 0.124 or later"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:11
+msgid ""
+"On these systems, JACK must be started with the `-X alsa_midi` server "
+"argument. To support legacy control applications, the `-X seq` argument to "
+"the ALSA backend of JACK can also be used to get the exact same results."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:13
+msgid "All others"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:13
+msgid ""
+"Using a2jmidid acts as a bridge between ALSA MIDI and JACK. The `-X seq` or "
+"`-X raw` arguments should *not* be used---the timing and performance of "
+"these options is unacceptable."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:16
+msgid "Using a2jmidid"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:17
+#, python-brace-format
+msgid "{#a2jmidid}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:19
+#, python-brace-format
+msgid ""
+"[a2jmidid]{.dfn} is an application that bridges between the system "
+"[MIDI]{.abbr title=\"Musical Instrument Digital Interface\"} ports and "
+"[JACK]{.abbr title=\"JACK Audio Connection Kit\"}."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:23
+#, python-brace-format
+msgid ""
+"First it must be ensured that there is no ALSA sequencer support enabled in "
+"JACK. To check that, one must open QJackCtl\\'s [Setup]{.kbd .menu} window "
+"and set [Settings \\> MIDI Driver]{.kbd .menu} to [none]{.kbd .input}, then "
+"uncheck the [Misc \\> Enable ALSA Sequencer support]{.kbd .optoff} option. "
+"The jack server must then be restarted before going on."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:29
+msgid "Checking for a2jmidid availability"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:30
+#, python-brace-format
+msgid "{#checking-a2jmidid-availability}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:32
+msgid ""
+"Next, it must be checked whether a2jmidid is already installed. This is done"
+" by starting the JACK server, then going to the command line and typing:"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:36
+#, python-brace-format
+msgid "[a2jmidid -e]{.kbd .cmd .lin}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:38
+msgid ""
+"If a2jmidid does not exist, it must be installed with the software manager "
+"of the Linux distribution in use until this command responds."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:41
+msgid "Checking available MIDI ports"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:42
+#, python-brace-format
+msgid "{#checking-available-ports}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:44
+#, python-brace-format
+msgid ""
+"If JACK is correctly configured for MIDI, then the MIDI ports should appear "
+"in qjackctl under [Connections \\> MIDI]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:47
+msgid "Making it automatic"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:48
+#, python-brace-format
+msgid "{#automatic}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:50
+msgid ""
+"Once it has been verified that the ports appear in JACK as expected, this "
+"can be made to happen whenever JACK is started:"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:53
+msgid ""
+"If a newer version of JACK 1 is in use, by just making sure the `-X "
+"alsa_midi` or `-X seq` options are enabled for whatever technique is being "
+"used to start JACK."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-linux.md:56
+#, python-brace-format
+msgid ""
+"For other versions of JACK, by adding `a2jmidid -e &` as an \\\"after start-"
+"up\\\" script in the [Setup \\> Options]{.kbd .menu} tab of QJackCtl, so "
+"that it is started automatically whenever JACK is started."
+msgstr ""

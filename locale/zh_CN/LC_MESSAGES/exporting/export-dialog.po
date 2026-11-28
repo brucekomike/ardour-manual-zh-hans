@@ -1,0 +1,388 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/exporting/export-dialog.md:1
+msgid "Export Dialog"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:2
+#, python-brace-format
+msgid ""
+"When the work in Ardour is finished, one or multiple sound file(s) need to "
+"be created, be it to be printed to a medium such as a CD or DVD, uploaded to"
+" a streaming site or sent to another person or software for further work. "
+"This can be done either using [Session \\> Export \\> Export to Audio "
+"file(s)...]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:14
+msgid "File Format"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:15
+#, python-brace-format
+msgid "{#export-file_format}"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:17
+msgid ""
+"This tab contains controls for the format of the exported audio file(s). "
+"More than one format can be enabled here, in which case each will be "
+"exported in turn. Ardour is supplied with a list of export formats, "
+"including:"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:22
+msgid "Amazon Music"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:23
+msgid "Apple Music"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:24
+msgid "BWAV 24bit"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:25
+msgid "BWAV 32float"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:26
+msgid "CD (Red Book)"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:27
+msgid "FLAC 24 bit"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:28
+msgid "MP3 (extreme)"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:29
+msgid "MP3 (medium)"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:30
+msgid "MP3 (standard)"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:31
+#: ../../../docs/source/exporting/export-dialog.md:49
+msgid "Ogg/Vorbis"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:32
+msgid "Ring Tone"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:33
+msgid "Soundcloud and Spotify"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:34
+msgid "Wav (Tagged)"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:35
+msgid "YouTube and Deezer"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:37
+#, python-brace-format
+msgid ""
+"These formats can be edited, or new ones created, with the [\\\"Edit Export "
+"Format Profile\\\"](@@export-format-profiles) dialog, which appears when "
+"clicking the [Edit]{.kbd .menu} or [New]{.kbd .menu} buttons to the right of"
+" the drop-down list of formats."
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:42
+msgid ""
+"Presets can also be created, consisting of one or more formats. Ardour "
+"provides some ready-made presets, too:"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:45
+msgid "CD + Ogg/Vorbis + FLAC"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:46
+msgid "CD only"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:47
+msgid "DVD-A only"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:48
+msgid "FLAC"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:50
+msgid "Ogg/Vorbis + FLAC"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:51
+msgid "Streaming"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:53
+msgid "The location"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:54
+#, python-brace-format
+msgid "{#export-location}"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:56
+#, python-brace-format
+msgid ""
+"Aside from providing a way to tell Ardour *where* to put the created "
+"file(s), the [location]{.dfn} part of the window allows to name the exported"
+" files with a lot of choice regarding the naming convention, hence blending "
+"into the user\\'s workflow, and providing a clean way to keep the export "
+"folders from being cluttered with poorly named files."
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:62
+msgid "The name of the file(s) can optionally be made of:"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:64
+msgid "The session or snapshot\\'s name"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:65
+msgid "A custom label (i.e., any text)"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:66
+msgid "A revision number"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:67
+msgid "The name of the timespan (see below)"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:68
+msgid "A date (in multiple formats)"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:69
+msgid "A time (also in multiple format)."
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:71
+msgid ""
+"As in the screenshot above, when writing a file could erase a present file "
+"with the same name, Ardour shows a yellow warning line in the bottom of the "
+"window, and a button to list all the files that would be erased and "
+"replaced."
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:76
+msgid "Overwriting Files"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:77
+#, python-brace-format
+msgid "{#export-overwrite}"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:79
+#, python-brace-format
+msgid ""
+"Ardour checks whether exporting will overwriting existing files. If such "
+"files are discovered, it will display a warning in the lower right corner of"
+" the window. Clicking the [List files]{.kbd} button next to the message will"
+" display the list of file that will be overwritten."
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:84
+#, python-brace-format
+msgid ""
+"![List of files to be "
+"overwritten](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-"
+"overwrite-files.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:84
+msgid "List of files to beoverwritten"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:87
+msgid "Analyze exported audio"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:88
+#, python-brace-format
+msgid "{#export-analyze}"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:90
+#, python-brace-format
+msgid ""
+"![The Export Report/Analysis "
+"window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-"
+"report-analysis.png){.hdimage width=\"50%\"}"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:90
+msgid "The Export Report/Analysiswindow"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:93
+#, python-brace-format
+msgid ""
+"Checking [Analyze Exported Audio]{.kbd .option} shows the Export "
+"Report/Analysis window. This provides a lot of useful information about the "
+"exported file:"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:97
+msgid "the file name and location"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:98
+msgid "its format"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:99
+msgid "its channel count"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:100
+msgid "its sample rate"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:101
+msgid "its duration and timecode."
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:103
+#, python-brace-format
+msgid ""
+"It also allows to [Play]{.kbd .menu} the file, and the [ Open Folder]{.kbd "
+".menu} button gives a quick access to the place where it has been created."
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:107
+msgid ""
+"The most prominent feature though, are the two generated views of the audio "
+"file in time (waveform) and frequency (sonograph) domain, and the loudness "
+"analysis, giving:"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:111
+msgid "the Peak value"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:112
+msgid "the True Peak value (to take inter sample peaks into account)"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:113
+msgid "the Normalization Gain (if it has been applied)"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:114
+msgid "the Integrated Loudness"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:115
+msgid "the loudness range"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:116
+msgid ""
+"a graph of the multiplicity of the peaks at the different loudness levels."
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:119
+msgid "Time Span"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:120
+#, python-brace-format
+msgid "{#export-timespan}"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:122
+#, python-brace-format
+msgid ""
+"![The Time Span "
+"tab](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-"
+"dialog-timespan.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:122
+msgid "The Time Span tab"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:124
+msgid ""
+"This tab allows to select the range (or ranges) of the timeline to export. "
+"By default, \\\"session\\\" is enabled---this will export the whole session "
+"from the start marker to the end marker. Any loop or range present in the "
+"session can be chosen, or a combination thereof."
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:129
+#, python-brace-format
+msgid ""
+"The realtime checkboxes allow to export audio as it is played, and not "
+"freewheeling to render the file as fast as Ardour can. This can prevent odd "
+"behaviours from some plugins (reverbs, etc\\...). This can be chosen "
+"globally (with the [Realtime Export]{.kbd .option} checkbox at the top) or "
+"individually on a per time span basis, with the [RT]{.kbd .option} checkbox "
+"next to each time span."
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:136
+msgid "Channels"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:137
+#, python-brace-format
+msgid "{#export-channels}"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:139
+#, python-brace-format
+msgid ""
+"![The Channels "
+"tab](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-"
+"dialog-channels.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:139
+msgid "The Channels tab"
+msgstr ""
+
+#: ../../../docs/source/exporting/export-dialog.md:141
+msgid ""
+"This tab decides which outputs (tracks or busses) should be sent to the "
+"exported file. By default, only the Master Bus is sent."
+msgstr ""

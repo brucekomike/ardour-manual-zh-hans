@@ -1,0 +1,265 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+"X-Translation-Status: AI-assisted draft; human review required\n"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:1
+msgid "Creating Music with Ardour"
+msgstr "使用 Ardour 创作音乐"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:2
+#, python-brace-format
+msgid ""
+"Ardour can be used in many different ways, from extremely simple to "
+"extremely complex. Many projects can be handled using the following kind of "
+"[workflow]{.dfn}:"
+msgstr "Ardour 的用法多种多样，既可以非常简单，也可以非常复杂。许多工程都可以按照以下[工作流程]{.dfn}处理："
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:6
+msgid "Stage 1: Creating The Project"
+msgstr "阶段 1：创建工程"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:7
+#, python-brace-format
+msgid "{#creating-the-project}"
+msgstr "{#creating-the-project}"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:9
+#, python-brace-format
+msgid ""
+"The first step is to create a new [session]{.dfn}, or open an existing one. "
+"A session consists of a folder containing a session file that defines all "
+"the information about the session. All media files used by the session are "
+"usually stored within the session folder."
+msgstr ""
+"第一步是创建一个新的[会话]{.dfn}，或打开已有会话。会话由一个文件夹组成，其中包含定义会话全部信息的会话文件。会话使用的媒体文件通常都保存在该文件夹内。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:14
+msgid ""
+"More details on sessions can be found in [Sessions](@@sessions) chapter."
+msgstr "有关会话的更多信息，请参阅[会话](@@sessions)章节。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:16
+msgid "Stage 2: Creating and Importing Audio and MIDI Data"
+msgstr "阶段 2：创建和导入音频与 MIDI 数据"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:17
+#, python-brace-format
+msgid "{#creating-and-importing-audio-midi}"
+msgstr "{#creating-and-importing-audio-midi}"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:19
+msgid ""
+"Once a session has been created, it will be necessary to add some audio "
+"and/or MIDI material to it---which can be done in one of 3 ways:"
+msgstr "创建会话后，需要向其中添加音频和/或 MIDI 素材。可以通过以下三种方式完成："
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:22
+#, python-brace-format
+msgid ""
+"[Record]{.dfn} incoming audio or MIDI data, either via audio or MIDI "
+"hardware connected to the computer, or from other applications"
+msgstr "通过连接到计算机的音频或 MIDI 硬件，或从其他应用程序[录制]{.dfn}输入的音频或 MIDI 数据"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:24
+#, python-brace-format
+msgid "[Create]{.dfn} new MIDI data using the mouse and/or various dialogs"
+msgstr "使用鼠标和/或各种对话框[创建]{.dfn}新的 MIDI 数据"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:25
+#, python-brace-format
+msgid "[Import]{.dfn} existing media files into the session"
+msgstr "将现有媒体文件[导入]{.dfn}会话"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:27
+#, python-brace-format
+msgid ""
+"[MIDI recordings]{.dfn} consist of performance data (\\\"play note X at time"
+" T\\\") rather than actual sound. As a result, they are more flexible than "
+"actual audio, since the precise sound that they will generate when played "
+"depends on where the MIDI data is sent to. Two different synthesizers may "
+"produce very different sounds in response to the same incoming MIDI data."
+msgstr ""
+"[MIDI 录音]{.dfn}由演奏数据（“在时间 T 演奏音符 X”）组成，而不是实际声音。因此，它比实际音频更灵活：播放时产生的具体声音取决于 "
+"MIDI 数据被发送到哪里。不同的合成器对同一组输入 MIDI 数据可能会产生截然不同的声音。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:34
+#, python-brace-format
+msgid ""
+"[Audio recordings]{.dfn} can be made from external instruments with "
+"electrical outputs (keyboards, guitars, etc.), or via microphones or other "
+"sound capturing equipment."
+msgstr "[音频录音]{.dfn}可以来自具有电输出的外部乐器（键盘、吉他等），也可以通过麦克风或其他声音采集设备录制。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:38
+#, python-brace-format
+msgid ""
+"Ardour can use the [JACK Audio Connection Kit]{.dfn} for all audio and MIDI "
+"I/O, making recording audio/MIDI from other applications fundamentally "
+"identical to recording audio/MIDI from audio/MIDI hardware."
+msgstr ""
+"Ardour 可以使用 [JACK Audio Connection Kit]{.dfn}处理所有音频和 MIDI "
+"I/O，因此从其他应用程序录制音频/MIDI，与从音频/MIDI 硬件录制在本质上相同。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:43
+msgid "Stage 3: Editing and Arranging"
+msgstr "阶段 3：编辑与编排"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:44
+#, python-brace-format
+msgid "{#editing-arranging}"
+msgstr "{#editing-arranging}"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:46
+#, python-brace-format
+msgid ""
+"Once there is material within the session, it can be arranged in time. This "
+"is done in one of the two main windows of Ardour: the [Editor]{.dfn} window."
+msgstr "会话中有了素材后，就可以按时间进行编排。这项工作在 Ardour 的两个主要窗口之一——[编辑器]{.dfn}窗口中完成。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:50
+#, python-brace-format
+msgid ""
+"Audio/MIDI data appears in chunks called [regions]{.dfn}, which are arranged"
+" into horizontal lanes called [tracks]{.dfn}. Tracks are stacked vertically "
+"in the Editor window. Regions can be copied, shortened, moved, and deleted "
+"without changing the actual data stored in the session at all---Ardour is a "
+"[non-destructive]{.dfn} editor. (Almost) nothing done while editing will "
+"ever modify the files stored on disk (with the exception of the session file"
+" itself)."
+msgstr ""
+"音频/MIDI "
+"数据以称为[区域]{.dfn}的片段呈现，并排列在称为[音轨]{.dfn}的水平通道中。音轨在编辑器窗口中垂直堆叠。区域可以复制、缩短、移动和删除，而完全不改动会话中存储的实际数据——Ardour"
+" 是一款[非破坏性]{.dfn}编辑器。（几乎）所有编辑操作都不会修改磁盘上的文件，唯一例外是会话文件本身。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:58
+#, python-brace-format
+msgid ""
+"Many [transformations]{.dfn} can be done to the contents of regions, again "
+"without altering anything on disk. It is possible to alter, move, delete and"
+" remove silence from audio regions, for example."
+msgstr "可以对区域内容执行许多[变换]{.dfn}，同样不会更改磁盘上的文件。例如，可以修改、移动、删除音频区域，也可以移除其中的静音。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:62
+msgid ""
+"MIDI regions can also be copied, moved, shortened, or deleted without "
+"altering the MIDI files, though any edit like adding, suppressing or moving "
+"*notes* inside a region results in a modification of the underlying MIDI "
+"file."
+msgstr ""
+"MIDI 区域也可以复制、移动、缩短或删除，而不修改 MIDI 文件。不过，在区域内添加、删除或移动*音符*等编辑操作会修改底层 MIDI 文件。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:67
+msgid "Stage 4: Mixing and Adding Effects"
+msgstr "阶段 4：混音与添加效果"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:68
+#, python-brace-format
+msgid "{#mixing-effects}"
+msgstr "{#mixing-effects}"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:70
+#, python-brace-format
+msgid ""
+"Once the arrangement of the session is mostly complete, the next step is the"
+" [mixing]{.dfn} phase. Mixing is a broad term to cover the way the audio "
+"signals that the session generates during playback are processed and added "
+"together into a final result that is actually heard. It can involve altering"
+" the relative levels of various parts of the session, adding effects that "
+"improve or transform certain elements, and others that bring the sound of "
+"the whole session to a new level."
+msgstr ""
+"会话编排大致完成后，下一步是[混音]{.dfn}。混音是一个宽泛的概念，涵盖播放时对会话产生的音频信号进行处理并组合成最终可听结果的过程。它可以包括调整会话中各部分的相对电平、添加用于改善或改变特定元素的效果，以及提升整个会话声音表现的其他处理。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:78
+#, python-brace-format
+msgid ""
+"Ardour allows [automation]{.dfn} of changes to any mixing parameters (such "
+"as volume, panning, and effects controls)---it will record the changes made "
+"over time, using a mouse or keyboard or some external control device, and "
+"can play back those changes later. This is very useful because often the "
+"settings needed will vary in one part of a session compared to another---"
+"rather than using a single setting for the volume of a track, it may need "
+"increases followed by decreases (for example, to track the changing volume "
+"of a singer). Using automation can make all of this relatively easy."
+msgstr ""
+"Ardour "
+"允许对任何混音参数（例如音量、声像和效果控制）进行[自动化]{.dfn}：它可以记录通过鼠标、键盘或外部控制设备随时间所做的更改，并在之后重放这些变化。这非常有用，因为会话不同部分往往需要不同设置——音轨音量可能需要先提高再降低（例如跟随歌手音量的变化）。自动化可以相对轻松地完成这些工作。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:88
+msgid "Stage 5: Exporting"
+msgstr "阶段 5：导出"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:89
+#, python-brace-format
+msgid "{#exporting}"
+msgstr "{#exporting}"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:91
+#, python-brace-format
+msgid ""
+"Once the arrangement and mix of the session is finalized, a single audio "
+"file that contains a ready-to-listen to version of the work is usually "
+"desired. Ardour allows the [exporting]{.dfn} of audio files in a variety of "
+"formats (simultaneously in some cases). This exported file would typically "
+"be used in creating a CD, or be the basis for digital distribution of the "
+"work."
+msgstr ""
+"会话的编排和混音确定后，通常需要生成一个可直接聆听的完整作品音频文件。Ardour "
+"支持以多种格式[导出]{.dfn}音频文件（有时可同时导出多种格式）。导出的文件通常用于制作 CD，或作为作品数字发行的基础。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/introducing-ardour/creating-music-with-ardour.md:98
+msgid ""
+"Of course it is sometimes desirable to export material that isn\\'t finished"
+" yet---for example, to give a copy to another party to mix on their own "
+"system. Ardour allows exporting as much of a session as desired, at any "
+"time, in any supported format."
+msgstr ""
+"当然，有时也需要导出尚未完成的素材——例如，将副本交给其他人，在他们自己的系统上进行混音。Ardour "
+"允许随时按需导出会话的任意部分，并可使用任何受支持的格式。"

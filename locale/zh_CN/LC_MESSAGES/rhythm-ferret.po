@@ -1,0 +1,340 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/rhythm-ferret.md:1
+msgid "Rhythm Ferret"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:2
+msgid ""
+"![The Rhythm Ferret "
+"window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/rhythm-"
+"ferret.png)"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:2
+msgid "The Rhythm Ferret window"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:4
+msgid ""
+"The Rhythm Ferret is a dedicated tool to speed up the usually labor "
+"intensive task of slicing and adjusting a sound region to match a specific "
+"time grid. It is especially useful for drum tracks, either to match a "
+"different tempo, or to adjust a slightly out of tempo performance."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:10
+msgid ""
+"It is not limited to this use though, as it supports both percussive and "
+"note type detection, and can be used on melodic material too."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:13
+msgid "Accessing the Rhythm Ferret"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:15
+#, python-brace-format
+msgid ""
+"The Rhythm Ferret window can be accessed by [right]{.kbd .mouse} clicking "
+"any audio region, then [*Name_Of_The_Region* \\> Edit \\> Rhythm "
+"Ferret]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:19
+msgid ""
+"Once the window is open, selecting any region will make it the focus of the "
+"Rhythm Ferret\\'s detection, hence allowing to process multiple regions "
+"sequentially without reopening the window each time."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:23
+msgid "The window itself is made of:"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:25
+msgid "a \\\"mode\\\" selection"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:26
+msgid "some parameters for this mode"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:27
+#, python-brace-format
+msgid ""
+"an operation selection, that for now only allows to [Split regions]{.kbd "
+".menu}."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:30
+msgid "The \\\"Mode\\\" selection"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:32
+msgid ""
+"As the Rhythm Ferret is able to detect both percussive hits and melodic "
+"notes, it is important to choose the best suited mode for the considered "
+"material, so that Ardour can perform the detection with the greatest "
+"accuracy :"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:37
+#, python-brace-format
+msgid ""
+"[Percussive Onset]{.dfn} will detect the start of each hit based on the "
+"sudden change in energy (= volume) of the waveform"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:39
+#, python-brace-format
+msgid ""
+"[Note Onset]{.dfn} will detect the start of each note based on the changes "
+"in the frequency domain."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:42
+msgid "The Percussive Onset mode"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:44
+msgid "In this mode, only two parameters are active:"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:46
+#, python-brace-format
+msgid "[Sensitivity]{.dfn} (%)"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:46
+msgid ""
+"The proportion of the samples that must exceed the energy rise threshold in "
+"order for an onset to be detected (at frames in which the detection function"
+" peaks). This roughly corresponds to how \\\"noisy\\\" a percussive sound "
+"must be in order to be detected."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:46
+#, python-brace-format
+msgid "[Cut Pos Threshold]{.dfn} (dB)"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:46
+msgid ""
+"The rise in energy amongst a group of samples that is required for that to "
+"be counted toward the detection function\\'s count. This roughly corresponds"
+" to how \\\"loud\\\" a percussive sound must be in order to be detected."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:51
+#, python-brace-format
+msgid ""
+"As those parameters are very material-related, there is no recipe for a "
+"perfect match, and a good peak detection is a matter of adjusting those two "
+"parameters by trial and error, and trying using the [Analyze]{.kbd .menu} "
+"button after each try."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:56
+msgid ""
+"Vertical grey markers will appear on the selected region, showing where "
+"Ardour detects onsets as per the parameters. This markers can be manually "
+"adjusted, see below."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:60
+msgid "The Note Onset Mode"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:62
+msgid "In the Note Onset mode, more parameters are active:"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:64
+#, python-brace-format
+msgid "[Detection function]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:64
+msgid "The method used to detect note changes. More on this below."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:64
+#, python-brace-format
+msgid "[Trigger gap (postproc)]{.dfn} (ms)"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:64
+msgid ""
+"Set the minimum inter-onset interval, in milliseconds, i.e. the shortest "
+"interval between two consecutive onsets."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:64
+#, python-brace-format
+msgid "[Peak threshold]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:64
+msgid ""
+"Set the threshold value for the onset peak picking. Lower threshold values "
+"imply more onsets detected. Increasing this threshold should reduce the "
+"number of incorrect detections."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:64
+#, python-brace-format
+msgid "[Silence threshold]{.dfn} (dB)"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:64
+msgid ""
+"Set the silence threshold, in dB, under which the onset will not be "
+"detected. A value of -20.0 would eliminate most onsets but the loudest ones."
+" A value of -90.0 would select all onsets."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:71
+msgid ""
+"The Detection function, used in Note Onset mode to choose the mathematical "
+"strategy used to detect the note changes, is user-selectable:"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:75
+#, python-brace-format
+msgid "[Energy based]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:75
+msgid "This function calculates the local energy of the input spectral frame"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:75
+#, python-brace-format
+msgid "[Spectral Difference]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:75
+msgid ""
+"Spectral difference onset detection function based on Jonathan Foote and "
+"Shingo Uchihashi\\'s \\\"The beat spectrum: a new approach to rhythm "
+"analysis\\\" (2001)"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:75
+#, python-brace-format
+msgid "[High-Frequency Content]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:75
+msgid ""
+"This method computes the High Frequency Content (HFC) of the input spectral "
+"frame. The resulting function is efficient at detecting percussive onsets. "
+"Based on Paul Masri\\'s \\\"Computer modeling of Sound for Transformation "
+"and Synthesis of Musical Signal\\\" (1996)"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:75
+#, python-brace-format
+msgid "[Complex Domain]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:75
+msgid ""
+"This function uses information both in frequency and in phase to determine "
+"changes in the spectral content that might correspond to musical onsets. It "
+"is best suited for complex signals such as polyphonic recordings."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:75
+#, python-brace-format
+msgid "[Phase Deviation]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:75
+msgid ""
+"This function uses information both energy and in phase to determine musical"
+" onsets."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:75
+#, python-brace-format
+msgid "[Kullback-Liebler]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:75
+msgid ""
+"Kulback-Liebler onset detection function based on Stephen Hainsworth and "
+"Malcolm Macleod\\'s \\\"Onset detection in music audio signals\\\" (2003)"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:75
+#, python-brace-format
+msgid "[Modified Kullback-Liebler]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:75
+msgid ""
+"Modified Kulback-Liebler onset detection function based on Paul Brossier\\'s"
+" \\\"Automatic annotation of musical audio for interactive systems\\\" "
+"(2006)"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:85
+msgid ""
+"Ardour defaults to Complex Domain, which usually gives good result for "
+"harmonic material."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:88
+msgid "Manual adjustment"
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:101
+#, python-brace-format
+msgid ""
+"Using the Rhythm Ferret consists usually in finding the right parameters to "
+"split the audio, by adjusting them and clicking the [Analyze]{.kbd .menu} "
+"button. Each time an analysis is run, Ardour erases the previous results, "
+"and creates grey markers on the region according to the parameters. Those "
+"markers can be manually dragged with the [LEFT]{.kbd .mouse} mouse button to"
+" adjust their positions."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:108
+#, python-brace-format
+msgid ""
+"Once the markers are suitably placed, the second button in the down hand "
+"side of the Rhythm Ferret window allows to [Apply]{.kbd .menu} the "
+"operation. At the moment of writing, only the Split Region is available, "
+"which will split the region at the markers."
+msgstr ""
+
+#: ../../../docs/source/rhythm-ferret.md:113
+#, python-brace-format
+msgid ""
+"Those regions can then be manually aligned, or have their sync points set to"
+" the closest grid (as per the [Grid settings](@@grid-controls) in effect), "
+"by selecting all the regions, and using the [right]{.kbd .mouse} click then "
+"[Selected Regions \\> Position \\> Snap position to grid]{.kbd .menu}."
+msgstr ""

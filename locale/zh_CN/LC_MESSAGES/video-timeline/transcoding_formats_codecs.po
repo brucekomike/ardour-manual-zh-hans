@@ -1,0 +1,102 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:1
+msgid "Transcoding, Formats and Codecs"
+msgstr ""
+
+#: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:2
+msgid ""
+"This chapter provides a short primer on video files, formats and codecs -- "
+"because it is often cause for confusion:"
+msgstr ""
+
+#: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:5
+#, python-brace-format
+msgid ""
+"A video file is a [container]{.dfn}. It usually contains one [video "
+"track]{.dfn}, one or more [audio tracks]{.dfn}, and possibly [ "
+"subtitle]{.dfn} tracks, [chapters]{.dfn}... The way these tracks are stored "
+"in the file is defined by the [file format]{.dfn}. Common formats are avi, "
+"mov, ogg, mkv, mpeg, mpeg-ts, mp4, flv, or vob."
+msgstr ""
+
+#: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:11
+#, python-brace-format
+msgid ""
+"Each of the tracks by itself is encoded using a [[Codec]{.dfn}]{.abbr "
+"title=\"Coder-Decoder\"}. Common video codecs are h264, mpeg2, mpeg4, "
+"theora, mjpeg, wmv3. Common audio codecs are mp2, mp3, dts, aac, wav/pcm."
+msgstr ""
+
+#: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:16
+msgid ""
+"Not all codecs can be packed into a given format. For example the mpeg "
+"format is limited to mpeg2, mpeg4 and mp3 codecs (not entirely true). DVDs "
+"do have stringent limitations as well. The opposite would be .avi: pretty "
+"much every audio/video codec combination can be contained in an avi file-"
+"format."
+msgstr ""
+
+#: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:22
+msgid ""
+"To make things worse, naming conventions for video codecs and formats are "
+"often identical (especially MPEG ones) which leads to confusion. All in all "
+"it is a very wide and deep field. Suffice there are different uses for "
+"different codecs and formats."
+msgstr ""
+
+#: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:27
+msgid "Ardour specific issues"
+msgstr ""
+
+#: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:29
+msgid ""
+"Ardour supports a wide variety of video file formats codecs. More "
+"specifically, Ardour itself actually does not support any video at all but "
+"delegates handling of video files to [ffmpeg](http://ffmpeg.org/), which "
+"supports over 350 different video codecs and more than 250 file formats."
+msgstr ""
+
+#: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:35
+#, python-brace-format
+msgid ""
+"When importing a video into Ardour, it will be [transcoded]{.dfn} (changed "
+"from one format and codec to another) to avi/mjpeg for internal use (this "
+"allows reliable seeking to frames at low CPU cost---the file size will "
+"increase, but hard disks are large and fast)."
+msgstr ""
+
+#: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:40
+msgid ""
+"The export dialog includes presets for common format and codec combinations "
+"(such as DVD, web-video,..). If in doubt, one of the presets should be used."
+msgstr ""
+
+#: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:44
+#, python-brace-format
+msgid ""
+"As a last note: every time a video is transcoded, the quality can only get "
+"worse. Hence for the final mastering/[muxing]{.abbr title=\"Multiplexing "
+"Audio and Video\"} process, one should always go back and use the original "
+"source of the video."
+msgstr ""

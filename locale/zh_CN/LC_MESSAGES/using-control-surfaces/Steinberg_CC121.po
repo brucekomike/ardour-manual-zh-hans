@@ -1,0 +1,340 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:1
+msgid "Using the Steinberg CC121"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:2
+msgid ""
+"Steinberg CC121 is a compact control surface originally designed for use "
+"with the Cubase™ digital audio workstation."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:5
+#, python-brace-format
+msgid ""
+"![Steinberg "
+"CC121](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/steinberg-"
+"cc121.svg){.invert-in-dark style=\"width:75%;\"}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:5
+msgid "Steinberg CC121"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:8
+msgid "Connecting the CC121"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:10
+msgid ""
+"Plug the USB cable from the CC121 into a USB2 or USB3 port on your computer."
+" The device will be automatically recognized by your operating system and "
+"will appear in any of the lists of possible MIDI ports in Ardour."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:15
+#, python-brace-format
+msgid ""
+"To connect the CC121 to Ardour, open the [Preferences]{.kbd .window} dialog,"
+" and then click [Control Surfaces]{.kbd}. Tick the [Enable]{.kbd .option} "
+"checkbox opposite to \\\"Steinberg CC121\\\" to activate Ardour\\'s CC121 "
+"support."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:20
+#, python-brace-format
+msgid ""
+"Once the device is activated, click [Show Protocol Settings]{.kbd} and in "
+"the newly opened window select the device in the drop-down lists for "
+"incoming and outgoing MIDI events."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:24
+msgid ""
+"Once you select the input and output port, the CC121 will be ready to use. "
+"You only need do this once: once these ports are connected and your session "
+"has been saved, the connections will be made automatically in this and other"
+" future sessions."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:29
+msgid "CC121 Configuration"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:31
+msgid ""
+"Ardour supports a subset of features available in the CC121. Various actions"
+" in the program can be mapped to the following buttons and encoders on the "
+"device:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:35
+#, python-brace-format
+msgid "[Function 1]{.kbd .button} through [Function 4]{.kbd .button} buttons"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:36
+#, python-brace-format
+msgid "[Value]{.kbd .button} encoder"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:37
+#, python-brace-format
+msgid "[Lock]{.kbd .button} button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:38
+#, python-brace-format
+msgid "[EQ type]{.kbd .button} button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:39
+#, python-brace-format
+msgid "[All Bypass]{.kbd .button} button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:40
+#, python-brace-format
+msgid "[EQ1]{.kbd .button} through [EQ4]{.kbd .button} toggles"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:42
+msgid "Here is an example of a customized setup:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:44
+#, python-brace-format
+msgid ""
+"![Steinberg CC121 "
+"settings](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/steinberg-"
+"cc121-settings.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:44
+msgid "Steinberg CC121settings"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:47
+msgid "Some additional behavior cannot be configured:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:51
+msgid "Fader"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:51
+msgid "Controls the fader of the selected track or bus"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:54
+msgid "Pan encoder"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:54
+msgid "Controls the panner of the selected track or bus"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:57
+#, python-brace-format
+msgid "[M]{.kbd .button} button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:57
+msgid "Mutes the selected track or bus"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:59
+#, python-brace-format
+msgid "[S]{.kbd .button} button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:59
+msgid "Soloes the selected track or bus"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:61
+#, python-brace-format
+msgid "[R]{.kbd .button} button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:61
+#, python-brace-format
+msgid ""
+"Read automation, sets the fader to the play mode, can only be disabled by "
+"pressing [E]{.kbd .button}, [Edit instrument]{.kbd .button} or [Write "
+"automation]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:68
+#, python-brace-format
+msgid "[W]{.kbd .button} button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:68
+#, python-brace-format
+msgid ""
+"Write automation, sets the fader to the write mode, can only be disabled by "
+"pressing [E]{.kbd .button}, [Edit instrument]{.kbd .button} or [Read "
+"automation]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:75
+msgid "Speaker button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:75
+msgid ""
+"Alternate between *In*, *Disk*, *In/Disk*, and *In* and *Disk* both disabled"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:79
+#, python-brace-format
+msgid "[O]{.kbd .button} button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:79
+msgid "Arms a track for recording"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:81
+#, python-brace-format
+msgid "[E]{.kbd .button} (edit) button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:81
+#, python-brace-format
+msgid ""
+"Sets the fader to touch mode, can only be disabled by pressing [Edit "
+"instrument]{.kbd .button}, [Read automation]{.kbd .button}, or [Write "
+"automation]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:88
+msgid "Edit instrument button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:88
+#, python-brace-format
+msgid ""
+"Sets the fader to the manual mode, can only be disabled by pressing [E]{.kbd"
+" .button}, [Read automation]{.kbd .button} or [Write automation]{.kbd "
+".button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:94
+msgid "Channel Select"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:94
+msgid ""
+"Left-pointing button selects the previous track, right-pointing button "
+"selects the next track"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:98
+msgid "Jog Wheel"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:98
+#, python-brace-format
+msgid ""
+"Jogs through audio with [Jog]{.kbd .button} button enabled, zooms in/out "
+"with [Jog]{.kbd .button} button disabled"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:104
+msgid "Previous button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:104
+msgid "Moves the playhead to the previous marker"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:107
+msgid "Rewind"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:107
+msgid "Moves the playhead back in time"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:109
+msgid "Forward"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:109
+msgid "Moves the playhead forward in time"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:112
+msgid "Next button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:112
+msgid "Moves the playhead to the next marker"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:115
+msgid "Loop/Cycle button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:115
+msgid "Enables/disables region looping"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:117
+msgid "Stop"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:117
+msgid "Stops the transport"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:119
+msgid "Play"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:119
+msgid "Rolls the transport"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:121
+msgid "Record"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:121
+msgid ""
+"Starts to blink when pressed, when a track has record enable set and play is"
+" pressed, recording to the track will start and it will be lit during "
+"recording. When pressed again during recording, track will keep playing but "
+"is no longer recording and the button will no longer be lit."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:132
+msgid ""
+"When a track does not have record enable set, the record button will keep "
+"blinking when play is pressed, the track will play but not record. Once the "
+"record enable button is pressed, recording has started and the button will "
+"be lit."
+msgstr ""

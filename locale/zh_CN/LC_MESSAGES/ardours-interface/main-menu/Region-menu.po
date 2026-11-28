@@ -1,0 +1,812 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:1
+msgid "The Region Menu"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:2
+#, python-brace-format
+msgid ""
+"The [Region]{.kbd .menu} Menu is where the user can tweak its regions, the "
+"parts of audio or MIDI that sit on the timeline."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:7
+msgid "Insert Region from Source List"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:7
+msgid "If a region is selected in the Editor List, add it at the Edit point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:10
+msgid "Play Selected Regions"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:10
+msgid ""
+"Starts playback at the beginning of the selected region(s), and stops at "
+"its(their) end"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:13
+msgid "Tag Selected Regions"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:13
+msgid ""
+"Prompts for a text to tag all the selected regions, this tag is visible in "
+"the [Region list](@@the-region-list)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:17
+msgid "Loop"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:17
+msgid ""
+"Creates a loop range on the selected region\\'s boundaries, and starts the "
+"looped playback"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:20
+msgid "Rename..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:20
+msgid "Changes the name of the region, that appears in its top left area"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:23
+msgid "Properties..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:23
+#, python-brace-format
+msgid ""
+"Shows the [Region properties]{.kbd .menu} window, that displays detailed "
+"information about the region and allow for some modifications"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:27
+msgid "Loudness Analysis..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:27
+#, python-brace-format
+msgid ""
+"Shows the [Audio Report/Analysis]{.kbd .menu} window, that displays detailed"
+" [dBFS information](@@metering-in-ardour) as well as a spectrogram (dBFS of "
+"frequency against time)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:32
+msgid "Spectral Analysis..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:32
+#, python-brace-format
+msgid ""
+"Shows the [Audio Report/Analysis]{.kbd .menu} window, that displays a "
+"integrated spectral view of the region (dBFS against frequency)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:36
+msgid "Edit"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:38
+msgid "Combine"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:38
+msgid ""
+"Creates a new region by joining the selected audio regions in the same "
+"track, and replaces those region with the newly created compound. The same "
+"rules are applied to create the compound as for playback regarding e.g. "
+"layering"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:44
+msgid "Uncombine"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:44
+msgid ""
+"Splits back the compound created by *combining* into its original audio "
+"regions"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:47
+msgid "Pitch Shift..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:47
+msgid ""
+"Changes the tune of the audio region, by octave, semitones or percentage, "
+"based on spectral analysis. Optionally, and if they have been set for the "
+"region, preserves the formants"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:52
+msgid "Split at Percussion Onset"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:52
+msgid ""
+"Allows splitting the selected regions on its Percussion Onsets marker as set"
+" by the Rhythm Ferret (Not usable as of 5.5)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:56
+msgid "Make Mono Regions"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:56
+msgid ""
+"Creates mono regions out of a stereo or multichannel region by splitting it "
+"into its discrete channels. The created regions are added to the Editor List"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:60
+msgid "Close Gaps"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:60
+msgid ""
+"Extends (or reduces) the selected regions to be perfectly aligned. "
+"Optionally, sets up a crossfade duration, or a pull-back (spacing between "
+"regions)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:64
+msgid "Place Transient"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:64
+#, python-brace-format
+msgid ""
+"Places a transient at the Edit Point. Used e.g. for the [Pitch "
+"Shift...]{.kbd .menu} action"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:67
+msgid "Rhythm Ferret..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:67
+#, python-brace-format
+msgid ""
+"Opens the [Rhythm Ferret]{.kbd .menu} which is a powerful tool to sequence "
+"audio files"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:70
+msgid "Strip Silence..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:70
+#, python-brace-format
+msgid ""
+"Opens the [Strip Silence]{.kbd .menu} window which is a very handy tool to "
+"remove all audio under a user-chosen threshold (with a preview)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:74
+msgid "Reverse"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:74
+msgid "Mirrors the audio horizontally"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:76
+msgid "Layering"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:78
+msgid "Raise to Top"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:78
+msgid "On overlapping regions, puts the selected one(s) on top"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:80
+msgid "Raise"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:80
+msgid "On overlapping region, makes the selected one(s) one layer higher"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:83
+msgid "Lower"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:83
+msgid "Makes the selected region(s) one layer lower"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:85
+msgid "Lower to Bottom"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:85
+msgid "Sends the selected region to the background"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:87
+msgid "MIDI"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:89
+msgid "Transpose..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:89
+#, python-brace-format
+msgid ""
+"On a MIDI region, shows the [[Transpose MIDI]{.kbd .menu} "
+"window](@@transposing-midi), allowing to shift the pitch of the whole MIDI "
+"region by ± *n* semitones or octaves"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:94
+msgid "Insert Patch Change..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:94
+msgid ""
+"Inserts a patch change at the Edit Point, allowing a change of patch, "
+"channel, program and/or bank"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:97
+msgid "Quantize..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:97
+#, python-brace-format
+msgid ""
+"Shows the [[Quantize]{.kbd .menu} window](@@quantize-midi), allowing to "
+"perfectly align the MIDI notes to the musical grid"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:101
+msgid "Legatize"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:101
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:105
+msgid ""
+"Shortens or elongates the MIDI notes to make them perfectly sequential, i.e."
+" the end of a note is the start of the following one"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:105
+msgid "Remove Overlap"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:109
+msgid "Transform..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:109
+#, python-brace-format
+msgid ""
+"[[Transform]{.kbd .menu} window](@@transforming-midi---mathematical-"
+"operations), that allows for mathematical operations on the midi notes"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:114
+msgid "Unlink all selected regions"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:114
+msgid ""
+"Makes the selected MIDI regions independent, e.g. editing this region "
+"won\\'t affect any other one."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:117
+msgid "Unlink from unselected"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:117
+msgid ""
+"Makes the selected MIDI regions independent from regions outside the "
+"selection, but keep the link between the selected ones."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:121
+msgid "Deinterlace Into Layers"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:121
+msgid ""
+"Splits the selected region(s) to create in-place copies each containing only"
+" one channel. A region containing e.g. 3 channels will generate 3 stacked "
+"regions containing 1 channel each."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:126
+msgid "List Editor..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:126
+#, python-brace-format
+msgid ""
+"Shows the [[List Editor]{.kbd .menu}](@@midi-list-editor) which sequentially"
+" lists all the MIDI events in the region, and allows for precise "
+"modifications"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:131
+msgid "Gain"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:133
+msgid "□ Opaque"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:133
+msgid ""
+"When checked, makes the region opaque audio-wise, i.e., the underlying "
+"regions won\\'t be audible"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:136
+msgid "□ Mute"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:136
+msgid ""
+"When checked, mutes *only* the selected region on the track, without muting "
+"the track. The muted regions will have *!!* prepended to their name and will"
+" be semi-transparent"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:141
+msgid "Normalize..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:141
+#, python-brace-format
+msgid ""
+"Shows the [Normalize region]{.kbd .menu} dialog, which allows to scale the "
+"region level by setting its maximum level, optionally constraining the RMS"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:145
+msgid "Boost Gain"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:145
+msgid ""
+"Increases the gain on the selected region by boosting the audio, without "
+"touching the envelope or automation"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:148
+msgid "Cut Gain"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:148
+msgid "Reduces the gain without touching the envelope or automation"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:151
+msgid "Reset Gain"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:151
+msgid "If the gain has been edited, revert to its initial value"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:154
+msgid "Reset Envelope"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:154
+msgid ""
+"If the gain envelope has been edited, resets it to its initial value "
+"(constant at 0 dB)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:157
+msgid "□ Invert Polarity"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:157
+msgid ""
+"When checked, inverts the signal\\'s phase in the selected regions and "
+"renders the symbol (a diagonal line across zero) next to the names of "
+"affected regions"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:161
+msgid "□ Envelope Active"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:161
+msgid ""
+"When unchecked, disables any envelope editing that has been made. The "
+"envelope will be displayed in yellow instead of green."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:165
+msgid "Position"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:167
+msgid "Move to Original Position"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:167
+msgid ""
+"Moves the region where it was initially recorded or inserted in the session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:170
+msgid "Snap Position to Grid"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:170
+msgid ""
+"If the Grid Mode is set to *Grid*, snaps the region to the nearest grid line"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:173
+msgid "□ Lock"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:173
+msgid ""
+"Locks the selected regions at their current positions in time and tracks, "
+"avoiding any movement on the timeline. The region name will be surrounded by"
+" *\\>* and *\\<* brackets"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:178
+msgid "□ Lock to Video"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:178
+msgid "Same as above, relative to the position in the video"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:180
+msgid "Set Sync Position"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:180
+msgid ""
+"Creates or move the Sync position, i.e. the point of the region that will be"
+" aligned or snapped to the grid, and that is (by default) the beginning of "
+"the region."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:184
+msgid "Remove Sync"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:184
+msgid ""
+"Removes any user defined Sync point, and resets the sync position to the "
+"beginning of the region"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:187
+msgid "Nudge Later"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:187
+msgid ""
+"Moves the region to the right by the amount shown in the [nudge "
+"timer](@@nudge-controls)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:190
+msgid "Nudge Earlier"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:190
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:196
+msgid "Same as above, to the left"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:192
+msgid "Nudge Later by Capture Offset"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:192
+msgid ""
+"Moves the region to the right by the capture latency computed by Ardour "
+"based on the user\\'s settings regarding latency"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:196
+msgid "Nudge Earlier by Capture Offset"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:198
+msgid "Sequence Regions"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:198
+msgid ""
+"Puts the selected regions one after the other, so that the end of one region"
+" is the beginning of the next one, removing any overlap or silence. The "
+"reference point is the earliest region."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:203
+msgid "Markers"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:205
+msgid "Add Region Cue Marker"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:205
+msgid ""
+"Opens a dialog to enter a region-level marker at the mouse pointer position"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:208
+msgid "Clear Region Cue Markers"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:208
+msgid "Removes all markers from the selected regions"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:210
+msgid "Convert Region Cue Markers to CD Markers"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:210
+msgid ""
+"Converts all markers from selected regions to CD markers, bit doesn\\'t "
+"delete original region-level markers"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:214
+msgid "Convert Region Cue Markers to Location Markers"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:214
+msgid ""
+"Converts all markers from selected regions to location markers, bit "
+"doesn\\'t delete original region-level markers"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:218
+msgid "Trim"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:220
+msgid "Trim Start at Edit Point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:220
+msgid ""
+"If the Edit Point is within the region boundaries, shortens the region to "
+"align its start with the Edit Point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:224
+msgid "Trim End at Edit Point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:224
+msgid "Same as above, for the end of the region"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:226
+msgid "Trim to Loop"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:226
+msgid "Uses both the start and end Loop markers to shorten the region"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:229
+msgid "Trim to Punch"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:229
+msgid "Same as above with the Punch markers"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:231
+msgid "Trim to Previous"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:231
+msgid ""
+"On overlapping regions, shortens the selected one so that the previous "
+"region is complete, i.e. the new start point for the selected region is the "
+"end point of the previous region on the timeline"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:236
+msgid "Trim to Next"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:236
+msgid ""
+"Same as above, with the end of the selected region aligned to the start of "
+"the following one."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:239
+msgid "Ranges"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:241
+msgid "Set Loop Range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:241
+msgid ""
+"Creates a Loop range based on the selected regions, i.e. the start of the "
+"loop range is the start of the earliest region, and the end of the loop is "
+"the end of the latest region."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:246
+msgid "Set Punch"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:246
+msgid "Same as above, for the Punch range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:248
+msgid "Add Single Range Marker"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:248
+msgid "Same as above, for the Edit range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:250
+msgid "Add Range Marker Per Region"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:250
+msgid ""
+"For each selected region, creates its own Edit range based on the boundaries"
+" of each region"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:253
+msgid "Set Range Selection"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:253
+msgid ""
+"Creates a range selection based on the boundaries of the selected regions"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:256
+msgid "Fades"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:258
+msgid "□ Fade In"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:258
+msgid "Activates/deactivates the Fade In at the start of the region"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:261
+msgid "□ Fade Out"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:261
+msgid "Same as above, for the Fade out at the end of the region"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:264
+msgid "□ Fades"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:264
+msgid "Shortcut to activate/deactivate both the fade in and fade out"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:267
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:269
+msgid "Duplicate"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:269
+msgid ""
+"Creates a copy of the selected region(s) and appends it to the original"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:272
+msgid "Multi-Duplicate..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:272
+#, python-brace-format
+msgid ""
+"Shows the [Duplicate]{.kbd .menu} dialog, allowing to create multiple "
+"copies, or a not-integer number of copies (the last one will then be "
+"truncated)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:276
+msgid "Fill Track"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:276
+msgid ""
+"Creates duplicates until it fills the session, i.e. reaches the End marker "
+"of the session. The last duplicate may be truncated to fit in"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:280
+msgid "Export..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:280
+#, python-brace-format
+msgid ""
+"Shows the [[Export]{.kbd .menu} dialog](@@export-dialog), with all "
+"parameters set to export only the selected region(s)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:284
+msgid "Bounce (without processing)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:284
+msgid ""
+"Creates a bounce, i.e. a version of the region with all the edits "
+"(boundaries, envelope), as a new region in the Editor List, without any of "
+"the effects of the mixer strip"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:289
+msgid "Bounce (with processing)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:289
+msgid "Same as above, *with* the effects of the mixer strip"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:291
+msgid "Remove"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:291
+msgid ""
+"Deletes the region from the edit (no file is harmed in the process, and the "
+"region stays in the Editor for later use)"
+msgstr ""

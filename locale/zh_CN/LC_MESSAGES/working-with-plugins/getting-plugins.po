@@ -1,0 +1,259 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:1
+msgid "Getting More Plugins"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:2
+#, python-brace-format
+msgid ""
+"The following list shows a few [plugin packages]{.dfn}. In some cases, a "
+"package contains just one or two plugins; in other cases, dozens."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:5
+msgid "This list does not aim at being exhaustive."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:7
+msgid "Plugins by Standard:"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:9
+msgid "LV2"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:10
+#, python-brace-format
+msgid "{#LV2}"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:12
+msgid "SWH <http://plugin.org.uk/lv2/> \\[GNU GPLv3\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:13
+msgid "ll-plugins <http://ll-plugins.nongnu.org/> \\[GNU GPLv3\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:14
+msgid "ZynAddSubFX <http://zynaddsubfx.sourceforge.net/> \\[GNU GPLv2+\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:15
+msgid "OvertoneDSP <https://www.overtonedsp.co.uk/> \\[Proprietary\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:16
+msgid "Invada Studio <https://launchpad.net/invada-studio/> \\[GNU GPLv2\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:17
+msgid "Pianoteq <https://www.pianoteq.com/> \\[Proprietary\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:19
+msgid "LADSPA"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:20
+#, python-brace-format
+msgid "{#LADSPA}"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:22
+msgid ""
+"Kokkini Zita <http://kokkinizita.linuxaudio.org/linuxaudio/> \\[GNU GPL/GNU "
+"GPLv3\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:24
+msgid ""
+"Blepvco [http://www.smbolton.com/linux.html](http://smbolton.com/linux.html)"
+" \\[GNU GPLv2+\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:27
+msgid "Blop <http://blop.sourceforge.net/> \\[GNU GPLv2\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:28
+msgid "CAPS <http://quitte.de/dsp/caps.html> \\[GNU GPLv3\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:29
+msgid "CMT <http://www.ladspa.org/cmt/overview.html> \\[GNU GPLv2\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:30
+msgid "FOO <https://github.com/sampov2/foo-plugins> \\[GNU GPLv2\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:31
+msgid "NJL <https://github.com/tialaramex/njl-plugins> \\[GNU GPLv2\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:32
+msgid "Omins <http://www.nongnu.org/om-synth/omins.html> \\[GNU GPLv3\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:33
+msgid "SWH <http://plugin.org.uk/> \\[GNU GPLv3\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:34
+msgid "TAP <http://tap-plugins.sourceforge.net/> \\[GNU GPLv2\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:35
+msgid ""
+"VCF "
+"[http://www.suse.de/\\~mana/ladspa.html](http://users.suse.com/~mana/ladspa.html)"
+" \\[GNU LGPL\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:38
+msgid ""
+"VLevel "
+"[http://vlevel.sourceforge.net/](http://vlevel.sourceforge.net/about/) "
+"\\[GNU GPLv2\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:41
+msgid ""
+"Vocoder <http://www.sirlab.de/linux/download_vocoder.html> \\[GNU GPLv2+\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:43
+msgid "WASP <http://linux01.gwdg.de/~nlissne/wasp/index.html> \\[GNU GPLv3\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:44
+msgid ""
+"Nova "
+"<http://chuck.stanford.edu/planetccrma/mirror/fedora/linux/planetccrma/10/i386/repoview/ladspa-"
+"nova-plugins.html> \\[GNU GPLv2+\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:47
+msgid ""
+"Socal's LEET Plugins <http://code.google.com/p/leetplugins/> \\[GNU GPLv2\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:50
+msgid "Linux VST (LXVST)"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:51
+#, python-brace-format
+msgid "{#LinuxVST}"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:53
+msgid "Loomer <http://www.loomer.co.uk/> \\[Proprietary\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:54
+msgid "Distrho <http://distrho.sourceforge.net/ports.php> \\[GNU GPLv3\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:55
+msgid "Argotlunar <http://mourednik.github.io/argotlunar/> \\[GNU GPLv2\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:56
+msgid "U-he <https://u-he.com/> \\[Proprietary\\]"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:58
+msgid "How to install plugins?"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:60
+msgid "Linux"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:62
+#, python-brace-format
+msgid ""
+"[Installation]{.dfn} will vary a little depending on how the plugins have "
+"been obtained. If a particular plugin package appears in the local "
+"repository, installing it using is done by using the normal software package"
+" management tool for the system. Most Linux distributions that are good for "
+"audio work will have most of the LADSPA and LV2 plugins mentioned above "
+"available in ready-to-use form."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:69
+msgid ""
+"Finding them will typically require *searching* the distribution\\'s "
+"repository to find the name of the package. The tools for doing this vary "
+"from distribution to distribution. A good place to start searching is with "
+"the name of the package (e.g. \\\"caps\\\" or \\\"cmt\\\"). There are no "
+"fixed rules about what different Linux distributions call their packages for"
+" a given set of plugins."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:76
+msgid ""
+"If the package isn\\'t available, then the plugins can be built from source "
+"(plugins are generally fairly easy to compile and well-documented)."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:80
+msgid ""
+"LADSPA plugins are shared library files. They need to be installed in either"
+" /usr/lib/ladspa, /usr/local/lib/ladspa or in a directory mentioned in the "
+"local LADSPA_PATH environment variable."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:84
+msgid ""
+"LV2 plugins are folders/directories. They need to be installed in either "
+"/usr/lib/lv2, /usr/local/lib/lv2 or a directory mentioned in the local "
+"LV2_PATH environment variable."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:88
+msgid ""
+"Linux VST (LXVST) plugins are distributed as shared library files. They are "
+"typically installed in /usr/lib/lxvst, /usr/local/lib/lxvst or a directory "
+"mentioned in the local LXVST_PATH environment variable."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:92
+msgid "OS X"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:94
+msgid ""
+"Except for the particularly technical computer user, building and installing"
+" plugins in the LV2 (or LADSPA) format is probably not something worth "
+"planning on."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/getting-plugins.md:98
+msgid ""
+"Most of the plugins likely to be used on OS X will be in Apple\\'s AudioUnit"
+" format. These have their own installation process that tends to just work."
+msgstr ""

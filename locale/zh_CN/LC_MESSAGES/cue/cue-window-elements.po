@@ -1,0 +1,246 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/cue/cue-window-elements.md:1
+msgid "Cue window elements"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:2
+msgid ""
+"For cues, Ardour generally follows the design pattern of other applications "
+"that support a grid-based non-linear workflow."
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:5
+#, python-brace-format
+msgid ""
+"![The Cue window "
+"elements](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-"
+"window-elements.png){style=\"width:75%;\"}"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:5
+msgid "The Cue windowelements"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:8
+#, python-brace-format
+msgid "The main elements of the [Cue]{.dfn} window are:"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:10
+msgid "Grid of tracks and cues, playback indicators"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:11
+#: ../../../docs/source/cue/cue-window-elements.md:53
+msgid "Mixer channel section"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:12
+#: ../../../docs/source/cue/cue-window-elements.md:62
+msgid "Clip and trigger slot options"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:13
+msgid "Clip editor"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:14
+msgid "Sidebar: Clips, Tracks, Sources, and Regions"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:16
+msgid "Grid"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:17
+#, python-brace-format
+msgid "{#cue_window_grid}"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:19
+#, python-brace-format
+msgid ""
+"The trigger slots [grid]{.dfn} is comprised of tracks (stacked horizontally)"
+" and cues (stacked vertically). Tracks group clips played by roughly the "
+"same instrument (or set of instruments, in case of drums and percussion). "
+"Cues group clips that will be played simultaneously."
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:24
+#, python-brace-format
+msgid ""
+"Every [trigger slot]{.dfn} with a clip inside contains three elements: "
+"launch button/indicator, clip title, and follow action selector/indicator."
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:28
+#, python-brace-format
+msgid ""
+"[Cue buttons]{.dfn} (A to P) to the left of the grid initiate the playback "
+"of an entire cue. Right-clicking on them opens a menu where it\\'s possible "
+"to set the same options for all clips and trigger slots in that cue:"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:33
+msgid "Follow action"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:34
+msgid "Launch style"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:35
+msgid "Quantization"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:36
+msgid "Color"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:38
+#, python-brace-format
+msgid ""
+"The [playback indication area]{.dfn} displays four pieces of data for each "
+"track:"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:41
+msgid "Clip playback progress"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:42
+msgid "Which cue the playing clip belongs to"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:43
+msgid "MIDI clip indication"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:44
+msgid "Follow count"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:46
+msgid ""
+"Similarly to cue playback buttons, the playback indication area has a right-"
+"click menu where it\\'s possible to set the same options for all clips and "
+"trigger slots in a track of choice."
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:50
+#, python-brace-format
+msgid ""
+"[This chapter](@@playing-back-the-cues) provides more information on "
+"playback in the [Cue]{.dfn} window."
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:54
+#, python-brace-format
+msgid "{#cue_window_mixer_channels}"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:56
+#, python-brace-format
+msgid ""
+"The mixer channel section is very similar to what\\'s available in the "
+"[Mixer]{.dfn} window: there\\'s the [processor box](@@processor-box), the "
+"same [panner](@@panning), as well as the [mute and the solo](@@muting-and-"
+"soloing) buttons. Both the fader and the meter are horizontal, there is no "
+"choice for a type of meter."
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:63
+#, python-brace-format
+msgid "{#cue_window_clip_options}"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:65
+msgid "The bottom section contains several groups of controls:"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:67
+msgid ""
+"[Clip Properties](@@clip-properties): full name of a clip in the selected "
+"trigger slot, loading a different clip, gain control"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:69
+msgid ""
+"[Launch Options](@@clip-launch-options): how the clips\\' playback is "
+"triggered and within what musical time unit it is quantized"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:71
+msgid ""
+"[Follow Actions](@@clip-follow-actions): how many times one clip is played "
+"and what other clip\\'s playback is triggered next"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:73
+msgid ""
+"[Stretch Options](@@clip-stretch-options) (audio-only): stretching the "
+"original audio data to match current session tempo, adjusting assumed "
+"original tempo for creative purposes"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:77
+msgid "Sidebar"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:78
+#, python-brace-format
+msgid "{#cue_window_sidebar}"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:80
+msgid ""
+"Ardour defaults to displaying the [Clips](@@clips-overview) tab as the clips"
+" browser is commonly used for pulling reusable clips into the project."
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:84
+#, python-brace-format
+msgid ""
+"In the Cue context, the [Tracks]{.dfn} tab is mostly useful for marking a "
+"track as visible or not visible in the Cue window."
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:87
+#, python-brace-format
+msgid ""
+"Both the [Sources]{.dfn} and the [Regions]{.dfn} tabs can work as drag-and-"
+"drop sources for:"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:90
+msgid "Placing audio and MIDI data to trigger slots"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:91
+msgid "Creating new tracks"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-window-elements.md:92
+msgid "Creating new reusable clips available from the Clips browser"
+msgstr ""

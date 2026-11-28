@@ -1,0 +1,457 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:1
+msgid "Using the MCP HTTP Surface"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:2
+#, python-brace-format
+msgid ""
+"The [[MCP]{.dfn}]{.abbr title=\"Model Context Protocol\"} HTTP control "
+"surface is an experimental server that lets an MCP-capable assistant inspect"
+" and control a running Ardour session."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:6
+msgid ""
+"In this context, MCP means *Model Context Protocol*. It is not the Mackie "
+"Control Protocol used by hardware control surfaces. Model Context Protocol "
+"is a way for applications to expose tools and data to AI assistants and "
+"other compatible clients."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:11
+msgid ""
+"It is intended for practical assisted workflows such as session setup, "
+"transport control, track and bus management, plugin adjustment, marker and "
+"range editing, and MIDI region editing. The surface exposes these operations"
+" as MCP tools over a local HTTP endpoint."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:16
+msgid ""
+"MCP clients can make changes to the current session. Use snapshots or save "
+"the session before asking an assistant to perform destructive edits such as "
+"deleting markers, moving regions, normalizing audio, or changing many plugin"
+" parameters."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:21
+msgid "Enabling the MCP HTTP Surface"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:23
+msgid ""
+"To enable the surface, open the *Preferences* dialog and go to the *Control "
+"Surfaces* page. Enable *MCPHttp*, then open its settings dialog."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:27
+msgid ""
+"The settings dialog provides the MCP endpoint information and these options:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:30
+msgid "The HTTP listen port. The default port is `4820`."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:31
+msgid "A debug level for logging MCP requests in Ardour\\'s log window."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:32
+msgid "An option to listen on all network interfaces."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:34
+msgid ""
+"By default, the server listens on all interfaces of the local machine, "
+"including but not limited to localhost:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:37
+msgid "http://127.0.0.1:4820/mcp"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:39
+msgid ""
+"Listening on all network interfaces can expose Ardour control to other "
+"devices on the network. Only enable this on trusted networks and only when a"
+" remote MCP client needs to connect to Ardour."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:43
+msgid "Client Setup"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:45
+msgid ""
+"Use the endpoint shown in the MCPHttp settings dialog when configuring an "
+"MCP client. The transport is HTTP. Server-Sent Events transport is not used."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:49
+msgid "Codex CLI"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:51
+msgid "codex mcp add ardour_http \\--url http://127.0.0.1:4820/mcp"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:53
+msgid "The equivalent entry in `~/.codex/config.toml` is:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:55
+msgid "\\[mcp_servers.ardour_http\\] url = \\\"http://127.0.0.1:4820/mcp\\\""
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:58
+msgid "Gemini CLI"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:60
+msgid "gemini mcp add ardour-http http://127.0.0.1:4820/mcp \\--type http"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:62
+msgid "Claude Desktop"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:64
+msgid ""
+"Claude Desktop can connect through `mcp-remote`. In *Settings \\> "
+"Developer*, add:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:67
+#, python-brace-format
+msgid ""
+"{   \\\"mcpServers\\\": {     \\\"ardour-http\\\": { "
+"      \\\"command\\\": \\\"npx\\\",       \\\"args\\\": \\[         \\\"mcp-"
+"remote@latest\\\",         \\\"http://127.0.0.1:4820/mcp\\\"       \\]     }"
+"   } }"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:79
+msgid "Copilot CLI"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:81
+msgid ""
+"In Copilot CLI, run `/mcp add` and fill in the form with an HTTP MCP server "
+"named `ardour-http` using the URL `http://127.0.0.1:4820/mcp`."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:84
+msgid "Available Tool Areas"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:86
+msgid ""
+"Exact tool names can be inspected through the MCP client\\'s tool listing. "
+"The MCP HTTP surface currently exposes tools in these areas:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:89
+msgid ""
+"Session information, saving, undo, redo, renaming, snapshots, and mixer "
+"scenes."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:91
+msgid ""
+"Transport state, locate, play, stop, loop, punch, record enable, and marker "
+"navigation."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:93
+msgid ""
+"Track and bus listing, creation, selection, renaming, fader, pan, mute, "
+"solo, record enable, and record safe."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:95
+msgid ""
+"Sends, including adding sends, removing sends, level control, and pre-fader "
+"or post-fader placement."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:97
+msgid ""
+"Plugin discovery, insertion, removal, order, position, bypass, and parameter"
+" control."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:99
+msgid "Markers, ranges, loop ranges, punch ranges, and arrangement markers."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:100
+msgid "Region inspection, move, copy, resize, split, gain, and normalization."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:101
+msgid ""
+"MIDI region creation, note insertion, note listing, note editing, and bulk "
+"JSON import or export."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:104
+msgid "Example Tool Names"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:106
+msgid ""
+"Some tools use explicit names to avoid ambiguous argument combinations. For "
+"example, locating by bars and beats uses a different tool from locating by "
+"sample."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:110
+msgid "`transport_get_state`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:111
+msgid "`transport_locate_bbt`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:112
+msgid "`transport_locate_sample`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:113
+msgid "`tracks_list`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:114
+msgid "`tracks_add`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:115
+msgid "`buses_add`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:116
+msgid "`track_get_info`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:117
+msgid "`track_set_fader_db`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:118
+msgid "`track_set_fader_position`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:119
+msgid "`track_set_send_level_db`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:120
+msgid "`plugin_list_available`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:121
+msgid "`plugin_add_by_plugin_id`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:122
+msgid "`plugin_set_parameter_by_index_value`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:123
+msgid "`markers_list`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:124
+msgid "`markers_add`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:125
+msgid "`markers_add_range_bbt`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:126
+msgid "`region_move_by_beats`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:127
+msgid "`region_copy_to_bbt`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:128
+msgid "`midi_region_add_bbt`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:129
+msgid "`midi_note_import_json_into_region`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:131
+msgid "Working With MIDI JSON"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:133
+msgid ""
+"For creating more than a few notes, prefer the MIDI JSON tools over adding "
+"one note at a time. They allow an assistant to create or edit a complete "
+"phrase, drum groove, or chord pattern in one tool call."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:137
+msgid ""
+"MIDI JSON timing is relative to the start of the target region. In this "
+"format, `bar: 1` and `b: 1` mean the first beat of the region, regardless of"
+" where that region starts in the session timeline."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:141
+msgid ""
+"The `b` value is the beat within the bar and may be fractional. For example,"
+" `b: 1.5` represents an off-beat eighth-note position in common 4/4 timing. "
+"The `t` value is an additional tick offset within the beat, using the JSON "
+"file\\'s `ticks_per_quarter` value."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:146
+msgid ""
+"In drum mode, note-off events are optional. Drum hits can be supplied as "
+"note-on events only; Ardour writes them as zero-length notes, with note-on "
+"and note-off at the same timestamp. For non-drum material, use note-on and "
+"note-off timing pairs for sustained notes and chords."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:151
+msgid "Prompt Examples"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:153
+msgid ""
+"Some MCP clients allow a system message, startup message, project "
+"instruction, or reusable chat preamble. The following text can help an "
+"assistant use Ardour MCP tools more reliably:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:190
+msgid ""
+"The following examples show the kind of requests an MCP-capable assistant "
+"can translate into Ardour operations:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:193
+msgid "Show the transport state and list all markers."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:194
+msgid "Set the loop range from bar 32 for 8 bars and enable loop playback."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:195
+msgid ""
+"Create tracks for a live band: lead vocal, two backing vocals, two guitars, "
+"bass, stereo drums, and stereo keys."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:197
+msgid ""
+"Create a bus called Vocal Verb and add post-fader sends from the vocal "
+"tracks to it."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:199
+msgid "List available EQ plugins and add one to the Rose track."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:200
+msgid "Set the send level from Frank to Vocal Verb to -12 dB."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:201
+msgid "Add marker Frank at bar 7 beat 3.5."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:202
+msgid "Add arrangement section Solo 2 at bar 40."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:203
+msgid "Create a MIDI region on MCP MIDI Test from bar 3 for 2 bars."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:204
+msgid ""
+"Insert a C major up-and-down scale using eighth notes with velocity around "
+"80."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:206
+msgid "Add 4 bars of steady drum groove in the existing drum MIDI region."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:207
+msgid "In bar 4, add solid quarter-note chords in the key of F on each beat."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:208
+msgid "Move region Test Part A by 2.5 beats later on the same track."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:209
+msgid "Copy this region four times every two bars."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:211
+msgid "Client Compatibility"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:213
+msgid ""
+"Tool responses include structured MCP data and a JSON text fallback. The "
+"text fallback is intentional because some MCP clients display only text "
+"content and do not expose structured result data to the assistant."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:217
+msgid "Known Limitations"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:219
+msgid "The surface is experimental and may change based on user feedback."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:220
+msgid ""
+"Most edit operations identify tracks, plugins, regions, and markers by "
+"explicit IDs or names."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:222
+msgid "Selected-region targeting is not implemented."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/mcp-http.md:223
+msgid ""
+"MCP clients and models vary in how well they use tool descriptions and "
+"structured return data."
+msgstr ""

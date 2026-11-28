@@ -1,0 +1,316 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+"X-Translation-Status: AI-assisted draft; human review required\n"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:1
+msgid "About Ardour's documentation"
+msgstr "关于 Ardour 文档"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:2
+msgid "Conventions Used In This Manual"
+msgstr "本手册中的约定"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:3
+#, python-brace-format
+msgid "{#conventions}"
+msgstr "{#conventions}"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:5
+msgid ""
+"This section covers some of the typographical and language conventions used "
+"in this manual."
+msgstr "本节介绍本手册使用的一些排版和语言约定。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:8
+msgid "Keyboards and Modifiers"
+msgstr "键盘与修饰键"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:10
+#, python-brace-format
+msgid ""
+"[Keyboard bindings]{.dfn} are shown like this: [s]{.kbd} or [x]{.kbd .mod1}."
+msgstr "[键盘绑定]{.dfn} 的显示方式如下：[s]{.kbd} 或 [x]{.kbd .mod1}。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:13
+#, python-brace-format
+msgid ""
+"[x]{.kbd .mod1} means \\\"press the []{.kbd .mod1n} key, keep it pressed and"
+" then also press the [x]{.kbd} key\\\"."
+msgstr "[x]{.kbd .mod1} 表示“按住 []{.kbd .mod1n} 键不放，然后再按 [x]{.kbd} 键”。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:16
+#, python-brace-format
+msgid ""
+"Combinations such as [e]{.kbd .mod12} may be seen, which means \\\"hold down"
+" the []{.kbd .mod1n} key *and* the []{.kbd .mod2n} key, and then, while "
+"keeping them both down, press the [e]{.kbd} key\\\"."
+msgstr ""
+"有时会看到 [e]{.kbd .mod12} 这样的组合，这表示同时按住 []{.kbd .mod1n} 键和 []{.kbd .mod2n} "
+"键，再在保持两键按下的同时按 [e]{.kbd} 键。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:20
+#, python-brace-format
+msgid ""
+"Different platforms have different conventions for which modifier key "
+"(Control or Command) to use as the primary or most common modifier. When "
+"viewing this manual from a machine identifying itself as running OS X, "
+"[Cmd]{.kbd} will be seen where appropriate (for instance in the first "
+"example above). On other machines [Ctrl]{.kbd} will be seen instead."
+msgstr ""
+"不同平台对主要或最常用修饰键的约定不同，可能使用 Control 或 Command。在将本手册运行环境识别为 OS X 的设备上，适当位置会显示 "
+"[Cmd]{.kbd}（例如上面的第一个示例）；其他设备则会显示 [Ctrl]{.kbd}。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:26
+msgid "Mouse Buttons"
+msgstr "鼠标按键"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:28
+#, python-brace-format
+msgid ""
+"[Mouse buttons](@@mouse) are referred to as [Left]{.kbd .mouse}, "
+"[Middle]{.kbd .mouse} and [Right]{.kbd .mouse}. Ardour can use additional "
+"buttons, but they have no default behaviour in the program."
+msgstr ""
+"[鼠标按键](@@mouse)称为[左键]{.kbd .mouse}、[中键]{.kbd .mouse}和[右键]{.kbd "
+".mouse}。Ardour 也可以使用其他按键，但这些按键在程序中没有默认行为。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:32
+msgid "Mouse Click Modifiers"
+msgstr "鼠标单击修饰键"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:34
+#, python-brace-format
+msgid ""
+"Many editing functions are performed by clicking the mouse while holding a "
+"modifier key, for example [Left]{.kbd .mouse .mod1}."
+msgstr "许多编辑功能需要在按住修饰键的同时单击鼠标，例如 [Left]{.kbd .mouse .mod1}。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:37
+msgid "Mouse Wheel"
+msgstr "鼠标滚轮"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:39
+#, python-brace-format
+msgid ""
+"Some GUI elements can optionally be controlled with the mouse wheel when the"
+" pointer is hovering over them. The notation for mouse wheel action is "
+"[⇑]{.kbd .mouse} [⇐]{.kbd .mouse} [⇓]{.kbd .mouse} [⇒]{.kbd .mouse}."
+msgstr ""
+"将指针悬停在某些图形界面元素上时，可以选择使用鼠标滚轮控制它们。滚轮操作表示为 [⇑]{.kbd .mouse} [⇐]{.kbd .mouse} "
+"[⇓]{.kbd .mouse} [⇒]{.kbd .mouse}。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:43
+msgid "Context-click"
+msgstr "上下文单击"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:45
+#, python-brace-format
+msgid ""
+"The term [context-click]{.dfn} is used to indicate a [Right]{.kbd "
+".mouse}-click on a particular element of the graphical user interface. "
+"Although right-click is the common, default way to do this, there are other "
+"ways to accomplish the same thing---this term refers to any of them, and the"
+" result is always that a menu specific to the item clicked on will be "
+"displayed."
+msgstr ""
+"[上下文单击]{.dfn}表示在图形界面的某个元素上执行 [Right]{.kbd .mouse} "
+"单击。虽然右键单击是常见的默认方式，也可以通过其他方式实现相同操作——这个术语涵盖所有这些方式，结果都是显示与所单击项目相关的菜单。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:52
+msgid "\\\"The Pointer\\\""
+msgstr "“指针”"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:54
+msgid ""
+"When the manual refers to the \\\"pointer\\\", it means the on-screen "
+"representation of the mouse position or the location of a touch action if "
+"touch interface is being used."
+msgstr "本手册中的“指针”是指屏幕上表示鼠标位置的标记；如果使用触控界面，也指触控操作的位置。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:58
+msgid "Other User Input"
+msgstr "其他用户输入"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:60
+#, python-brace-format
+msgid ""
+"Ardour supports hardware controllers, such as banks of [faders]{.kbd "
+".fader}, [knobs]{.kbd .knob}, or [buttons]{.kbd .button}."
+msgstr ""
+"Ardour 支持硬件控制器，例如由 [推子]{.kbd .fader}、[旋钮]{.kbd .knob}或[按钮]{.kbd "
+".button}组成的控制器组。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:63
+msgid "Menu Items"
+msgstr "菜单项"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:65
+#, python-brace-format
+msgid ""
+"Menu items are indicated like this: [Top \\> Next \\> Deeper]{.kbd .menu}. "
+"Each \\\"\\>\\\"-separated item indicates one level of a nested menu or sub-"
+"menu."
+msgstr "菜单项按如下方式表示：[顶层 \\> 下一项 \\> 更深一层]{.kbd .menu}。每个由“\\>”分隔的项目表示嵌套菜单或子菜单中的一级。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:69
+msgid "OSC Messages"
+msgstr "OSC 消息"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:71
+#, python-brace-format
+msgid ""
+"OSC messages, whether sent or received, are displayed like this: "
+"[/transport_stop]{.kbd .osc}."
+msgstr "发送或接收的 OSC 消息按如下方式显示：[/transport_stop]{.kbd .osc}。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:74
+msgid "Preference/Dialog Options"
+msgstr "首选项/对话框选项"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:75
+#, python-brace-format
+msgid "{#dialog-options}"
+msgstr "{#dialog-options}"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:77
+msgid ""
+"Choices in various dialogs, notably the Preferences and Properties dialog, "
+"are indicated thus:"
+msgstr "各种对话框中的选项（尤其是“首选项”和“属性”对话框中的选项）按如下方式表示："
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:80
+#, python-brace-format
+msgid "[Edit \\> Preferences \\> Audio \\> Some Option]{.kbd .option}."
+msgstr "[编辑 \\> 首选项 \\> 音频 \\> 某个选项]{.kbd .option}。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:82
+msgid ""
+"Each successive item indicates either a menu, sub-menu, or a tabbed dialog "
+"navigation. The final item is the one to choose or select."
+msgstr "每个后续项目表示菜单、子菜单或带标签页的对话框导航中的一级。最后一项就是要选择的项目。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:85
+msgid "If an option is deselected, it will look like this:"
+msgstr "未选中的选项按如下方式表示："
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:87
+#, python-brace-format
+msgid "[Edit \\> Preferences \\> Audio \\> Some other Option]{.kbd .optoff}."
+msgstr "[编辑 \\> 首选项 \\> 音频 \\> 另一个选项]{.kbd .optoff}。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:89
+msgid "User Input"
+msgstr "用户输入"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:90
+#, python-brace-format
+msgid "{#user=input}"
+msgstr "{#user=input}"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:92
+#, python-brace-format
+msgid ""
+"Some dialogs or features may require the user to input data [such as "
+"this]{.kbd .input}. In rare cases, certain operations will be required to be"
+" performed at the command line of the operating system:"
+msgstr "某些对话框或功能可能要求用户输入数据[例如这样的内容]{.kbd .input}。少数情况下，需要在操作系统的命令行中执行某些操作："
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:96
+#, python-brace-format
+msgid ""
+"[cat /proc/cpuinfo]{.kbd .cmd .lin} [sleep 3600]{.kbd .cmd .mac} [ping "
+"www.google.com]{.kbd .cmd .win}"
+msgstr ""
+"[cat /proc/cpuinfo]{.kbd .cmd .lin} [sleep 3600]{.kbd .cmd .mac} [ping "
+"www.google.com]{.kbd .cmd .win}"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:99
+msgid "Program Output"
+msgstr "程序输出"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:101
+#, python-brace-format
+msgid ""
+"Important messages from Ardour or other programs will be displayed `like "
+"this`{.sample}."
+msgstr "Ardour 或其他程序的重要消息会以 `这种形式`{.sample} 显示。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:104
+msgid "Notes"
+msgstr "注意"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:106
+msgid ""
+"Important notes about things that might not otherwise be obvious are shown "
+"in this format."
+msgstr "不一定显而易见的重要信息会以这种格式显示。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:109
+msgid "Warnings"
+msgstr "警告"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour-documentation.md:111
+msgid ""
+"Hairy issues that might cause things to go wrong, lose data, impair sound "
+"quality, or eat your proverbial goldfish, are displayed in this way."
+msgstr "可能导致操作出错、数据丢失、音质受损，甚至让你那条传说中的金鱼遭殃的棘手问题，会以这种方式显示。"

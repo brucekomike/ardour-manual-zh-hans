@@ -1,0 +1,94 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:1
+msgid "Configuring MIDI"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:2
+#, python-brace-format
+msgid ""
+"[[MIDI]{.abbr title=\"Musical Instrument Digital Interface\"}]{.dfn} is a "
+"way to describe musical performances and to control music hardware and "
+"software."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:6
+msgid ""
+"Ardour can import and record MIDI data, and perform a variety of editing "
+"operations on it. Furthermore, MIDI can be used to control various functions"
+" of Ardour."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:10
+msgid "MIDI-handling Frameworks"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:12
+msgid ""
+"MIDI input and output for Ardour are handled internally by the same "
+"\\\"engine\\\" that handles audio input and output. However, Ardour can use "
+"as many MIDI devices as the system can see as there are no syncing "
+"difficulties as there would be with audio."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:17
+msgid "OS X"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:17
+#, python-brace-format
+msgid "[CoreMIDI]{.dfn} is the standard MIDI framework on OSX systems."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:17
+msgid "Linux"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:17
+#, python-brace-format
+msgid ""
+"[[ALSA]{.abbr title=\"Advanced Linux Sound API\"} MIDI]{.dfn} is the "
+"standard MIDI framework on Linux systems."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:17
+msgid "Windows"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:17
+#, python-brace-format
+msgid ""
+"[[MME]{.abbr title=\"Microsoft Multimedia Environment\"}]{.dfn} is the "
+"standard MIDI framework on Windows systems."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:23
+#, python-brace-format
+msgid ""
+"[[JACK]{.abbr title=\"JACK Audio Connection Kit\"}]{.dfn} is an alternate "
+"audio system which Ardour can utilize for both audio and MIDI. JACK is used "
+"to route audio between independent applications, and is now considered an "
+"advanced use case which is not recommended for most users. Users with a need"
+" to use JACK for audio routing should consult the latest documentation at "
+"the [JACK website](https://jackaudio.org/)."
+msgstr ""

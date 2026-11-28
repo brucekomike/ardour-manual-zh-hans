@@ -1,0 +1,108 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:1
+msgid "The Help Menu"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:2
+#, python-brace-format
+msgid "The [Help]{.dfn} Menu gives access to useful information about Ardour."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:4
+msgid "□ About"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:4
+#, python-brace-format
+msgid ""
+"Shows the [About Ardour]{.kbd .menu} window, which contains information "
+"about the version, config, authors, and license of Ardour"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:4
+msgid "Chat"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:4
+msgid ""
+"This is a shortcut to the webchat version of the Freenode IRC channel of "
+"Ardour, where the developers meet, and questions can be asked if the Manual "
+"is not enough"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:4
+msgid "Tutorial"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:4
+msgid "Link to a FLOSSManual guide to Ardour"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:4
+msgid "Reference"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:4
+msgid "Link to this manual, hosted on ardour.org"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:9
+msgid "User Forums"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:9
+msgid "Link to ardour.org\\'s user forum"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:10
+msgid "How to Report a Bug"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:10
+msgid "Link to an helping page about reporting bugs"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:10
+msgid "Report a Bug"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:10
+msgid "Link to Ardour\\'s Mantis bugtracker"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:10
+msgid "Website"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:10
+msgid "Link to Ardour\\'s main and official website"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:10
+msgid "Development"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:10
+msgid "Link to the developers\\' part of the official website"
+msgstr ""

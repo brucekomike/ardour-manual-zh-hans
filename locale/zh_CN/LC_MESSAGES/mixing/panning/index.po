@@ -1,0 +1,86 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/mixing/panning/index.md:1
+msgid "Panning"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/index.md:2
+#, python-brace-format
+msgid ""
+"[Panning]{.dfn} is the process of distributing one or more signals across a "
+"series of outputs so that the listener will have the experience of them "
+"coming from a particular point or area of the overall listening field."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/index.md:7
+msgid ""
+"It is used to create a sense of space and/or a sense of motion in an audio "
+"mix. Different signals can be spread out across the space, and moved over "
+"time."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/index.md:11
+msgid "Types of Panners"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/index.md:13
+msgid ""
+"The way a panner works depends a great deal on how many signals it is going "
+"to process and how many outputs it will send them to. The simplest case is "
+"distributing a single signal to 2 outputs, which is the common case when "
+"using a \\\"mono\\\" track and a stereo speaker setup."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/index.md:18
+msgid ""
+"But panning in Ardour could theoretically involve distributing any number of"
+" signals to any number of outputs. In reality, Ardour does not have specific"
+" panners for each different situation. Currently, it has dedicated panners "
+"for the following situations:"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/index.md:23
+msgid "1 signal distributed to 2 outputs (the [mono panner](@@mono-panner))"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/index.md:24
+msgid ""
+"2 signals distributed to 2 outputs (the [stereo panner](@@stereo-panner))"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/index.md:26
+msgid "N signals distributed to M outputs (the [VBAP panner](@@vbap-panner))"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/index.md:28
+msgid ""
+"Even for each of these cases, there are many different ways to implement "
+"panning. Ardour currently offers just one solution to each of these "
+"situations, but in the future will offer more."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/index.md:32
+msgid ""
+"In addition to the panners, Ardour has a balance control for subtle "
+"corrections to existing stereo images."
+msgstr ""

@@ -1,0 +1,335 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:1
+msgid "Track Context Menu"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:2
+#, python-brace-format
+msgid ""
+"Within the editor window, context-clicking ([right]{.kbd .mouse} click) on "
+"either a region or empty space within a track displays the [track context "
+"menu]{.dfn}. The context menu provides easy access to many track-level "
+"operations."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:7
+#, python-brace-format
+msgid ""
+"If a [region]{.dfn} is clicked, the first item in the menu is the name of "
+"the region. If a [layered region](@@layering-display) is clicked, the next "
+"item in the menu is [Choose Top]{.kbd .menu}. If selected, a dialog appears "
+"that allows to change the vertical order of layers at that point. See "
+"[Layering Display](@@layering-display) for more details."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:13
+msgid "The rest of the track context menu is structured as follows:"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:15
+msgid "Play"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:15
+msgid "Play from Edit Point"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:15
+msgid ""
+"Plays from the location of the current [Edit Point](@@edit-point-control)."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:18
+msgid "Play from Start"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:18
+msgid "Plays from the start of the session"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:18
+msgid "Play Region"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:18
+msgid ""
+"Plays the duration of the session from the start of the earliest selected "
+"region to the end of the latest selected region"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:18
+msgid "Loop Region"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:18
+msgid ""
+"Creates the loop range from the start/end positions of selected regions and "
+"plays the loop until stopped"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:18
+msgid "Select"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:18
+msgid "Select All in Track"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:18
+msgid "Selects all the regions and automation points in the current track"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:18
+msgid "Select All Objects"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:18
+msgid "Selects all the regions and automation points in the session"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:18
+msgid "Invert Selection in Track"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:18
+msgid ""
+"Select the previously unselected regions, and deselect the previously "
+"selected ones *only* in the current track"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:25
+msgid "Invert Selection"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:25
+msgid ""
+"Select the previously unselected regions, and deselect the previously "
+"selected ones"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:25
+msgid "Set Range to Loop Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:25
+msgid ""
+"Creates a range selection on the selected tracks, based on the selected loop"
+" markers, and switches to [Range Mode tool](@@toolbox)"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Set Range to Punch Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Same as above, based on the selected punch markers"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Set Range to Selected Regions"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid ""
+"Same as above, based on the selected regions (i.e. from the start of the "
+"earliest region to the end of the latest one)"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Select All After Edit Point"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid ""
+"Select all the regions and automation points that exist after the Edit "
+"Point, even if the region starts before it. If some tracks are selected, "
+"only selects on these tracks."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Select All Before Edit Point"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Same as above, but before the Edit point (i.e. to the left of it)"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Select All After Playhead"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid ""
+"Same as above, but considering the Playhead, regardless of the Edit Point "
+"choice"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Select All Before Playhead"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Same as above, with the Playhead"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Select All Between Playhead and Edit Point"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Selects all the regions between the Playhead and the Edit Point"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Select All Within Playhead and Edit Point"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid ""
+"Same as above, but the regions must be totally included between the Playhead"
+" and Edit Point"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Select Range Between Playhead and Edit Point"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Creates a Range between the Playhead and the Edit Point"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Edit"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Cut"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid ""
+"Deletes the current selection, but puts it in memory ready to be pasted"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Copy"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Copies the current selection to memory"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid "Paste"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:27
+msgid ""
+"Pastes the memory at the [Edit Point](@@edit-point-control), after a Cut or "
+"Copy operation"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:40
+msgid "Align"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:40
+msgid "Aligns the sync point of all selected regions to the Edit Point"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:40
+msgid "Align Relative"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:40
+msgid ""
+"Same as above, but considers multiple regions as a block and aligns the "
+"whole block, not each regions"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:40
+msgid "Insert Selected Region"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:40
+msgid ""
+"If a region is selected in [the Region List](@@the-region-list), inserts it "
+"in the track"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:43
+msgid "Insert Existing Media"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:43
+#, python-brace-format
+msgid ""
+"Inserts an external media file in the track, same as [the [Session \\> "
+"Insert Media]{.kbd .menu} menu](@@adding-pre-existing-material)"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:44
+msgid "Nudge"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:44
+msgid "Nudge Entire Track Later"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:44
+msgid ""
+"Moves all the region to the right by the amount shown in the [nudge "
+"timer](@@nudge-controls)"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:46
+msgid "Nudge Track After Edit Point Later"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:46
+msgid "Same as above, but only for regions that begin after the Edit Point"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:46
+msgid "Nudge Entire Track Earlier"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:46
+msgid "Same as above, to the left"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:46
+msgid "Nudge Track After Edit Point Earlier"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:46
+msgid "(un)Freeze"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-context-menu.md:46
+msgid ""
+"Consolidates all the regions in the track into one *frozen* region which can"
+" be handled as a normal, single region. This operation can be undone at any "
+"time with the same sub-menu."
+msgstr ""

@@ -1,0 +1,218 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:1
+msgid "Setting Up Launch Options"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:2
+msgid "Velocity Sense"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:4
+msgid ""
+"This control defines how much the velocity coming off a MIDI device affects "
+"clip\\'s volume. At 0%, which is the default, it doesn\\'t matter how hard a"
+" key or a pad is pressed, the volume will be what it is set to. At 100%, "
+"hitting a key as hard as possible produces maximum volume, and pressing the "
+"key or a pad really softly produces a barely audible sound."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:11
+msgid "Launch Style"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:13
+#, python-brace-format
+msgid ""
+"The [Launch Style]{.dfn} defines how the user interacts with the clip\\'s "
+"playback. Ardour makes a distinction between pressing a button or a key (the"
+" \\'down\\' event for a mouse or the note-on MIDI event) and releasing a "
+"button or a key (the \\'up\\' event for a mouse or the note-off MIDI event)."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:19
+msgid ""
+"A trigger slot can be set up so that pressing a silicon pad on an external "
+"grid controller, would make Ardour play the clip in that slot indefinitely "
+"on repeat. Or it could be set up so that Ardour would only repeat that clip "
+"as long as the pad is kept pressed and stop playing it as soon as the pad is"
+" released."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:25
+#, python-brace-format
+msgid "[Trigger]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:25
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/launch-"
+"style-icons-trigger.png)"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:27
+msgid ""
+"Clicking will trigger the playback of a clip. Further clicks, as well as "
+"mouse up and note-off events will be ignored."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:27
+#, python-brace-format
+msgid "[Retrigger]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:27
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/launch-"
+"style-icons-retrigger.png)"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:28
+msgid ""
+"Clicking will trigger the playback of a clip. Another click will restart "
+"(retrigger) the playback from the beginning, quantization will be taken into"
+" consideration. Mouse up and note-off events will be ignored."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:28
+#, python-brace-format
+msgid "[Gate]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:28
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/launch-"
+"style-icons-gate.png)"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:29
+msgid ""
+"The clip will be played back as long as the mouse button or the MIDI key/pad"
+" is kept pressed. Quantization defines how soon playback starts after "
+"pressing the button/key down and ends after releasing the button/key."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:29
+#, python-brace-format
+msgid "[Toggle]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:29
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/launch-"
+"style-icons-toggle.png)"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:30
+msgid ""
+"The clip will keep playing until the button is clicked again or another "
+"note-on event is sent from a MIDI device"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:30
+#, python-brace-format
+msgid "[Repeat]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:30
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/launch-"
+"style-icons-repeat.png)"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:31
+msgid ""
+"The contents of the clip will be played to the extent of the quantization "
+"setting."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:33
+msgid "Launch Quantize"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:35
+msgid ""
+"This setting defines how long Ardour will wait till beginning the playback "
+"of a clip in a trigger slot. If the transport is already rolling, and "
+"quantization is set to 1 bar, which is the default, Ardour will wait for the"
+" next bar, then start playing the clip. Quantizing to a whole bar or several"
+" bars typically guarantees that downbeats of a drums track and a bassline "
+"track align."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:42
+msgid ""
+"The quantization value can be as large as 4 bars and as small as 1/64 bar. "
+"When \\'None\\' is selected, playback with a rolling transport will start "
+"immediately."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:46
+msgid "Legato"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:48
+#, python-brace-format
+msgid ""
+"The [Legato]{.dfn} mode helps keeping two clips of the same track in sync "
+"when switching from one to another. With Legato on, Ardour will pick up the "
+"playback of the second clip at the position where the first one left off. "
+"Please note that quantization applies here."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:53
+msgid "Cue Isolate"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:55
+#, python-brace-format
+msgid ""
+"When an entire cue is played, all slots that belong to it get triggered. "
+"[Solo Isolate]{.dfn} is a way to disable that for selected slots. An "
+"isolated slot will only be triggered when either mouse-down or note-on event"
+" is sent directly to it."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:60
+msgid ""
+"Isolated slots are visually separated from others: they have a linear black-"
+"to-transparent gradient fill in the background of the trigger button."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:64
+#, python-brace-format
+msgid ""
+"![Isolated trigger "
+"slots](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/isolated-"
+"trigger-slots.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:64
+msgid "Isolated triggerslots"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:67
+msgid ""
+"On the screenshot above, the Bass, Lead Synth and El Piano tracks all have "
+"at least one isolated trigger slot."
+msgstr ""

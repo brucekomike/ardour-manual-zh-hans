@@ -1,0 +1,103 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/Countour_Design.md:1
+msgid "Using the Contour Design Shuttle Devices"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Countour_Design.md:2
+msgid ""
+"ShuttlePRO and ShuttleXpress are simple shuttle-centric control devices by "
+"Contour Design, designed for user of digital audio workstations and non-"
+"linear video editors."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Countour_Design.md:6
+#, python-brace-format
+msgid ""
+"![Contour Design ShuttlePRO v1 (left), ShuttlePRO v2 (middle), and "
+"ShuttleXpress "
+"(right)](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/countourdesign-"
+"shuttle.svg){.invert-in-dark alt=\"ContourDesign ShuttlePRO v2 and "
+"ShuttleXpress\" style=\"width:75%;\"}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Countour_Design.md:6
+msgid ""
+"Contour Design ShuttlePRO v1 (left), ShuttlePRO v2 (middle), "
+"andShuttleXpress(right)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Countour_Design.md:11
+msgid "Connecting the Contour Design Shuttle"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Countour_Design.md:13
+msgid ""
+"Plug the USB cable from the shuttle into a USB2 or USB3 port on your "
+"computer. The device will be automatically recognized by your operating "
+"system and will appear in any of the lists of possible MIDI ports in Ardour."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Countour_Design.md:18
+#, python-brace-format
+msgid ""
+"Normally, Ardour should be able to automatically detect a connected Contour "
+"Design Shuttle device and enable it. If it fails, connect the shuttle to "
+"Ardour, open the [Preferences]{.kbd .window} dialog, then click [Control "
+"Surfaces]{.kbd}. Tick the [Enable]{.kbd .option} checkbox opposite to "
+"\\\"Contour Design\\\" to activate Ardour\\'s Contour Design shuttles "
+"support."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Countour_Design.md:25
+#, python-brace-format
+msgid ""
+"Once the device is activated, click [Show Protocol Settings]{.kbd} and in "
+"the newly opened window configure the device."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Countour_Design.md:28
+msgid "Contour Design Configuration"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Countour_Design.md:30
+msgid ""
+"The configuration dialog allows setting up various settings for supported "
+"models of Contour Design shuttles:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Countour_Design.md:33
+msgid "Transport speeds for shuttle positions"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Countour_Design.md:34
+msgid "Jump distance for jog wheel (in seconds, beats, or bars)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Countour_Design.md:35
+msgid "Actions in Ardour for available on-device buttons"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Countour_Design.md:37
+msgid "Ardour ships with some sensible defaults for shuttle buttons."
+msgstr ""

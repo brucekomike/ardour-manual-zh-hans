@@ -1,0 +1,143 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:1
+msgid "Plugin Selector"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:2
+#, python-brace-format
+msgid ""
+"The [Plugin Selector]{.dfn} serves two purposes. Primarily it is used to "
+"control the display status of plugins. It can also be used to find and "
+"insert plugins into the [Processor Box](@@processor-box). It is displayed "
+"either by a double-click in the [Processor Box]{.dfn} or by choosing [New "
+"Plugin \\> Plugin Selector...]{.kbd .menu} from the [Processor Box]{.dfn} "
+"context menu."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:9
+msgid ""
+"Displayed for each plugin is the status (favorite, hidden), name, tags, "
+"creator (author), type, and the number of audio and MIDI connections. The "
+"plugins can be sorted by clicking on a column header."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:19
+msgid "Plugin Display Status"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:21
+#, python-brace-format
+msgid ""
+"Clicking on a *Fav*(orite) or *Hide* radio button changes a plugin\\'s "
+"display status. Clicking on an already selected radio button will cancel it,"
+" returning the plugin to the normal display status. Plugins marked as a "
+"favorite show up in the [Processor Box]{.dfn} context menu under [New Plugin"
+" \\> Favorites]{.kbd .menu} and in the [Favorite Plugins window](@@favorite-"
+"plugins-window). Setting the hide radio button on a plugin will keep the "
+"plugin from showing in the [Processor Box]{.dfn} context menus [New Plugin "
+"\\> By Creator]{.kbd .menu} or [New Plugin \\> By Category]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:31
+msgid "Filtering Listed Plugins"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:33
+#, python-brace-format
+msgid ""
+"The bottom left part of the [Plugin Selector]{.dfn} is used to filter the "
+"listed plugins."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:36
+#, python-brace-format
+msgid ""
+"The center [Filter]{.dfn} column allows to show only some of the plugins, "
+"based on what they are, their properties, format, creator\\..."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:39
+msgid ""
+"Moreover, direct text search are available in the the Search text-field on "
+"the bottom left. Only the plugins that match *all* the search terms (space "
+"separated) will show up in the upper list."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:43
+#, python-brace-format
+msgid ""
+"This textual search can be matched against Name and/or Tags by checking the "
+"relevant momentary buttons under the search field. [Ignore Filters when "
+"searching]{.kbd .menu} displays all the matching plugins, regardless of the "
+"active *Filters*."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:48
+msgid "Tags"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:50
+msgid ""
+"Tags are text labels that can be used to mark a plugin. They are totally "
+"free in their content, allowing the user to mark a plugin with whatever info"
+" is relevant to him, but cannot include spaces (as spaces are used to "
+"separate tags) or special characters except dashes, colons and underscores."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:56
+#, python-brace-format
+msgid ""
+"Adding or removing tags is as simple as editing the [Tags for Selected "
+"Plugin]{.dfn} field while the targeted plugin is selected."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:59
+#, python-brace-format
+msgid ""
+"Ardour comes with a large selection of tags for provided or usual plugins, "
+"that are used by default but can be modified at will. It is possible to go "
+"back to this \\\"standard\\\" tagging for a plugin by clicking the "
+"[Reset]{.kbd .menu} button."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:64
+msgid "Inserting Plugins in the Processor Box"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:66
+#, python-brace-format
+msgid ""
+"The bottom-right part of the Plugin Selector [Plugins to be connected]{.dfn}"
+" shows plugins that have been selected for insertion into the [Processor "
+"Box]{.dfn}. A plugin can be added by either double clicking the plugin entry"
+" in the top part, or, if already selected in top left part, by clicking the "
+"[Add]{.kbd .menu} button."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins/plugin-selector.md:72
+#, python-brace-format
+msgid ""
+"Plugins can be removed from the right part with a double click, or, if "
+"already selected, by clicking [Remove]{.kbd .menu}."
+msgstr ""

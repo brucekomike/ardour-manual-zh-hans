@@ -1,0 +1,116 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-key-bindings.md:1
+msgid "Using Key Bindings"
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:2
+msgid ""
+"Ardour has many available commands for playback control that can be bound to"
+" keys. Many of them have [default bindings](@@keyboard-shortcuts), Some of "
+"the most used are found below."
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:6
+msgid ""
+"Those keybindings are shown in the corresponding menus. Memorizing at least "
+"the most frequently used can be a great time saver."
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:9
+#, python-brace-format
+msgid "[Space]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:9
+msgid "switch between playback and stop."
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:9
+#, python-brace-format
+msgid "[Home]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:9
+msgid "Move playhead to session start marker"
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:9
+#, python-brace-format
+msgid "[End]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:9
+msgid "Move playhead to session end marker"
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:9
+#, python-brace-format
+msgid "[→]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:9
+msgid "Playhead to Next Grid"
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:9
+#, python-brace-format
+msgid "[←]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:9
+msgid "Playhead to Previous Grid"
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:9
+#, python-brace-format
+msgid "[0]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:9
+msgid "Move playhead to start of the timeline"
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:9
+#, python-brace-format
+msgid "[space]{.kbd .mod3}"
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:9
+msgid "Start recording"
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:9
+#, python-brace-format
+msgid "[space]{.kbd .mod1}"
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:9
+msgid "Stop and forget capture"
+msgstr ""
+
+#: ../../../docs/source/using-key-bindings.md:20
+msgid ""
+"An exhaustive list of the default keyboard bindings can be found in the "
+"[Appendix](@@default-shortcuts)."
+msgstr ""

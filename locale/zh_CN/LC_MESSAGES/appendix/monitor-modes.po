@@ -1,0 +1,696 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/appendix/monitor-modes.md:1
+msgid "Ardour Monitor Modes"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:2
+msgid ""
+"The table below details what will be seen on the meter and heard on the "
+"monitor according to Ardour\\'s settings."
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:7
+msgid "Ref"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:7
+msgid "Monitoring Mode (Audio/MIDI Setup)"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:7
+msgid "Auto Input does \\'talkback\\'(System Prefs)"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:7
+msgid "Track Rec Enable"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:7
+msgid "Master Rec Enable"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:7
+msgid "Transport"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:7
+msgid "Auto Input (Session Props)"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:7
+msgid "Meter (What you see)"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:7
+msgid "Monitor (What you hear)"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:12
+msgid "1"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:12
+#: ../../../docs/source/appendix/monitor-modes.md:14
+#: ../../../docs/source/appendix/monitor-modes.md:17
+#: ../../../docs/source/appendix/monitor-modes.md:20
+#: ../../../docs/source/appendix/monitor-modes.md:23
+#: ../../../docs/source/appendix/monitor-modes.md:25
+#: ../../../docs/source/appendix/monitor-modes.md:28
+#: ../../../docs/source/appendix/monitor-modes.md:31
+#: ../../../docs/source/appendix/monitor-modes.md:34
+#: ../../../docs/source/appendix/monitor-modes.md:36
+#: ../../../docs/source/appendix/monitor-modes.md:38
+#: ../../../docs/source/appendix/monitor-modes.md:41
+#: ../../../docs/source/appendix/monitor-modes.md:43
+#: ../../../docs/source/appendix/monitor-modes.md:45
+#: ../../../docs/source/appendix/monitor-modes.md:47
+#: ../../../docs/source/appendix/monitor-modes.md:49
+#: ../../../docs/source/appendix/monitor-modes.md:51
+#: ../../../docs/source/appendix/monitor-modes.md:54
+#: ../../../docs/source/appendix/monitor-modes.md:57
+#: ../../../docs/source/appendix/monitor-modes.md:60
+#: ../../../docs/source/appendix/monitor-modes.md:63
+#: ../../../docs/source/appendix/monitor-modes.md:66
+#: ../../../docs/source/appendix/monitor-modes.md:69
+#: ../../../docs/source/appendix/monitor-modes.md:72
+#: ../../../docs/source/appendix/monitor-modes.md:75
+#: ../../../docs/source/appendix/monitor-modes.md:77
+#: ../../../docs/source/appendix/monitor-modes.md:79
+#: ../../../docs/source/appendix/monitor-modes.md:82
+#: ../../../docs/source/appendix/monitor-modes.md:84
+#: ../../../docs/source/appendix/monitor-modes.md:86
+#: ../../../docs/source/appendix/monitor-modes.md:88
+#: ../../../docs/source/appendix/monitor-modes.md:90
+msgid "Ardour"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:12
+#: ../../../docs/source/appendix/monitor-modes.md:14
+#: ../../../docs/source/appendix/monitor-modes.md:17
+#: ../../../docs/source/appendix/monitor-modes.md:20
+#: ../../../docs/source/appendix/monitor-modes.md:23
+#: ../../../docs/source/appendix/monitor-modes.md:25
+#: ../../../docs/source/appendix/monitor-modes.md:28
+#: ../../../docs/source/appendix/monitor-modes.md:31
+#: ../../../docs/source/appendix/monitor-modes.md:34
+#: ../../../docs/source/appendix/monitor-modes.md:36
+#: ../../../docs/source/appendix/monitor-modes.md:38
+#: ../../../docs/source/appendix/monitor-modes.md:41
+#: ../../../docs/source/appendix/monitor-modes.md:43
+#: ../../../docs/source/appendix/monitor-modes.md:45
+#: ../../../docs/source/appendix/monitor-modes.md:47
+#: ../../../docs/source/appendix/monitor-modes.md:49
+#: ../../../docs/source/appendix/monitor-modes.md:51
+#: ../../../docs/source/appendix/monitor-modes.md:57
+#: ../../../docs/source/appendix/monitor-modes.md:63
+#: ../../../docs/source/appendix/monitor-modes.md:66
+#: ../../../docs/source/appendix/monitor-modes.md:69
+#: ../../../docs/source/appendix/monitor-modes.md:72
+#: ../../../docs/source/appendix/monitor-modes.md:75
+#: ../../../docs/source/appendix/monitor-modes.md:77
+#: ../../../docs/source/appendix/monitor-modes.md:79
+#: ../../../docs/source/appendix/monitor-modes.md:82
+#: ../../../docs/source/appendix/monitor-modes.md:84
+#: ../../../docs/source/appendix/monitor-modes.md:86
+#: ../../../docs/source/appendix/monitor-modes.md:88
+#: ../../../docs/source/appendix/monitor-modes.md:90
+#: ../../../docs/source/appendix/monitor-modes.md:92
+#: ../../../docs/source/appendix/monitor-modes.md:95
+#: ../../../docs/source/appendix/monitor-modes.md:98
+#: ../../../docs/source/appendix/monitor-modes.md:101
+#: ../../../docs/source/appendix/monitor-modes.md:104
+#: ../../../docs/source/appendix/monitor-modes.md:107
+#: ../../../docs/source/appendix/monitor-modes.md:110
+#: ../../../docs/source/appendix/monitor-modes.md:113
+#: ../../../docs/source/appendix/monitor-modes.md:116
+#: ../../../docs/source/appendix/monitor-modes.md:119
+#: ../../../docs/source/appendix/monitor-modes.md:122
+#: ../../../docs/source/appendix/monitor-modes.md:125
+#: ../../../docs/source/appendix/monitor-modes.md:128
+#: ../../../docs/source/appendix/monitor-modes.md:131
+#: ../../../docs/source/appendix/monitor-modes.md:134
+#: ../../../docs/source/appendix/monitor-modes.md:137
+#: ../../../docs/source/appendix/monitor-modes.md:140
+#: ../../../docs/source/appendix/monitor-modes.md:146
+#: ../../../docs/source/appendix/monitor-modes.md:152
+#: ../../../docs/source/appendix/monitor-modes.md:155
+#: ../../../docs/source/appendix/monitor-modes.md:158
+#: ../../../docs/source/appendix/monitor-modes.md:161
+#: ../../../docs/source/appendix/monitor-modes.md:164
+#: ../../../docs/source/appendix/monitor-modes.md:167
+#: ../../../docs/source/appendix/monitor-modes.md:170
+#: ../../../docs/source/appendix/monitor-modes.md:173
+#: ../../../docs/source/appendix/monitor-modes.md:176
+#: ../../../docs/source/appendix/monitor-modes.md:179
+#: ../../../docs/source/appendix/monitor-modes.md:182
+#: ../../../docs/source/appendix/monitor-modes.md:185
+msgid "On"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:12
+#: ../../../docs/source/appendix/monitor-modes.md:14
+#: ../../../docs/source/appendix/monitor-modes.md:17
+#: ../../../docs/source/appendix/monitor-modes.md:20
+#: ../../../docs/source/appendix/monitor-modes.md:23
+#: ../../../docs/source/appendix/monitor-modes.md:25
+#: ../../../docs/source/appendix/monitor-modes.md:28
+#: ../../../docs/source/appendix/monitor-modes.md:31
+#: ../../../docs/source/appendix/monitor-modes.md:34
+#: ../../../docs/source/appendix/monitor-modes.md:36
+#: ../../../docs/source/appendix/monitor-modes.md:38
+#: ../../../docs/source/appendix/monitor-modes.md:41
+#: ../../../docs/source/appendix/monitor-modes.md:45
+#: ../../../docs/source/appendix/monitor-modes.md:49
+#: ../../../docs/source/appendix/monitor-modes.md:51
+#: ../../../docs/source/appendix/monitor-modes.md:54
+#: ../../../docs/source/appendix/monitor-modes.md:57
+#: ../../../docs/source/appendix/monitor-modes.md:60
+#: ../../../docs/source/appendix/monitor-modes.md:63
+#: ../../../docs/source/appendix/monitor-modes.md:66
+#: ../../../docs/source/appendix/monitor-modes.md:69
+#: ../../../docs/source/appendix/monitor-modes.md:72
+#: ../../../docs/source/appendix/monitor-modes.md:75
+#: ../../../docs/source/appendix/monitor-modes.md:77
+#: ../../../docs/source/appendix/monitor-modes.md:79
+#: ../../../docs/source/appendix/monitor-modes.md:82
+#: ../../../docs/source/appendix/monitor-modes.md:84
+#: ../../../docs/source/appendix/monitor-modes.md:86
+#: ../../../docs/source/appendix/monitor-modes.md:88
+#: ../../../docs/source/appendix/monitor-modes.md:90
+#: ../../../docs/source/appendix/monitor-modes.md:92
+#: ../../../docs/source/appendix/monitor-modes.md:95
+#: ../../../docs/source/appendix/monitor-modes.md:98
+#: ../../../docs/source/appendix/monitor-modes.md:101
+#: ../../../docs/source/appendix/monitor-modes.md:104
+#: ../../../docs/source/appendix/monitor-modes.md:107
+#: ../../../docs/source/appendix/monitor-modes.md:110
+#: ../../../docs/source/appendix/monitor-modes.md:113
+#: ../../../docs/source/appendix/monitor-modes.md:116
+#: ../../../docs/source/appendix/monitor-modes.md:119
+#: ../../../docs/source/appendix/monitor-modes.md:122
+#: ../../../docs/source/appendix/monitor-modes.md:125
+#: ../../../docs/source/appendix/monitor-modes.md:131
+#: ../../../docs/source/appendix/monitor-modes.md:137
+#: ../../../docs/source/appendix/monitor-modes.md:140
+#: ../../../docs/source/appendix/monitor-modes.md:143
+#: ../../../docs/source/appendix/monitor-modes.md:146
+#: ../../../docs/source/appendix/monitor-modes.md:149
+#: ../../../docs/source/appendix/monitor-modes.md:152
+#: ../../../docs/source/appendix/monitor-modes.md:155
+#: ../../../docs/source/appendix/monitor-modes.md:158
+#: ../../../docs/source/appendix/monitor-modes.md:161
+#: ../../../docs/source/appendix/monitor-modes.md:164
+#: ../../../docs/source/appendix/monitor-modes.md:167
+#: ../../../docs/source/appendix/monitor-modes.md:170
+#: ../../../docs/source/appendix/monitor-modes.md:173
+#: ../../../docs/source/appendix/monitor-modes.md:176
+#: ../../../docs/source/appendix/monitor-modes.md:179
+#: ../../../docs/source/appendix/monitor-modes.md:182
+#: ../../../docs/source/appendix/monitor-modes.md:185
+msgid "Off"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:12
+#: ../../../docs/source/appendix/monitor-modes.md:14
+#: ../../../docs/source/appendix/monitor-modes.md:23
+#: ../../../docs/source/appendix/monitor-modes.md:25
+#: ../../../docs/source/appendix/monitor-modes.md:34
+#: ../../../docs/source/appendix/monitor-modes.md:36
+#: ../../../docs/source/appendix/monitor-modes.md:43
+#: ../../../docs/source/appendix/monitor-modes.md:45
+#: ../../../docs/source/appendix/monitor-modes.md:51
+#: ../../../docs/source/appendix/monitor-modes.md:54
+#: ../../../docs/source/appendix/monitor-modes.md:63
+#: ../../../docs/source/appendix/monitor-modes.md:66
+#: ../../../docs/source/appendix/monitor-modes.md:75
+#: ../../../docs/source/appendix/monitor-modes.md:77
+#: ../../../docs/source/appendix/monitor-modes.md:84
+#: ../../../docs/source/appendix/monitor-modes.md:86
+#: ../../../docs/source/appendix/monitor-modes.md:92
+#: ../../../docs/source/appendix/monitor-modes.md:95
+#: ../../../docs/source/appendix/monitor-modes.md:104
+#: ../../../docs/source/appendix/monitor-modes.md:107
+#: ../../../docs/source/appendix/monitor-modes.md:116
+#: ../../../docs/source/appendix/monitor-modes.md:119
+#: ../../../docs/source/appendix/monitor-modes.md:128
+#: ../../../docs/source/appendix/monitor-modes.md:131
+#: ../../../docs/source/appendix/monitor-modes.md:140
+#: ../../../docs/source/appendix/monitor-modes.md:143
+#: ../../../docs/source/appendix/monitor-modes.md:152
+#: ../../../docs/source/appendix/monitor-modes.md:155
+#: ../../../docs/source/appendix/monitor-modes.md:164
+#: ../../../docs/source/appendix/monitor-modes.md:167
+#: ../../../docs/source/appendix/monitor-modes.md:176
+#: ../../../docs/source/appendix/monitor-modes.md:179
+msgid "◼"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:12
+#: ../../../docs/source/appendix/monitor-modes.md:23
+#: ../../../docs/source/appendix/monitor-modes.md:34
+#: ../../../docs/source/appendix/monitor-modes.md:36
+#: ../../../docs/source/appendix/monitor-modes.md:41
+#: ../../../docs/source/appendix/monitor-modes.md:43
+#: ../../../docs/source/appendix/monitor-modes.md:45
+#: ../../../docs/source/appendix/monitor-modes.md:47
+#: ../../../docs/source/appendix/monitor-modes.md:49
+#: ../../../docs/source/appendix/monitor-modes.md:75
+#: ../../../docs/source/appendix/monitor-modes.md:77
+#: ../../../docs/source/appendix/monitor-modes.md:82
+#: ../../../docs/source/appendix/monitor-modes.md:84
+#: ../../../docs/source/appendix/monitor-modes.md:86
+#: ../../../docs/source/appendix/monitor-modes.md:88
+#: ../../../docs/source/appendix/monitor-modes.md:90
+#: ../../../docs/source/appendix/monitor-modes.md:92
+#: ../../../docs/source/appendix/monitor-modes.md:104
+#: ../../../docs/source/appendix/monitor-modes.md:116
+#: ../../../docs/source/appendix/monitor-modes.md:119
+#: ../../../docs/source/appendix/monitor-modes.md:125
+#: ../../../docs/source/appendix/monitor-modes.md:128
+#: ../../../docs/source/appendix/monitor-modes.md:131
+#: ../../../docs/source/appendix/monitor-modes.md:134
+#: ../../../docs/source/appendix/monitor-modes.md:137
+#: ../../../docs/source/appendix/monitor-modes.md:164
+#: ../../../docs/source/appendix/monitor-modes.md:167
+#: ../../../docs/source/appendix/monitor-modes.md:173
+#: ../../../docs/source/appendix/monitor-modes.md:176
+#: ../../../docs/source/appendix/monitor-modes.md:179
+#: ../../../docs/source/appendix/monitor-modes.md:182
+#: ../../../docs/source/appendix/monitor-modes.md:185
+msgid "Input"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:14
+msgid "2"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:14
+#: ../../../docs/source/appendix/monitor-modes.md:25
+#: ../../../docs/source/appendix/monitor-modes.md:51
+#: ../../../docs/source/appendix/monitor-modes.md:54
+#: ../../../docs/source/appendix/monitor-modes.md:63
+#: ../../../docs/source/appendix/monitor-modes.md:66
+#: ../../../docs/source/appendix/monitor-modes.md:95
+#: ../../../docs/source/appendix/monitor-modes.md:107
+#: ../../../docs/source/appendix/monitor-modes.md:140
+#: ../../../docs/source/appendix/monitor-modes.md:143
+#: ../../../docs/source/appendix/monitor-modes.md:152
+#: ../../../docs/source/appendix/monitor-modes.md:155
+msgid "Disk (Silence)"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:17
+msgid "3"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:17
+#: ../../../docs/source/appendix/monitor-modes.md:20
+#: ../../../docs/source/appendix/monitor-modes.md:28
+#: ../../../docs/source/appendix/monitor-modes.md:31
+#: ../../../docs/source/appendix/monitor-modes.md:38
+#: ../../../docs/source/appendix/monitor-modes.md:41
+#: ../../../docs/source/appendix/monitor-modes.md:47
+#: ../../../docs/source/appendix/monitor-modes.md:49
+#: ../../../docs/source/appendix/monitor-modes.md:57
+#: ../../../docs/source/appendix/monitor-modes.md:60
+#: ../../../docs/source/appendix/monitor-modes.md:69
+#: ../../../docs/source/appendix/monitor-modes.md:72
+#: ../../../docs/source/appendix/monitor-modes.md:79
+#: ../../../docs/source/appendix/monitor-modes.md:82
+#: ../../../docs/source/appendix/monitor-modes.md:88
+#: ../../../docs/source/appendix/monitor-modes.md:90
+#: ../../../docs/source/appendix/monitor-modes.md:98
+#: ../../../docs/source/appendix/monitor-modes.md:101
+#: ../../../docs/source/appendix/monitor-modes.md:110
+#: ../../../docs/source/appendix/monitor-modes.md:113
+#: ../../../docs/source/appendix/monitor-modes.md:122
+#: ../../../docs/source/appendix/monitor-modes.md:125
+#: ../../../docs/source/appendix/monitor-modes.md:134
+#: ../../../docs/source/appendix/monitor-modes.md:137
+#: ../../../docs/source/appendix/monitor-modes.md:146
+#: ../../../docs/source/appendix/monitor-modes.md:149
+#: ../../../docs/source/appendix/monitor-modes.md:158
+#: ../../../docs/source/appendix/monitor-modes.md:161
+#: ../../../docs/source/appendix/monitor-modes.md:170
+#: ../../../docs/source/appendix/monitor-modes.md:173
+#: ../../../docs/source/appendix/monitor-modes.md:182
+#: ../../../docs/source/appendix/monitor-modes.md:185
+msgid "▶"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:17
+#: ../../../docs/source/appendix/monitor-modes.md:20
+#: ../../../docs/source/appendix/monitor-modes.md:28
+#: ../../../docs/source/appendix/monitor-modes.md:31
+#: ../../../docs/source/appendix/monitor-modes.md:38
+#: ../../../docs/source/appendix/monitor-modes.md:57
+#: ../../../docs/source/appendix/monitor-modes.md:60
+#: ../../../docs/source/appendix/monitor-modes.md:69
+#: ../../../docs/source/appendix/monitor-modes.md:72
+#: ../../../docs/source/appendix/monitor-modes.md:79
+#: ../../../docs/source/appendix/monitor-modes.md:98
+#: ../../../docs/source/appendix/monitor-modes.md:101
+#: ../../../docs/source/appendix/monitor-modes.md:110
+#: ../../../docs/source/appendix/monitor-modes.md:113
+#: ../../../docs/source/appendix/monitor-modes.md:122
+#: ../../../docs/source/appendix/monitor-modes.md:146
+#: ../../../docs/source/appendix/monitor-modes.md:149
+#: ../../../docs/source/appendix/monitor-modes.md:158
+#: ../../../docs/source/appendix/monitor-modes.md:161
+#: ../../../docs/source/appendix/monitor-modes.md:170
+msgid "Disk (Audio)"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:20
+msgid "4"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:23
+msgid "5"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:25
+msgid "6"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:28
+msgid "7"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:31
+msgid "8"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:34
+msgid "9"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:36
+msgid "10"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:38
+msgid "11"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:38
+#: ../../../docs/source/appendix/monitor-modes.md:79
+#: ../../../docs/source/appendix/monitor-modes.md:122
+#: ../../../docs/source/appendix/monitor-modes.md:170
+#, python-brace-format
+msgid "Disk (Audio)[†](#footnote-1){.footnote}"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:41
+msgid "12"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:43
+msgid "13"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:45
+msgid "14"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:47
+msgid "15"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:49
+msgid "16"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:51
+msgid "17"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:54
+msgid "18"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:57
+msgid "19"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:60
+msgid "20"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:63
+msgid "21"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:66
+msgid "22"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:69
+msgid "23"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:72
+msgid "24"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:75
+msgid "25"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:77
+msgid "26"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:79
+msgid "27"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:82
+msgid "28"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:84
+msgid "29"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:86
+msgid "30"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:88
+msgid "31"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:90
+msgid "32"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:92
+msgid "33"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:92
+#: ../../../docs/source/appendix/monitor-modes.md:95
+#: ../../../docs/source/appendix/monitor-modes.md:98
+#: ../../../docs/source/appendix/monitor-modes.md:101
+#: ../../../docs/source/appendix/monitor-modes.md:104
+#: ../../../docs/source/appendix/monitor-modes.md:107
+#: ../../../docs/source/appendix/monitor-modes.md:110
+#: ../../../docs/source/appendix/monitor-modes.md:113
+#: ../../../docs/source/appendix/monitor-modes.md:116
+#: ../../../docs/source/appendix/monitor-modes.md:119
+#: ../../../docs/source/appendix/monitor-modes.md:122
+#: ../../../docs/source/appendix/monitor-modes.md:125
+#: ../../../docs/source/appendix/monitor-modes.md:128
+#: ../../../docs/source/appendix/monitor-modes.md:131
+#: ../../../docs/source/appendix/monitor-modes.md:134
+#: ../../../docs/source/appendix/monitor-modes.md:137
+#: ../../../docs/source/appendix/monitor-modes.md:140
+#: ../../../docs/source/appendix/monitor-modes.md:143
+#: ../../../docs/source/appendix/monitor-modes.md:146
+#: ../../../docs/source/appendix/monitor-modes.md:149
+#: ../../../docs/source/appendix/monitor-modes.md:152
+#: ../../../docs/source/appendix/monitor-modes.md:155
+#: ../../../docs/source/appendix/monitor-modes.md:158
+#: ../../../docs/source/appendix/monitor-modes.md:161
+#: ../../../docs/source/appendix/monitor-modes.md:164
+#: ../../../docs/source/appendix/monitor-modes.md:167
+#: ../../../docs/source/appendix/monitor-modes.md:170
+#: ../../../docs/source/appendix/monitor-modes.md:173
+#: ../../../docs/source/appendix/monitor-modes.md:176
+#: ../../../docs/source/appendix/monitor-modes.md:179
+#: ../../../docs/source/appendix/monitor-modes.md:182
+#: ../../../docs/source/appendix/monitor-modes.md:185
+msgid "Audio Hardware"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:92
+#: ../../../docs/source/appendix/monitor-modes.md:104
+msgid "Silence"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:95
+msgid "34"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:98
+msgid "35"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:101
+msgid "36"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:104
+msgid "37"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:107
+msgid "38"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:110
+msgid "39"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:113
+msgid "40"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:116
+msgid "41"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:116
+#: ../../../docs/source/appendix/monitor-modes.md:119
+#: ../../../docs/source/appendix/monitor-modes.md:125
+#: ../../../docs/source/appendix/monitor-modes.md:128
+#: ../../../docs/source/appendix/monitor-modes.md:131
+#: ../../../docs/source/appendix/monitor-modes.md:134
+#: ../../../docs/source/appendix/monitor-modes.md:137
+#: ../../../docs/source/appendix/monitor-modes.md:164
+#: ../../../docs/source/appendix/monitor-modes.md:167
+#: ../../../docs/source/appendix/monitor-modes.md:173
+#: ../../../docs/source/appendix/monitor-modes.md:176
+#: ../../../docs/source/appendix/monitor-modes.md:179
+#: ../../../docs/source/appendix/monitor-modes.md:182
+#: ../../../docs/source/appendix/monitor-modes.md:185
+msgid "HW Pass Through"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:119
+msgid "42"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:122
+msgid "43"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:125
+msgid "44"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:128
+msgid "45"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:131
+msgid "46"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:134
+msgid "47"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:137
+msgid "48"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:140
+msgid "49"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:143
+msgid "50"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:146
+msgid "51"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:149
+msgid "52"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:152
+msgid "53"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:155
+msgid "54"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:158
+msgid "55"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:161
+msgid "56"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:164
+msgid "57"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:167
+msgid "58"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:170
+msgid "59"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:173
+msgid "60"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:176
+msgid "61"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:179
+msgid "62"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:182
+msgid "63"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:185
+msgid "64"
+msgstr ""
+
+#: ../../../docs/source/appendix/monitor-modes.md:190
+msgid "† Until Ardour 8.6.388 the meter was set to display *Input*.**"
+msgstr ""

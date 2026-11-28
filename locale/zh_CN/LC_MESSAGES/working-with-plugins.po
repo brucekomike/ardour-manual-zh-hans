@@ -1,0 +1,85 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-plugins.md:1
+msgid "Working With Plugins"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins.md:2
+#, python-brace-format
+msgid ""
+"[Plugins]{.dfn} are bits of software that get loaded by Ardour in order to:"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins.md:5
+msgid "Create various audio or MIDI effects"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins.md:6
+msgid "Generate audio by functioning as \\\"software instruments\\\""
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins.md:8
+msgid ""
+"They are usually written by 3rd parties, though a few [come bundled with "
+"Ardour](@@bundled-plugins) (some are only available in official builds "
+"distributed from ardour.org). The sources for plugins are many and varied; "
+"see [here](@@getting-more-plugins) for some information on how to get them."
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins.md:14
+msgid "Ardour supports a variety of different plugin standards:"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins.md:16
+#, python-brace-format
+msgid "[LADSPA]{.abbr title=\"Linux Audio Developers' Simple Plugin API\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins.md:16
+msgid "An early, simple, lightweight plugin [API]{.abbr title=\"Application"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins.md:20
+#, python-brace-format
+msgid ""
+"| [LV2]{.abbr title=\"LADSPA Version 2\"} | An extensible, full-featured "
+"plugin API, audio and [MIDI]{.abbr title=\"Musical Instrument Digital "
+"Interface\"}, plugins can provide their own [GUI]{.abbr title=\"Graphical "
+"User Interface\"}s but may use the one Ardour provides instead. | | "
+"[AU]{.abbr title=\"Audio Unit\"} | OS X only, full featured, audio and MIDI,"
+" plugins can provide their own GUI | | [VST]{.abbr title=\"Virtual Studio "
+"Technology\"} | Plugins using Steinberg\\'s VST2 and VST3 plugin standard. |"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins.md:24
+msgid "Adding/Removing/Copying Plugins"
+msgstr ""
+
+#: ../../../docs/source/working-with-plugins.md:26
+#, python-brace-format
+msgid ""
+"Within Ardour, plugins are just another type of [Processor]{.dfn} and so the"
+" techniques for adding/removing/copying/moving processors apply to plugins "
+"as well. These techniques are covered on the [Processor Box](@@processor-"
+"box) page."
+msgstr ""

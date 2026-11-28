@@ -1,0 +1,110 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-sessions/whats-in-a-session.md:1
+msgid "What's in a Session?"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/whats-in-a-session.md:2
+#, python-brace-format
+msgid ""
+"The [Session]{.dfn} is the fundamental document type that is created and "
+"modified by the Ardour workstation. A Session is a folder on a computer "
+"filesystem that contains all the items that pertain to a particular project "
+"or \\\"recording/editing/mixing session\\\"."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/whats-in-a-session.md:7
+msgid "The Session folder includes these files and folders:"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/whats-in-a-session.md:9
+msgid "*`session_name`*`.ardour` the main session snapshot"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/whats-in-a-session.md:10
+msgid "`*.ardour`, any additional snapshots"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/whats-in-a-session.md:11
+msgid "*`session_name`*`.ardour.bak`, the auto-backup snapshot"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/whats-in-a-session.md:12
+msgid "*`session_name`*`.history`, the undo history for the session"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/whats-in-a-session.md:13
+msgid ""
+"`instant.xml`, which records the last-used zoom scale and other metadata"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/whats-in-a-session.md:15
+msgid ""
+"`interchange/`, a folder which holds the raw audio and MIDI files (whether "
+"imported or recorded)"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/whats-in-a-session.md:17
+#, python-brace-format
+msgid ""
+"`export/`, a folder which contains any files created by the [Session \\> "
+"Export]{.kbd .menu} function"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/whats-in-a-session.md:19
+msgid ""
+"`peaks/`, a folder which contains waveform renderings of all audio files in "
+"the session"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/whats-in-a-session.md:21
+msgid ""
+"`analysis/`, a folder which contains transient and pitch information of each"
+" audio file that has been analysed"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/whats-in-a-session.md:23
+#, python-brace-format
+msgid ""
+"`dead sounds/`, a folder which contains sound files which Ardour has "
+"detected are no longer used in the session (during a [Session \\> Clean-up "
+"\\> Clean-up Unused Sources]{.kbd .menu} operation, will be purged by [Flush"
+" Waste Basket]{.kbd .menu}, see [Cleaning Up Sessions](@@cleaning-up-"
+"sessions))"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/whats-in-a-session.md:29
+msgid ""
+"A session combines some setup information (such as audio and MIDI routing, "
+"musical tempo & meter, timecode synchronization, etc.) with one or more "
+"Tracks and Buses, and all the Regions and Plug-Ins they contain."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/whats-in-a-session.md:33
+msgid ""
+"Ardour supports loading session files created with older versions of the "
+"program. The oldest known version is 2.8 released in 2009. With very few "
+"exceptions, Ardour will load all session data from such files. The data that"
+" cannot be supported (e.g. the old way of storing region fades) will be "
+"skipped entirely."
+msgstr ""

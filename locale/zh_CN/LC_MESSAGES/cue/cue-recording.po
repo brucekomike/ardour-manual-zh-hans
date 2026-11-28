@@ -1,0 +1,100 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/cue/cue-recording.md:1
+msgid "Recording cues"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-recording.md:2
+msgid ""
+"You can record audio and MIDI from respective inputs into trigger slots to "
+"play them back. Here is the workflow."
+msgstr ""
+
+#: ../../../docs/source/cue/cue-recording.md:10
+msgid ""
+"On the Cue page, Click on the record button at the top of the track you want"
+" to record to. The play buttons for every slot turns into a record enable "
+"button."
+msgstr ""
+
+#: ../../../docs/source/cue/cue-recording.md:13
+msgid "Select a trigger slot"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-recording.md:14
+msgid ""
+"Click the recording button to the left of the selected trigger slot to "
+"enable recording"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-recording.md:16
+#, python-brace-format
+msgid ""
+"Start the transport (typically by clicking the Play button in the transport "
+"toolbar or pressing [Space]{.kbd})"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-recording.md:19
+msgid ""
+"By default, the recording will be 1 bar long; you can change this in the "
+"clip properties area, using the length dropdown selector above the "
+"pianoroll:"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-recording.md:23
+msgid ""
+"![Cue recording length "
+"selector](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-"
+"rec-length-selector.png)"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-recording.md:23
+msgid "Cue recording length selector"
+msgstr ""
+
+#: ../../../docs/source/cue/cue-recording.md:25
+msgid ""
+"If you select \\\"Until Stopped\\\", then recording will continue until you "
+"explicitly stop the recording, most typically by pressing the space bar on "
+"your computer."
+msgstr ""
+
+#: ../../../docs/source/cue/cue-recording.md:29
+msgid ""
+"Ardour will count down (the number of beats depends on launch quantization "
+"and position of the playhead) and start recording."
+msgstr ""
+
+#: ../../../docs/source/cue/cue-recording.md:32
+msgid ""
+"As soon as the playhead reaches the end of the defined recording length, "
+"Ardour will stop recording and start playing back the clip you\\'ve just "
+"recorded."
+msgstr ""
+
+#: ../../../docs/source/cue/cue-recording.md:36
+msgid ""
+"Note that if you use the rec-enable button just to the left of the recording"
+" length selector, it will also enable the track for cue recording if it is "
+"not already enabled."
+msgstr ""

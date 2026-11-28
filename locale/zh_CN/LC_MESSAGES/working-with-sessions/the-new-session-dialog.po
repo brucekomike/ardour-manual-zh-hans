@@ -1,0 +1,206 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:1
+msgid "New/Open Session Dialog"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:2
+#, python-brace-format
+msgid ""
+"The initial [Session]{.dfn} dialog, displayed at each start of Ardour, "
+"consists of several consecutive pages:"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:5
+msgid "Recent Page"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:6
+#, python-brace-format
+msgid "{#recent-sessions}"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:14
+#, python-brace-format
+msgid ""
+"On this page, an [existing session]{.dfn} can be opened. Any "
+"[snapshot](@@snapshots) of a particular session can also be accessed by "
+"clicking on the arrow next to the session name to display all snapshots, and"
+" then selecting one."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:19
+#, python-brace-format
+msgid ""
+"If the session is not displayed in the Recent Sessions list, the [Other "
+"Sessions]{.kbd .menu} button will bring up a file selection dialog to "
+"navigate the file system."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:23
+#, python-brace-format
+msgid "Alternatively, a [New Session]{.kbd .menu} can be created."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:25
+msgid "Open Page"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:26
+#, python-brace-format
+msgid "{#open-sessions}"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:34
+msgid "This page allows to open an arbitrary session from the disk."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:36
+msgid "Available options are:"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:38
+msgid "Regular Ardour sessions"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:39
+msgid "Ardour session archives"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:40
+msgid "Sessions in the Advanced Authoring Format (AAF)"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:42
+msgid "New Page"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:43
+#, python-brace-format
+msgid "{#new-sessions}"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:51
+msgid ""
+"This page allows to type in the name of a session, select a folder to save "
+"it in, and optionally use an existing [template](@@session-templates). The "
+"different templates, both the \\\"factory\\\" ones and the ones created by "
+"the user, are easily available on the left-side panel."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:63
+msgid ""
+"Depending on the chosen template, a specific Template Setup window may be "
+"shown, allowing the user to fine-tune the details of the template and/or "
+"choose between the different options of the template."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:67
+msgid ""
+"Templates can be huge time savers when working on similar projects, or on "
+"usual projects, as they allow to preset and tweak a lot of the [session "
+"properties](@@session-properties), (like the availability of a [monitoring "
+"section](@@monitor-section), connection to a Master Bus, etc.), and handle "
+"the creation of [tracks](@@adding-tracks-busses-and-vcas) of any kind."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:74
+#, python-brace-format
+msgid ""
+"The [Empty Template]{.kbd .menu} preset allows to create a session \\\"from "
+"scratch\\\". Everything a session template does can be done manually "
+"---albeit more tediously--- and the resulting sessions will not differ "
+"whatsoever."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:79
+msgid ""
+"As of Ardour 5.12, which introduced the new template dialog, the factory "
+"templates are:"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:82
+#, python-brace-format
+msgid "[Empty Template]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:82
+msgid ""
+"Creates an empty session with no tracks and no monitoring. A stereo Master "
+"Bus is created, and any track created defaults to output on this bus."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:82
+#, python-brace-format
+msgid "[Advanced Session]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:82
+msgid ""
+"Like the Empty Template, but adds the ability to easily manage the Master "
+"bus (channels, hardware connection, and track autoconnection), and the "
+"creation of a monitoring section."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:82
+#, python-brace-format
+msgid "[Recording Session]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:82
+msgid ""
+"Like the Empty Template, but allows the fast creation of a number of tracks,"
+" optionally ready to record."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:82
+#, python-brace-format
+msgid "[Live Band]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:82
+msgid ""
+"Fast tracks the creation of usual tracks for a band setup (vocals, guitars, "
+"piano, \\...), and optionally adds usual effects on these tracks."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:89
+msgid ""
+"Selecting a template will display its description in the right-side panel, "
+"while hovering over a template name will show a tooltip indicating if it is "
+"a factory template, or, if it is a user-created one, which version of Ardour"
+" was used to create it."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:94
+msgid ""
+"Whether or not a template is used, and before the \\\"Template Setup\\\" "
+"dialog, the [Audio/MIDI Setup](@@audio-midi-setup) will be shown."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:97
+msgid ""
+"The New Session dialog also allows selecting session\\'s time domain --- "
+"either audio time or beat (musical) time. This defines the defaut selection "
+"of visible timeline rulers and units in which various markers operate in."
+msgstr ""

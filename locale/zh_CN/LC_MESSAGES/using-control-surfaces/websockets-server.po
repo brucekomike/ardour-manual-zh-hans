@@ -1,0 +1,229 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:1
+msgid "Using the WebSockets Server"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:2
+msgid ""
+"The WebSockets Server is an experimental control surface that allows "
+"controlling a running Ardour session via a web browser on any computer in "
+"the same local network."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:6
+msgid ""
+"The connection between the WebSockets server and a running instance of "
+"Ardour is two-way: any changes made in the web-based surface are immediately"
+" available in Ardour, and vice versa."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:10
+msgid ""
+"The experimental status means that this control surface is not feature-"
+"complete and might have bugs."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:13
+msgid "Supported features are currently limited to:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:15
+msgid ""
+"Adjusting positions of channel faders and panners in tracks and the master "
+"bus, as well as muting and unmuting tracks."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:17
+msgid ""
+"Changing settings of LV2 plugins that have already been loaded into tracks "
+"or the master bus."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:19
+msgid "Rolling or pausing transport."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:21
+msgid "Enabling and Accessing the WebSockets Server"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:23
+msgid ""
+"To enable the WebSockets Server surface, open the *Preferences* dialog and "
+"go to the *Control Surfaces* page. Click on the *Web Sockets Server "
+"(Experimental)* to enable it. This will immediately run the server and make "
+"it available on port 3818. You can verify that it\\'s running by opening a "
+"web browser on the same computer and visiting <http://localhost:3818/>. You "
+"should see the home page that looks like this:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:31
+#, python-brace-format
+msgid ""
+"![WebSockets Server main "
+"page](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/websockets-"
+"main.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:31
+msgid "WebSockets Server main page"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:33
+#, python-brace-format
+msgid ""
+"To access the server from any device in the same network you need to know "
+"the broadcast IP address or the hostname of the computer running Ardour. To "
+"do that, open [Window \\> Log]{.kbd .menu} right after enabling the control "
+"surface and look at the message that says something like this:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:39
+msgid ""
+"` 2025-02-28T21:42:14 [INFO]: ArdourWebsockets: listening on: "
+"http://fedora:3818/ `"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:41
+msgid ""
+"Alternatively, you can use system\\'s specific tools to discover the IP "
+"address. Once you know the address or the hostname, you can open the control"
+" surface web app in a browser by visiting the IP address with appended port "
+"number. E.g. if the IP address of the computer running Ardour is "
+"`192.168.1.68`, the entire URL will be `http://192.168.1.68:3818/`."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:48
+msgid "Using the WebSockets Server control surface"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:50
+msgid ""
+"Various features available in the control surface are spread across three "
+"pages: *Mixer*, *Transport*, and *Protocol*."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:53
+msgid "Mixer"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:55
+msgid ""
+"This is where you can view VU meters for each track and the master bus, as "
+"well as make a number of adjustments:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:58
+msgid "Change positions of faders and panners."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:59
+msgid "Enable and disable the *Mute* status."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:60
+msgid "Adjust settings of LV2 plugins loaded into mixer channels."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:62
+#, python-brace-format
+msgid ""
+"![Mixer view in WebSockets "
+"Server](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/websockets-"
+"mixer.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:62
+msgid "Mixer view in WebSocketsServer"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:65
+msgid ""
+"The control surface only supports changing settings for LV2 plugins "
+"presently. LADSPA, VST2/VST3, and AU plugins will not be listed. When an LV2"
+" plugin has been loaded into a mixer channel, a button with \\\"f\\\" "
+"caption appears on top of the mixer channel. Clicking it opens this kind of "
+"an overlay:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:71
+#, python-brace-format
+msgid ""
+"![Plugins view in WebSockets "
+"Server](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/websockets-"
+"plugins.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:71
+msgid "Plugins view in WebSocketsServer"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:74
+msgid "Transport"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:76
+msgid ""
+"The *Transport* view displays the timecode of the current playhead position "
+"and allows toggling playback."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:79
+#, python-brace-format
+msgid ""
+"![Transport view in WebSockets "
+"Server](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/websockets-"
+"transport.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:79
+msgid "Transport view in WebSocketsServer"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:82
+msgid "The *Record* toggle is currently non-functional."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:84
+msgid "Protocol"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:86
+msgid ""
+"This page is targeted at developers willing to enhance the WebSockets Server"
+" control surface. It displays the data passed between Ardour and the web "
+"browser."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:90
+#, python-brace-format
+msgid ""
+"![Protocol view in WebSockets "
+"Server](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/websockets-"
+"protocol.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/websockets-server.md:90
+msgid "Protocol view in WebSocketsServer"
+msgstr ""

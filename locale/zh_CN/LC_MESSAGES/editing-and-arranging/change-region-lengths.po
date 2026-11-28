@@ -1,0 +1,120 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:1
+msgid "Trimming Regions"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:2
+#, python-brace-format
+msgid ""
+"Changing the [length]{.dfn} of a region is a very common editing operation, "
+"often known as [trimming]{.dfn}. There are several ways to accomplish this "
+"with Ardour, and some very useful specialized trimming operations."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:7
+msgid "Drag-Trimming With the Mouse"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:16
+#, python-brace-format
+msgid ""
+"In Grab mode, moving the pointer near the beginning or end of the region "
+"changes the cursor to indicate that trimming is possible, and the edge of "
+"the region can then be [Left]{.kbd .mouse}-dragged in both directions."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:21
+msgid "Trimming will obey [Snap settings](@@grid-controls)."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:23
+msgid "Other Trimming operations"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:25
+msgid ""
+"There are several commands for region trimming. Some use the [edit "
+"point](@@edit-point-control) to determine where to trim to. Some are not "
+"bound to any keys by default (but could be via the [Keybindings "
+"Editor](@@keyboard-shortcuts))."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:30
+#, python-brace-format
+msgid ""
+"These command are both in the [Region \\> Trim]{.kbd .menu} main menu (with "
+"a region selected) or in the context menu of a region, [ [right]{.kbd "
+".mouse} click on a region \\> *Name_Of_The_Region* \\> Trim]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
+#, python-brace-format
+msgid "[Trim Start at Edit Point]{.dfn} ([j]{.kbd})"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
+msgid "Trim selected region(s) start to edit point."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
+#, python-brace-format
+msgid "[Trim End at Edit Point]{.dfn} ([k]{.kbd})"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
+msgid "Trim selected region(s) end to edit point."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
+#, python-brace-format
+msgid "[Trim to Loop/Punch]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
+msgid ""
+"Trim selected region(s) beginning and end to the loop/punch boundaries (if "
+"it exists)."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
+#, python-brace-format
+msgid "[Trim to Previous]{.dfn} ([j]{.kbd .mod1})"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
+msgid ""
+"Trim the start of selected region(s) to the end of the previous region. If "
+"the region is too short, it is extended to its maximum to the left."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
+#, python-brace-format
+msgid "[Trim to Next]{.dfn} ([k]{.kbd .mod1})"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
+msgid ""
+"Trim the end of selected region(s) to the start of the following region. If "
+"the region is too short, it is extended to its maximum to the right."
+msgstr ""

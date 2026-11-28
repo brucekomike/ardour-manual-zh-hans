@@ -1,0 +1,307 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:1
+msgid "Using the setup dialog"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:2
+msgid ""
+"Starting with Ardour 5.1 OSC has a graphic setup dialog. This dialog can be "
+"accessed from Preferences-\\>Control Surfaces. Select OSC and click on the "
+"Show Protocol Settings."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:6
+msgid ""
+"The Ardour OSC dialog has three tabs. The main tab, the Strip Types tab and "
+"the Feedback tab."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:9
+msgid ""
+"Many OSC devices get their IP from a DHCP making it difficult to set an IP "
+"in Ardour\\'s OSC settings. Therefore, most of the settings are *default* "
+"settings. Values are set and the next OSC surface to send an OSC message to "
+"Ardour will use those settings. Any change to a setting will reset all "
+"device settings. The use of */set_surface* will override all settings except"
+" *Port Mode*. *Port Mode* affects all connected surfaces and so all surfaces"
+" must use either the set manual port or send OSC messages from the same port"
+" they expect to receive feedback on."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:18
+msgid "Dialog settings"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:20
+msgid "OSC setup tab"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:22
+msgid ""
+"![The OSC configuration "
+"dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/osc-"
+"dialog.png)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:22
+msgid "The OSC configuration dialog"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:24
+msgid "Connection:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:26
+msgid ""
+"This field is informational only. It shows where Ardour will receive OSC "
+"messages. The system Name and the Port are the most important parts. "
+"Normally, Ardour will use 3819 as its server port. However, if some other "
+"server is already using this port, Ardour will try to use the next port up "
+"and will keep trying up to 10 ports up."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:32
+msgid "Port Mode:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:34
+msgid ""
+"![Port Mode "
+"Dropdown](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/osc-"
+"portmode.png)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:34
+msgid "Port Mode Dropdown"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:36
+msgid ""
+"This drop down allows the choice of Auto or Manual outbound port setting. "
+"The Auto port mode, will send OSC messages back to the port messages from "
+"that surface are received from. This setting allows two surfaces on the same"
+" IP to operate independently. However, there are a number of OSC control "
+"surfaces that do not monitor the same port they send from and in fact may "
+"change ports they send from as well. Manual allows the outgoing port, the "
+"port the surface will receive on, to be manually set. In Manual port mode "
+"only one control surface per IP can work. Most phone or tablet OSC "
+"controllers like touchOSC or Control need Manual port mode. More than one "
+"controller can be used so long as each has it\\'s own IP."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:48
+msgid "Manual Port:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:50
+msgid ""
+"This is an Entry box for setting the outgoing port when in Manual port mode."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:53
+msgid "Bank Size:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:55
+msgid ""
+"This sets the default bank size for the next surface to send a "
+"*/set_surface/\\** OSC message. Bank size 0 (the default) sets no banking "
+"and allows controlling all strips included in strip_types at once. The entry"
+" area will be bright blue for a port that is not valid (ports below 1024 or "
+"3819)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:61
+msgid "Send Page Size:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:63
+msgid ""
+"This allows setting the size of pages for sends. In the case there are more "
+"sends than controls. A size of 0 is the same as no paging and all sends are "
+"directly controllable."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:67
+msgid "Plugin Page Size:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:69
+msgid ""
+"This allows setting the size of pages for plugin controls. Some plugins have"
+" hundreds of controls and so it may be necessary to page the plugin controls"
+" to a limited number of physical controls. A size of 0 is the same as no "
+"paging and all plugin controls are directly controllable."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:74
+msgid "Gain Mode:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:76
+msgid ""
+"![Gain Mode "
+"Dropdown](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/osc-"
+"gainmode.png)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:76
+msgid "Gain Mode Dropdown"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:78
+msgid ""
+"Sets the faders (and sends faders) feedback math to position where a value "
+"between 0 and 1 represents the fader position of the same fader in the mixer"
+" GUI or dB where the feedback from fader movement will be returned as a dB "
+"value. When the Gain Mode is set to position, there are also options to send"
+" the gain in dB either to the channel name, /\\*/name feedback for the "
+"channel will show dB values in text while the fader is being adjusted and "
+"then return the name text. It can also be set to send both position and gain"
+" or just position."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:87
+msgid "Debug:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:89
+msgid ""
+"![Debug Mode "
+"Dropdown](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/osc-"
+"debug.png)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:89
+msgid "Debug Mode Dropdown"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:91
+#, python-brace-format
+msgid ""
+"For debugging purposes this allows logging either all OSC messages Ardour "
+"receives or invalid messages received or none. The last option: [Print "
+"surface information to Log window]{.kbd .menu} prints the internal "
+"information that Ardour uses to create feedback for all surfaces Ardour "
+"knows about."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:97
+msgid "Preset:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:99
+msgid ""
+"![Preset "
+"Loader](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/osc-"
+"preset.png)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:99
+msgid "Preset Loader"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:101
+msgid ""
+"Ardour now allows the use of preset settings. The default settings used are "
+"the settings from the last session or the factory defaults the first time "
+"OSC is enabled. As soon as any of these settings are changed, the Preset "
+"will change to \\\"User\\\" and the new settings will be save to the osc "
+"directory in the [Ardour configuration directory](@@files-and-directories-"
+"ardour-knows-about) as *user.preset*. This preset file can be renamed for "
+"future use. It is suggested to also change the name value inside to avoid "
+"confusion in the preset listing. Ardour will ship with some of it\\'s own "
+"presets that go with some popular OSC control and map combinations."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:112
+msgid "Clear OSC Devices"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:114
+msgid ""
+"This button has been removed after Ardour 5.10. Instead this action is "
+"triggered by any change in the settings."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:117
+msgid ""
+"This button clears operating device profiles so that Ardour will reset all "
+"devices settings to use the new defaults from changed settings. a device may"
+" still override these new settings with the /set_surface set of commands. "
+"The reason for setting defaults settings is that some OSC controllers are "
+"not able to send more than one parameter at a time and so having correct "
+"defaults allows one \\\"Connect\\\" button rather than 4."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:124
+msgid "Default Strip Types tab"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:126
+msgid ""
+"![The Default Strip Types "
+"tab](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/osc-"
+"strip-types.png)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:126
+msgid "The Default Strip Types tab"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:128
+msgid ""
+"This allows selecting which of Ardour\\'s mixer strips will be available for"
+" control. The Factory default is all strips except master, monitor and "
+"hidden strips. If it is desired to only see input tracks the others can be "
+"deselected. It is also possible to change these settings from the control "
+"surface. A set of buttons could select showing only inputs or only busses. "
+"If a group is selected in the GUI then showing only selected strips will "
+"show only that group. Showing hidden tracks is handy for cases where a "
+"groups of tracks that grouped to a bus or controlled by a VCA are hidden, "
+"but one of those tracks needs a tweak."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:138
+msgid "Default Feedback tab"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:140
+msgid ""
+"![The Default Feedback "
+"tab](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/osc-"
+"feedbackdefault.png)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:140
+msgid "The Default Feedback tab"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:142
+msgid ""
+"This allows setting up which controls provide feedback. The Factory default "
+"is none. If the controller is unable to receive feedback, this should be "
+"left blank. In the case of metering, Metering as a LED strip only works if "
+"Metering as a Float is disabled."
+msgstr ""

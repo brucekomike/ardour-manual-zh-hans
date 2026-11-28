@@ -1,0 +1,61 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/automation-modes.md:1
+msgid "Automation Modes"
+msgstr ""
+
+#: ../../../docs/source/automation-modes.md:2
+#, python-brace-format
+msgid ""
+"Ardour offers two modes for interpolating automation control points: "
+"[Linear]{.kbd .menu} and [Discrete]{.kbd .menu}. The mode is changed by a "
+"[Right]{.kbd .mouse} click on the automation lane header and choosing the "
+"mode from the mode menu."
+msgstr ""
+
+#: ../../../docs/source/automation-modes.md:14
+#, python-brace-format
+msgid ""
+"[Linear]{.kbd .menu} mode interpolates values between control points in a "
+"given automation curve by connecting them with straight lines; the values "
+"played back are derived from the points that lie on the lines thus defined. "
+"Typically, this is what is desired and is the default mode for all "
+"automation lanes."
+msgstr ""
+
+#: ../../../docs/source/automation-modes.md:20
+#, python-brace-format
+msgid ""
+"[Discrete]{.kbd .menu} mode does *no* interpolation between control points "
+"in a given automation curve. The values set by the control points do not "
+"change until the following control point is reached at which time the value "
+"is then set to its value; this continues on until there are no more control "
+"points. Typically this is used for parameters such as mute or sustain pedal "
+"(e.g., on a MIDI piano track)."
+msgstr ""
+
+#: ../../../docs/source/automation-modes.md:27
+msgid ""
+"When recording automation via MIDI (e.g., pitch bend from a MIDI keyboard), "
+"Ardour always uses discrete mode."
+msgstr ""

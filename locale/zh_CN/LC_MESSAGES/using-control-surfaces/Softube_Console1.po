@@ -1,0 +1,837 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:1
+msgid "Using the Softube Console1"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:2
+msgid "Ardour has a good support for the Softube Console1 controller."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:4
+msgid "Connecting the Console1"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:6
+msgid ""
+"Console1 comes with a single USB Socket on the back. Connect a suitable USB "
+"cable from there to a USB port on your computer."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:9
+msgid ""
+"Ardour uses the Console1 as a generic MIDI controller. You do not need to do"
+" anything to enable this---The Console1 sends and receives ordinary MIDI "
+"controller messages to/from the host, and the host understands the intended "
+"meaning of these messages. We note this detail to avoid speculation about "
+"whether Ardour supports the native mode, which sends MIDI Sysex Messages---"
+"it does not."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:16
+msgid ""
+"The Console1 will be automatically recognized by your operating system, and "
+"will appear in any of the lists of possible MIDI ports in both Ardour and "
+"other similar software."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:20
+msgid ""
+"To connect the Console1 to Ardour, open the Preferences dialog, and then "
+"click on \\\"Control Surfaces\\\". Click on the \\\"Enable\\\" button in the"
+" line that says \\\"Console1\\\" in order to activate Ardour\\'s Console1 "
+"support. Then double click on the line that says \\\"Console1\\\". A new "
+"dialog will open, containing two dropdown selectors that will allow you to "
+"identify the MIDI ports where your Console1 is connected."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:27
+#, python-brace-format
+msgid ""
+"![The Console1 configuration "
+"dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/c1_settings.png){alt=\"The"
+" Console 1 configuration dialog\" width=\"100%\"}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:27
+msgid "The Console1 configurationdialog"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:31
+msgid ""
+"Once you select the input and output port, Ardour will initialize the "
+"Console1 and it will be ready to use. You only need do this once: once these"
+" ports are connected and your session has been saved, the connections will "
+"be made automatically in this and other future sessions."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:37
+msgid "Checkboxes"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:39
+msgid ""
+"The checkbox \\\"Swap Solo and Mute\\\" does exactly that. In Ardour and "
+"Mixbus, these buttons are arranged exactly the other way round than in "
+"Console1. Since this can be irritating, the assignment can be reversed here."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:44
+msgid ""
+"*Work in Progress* The checkbox \\\"Create Plugin Mapping Stubs\\\" "
+"automatically creates mapping files for external plugins - if they does not "
+"already exists. See the last section \\\"External Plugins\\\" for further "
+"information."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:49
+msgid "Harrison Mixbus & Mixbus 32c"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:51
+msgid ""
+"A lot of functionality is developed to be used with Harrison Mixbus and "
+"Harrison Mixbus32c, therefore the assignment of the controls might sometimes"
+" feels a little arbitrary. However, in the future it might be possible, to "
+"control plugins with this surface. **Controls only used by Harrison Mixbus "
+"(32c) are marked with \\[Mixbus\\]** **Controls inside a Mixbus only section"
+" which are working in Ardour as well marked with \\[Ardour\\]**"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:60
+msgid "Using the Console1"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:62
+#, python-brace-format
+msgid ""
+"The [Fine Adjust / Shift]{.kbd .button} button unfortunately does not work "
+"in the generic MIDI mode. Therefore the [Preset / Save Preset]{.kbd .button}"
+" button is used as a shift button. In the following this will be simply "
+"referred to as the *Shift* button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:67
+msgid "The controls"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:69
+msgid "General"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:71
+#, python-brace-format
+msgid "[On]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:71
+msgid ""
+"Is lit when a mixer strip is in solo mode and can disables all solo "
+"modes.*Rude Solo*"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:73
+#, python-brace-format
+msgid "[Mode]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:73
+msgid "Zooms to selection"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:73
+#, python-brace-format
+msgid "[Page Up]{.kbd .button} / [Page Down]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:73
+msgid ""
+"Switches 20 mixer strips up or down. Only lit if there is another page/bank"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:73
+#, python-brace-format
+msgid "[1]{.kbd .button}\\...[20]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:73
+msgid ""
+"Select the nth mixer strip of the current bank.*The Master channel is always"
+" the last mixer strip*"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+#, python-brace-format
+msgid "[Track Group]{.kbd .button}/[Track Copy]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+msgid "Unused"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:131
+#, python-brace-format
+msgid "[Order]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+msgid ""
+"\\[Mixbus\\]Switches between the compressor modes: "
+"Leveler/Compressor/Limiter --- see Compressor section"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+#, python-brace-format
+msgid "[External Sidechain]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+msgid "Switches between Edit, Cue and Mixer Screen"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+#, python-brace-format
+msgid "[Input]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+msgid "Trim"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+#, python-brace-format
+msgid "[Input Meter]{.kbd .fader}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+#, python-brace-format
+msgid "[High Cut]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+msgid "\\[Mixbus\\]High Cut"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+#, python-brace-format
+msgid "[Low Cut]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+msgid "\\[Mixbus\\]Low Cut"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+#, python-brace-format
+msgid "[Filter to Compressor]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+msgid "\\[Mixbus\\]Filters on/off"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+#, python-brace-format
+msgid "[Phase]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+msgid ""
+"Switches the phase of all channels. If only one of more channels is switched"
+" in the GUI, the LED blinks"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+#, python-brace-format
+msgid "[Preset]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+msgid "The Global \\'Shift\\' button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+#, python-brace-format
+msgid "[Pan]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+msgid "Pan"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+#, python-brace-format
+msgid "[Solo]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+msgid "Solo button for the mixer strip"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+#, python-brace-format
+msgid "[Mute]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+msgid ""
+"Mute button for the mixer strip, blinks, when the mixer strip is muted due "
+"to another mixer strips Solo-Mode"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+#, python-brace-format
+msgid "[Volume Meter]{.kbd .fader}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+msgid "Shows the mixer strip volume"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+#, python-brace-format
+msgid "[Volume]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:76
+msgid "Sets the mixer strip volume"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:93
+msgid "Shape-Section \\[Mixbus\\]"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+#, python-brace-format
+msgid "[Shape]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+msgid "Switches the Gate section on or off"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+#, python-brace-format
+msgid "[Shape Meter]{.kbd .fader}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+msgid "Shows the Gain reduction of the gate"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+#, python-brace-format
+msgid "[Gate]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+msgid "Threshold for the gate"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+#, python-brace-format
+msgid "[Gate Release]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+msgid "Release time for the gate"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+#, python-brace-format
+msgid "[Shift]{.kbd .knob}+[Gate Release]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+msgid "Hysteresis for the gate"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+#, python-brace-format
+msgid "[Sustain]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+msgid "Attack time for the gate"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+#, python-brace-format
+msgid "[Shift]{.kbd .knob}+[Sustain]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+msgid "Hold time for the gate"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+#, python-brace-format
+msgid "[Punch]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+msgid "Depth for the gate"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+#, python-brace-format
+msgid "[Shift]{.kbd .knob}+[Punch]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+msgid "Sidechain filter frequency"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+#, python-brace-format
+msgid "[Hard Gate]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+msgid "Sidechain filter on / off"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+#, python-brace-format
+msgid "[Shift]{.kbd .knob}+[Hard Gate]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:95
+msgid "Sidechain filter listen"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:109
+msgid "Equalizer Section \\[Mixbus\\]"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:111
+msgid ""
+"All encoders in the EQ section are working as sends if the shift button is "
+"activated. See the bus send section."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+#, python-brace-format
+msgid "[Equalizer]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+msgid "Switches the Equalizer section on or off"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+#, python-brace-format
+msgid "[Low Gain]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+msgid "The Gain (reduction or boost) of the semiparametric bass eq"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+#, python-brace-format
+msgid "[(Low) Frequency]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+msgid "The frequency of the semiparametric bass eq"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+#, python-brace-format
+msgid "[(Low) Cut / Bell / Shelf]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+msgid ""
+"Switches between Cut/Boost or Shelf (this uses only two of the three states"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+#, python-brace-format
+msgid "[Low Mid Gain]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+msgid "The Gain (reduction or boost) of the semiparametric low mid eq"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+#, python-brace-format
+msgid "[(Low Mid) Frequency]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+msgid "The frequency of the semiparametric low mid eq"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+#, python-brace-format
+msgid "[(Low Mid) Shape]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+msgid ""
+"\\[Ardour\\]The eleventh send of a mixer strip / Send to the eleventh mixbus"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+#, python-brace-format
+msgid "[High Mid Gain]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+msgid "The Gain (reduction or boost) of the semiparametric high mid eq"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+#, python-brace-format
+msgid "[(High Mid) Frequency]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+msgid "The frequency of the semiparametric high mid eq"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+#, python-brace-format
+msgid "[(High Mid) Shape]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+msgid ""
+"\\[Ardour\\]The twelfth send of a mixer strip / Send to the twelfth mixbus "
+"(see section Mixbusses)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+#, python-brace-format
+msgid "[High Gain]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+msgid "The Gain (reduction or boost) of the semiparametric treble eq"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+#, python-brace-format
+msgid "[(High) Frequency]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:114
+msgid "The frequency of the semiparametric treble eq"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:129
+msgid "Compressor Section \\[Mixbus\\]"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:131
+#, python-brace-format
+msgid "[Compressor]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:131
+msgid "Switches the Compressor on or off"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:131
+#, python-brace-format
+msgid "[Compressor Meter]{.kbd .fader}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:131
+msgid "Shows the gain reduction of the leveler/compressor/limiter"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:131
+msgid ""
+"*Above this section* Switches between the compressor modes: "
+"Leveler/Compressor/Limiter"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:135
+#, python-brace-format
+msgid "[Ratio]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:135
+msgid "Ratio of the compressor"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:135
+#, python-brace-format
+msgid "[Parallel Dry/Wet]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:135
+msgid "Makeup gain of the compressor"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:135
+#, python-brace-format
+msgid "[Attack]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:135
+msgid "Attack time of the compressor"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:135
+#, python-brace-format
+msgid "[Release]{.kbd .button}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:135
+msgid "Release time of the compressor"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:135
+#, python-brace-format
+msgid "[Threshold]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:135
+msgid "Threshold of the compressor"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:142
+msgid "Sends"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:145
+#, python-brace-format
+msgid ""
+"All Encoders in the equalizer-section are working as sends when \\'shift\\' "
+"is selected. Additionally the Low-Mid and High-Mid shape encoders are sends "
+"to the mixbusses eleven and twelfe. The Idea behind this is to have some "
+"common effects on this two mixbusses which are accessible without "
+"\\'shift\\'. Currently, this is focused on Mixbus. The functionality will be"
+" extended to fit better with Ardour in a second development phase. However, "
+"if a mixer strip in Ardour has sends to busses, these are accessible with "
+"the send encoders as well. These are numbered from top to bottom. The "
+"topmost send can be changed by the send 1 encoder [Shift]{.kbd .knob}+[(Low)"
+" Frequency]{.kbd .knob}, the next send below by the send 2 encoder "
+"[Shift]{.kbd .knob}+[(Low Mid) Frequency]{.kbd .knob} and so on."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+#, python-brace-format
+msgid "[Shift]{.kbd .knob}+[(Low) Frequency]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+msgid "Send 1"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+#, python-brace-format
+msgid "[Shift]{.kbd .knob}+[(Low Mid) Frequency]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+msgid "Send 2"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+#, python-brace-format
+msgid "[Shift]{.kbd .knob}+[(High Mid) Frequency]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+msgid "Send 3"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+#, python-brace-format
+msgid "[Shift]{.kbd .knob}+[(High) Frequency]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+msgid "Send 4"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+#, python-brace-format
+msgid "[Shift]{.kbd .knob}+[Low Gain]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+msgid "Send 5"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+#, python-brace-format
+msgid "[Shift]{.kbd .knob}+[Low Mid Gain]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+msgid "Send 6"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+#, python-brace-format
+msgid "[Shift]{.kbd .knob}+[High Mid Gain]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+msgid "Send 7"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+#, python-brace-format
+msgid "[Shift]{.kbd .knob}+[High Gain]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+msgid "Send 8"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+#, python-brace-format
+msgid "[Shift]{.kbd .knob}+[(Low Mid) Shape]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+msgid "Send 9"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+#, python-brace-format
+msgid "[Shift]{.kbd .knob}+[(High Mid) Shape]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+msgid "Send 10"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+msgid "Send 11"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:160
+msgid "Send 12"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:175
+msgid "External Plugins"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:178
+#, python-brace-format
+msgid ""
+"*This is work in progress. But things described here are already working but"
+" might be unstable!* Pressing [Group]{.kbd .knob} will set Console1 into "
+"external plugin mode. External plugins are all plugins in case of Ardour and"
+" in case of Mixbus all plugins which are not a fixed part of the "
+"mixerstrips."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:185
+#, python-brace-format
+msgid "[Group]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:185
+msgid "Set or unset the Console 1 into \\\"External Plugin Mode\\\""
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:185
+#, python-brace-format
+msgid "[1]{.kbd .knob}-[20]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:185
+msgid ""
+"Select the plugin at position \\[selected number\\]. Pressing repeatedly "
+"then shows or hides the plugin.The LED of the selected channel stay on "
+"permanently, the channel LED of the plugin number stays in \\'blinking "
+"mode\\'."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:185
+#, python-brace-format
+msgid "[Mute]{.kbd .knob}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:185
+msgid "Disables the plugin"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:191
+msgid ""
+"All other assignements needs to be done with the mapping files. A stub of "
+"such a mapping file can be automatically created when the checkbox "
+"\\\"Create Plugin Mapping Stubs\\\" in the \\\"Control Protocol Settings\\\""
+" dialog is enabled."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:196
+msgid ""
+"The mapping files are created in a subdirectory \\\"c1mappings\\\" of the "
+"Ardour/Mixbus settings directory"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:199
+msgid ""
+"This is the example of a mapping file for the a-compressor. The file name is"
+" created from the unique URL of the plugin. In this case its "
+"**urn:ardour:a-comp.xml**"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:203
+msgid ""
+"\\<?xml version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?\\> \\<c1plugin-mapping  "
+"        ID=\\\"urn:ardour:a-comp\\\"          NAME=\\\"ACE Compressor\\\"\\>"
+"         \\<param-mapping id=\\\"0\\\"\\> "
+"                \\<name\\>Attack\\</name\\> "
+"                \\<mapping shift=\\\"false\\\"\\>COMP_ATTACK\\</mapping\\> "
+"        \\</param-mapping\\>          \\<param-mapping id=\\\"1\\\"\\> "
+"                \\<name\\>Release\\</name\\> "
+"                \\<mapping shift=\\\"false\\\"\\>COMP_RELEASE\\</mapping\\> "
+"        \\</param-mapping\\>          \\<param-mapping id=\\\"2\\\"\\> "
+"                \\<name\\>Knee\\</name\\> "
+"                \\<mapping shift=\\\"false\\\"\\>\\</mapping\\> "
+"        \\</param-mapping\\>          \\<param-mapping id=\\\"3\\\"\\> "
+"                \\<name\\>Ratio\\</name\\> "
+"                \\<mapping shift=\\\"false\\\"\\>COMP_RATIO\\</mapping\\> "
+"        \\</param-mapping\\>          \\<param-mapping id=\\\"4\\\"\\> "
+"                \\<name\\>Threshold\\</name\\> "
+"                \\<mapping shift=\\\"false\\\"\\>COMP_THRESH\\</mapping\\> "
+"        \\</param-mapping\\>          \\<param-mapping id=\\\"5\\\"\\> "
+"                \\<name\\>Makeup\\</name\\> "
+"                \\<mapping shift=\\\"false\\\"\\>COMP_PAR\\</mapping\\> "
+"        \\</param-mapping\\>          \\<param-mapping id=\\\"6\\\"\\> "
+"                \\<name\\>Sidechain\\</name\\> "
+"                \\<mapping shift=\\\"false\\\"\\>\\</mapping\\> "
+"        \\</param-mapping\\> \\</c1plugin-mapping\\>"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Softube_Console1.md:244
+msgid ""
+"It is planned to allow creating the mapping file for the plugins inside the "
+"setup dialog. This, however, might take some time."
+msgstr ""

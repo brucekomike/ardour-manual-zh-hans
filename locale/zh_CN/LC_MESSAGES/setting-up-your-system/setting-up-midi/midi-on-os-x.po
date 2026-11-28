@@ -1,0 +1,75 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:1
+msgid "MIDI on OS X"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:2
+#, python-brace-format
+msgid ""
+"In order for CoreMIDI to work with Jack MIDI, a CoreMIDI-to-JACK-MIDI "
+"[bridge]{.dfn} is required. This feature is available on versions equal to "
+"or greater than version 0.89 of JackOSX."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:6
+msgid "Routing MIDI"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:8
+msgid "Inside Ardour"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:10
+msgid ""
+"MIDI ports show up in Ardour\\'s MIDI connection matrix in multiple "
+"locations. Bridged CoreMIDI ports as well as JACK MIDI ports that have been "
+"created by other software clients will show up under the \\\"Other\\\" tab. "
+"Bridged CoreMIDI hardware ports show up under the \\\"Hardware\\\" tab."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:15
+msgid "External Applications"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:16
+#, python-brace-format
+msgid "{#external-apps}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:18
+msgid ""
+"There are multiple options for connecting MIDI ports outside of Ardour."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:20
+msgid ""
+"[MIDI Monitor](http://www.snoize.com/MIDIMonitor/) is a handy tool for doing"
+" various MIDI-related tasks."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:22
+msgid ""
+"[MIDI Patchbay](http://notahat.com/midi_patchbay/) allows connection of "
+"ports and filters MIDI data."
+msgstr ""

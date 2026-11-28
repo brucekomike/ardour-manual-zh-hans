@@ -1,0 +1,2986 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1
+msgid "Preferences"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:2
+#, python-brace-format
+msgid ""
+"Global [preferences]{.dfn} control general workflow and system "
+"configuration, and should apply to all sessions. They are located in [Edit "
+"\\> Preferences]{.kbd .menu} and stored in Ardour\\'s [user configuration "
+"file]{.dfn} in the user\\'s home directory."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:13
+#, python-brace-format
+msgid ""
+"Settings can be searched for using the input box in the lower left corner of"
+" the Preferences window. Typing in a keyword and pressing [Enter]{.kbd} will"
+" open the Preferences pages where the first occurrence of the keyword is "
+"available, the setting will be highlighted. Pressing [Enter]{.kbd} again "
+"will highlight the next occurrence (where available)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:20
+msgid "Preferences are conveniently grouped by category:"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:22
+msgid "[General](#preferences-general)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:23
+msgid "[Appearance](#preferences-appearance)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:24
+msgid "[Recorder](#preferences-appearance-recorder)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:25
+msgid "[Editor](#preferences-appearance-editor)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:26
+msgid "[Waveform](#preferences-appearance-waveform)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:27
+msgid "[Mixer](#preferences-appearance-mixer)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:28
+msgid "[Application Bar](#preferences-appearance-application-bar)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:29
+msgid "[Size and Scale](#preferences-appearance-size-and-scale)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:30
+msgid "[Colors](#preferences-appearance-colors)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:31
+msgid "[Quirks](#preferences-appearance-quirks)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:32
+msgid "[Translation](#preferences-appearance-translation)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:33
+msgid "[Editor](#preferences-editor)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:34
+msgid "[Snap](#preferences-editor-snap)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:35
+msgid "[Modifiers](#preferences-editor-modifiers)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:36
+msgid "[MIDI](#preferences-midi)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:37
+msgid "[MIDI Port Config](#preferences-midi-port-config)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:38
+msgid "[Transport](#preferences-transport)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:39
+msgid "[Chase](#preferences-transport-chase)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:40
+msgid "[Generate](#preferences-transport-generate)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:41
+msgid "[Plugins](#preferences-plugins)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:42
+msgid "[GUI](#preferences-plugins-gui)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:43
+msgid "[VST](#preferences-plugins-vst)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:44
+msgid "[Audio Unit](#preferences-plugins-audio_unit)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:45
+msgid "[Monitoring](#preferences-monitoring)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:46
+msgid "[Signal Flow](#preferences-signal_flow)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:47
+msgid "[Metronome](#preferences-metronome)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:48
+msgid "[Control Surfaces](#preferences-control_surfaces)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:49
+msgid "[Metering](#preferences-metering)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:50
+msgid "[Performance](#preferences-performance)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:51
+msgid "[Video](#preferences-video)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:52
+msgid "[Triggering](#preferences-triggering)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:54
+msgid "General"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:55
+#, python-brace-format
+msgid "{#preferences-general .clear}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:57
+#, python-brace-format
+msgid "[Audio/MIDI Setup]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:58
+#, python-brace-format
+msgid ""
+"[Show Audio/MIDI Setup window]{.dfn} Shows the [Audio/MIDI Setup](@@audio-"
+"midi-setup) dialog."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:60
+#, python-brace-format
+msgid ""
+"[Try to auto-launch audio/midi engine]{.dfn} allows Ardour to try to "
+"automatically launch the audio and MIDI system, driver and device, thus not "
+"showing the [Audio/MIDI Setup](@@audio-midi-setup) dialog. This can save a "
+"little time if the system is always used the same way."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:65
+#, python-brace-format
+msgid "[Editor Undo]{.dfn} defines the behaviour of the Undo operations:"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:66
+#, python-brace-format
+msgid ""
+"**Limit undo history** sets how many commands can be undone using [Z]{.kbd "
+".mod1} or [Edit \\> Undo]{.kbd .menu}. Unchecking will keep an endless "
+"memory of operations to undo, at the expense of memory."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:69
+msgid ""
+"**Save undo history** sets how many commands are saved so they are available"
+" to be undone after reopening the session. This can also be unchecked to "
+"keep all actions undoable, at the cost of bigger session files."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:73
+#, python-brace-format
+msgid ""
+"**Verify removal of last capture** when enabled prompts to verify removal "
+"the last recording capture when [Edit \\> Remove Last Capture]{.kbd .menu} "
+"is executed."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:76
+#, python-brace-format
+msgid "[Session Management]{.dfn}:"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:77
+msgid ""
+"**Make periodic backups of the session file** will create a backup session "
+"file after changes to the timeline. The backup file is the session name "
+"followed by *.ardour.bak*. The backup can be used to recover from crashes "
+"when the session had not been explicitly saved."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:81
+#, python-brace-format
+msgid ""
+"**Default folder for new sessions:** defaults the folder where Ardour will "
+"create new session folders. This is used in the *Session Setup* dialog "
+"displayed by [Session \\> New]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:84
+#, python-brace-format
+msgid ""
+"**Maximum number of recent sessions:** determines how many of the last "
+"opened sessions shows in the *Recent Sessions* dialog displayed by [Session "
+"\\> Recent]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:87
+#, python-brace-format
+msgid "[Selection]{.dfn}:"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:88
+#, python-brace-format
+msgid ""
+"[Group operations on selected tracks:]{.dfn} this controls the behavior "
+"where selecting multiple tracks in the mixer and e.g. dragging the gain "
+"fader in one track drags faders in other selected tracks by the same amount."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:92
+#, python-brace-format
+msgid "[Import]{.dfn}:"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:93
+msgid ""
+"**Drag and drop import always copies files to session** selects, and then "
+"disables changes to, the *Copy files to session* option in the [Add Existing"
+" Media](@@import-dialog) dialog."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:96
+msgid ""
+"**Cache Folder for downloaded Freesound clips**: when you try sounds form "
+"FreeSound.org before inserting them into the project, they need to be saved "
+"locally on your computer; this is where you define the folder for those "
+"temporary files."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:100
+#, python-brace-format
+msgid "[Export]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:101
+#, python-brace-format
+msgid ""
+"[Save loudness analysis as image file after export]{.dfn} allows, when the "
+"[Analyze Exported Audio]{.kbd .option} is checked in the [Export "
+"dialog](@@export-dialog), to save the analysis graph as a file named "
+"`session.png` alongside the exported audio file(s) (in the same folder)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:106
+#, python-brace-format
+msgid ""
+"[Save Mixer screenshot after export]{.dfn} creates and exports a graphical "
+"image of the Mixer window as a file named `session-mixer.png` alongside the "
+"exported audio file(s) (in the same folder)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:110
+#, python-brace-format
+msgid "[New Version Check]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:111
+#, python-brace-format
+msgid ""
+"[Check for announcements at application start]{.dfn} sends an anonymous "
+"request to Ardour\\'s server to check for a new version."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:114
+msgid "Appearance"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:115
+#, python-brace-format
+msgid "{#preferences-appearance}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:117
+#, python-brace-format
+msgid "[GUI Lock]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:118
+#, python-brace-format
+msgid ""
+"[Lock timeout (seconds)]{.dfn}: locks the [GUI]{.abbr title=\"Graphical User"
+"         Interface\"} after this many idle seconds (zero being \\'never "
+"lock\\'). The GUI can also be locked with [Session \\> Lock]{.kbd .menu}. "
+"When locked, a dialog will display a \\\"Click to unlock\\\" button."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:124
+#, python-brace-format
+msgid ""
+"[System Screensaver Mode]{.dfn}: can be used to prevent the screensaver to "
+"be launched by the system, either while recording (e.g. for long and "
+"unattended recording session), when Ardour is simply started, or never (the "
+"screensaver is then able to start)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:128
+#, python-brace-format
+msgid "[Theme]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:129
+#, python-brace-format
+msgid ""
+"[Color faders with track/bus colors]{.dfn}: when enabled, fills faders for "
+"tracks and busses with respective track or bus colors."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:131
+#, python-brace-format
+msgid ""
+"[Draw \\\"flat\\\" buttons]{.dfn}: when enabled, button controls in the user"
+" interface will be drawn with a flat look. When disabled button controls "
+"will have a slight 3D appearance."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:134
+#, python-brace-format
+msgid ""
+"[Draw \\\"boxy\\\" buttons]{.dfn}: when enabled, button controls in the user"
+" interface will have square corners instead of being slightly rounded."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:137
+#, python-brace-format
+msgid ""
+"[LED meter style]{.dfn} if checked, the bar meters in the editor and mixer "
+"will be styled to look like if they were made of LEDs, with a dotted bar. "
+"Unchecking this option makes the bars flat and continuous."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:141
+#, python-brace-format
+msgid "[Graphical User Interface]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:142
+#, python-brace-format
+msgid ""
+"[Highlight widgets on mouseover]{.dfn}, when checked, makes Ardour\\'s "
+"widgets (buttons, sliders, ...) slightly change color when the mouse hovers "
+"them, visually indicating what a mouse action would interact with."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:146
+#, python-brace-format
+msgid ""
+"[Show tooltips if mouse hovers over a control]{.dfn} when checked, displays "
+"a little help bubble about the control the mouse hovers. The mouse pointer "
+"needs to stay idle for about 1 sec for the tooltip to appear."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:150
+#, python-brace-format
+msgid ""
+"[Update clocks at TC Frame rate]{.dfn}: Ardour updates its clocks every "
+"100 ms. Checking this will make the clock refresh at every TimeCode frame "
+"which is more responsive, at the cost of a bit more system stress."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:154
+#, python-brace-format
+msgid ""
+"[Blink Rec-Arm buttons]{.dfn}: when enabled, the record-armed buttons on "
+"tracks will blink when they are armed but not currently recording. When "
+"disabled, the record-armed buttons on tracks will be outlined in red instead"
+" of blinking. The global record-arm button in the [Transport "
+"bar](@@transport-bar) is unaffected."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:159
+#, python-brace-format
+msgid ""
+"[Blink Alert indicators]{.dfn}: when enabled, the Alert indicators (like the"
+" [Error Log]{.kbd .menu} or the [Feedback]{.kbd .menu} button) will blink "
+"when they are active (when an error or feedback has been detected, "
+"respectively). When disabled, the indicators will turn red instead of "
+"blinking."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:164
+#, python-brace-format
+msgid "[Graphics Acceleration]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:165
+#, python-brace-format
+msgid ""
+"[Use intermediate image-surface to render canvas (requires restart)]{.dfn}: "
+"Ardour uses hardware accelerated UI rendering by default for speed. "
+"Sometimes though, a buggy driver can cause this to make the system slow or "
+"unstable. Checking this will make Ardour draw its UI without hardware "
+"acceleration, in software, improving stability and responsiveness on those "
+"buggy systems at the expense of speed."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:173
+msgid "Recorder"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:174
+#, python-brace-format
+msgid "{#preferences-appearance-recorder}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:176
+#, python-brace-format
+msgid "[Input Meter Layout]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:177
+#, python-brace-format
+msgid ""
+"[Input Meter Layout]{.dfn}: in Recorder mode, determines if audio inputs are"
+" displayed horizontally or vertically."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:180
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:413
+msgid "Editor"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:181
+#, python-brace-format
+msgid "{#preferences-appearance-editor}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:183
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:612
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:758
+#, python-brace-format
+msgid "[General]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:184
+#, python-brace-format
+msgid ""
+"[Use name highlight bars in region displays (requires a restart)]{.dfn}: "
+"when enabled, the region name is displayed, in the editor, in its own opaque"
+" bar at the bottom of the region. When disabled, the region name is overlaid"
+" at the top of the region, possibly over audio waveforms or MIDI notes."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:189
+#, python-brace-format
+msgid ""
+"[Region color follows track color]{.dfn}: when enabled, the background color"
+" of regions in the editor will be displayed using the color assigned to the "
+"track. When disabled the default region background color will be used."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:193
+#, python-brace-format
+msgid ""
+"[Show Region Names]{.dfn}: when enabled, overlays the name of the region "
+"over its waveform representation, in the top-left."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:195
+#, python-brace-format
+msgid ""
+"[Waveforms color gradient depth:]{.dfn} determines how much gradient effect "
+"is applied to the inner of audio waveforms displayed in the editor. Values "
+"range from 0.0, no gradient effect, to 1.0, maximum effect."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:199
+#, python-brace-format
+msgid ""
+"[Timeline item gradient depth:]{.dfn} Determines how much gradient effect is"
+" applied to the backgrounds of regions displayed in the editor. Values range"
+" from 0.0, no gradient effect, to 1.0, maximum effect."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:203
+#, python-brace-format
+msgid ""
+"[Track name ellipsize mode:]{.dfn} when the track header is not wide enough "
+"to display the track\\'s name in full, selects how the name will be shorten "
+"between:"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:206
+msgid "*Ellipsize start of name* will show only the end of the name"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:207
+msgid ""
+"*Ellipsize middle of name* will show only the start and end of the name"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:209
+msgid "*Ellipsize end of name* will show only the start of the name"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:210
+#, python-brace-format
+msgid ""
+"[Add a visual gap below Audio Regions:]{.dfn} selects whether or not the "
+"audio regions fit the height of the track or leave a gap at the bottom, "
+"either small or large."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:213
+#, python-brace-format
+msgid "[Editor Meters]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:214
+#, python-brace-format
+msgid ""
+"[Show meters in track headers]{.dfn}: when enabled, shows a small meter in "
+"the Editor\\'s [track headers](@@audio-track-controls). The meter is shown "
+"on the right side area of the header and provides an instant, if imprecise, "
+"view of the levels on this track/bus."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:218
+#, python-brace-format
+msgid ""
+"[Limit track header meters to stereo]{.dfn}: if a track has more than two "
+"outputs (e.g. with a drum plugin), limits the number of meters in the track "
+"header to the first two ones. Only affects audio meters, not MIDI."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:222
+#, python-brace-format
+msgid "[MIDI Regions]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:223
+#, python-brace-format
+msgid ""
+"[Display first MIDI bank/program as 0]{.dfn}: when patches and bank changes "
+"are displayed in the editor, if this option is checked, the numbering will "
+"be zero-based instead of one-based, i.e. banks/programs will be numbered O, "
+"1 ,2... instead of 1, 2, 3..."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:227
+#, python-brace-format
+msgid ""
+"[Don\\'t display periodic (MTC, MMC) SysEx messages in MIDI Regions]{.dfn}: "
+"if checked, will hide these control messages from the MIDI regions for "
+"better legibility."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:230
+#, python-brace-format
+msgid ""
+"[Show velocity horizontally inside notes]{.dfn}: when on, each note of a "
+"MIDI region (in *Sustained* mode) displays its velocity (0-127) with a "
+"darker fill proportional to its value."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:233
+#, python-brace-format
+msgid ""
+"[Use colors to show note velocity]{.dfn}: if checked, makes the saturation "
+"of the notes color proportional to its velocity, hence making a more veloce "
+"note more intense in color."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:236
+#, python-brace-format
+msgid ""
+"[Display note names in track headers]{.dfn}: allows selecting in which "
+"scenario Ardour will display note names:"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:238
+msgid ""
+"*Always* --- Ardour will always try to display note names regardless of "
+"whether they are available through a MIDNAM file."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:240
+msgid ""
+"*When Available* --- Ardour will only show note names when they are provided"
+" in a MIDNAM file."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:242
+msgid "*Never* --- Ardour will never display note names."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:244
+msgid "Waveform"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:245
+#, python-brace-format
+msgid "{#preferences-appearance-waveform}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:247
+#, python-brace-format
+msgid "[Editor Waveforms]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:248
+#, python-brace-format
+msgid ""
+"[Show waveforms in regions]{.dfn}: when enabled, shows a visual "
+"representation of the region\\'s audio waveform."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:250
+#, python-brace-format
+msgid ""
+"[Show waveforms while recording]{.dfn}: when enabled, will draw the audio "
+"waveform in regions being recorded, in near real time. When disabled, only a"
+" region block will be drawn while recording, reducing CPU requirements."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:254
+#, python-brace-format
+msgid ""
+"[Show waveform clipping]{.dfn}: when enabled, the waveform displayed will "
+"show peaks marked in red if they exceed the clip level."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:256
+#, python-brace-format
+msgid ""
+"[Waveform Clip Level (dBFS)]{.dfn}: sets the level at which the waveform "
+"shown in an audio region will be drawn in red to indicate clipping. Setting "
+"lower than 0.0 dBFS can be useful if any tool in the audio chain has "
+"problems near 0.0 dBFS."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:260
+#, python-brace-format
+msgid ""
+"[Waveform scale]{.dfn}: when waveforms are shown in audio regions, they can "
+"be displayed using a *linear* or a *logarithmic* scale. See [Waveform "
+"display](@@waveform-display)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:263
+#, python-brace-format
+msgid ""
+"[Waveform shape]{.dfn}: when waveforms are shown in audio regions, they can "
+"be displayed using a *traditional* or a *rectified* shape. See [Waveform "
+"display](@@waveform-display)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:267
+msgid "Mixer"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:268
+#, python-brace-format
+msgid "{#preferences-appearance-mixer}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:270
+#, python-brace-format
+msgid "[Mixer Strip]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:271
+msgid ""
+"This table enables (checked) or disables (unchecked) the display of controls"
+" in the [mixer strip](@@audiomidi-mixer-strips). Controls whose display can "
+"be toggled are: **Input**, **Phase Invert**, **Record & Monitor**, "
+"**Solo Iso/Lock**, **Output**, **Comments** and VCA Assigns."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:276
+#, python-brace-format
+msgid ""
+"[Use narrow strips in the mixer for new strips by default]{.dfn} When "
+"enabled, new mixer strips are created in narrow format. When disabled, they "
+"are created in wide format. Existing mixer strips width can be toggled with "
+"the width control at the top left of the mixer strip."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:281
+#, python-brace-format
+msgid ""
+"[Limit inline-mixer-strip controls per plugin :]{.dfn} Whether or not, and "
+"how many, controls each plugin can show in the mixer strip. These mixer-"
+"strip controls are added by checking *plugin context-menu \\> Controls \\> □"
+" control parameter*."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:286
+msgid "Application Bar"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:287
+#, python-brace-format
+msgid "{#preferences-appearance-application-bar}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:289
+#, python-brace-format
+msgid ""
+"[Main Transport Toolbar Items]{.dfn}: this section allows to toggle the "
+"visibility of some elements of the application bar:"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:291
+#, python-brace-format
+msgid ""
+"[Display Record/Punch Options]{.dfn} toggles the visibility of the [punch "
+"and record](@@selection-and-punch-clocks#punch_controls) slice of the "
+"application bar."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:294
+#, python-brace-format
+msgid ""
+"[Display Plugin Delay Compensation Info]{.dfn} toggles the visibility of the"
+" Latency Compensation slice of the application bar."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:296
+#, python-brace-format
+msgid ""
+"[Display Secondary Clock]{.dfn} toggles the visibility of the [secondary "
+"clocks](@@transport-clocks) slice of the application bar."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:298
+#, python-brace-format
+msgid ""
+"[Display Cue Rec/Play Controls]{.dfn} toggles the visibility of the buttons "
+"that enable creating and playing back cue markers."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:300
+#, python-brace-format
+msgid ""
+"[Display Selection Clock]{.dfn} toggles the visibility of the [selection "
+"clocks](@@selection-and-punch-clocks#selection_clocks) slice of the "
+"application bar."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:303
+#, python-brace-format
+msgid ""
+"[Display Navigation Timeline]{.dfn} toggles the visibility of the "
+"[navigation/mini timeline](@@mini-timeline) slice of the application bar."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:306
+#, python-brace-format
+msgid ""
+"[Display Master Level Meter]{.dfn} toggles the visibility of the [selection "
+"clocks](@@other-toolbar-items#mode_selector) slice of the application bar."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:309
+#, python-brace-format
+msgid ""
+"[Display Monitor Section Info]{.dfn} toggles the visibility of the Monitor "
+"Info slice of the application bar."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:311
+#, python-brace-format
+msgid "[Display Action-Buttons]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:312
+#, python-brace-format
+msgid ""
+"[Column *n*]{.dfn} enables or disables the visibility of the six possible "
+"columns of [Lua script buttons](@@other-toolbar-items#mode_selector). Each "
+"columns contains two user-assignable buttons."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:317
+msgid "Size and Scale"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:318
+#, python-brace-format
+msgid "{#preferences-appearance-size-and-scale}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:320
+#, python-brace-format
+msgid "[User Interface Size and Scale]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:321
+#, python-brace-format
+msgid ""
+"[GUI and Font scaling]{.dfn}: allows the display size of most of the text "
+"and buttons in the user interface to be scaled up or down. May require a "
+"restart to take effect."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:324
+#, python-brace-format
+msgid ""
+"[Drag deadzone]{.dfn}: provides broad control over how many pixels the "
+"pointer must move before a drag (or copy-drag) begins."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:327
+msgid "Colors"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:328
+#, python-brace-format
+msgid "{#preferences-appearance-colors}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:330
+#, python-brace-format
+msgid "[Colors]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:331
+#, python-brace-format
+msgid ""
+"[Color Theme]{.dfn} allows to switch between some presets bundled with "
+"Ardour, changing both the palette and items colors, hence styling Ardour all"
+" at once."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:334
+msgid ""
+"The table allows to change the color settings in Ardour by acting on three "
+"parameters:"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:336
+#, python-brace-format
+msgid ""
+"[Items]{.dfn} that allow to choose any color from the palette (see below) to"
+" color a UI element. Clicking on a color sample in the **Color** column "
+"bring up the Palette, to choose from."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:339
+#, python-brace-format
+msgid ""
+"[Palette]{.dfn} that allows to create a set of colors that will be used in "
+"the UI. Using a palette allows for better consistency, instead of picking "
+"\\\"free\\\" colors for each UI element. Clicking on a color patch brings up"
+" a full color selector, to assign this color to this patch of the palette."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:344
+#, python-brace-format
+msgid ""
+"[Transparency]{.dfn} where possible, allows to select, with a slider, the "
+"transparency of the UI element, with 0 (slider to the left) being fully "
+"opaque."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:347
+#, python-brace-format
+msgid ""
+"[Restore Defaults]{.dfn} turns all the palette, item colors and transparency"
+" back to Ardour\\'s default base setting, in case Ardour\\'s appearance has "
+"turned into a toddler\\'s toy."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:350
+#, python-brace-format
+msgid ""
+"[Use color-palette to assign color for new tracks]{.dfn} enables color-"
+"coding of tracks by picking colors from a fixed palette and assigning them "
+"to regions\\' backgrounds and, optionally, to respective faders of tracks "
+"and busses (there is a dedicated setting for that). When disabled, all "
+"regions (and faders) have a neutral gray background."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:356
+#, python-brace-format
+msgid ""
+"[Use color-palette to assign color for new busses]{.dfn} does the same as "
+"the setting above, but with regards to busses."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:358
+#, python-brace-format
+msgid ""
+"[Use color-palette to assign color for new VCA]{.dfn} does the same as the "
+"setting above, but with regards to VCAs."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:361
+msgid "Quirks"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:362
+#, python-brace-format
+msgid "{#preferences-appearance-quirks}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:364
+#, python-brace-format
+msgid ""
+"[Various Workarounds for Windowing Systems]{.dfn}: As Ardour is available on"
+" a number of platforms and windowing systems, some specific workarounds are "
+"sometimes required to provide a smooth experience to the user."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:368
+#, python-brace-format
+msgid ""
+"[Use visibility information provided by your Window Manager/Desktop]{.dfn} "
+"allows the system window manager\\'s rules for the windows visibility to "
+"supersede Ardour\\'s."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:371
+#, python-brace-format
+msgid ""
+"[Show/Hide splash screen instead of setting z-axis stack order]{.dfn}: Hides"
+" the splash instead of re-layering it. This setting requires a restart of "
+"Ardour to take effect."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:374
+#, python-brace-format
+msgid ""
+"[All floating windows are dialogs]{.dfn}: when enabled, Ardour will use type"
+" \\\"Dialog\\\" for all floating windows instead of using type "
+"\\\"Utility\\\" for some of them. This may help usability with some window "
+"managers. This setting requires a restart of Ardour to take effect."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:379
+#, python-brace-format
+msgid ""
+"[Transient windows follow front window.]{.dfn}: when enabled, transient "
+"windows will follow the front window when toggling between the editor and "
+"mixer. This setting requires a restart of Ardour to take effect."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:383
+#, python-brace-format
+msgid ""
+"[Float detached monitor-section window]{.dfn}: as the [monitor "
+"section](@@monitor-section) can be detached from the mixer, this option "
+"makes it a floating window, which may be handled differently by the "
+"windowing system and easier to access."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:387
+#, python-brace-format
+msgid ""
+"[Allow to resize Engine Dialog]{.dfn}: allow to resize the engine dialog "
+"window to work around a bug on some XWayland systems that render this dialog"
+" as blank."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:391
+msgid "Translation"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:392
+#, python-brace-format
+msgid "{#preferences-appearance-translation}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:394
+#, python-brace-format
+msgid "[Internationalization]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:395
+#, python-brace-format
+msgid ""
+"[Use translations]{.dfn} sets if Ardour should use a translated version of "
+"all the messages. The default (unchecked) is English (US). When checked, and"
+" if a language file exists for the system language, this file will be used "
+"to translate Ardour."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:400
+msgid "Regions"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:401
+#, python-brace-format
+msgid "{#preferences-appearance-regions}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:403
+#, python-brace-format
+msgid "[Region Information]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:404
+#, python-brace-format
+msgid ""
+"[Show xrun markers in regions]{.dfn} puts a marker on the region(s) while "
+"recording, when a buffer over/underflow happens."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:406
+#, python-brace-format
+msgid ""
+"[Show cue markers in regions]{.dfn} determines if cue markers, that are "
+"bounded to regions, are displayed or not."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:408
+#, python-brace-format
+msgid ""
+"[Show gain envelopes in audio regions:]{.dfn} sets in which "
+"[modes](@@toolbox) the gain envelope is displayed in audio regions. The gain"
+" envelope is superimposed over the region in the selected modes, and hidden "
+"otherwise for a better legibility."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:414
+#, python-brace-format
+msgid "{#preferences-editor}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:416
+#, python-brace-format
+msgid "[Scroll and Zoom Behaviors]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:417
+#, python-brace-format
+msgid ""
+"[Zoom to mouse position when zooming with scroll wheel]{.dfn}: by default, "
+"Ardour zooms to the [edit point](@@edit-point-control). When this option is "
+"checked, and the zoom is done with []{.kbd .mod1n} + mousewheel, the zoom "
+"will happen at the mouse cursor position regardless of the edit point "
+"chosen."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:422
+#, python-brace-format
+msgid ""
+"[Zoom with vertical drag in rulers]{.dfn} allows, when checked, to click "
+"anywhere in an empty zone of the [ruler](@@ruler) zone and drag up to zoom "
+"in or down to zoom out."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:425
+#, python-brace-format
+msgid ""
+"[Double click zooms to selection]{.dfn} allows by double clicking, to zoom "
+"on the selection, both on the time and tracks axes. If the selection has "
+"been done with []{.kbd .mod1n} or []{.kbd .mod3n}, then this key should "
+"still be pressed when double clicking for this to work, otherwise the first "
+"click breaks the group selection."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:430
+#, python-brace-format
+msgid ""
+"[Update editor window during drags of the summary]{.dfn}: when enabled the "
+"contents of the editor window will redraw the tracks area as the selection "
+"rectangle in the [summary](@@summary) area is moved or resized."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:434
+#, python-brace-format
+msgid ""
+"[Auto-scroll editor window when dragging near its edges]{.dfn} when enabled "
+"will scroll the editor window automatically when dragging a region. This can"
+" make it easier to see where to position the region."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:437
+#, python-brace-format
+msgid ""
+"[Auto-scroll speed when dragging playhead:]{.dfn} chooses how fast the "
+"canvas scrolls when dragging the playhead outside of the visible canvas."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:440
+#, python-brace-format
+msgid ""
+"[Limit zoom & summary view beyond session extents to:]{.dfn} prevents the "
+"zoom out both in the editor and the summary, to show anything past the "
+"chosen time after the end marker, restraining the vision to only useful "
+"content."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:444
+#, python-brace-format
+msgid "[Editor Behaviour]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:445
+#, python-brace-format
+msgid ""
+"[Move relevant automation when audio regions are moved]{.dfn}, when enabled,"
+" causes automation data to stay with a region when the region is moved "
+"inside the playlist. When disabled, the automation is not affected by "
+"movement of regions."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:449
+#, python-brace-format
+msgid ""
+"[Ignore Y-axis click position when adding new automation-points]{.dfn} "
+"allows to create new automation points at the x-position of the mouse, "
+"without using the Y-position as the value, hence creating a new automation "
+"point at its present value."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:453
+#, python-brace-format
+msgid ""
+"[Automation edit cancels auto hide]{.dfn} determines whether automation "
+"lanes that have been automatically shown because of the [Edit \\> Show "
+"Automation Lane on Touch]{.kbd .option} option should be kept visible if the"
+" automation has been touched."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:457
+#, python-brace-format
+msgid ""
+"[Default fade shape:]{.dfn} sets which [fade shape](@@create-region-fades-"
+"and-crossfades) is the default."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:459
+#, python-brace-format
+msgid ""
+"[Regions in edit groups are edited together:]{.dfn} sets the criteria to see"
+" if editing actions apply to tracks grouped together in an group."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:462
+#, python-brace-format
+msgid ""
+"[Layering model:]{.dfn} Ardour allows [layering](@@layering-display) "
+"multiple regions in the same track. This selector defines how these layers "
+"are managed, either manually or by placing the latest on top."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:465
+#, python-brace-format
+msgid "[Split/Separate]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:466
+#, python-brace-format
+msgid ""
+"[After a Separate operation, in Range mode:]{.dfn} determines what should "
+"become of the Range selection after a Separate operation:"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:468
+msgid "Clear the Range Selection: nothing is selected anymore"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:469
+msgid "Preserve the Range Selection: the range selection is kept"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:470
+msgid ""
+"Force-Select the regions under the range: the regions that were in the range"
+" selection are selected in Grab/Object mode"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:472
+#, python-brace-format
+msgid ""
+"[After a Split operation, in Object mode:]{.dfn} determines which, if any, "
+"regions are selected after a split operation. The options are:"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:475
+msgid "Clear the Region Selection: nothing is selected anymore"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:476
+msgid ""
+"Select only the newly-created regions BEFORE the split point: if regions "
+"have been affected by the split, then the regions created by the split "
+"before the split point is selected"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:479
+msgid ""
+"Select only the newly-created regions BEFORE the split point: same as above,"
+" for the regions created after the split point"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:481
+msgid ""
+"Select the newly-created regions: sum of the two above, i.e. all the regions"
+" that are created as a result of the split are selected."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:484
+msgid ""
+"Preserve the existing selection, AND select all newly-created regions: same "
+"as above (all the parts that have been created by the split) plus the "
+"unaffected regions that were selected before the split."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:488
+#, python-brace-format
+msgid "[Region Editing]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:489
+#, python-brace-format
+msgid ""
+"[Region Editing Preference:]{.dfn} this controls whether double-clicking to "
+"edit a region opens a new window or uses the bottom panel of the editor."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:493
+msgid "Snap"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:494
+#, python-brace-format
+msgid "{#preferences-editor-snap}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:496
+#, python-brace-format
+msgid "[General Snap options]{.dfn} :"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:497
+#, python-brace-format
+msgid ""
+"[Snap Threshold (pixels):]{.dfn} is the maximum distance between a snap "
+"anchor and an object for Ardour to force the object to be placed precisely "
+"at that anchor."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:500
+#, python-brace-format
+msgid ""
+"[Approximate Grid/Ruler granularity (pixels):]{.dfn} Ardour tries to show a "
+"reasonable number of grid lines at the current zoom level and in the "
+"available screen estate. This value tells Ardour what the approximate "
+"absolute distance between two closest grid lines should be, so that it "
+"displays the most relevant grid scale to approximately fit this distance."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:506
+#, python-brace-format
+msgid ""
+"[Show \\\"snapped cursor\\\"]{.dfn} If the Edit point is not the playhead, "
+"shows the currently selected Edit point as a blue line, to indicate where "
+"the next editing operation will occur."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:509
+#, python-brace-format
+msgid ""
+"[Snap rubberband selection to grid]{.dfn} makes the highlighted zone created"
+" by an area selection also snap to grid, i.e. the beginning and end of the "
+"resulting selecting box will both be grid anchors."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:512
+#, python-brace-format
+msgid ""
+"[Grid switches to alternate selection for Internal Edit Tools]{.dfn}. Two "
+"levels of grid mode can coexist in Ardour, one for global regions "
+"manipulations, and one for finer, in-region editing (e.g. for placing MIDI "
+"events in a MIDI region). When this option is checked, entering Internal "
+"Edit mode makes the grid mode switch from one mode to the other."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:518
+#, python-brace-format
+msgid ""
+"[Rulers automatically change to follow the Grid mode selection]{.dfn} If "
+"enabled, changing the Grid mode also makes the relevant [ruler](@@ruler) "
+"visible, while hiding the other ones."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:521
+#, python-brace-format
+msgid "[Snap Target Mode]{.dfn}:"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:522
+#, python-brace-format
+msgid ""
+"[When \\\"Snap\\\" is enabled, snap to:]{.dfn} Lists the different possible "
+"anchors to which an object should snap to, among:"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:524
+msgid "Markers"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:525
+msgid "Playhead"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:526
+msgid "Region Sync points"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:527
+msgid "Region Starts"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:528
+msgid "Region Ends"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:529
+msgid "Grid"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:530
+#, python-brace-format
+msgid "[Snap Targets]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:531
+#, python-brace-format
+msgid "[Markers]{.dfn}: whether markers are snap targets"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:532
+#, python-brace-format
+msgid "[Playhead]{.dfn}: whether the playhead is a snap targets"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:533
+#, python-brace-format
+msgid ""
+"[Region Sync Points]{.dfn}: whether region sync points are snap targets"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:535
+#, python-brace-format
+msgid "[Regions Starts]{.dfn}: whether regions starts are snap targets"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:536
+#, python-brace-format
+msgid "[Regions Ends]{.dfn}: whether regions ends are snap targets"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:538
+msgid "Modifiers"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:539
+#, python-brace-format
+msgid "{#preferences-editor-modifiers}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:541
+msgid ""
+"This page allows to choose how things are done in the editor. This is a very"
+" flexible way for Ardour to match an existing workflow, or speed up the "
+"editing process based on the user\\'s most used actions."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:545
+#, python-brace-format
+msgid ""
+"The [Reset to recommended defaults]{.kbd .menu} button at the bottom "
+"provides a way to revert any user made change to its default value."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:548
+msgid "MIDI"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:549
+#, python-brace-format
+msgid "{#preferences-midi}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:551
+#, python-brace-format
+msgid "[Session]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:552
+#, python-brace-format
+msgid ""
+"[Allow non quarter-note pulse]{.dfn}: by default, Ardour understands the "
+"[tempo](@@tempo-and-meter) as the number of quarter notes in a minute. "
+"Checking this option allows to set the tempo based on any division of the "
+"note, from whole to 1/128th. This is reflected in the [Edit Tempo]{.kbd "
+".menu} window (accessed by double clicking a tempo marker) that shows a "
+"\\\"Pulse\\\" menu when this option is checked."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:559
+#, python-brace-format
+msgid ""
+"[Initial program change:]{.dfn} Ardour will send a MIDI program change "
+"message on the `ardour:MMC out` MIDI port when a session is loaded and "
+"whenever this field is changed. A value of -1 means don\\'t send any program"
+" change message."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:563
+#, python-brace-format
+msgid "[Audition]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:564
+#, python-brace-format
+msgid ""
+"[Sound MIDI notes as they are selected in the editor]{.dfn} will play any "
+"selected or added MIDI note when in Draw or Internal Edit modes. The note is"
+" sent as MIDI as if Ardour was playing it with the session, so the "
+"processors and signal routing will be applied."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:568
+#, python-brace-format
+msgid "[Virtual Keyboard]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:569
+#, python-brace-format
+msgid ""
+"[Virtual Keyboard Layout:]{.dfn} selects which (if any) computer keyboard "
+"layout is used to be mapped on the keys of the musical keyboard of the "
+"Virtual Keyboard ([Window \\> Virtual Keyboard]{.kbd .menu})."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:573
+#, python-brace-format
+msgid "[Default Visible Note Range]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:574
+#, python-brace-format
+msgid ""
+"[Default lower visible MIDI note]{.dfn}: this note will be the lowest "
+"visible one on the timeline unless you tweak that by adjusting the vertical "
+"range. E.g. C4 is C on the fourth octave."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:577
+#, python-brace-format
+msgid ""
+"[Default upper visible MIDI note]{.dfn}: this note will be the highest "
+"visible one on the timeline unless you tweak that by adjusting the vertical "
+"range. E.g. B4 is B on the fourth octave."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:580
+#, python-brace-format
+msgid ""
+"[Maximum note height]{.dfn} sets the height of MIDI notes in pixels at "
+"maximum vertical zoom. Attempting to zoom in closer will result in scrolling"
+" the pianoroll up or down."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:583
+#, python-brace-format
+msgid "[MIDI Port Options]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:584
+#, python-brace-format
+msgid ""
+"[MIDI input follows MIDI track selection]{.dfn} allows Ardour to "
+"automatically connect the MIDI input to the selected track. Selecting a "
+"different MIDI track results in Ardour disconnecting the MIDI device from "
+"the former track and connecting it to the newly selected one, so that the "
+"MIDI device is always connected to the selected track. Which MIDI device "
+"will follow selection can be chosen below."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:592
+msgid "MIDI Port Config"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:593
+#, python-brace-format
+msgid "{#preferences-midi-port-config}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:595
+msgid ""
+"This page allows to set options for input and output MIDI devices, such as:"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:598
+#, python-brace-format
+msgid ""
+"[Music Data]{.kbd .menu}: whether Ardour should accept/send note events "
+"from/to selected MIDI device"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:600
+#, python-brace-format
+msgid ""
+"[Control Data]{.kbd .menu}: whether Ardour should accept/send control events"
+" (Control Change, or CC) from/to selected MIDI device"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:602
+#, python-brace-format
+msgid ""
+"[Follow Selection]{.kbd .menu}: whether Ardour should connect this device "
+"only to a selected track (only applicable to input devices)"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:605
+#, python-brace-format
+msgid ""
+"You can also give a more meaningful name to any input and output MIDI device"
+" here. Double-click the name of the device, enter a new name, then press "
+"[Enter]{.kbd} to confirm."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:609
+msgid "Transport"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:610
+#, python-brace-format
+msgid "{#preferences-transport}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:613
+#, python-brace-format
+msgid ""
+"[Prompt for new marker names]{.dfn} when enabled, popup a dialog when a new "
+"[marker](@@working-with-markers) is created. This allows markers to be named"
+" as they are created."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:616
+#, python-brace-format
+msgid ""
+"[Stop at the end of the session]{.dfn} causes the transport to stop during "
+"playback when it reaches the end marker. Behavior during recording is not "
+"changed."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:619
+#, python-brace-format
+msgid ""
+"[Keep record-enable engaged on stop]{.dfn} leaves the global record-enable "
+"engaged after transport is stopped. Does not affect track level record-"
+"enable which is never changed on stop."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:622
+#, python-brace-format
+msgid ""
+"[Reset default speed on stop]{.dfn} when the [Shuttle speed "
+"control](@@transport-bar) is in *wheel* mode, i.e. the transport speed can "
+"be constantly changed, enabling this option makes these changes temporary, "
+"and the transport speed reset each time the transport is stopped."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:627
+#, python-brace-format
+msgid ""
+"[Disable per-track record disarm while rolling]{.dfn}, when enabled, will "
+"not allow the any track\\'s record-enable to be disarmed during record, "
+"preventing accidentally stopping the recording of a take."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:630
+#, python-brace-format
+msgid ""
+"[12dB gain reduction during fast-forward and fast-rewind]{.dfn} when enabled"
+" will reduce the unpleasant increase in perceived volume that occurs when "
+"fast-forwarding or rewinding through some kinds of audio."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:634
+#, python-brace-format
+msgid ""
+"[Rewind/Fast-forward buttons change direction immediately]{.dfn} sets "
+"whether Rewind and Fast-forward transport operations ([Transport \\> "
+"Forward/Rewind]{.kbd .menu}) changes the playback direction and speed "
+"abruptly, or gradually."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:638
+#, python-brace-format
+msgid ""
+"[Allow auto-return after rewind/ffwd operations]{.dfn} if [Auto "
+"return](@@other-toolbar-items#playhead_options)is engaged, sets whether it "
+"applies to rewind and fast-forward operations."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:641
+#, python-brace-format
+msgid ""
+"[Preroll:]{.dfn} sets the duration of the preroll for playing and recording "
+"when using a preroll. Can be a musical duration (in bars) or a duration in "
+"seconds."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:644
+#, python-brace-format
+msgid ""
+"[Create a marker when a MIDI program change is received (and "
+"RECORDING)]{.dfn} allows capturing a MIDI program change when recording from"
+" an external MIDI device."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:647
+#, python-brace-format
+msgid ""
+"[Locate to the next matching scene marker when a MIDI program change is "
+"received (and NOT recording)]{.dfn}: allows moving the playhead to a "
+"previously captured MIDI scene event when received a MIDI program change."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:651
+#, python-brace-format
+msgid ""
+"[Stop transport using the current grid (if any)]{.dfn}: if enabled, stopping"
+" the transport (playback or recording) will happen at the next grid point "
+"instead of immediately."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:654
+#, python-brace-format
+msgid "[Looping]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:655
+#, python-brace-format
+msgid ""
+"[Play loop is a transport mode]{.dfn} changes the behavior of the loop "
+"button, turning it into a toggle. When enabled, the loop button does not "
+"start playback but forces playback to always play the loop. Looping stays "
+"engaged when the transport is stopped. Playback continues where the "
+"transport stopped and continues to loop. When disabled, the loop button "
+"starts playing the loop but stop then cancels loop playback."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:662
+#, python-brace-format
+msgid ""
+"[Loop Fades:]{.dfn} when the transport moves from the end of the loop range "
+"back to the beginning, clicks might be audible. This parameter allows for "
+"adding fades (in, out or cross-) to prevent those clicks."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:666
+#, python-brace-format
+msgid "[Dropout (xrun) Handling]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:667
+#, python-brace-format
+msgid ""
+"[Stop recording when an xrun occurs]{.dfn} will stop the transport when an "
+"xrun occurs during recording, ensuring no audible glitches are recorded."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:670
+#, python-brace-format
+msgid ""
+"[Create markers where xruns occur]{.dfn} will create a new "
+"[marker](@@working-with-markers) when an xrun occurs during recording at the"
+" location of the xrun. This marks where possible xruns might produce audible"
+" glitches."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:674
+#, python-brace-format
+msgid ""
+"[Reset x-runs counter when starting to record]{.dfn}, when enabled, sets the"
+" x-run counter in the [Status bar](@@status-bar) to 0 each time a recording "
+"is started, hence showing only the relevant number of x-run while recording."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:678
+#, python-brace-format
+msgid "[Plugins]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:679
+#, python-brace-format
+msgid ""
+"[Silence plugins when the transport is stopped]{.dfn} when stopping playback"
+" or recording, if this option is checked, the plugins that still emit sound "
+"(reverbs, etc...) will be stopped. If unchecked, the plugins will continue "
+"playing after the transport stop."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:684
+msgid "Chase"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:685
+#, python-brace-format
+msgid "{#preferences-transport-chase}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:687
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:733
+#, python-brace-format
+msgid "[MIDI Machine Control (MMC)]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:688
+#, python-brace-format
+msgid ""
+"[Respond to MMC commands]{.dfn} when enabled Ardour will respond to MIDI "
+"Machine Control commands received on the `ardour:MMC in` MIDI port."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:691
+#, python-brace-format
+msgid ""
+"[Inbound MMC device ID:]{.dfn} is the only device ID Ardour will respond to "
+"when an MMC command is received on the `ardour:MMC in` MIDI port."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:694
+#, python-brace-format
+msgid ""
+"[MMC Fast-wind behavior:]{.dfn} how to respond to the \\\"fast-wind\\\" "
+"command that allows quickly navigating through the timeline."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:696
+#, python-brace-format
+msgid "[Transport Masters]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:697
+#, python-brace-format
+msgid ""
+"[Show Transport Master Window]{.dfn} Opens the Transport masters window, "
+"where all the timecode sources are shown to be selected and/or synchronized;"
+" same as clicking [Window \\> Transport Masters]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:701
+#, python-brace-format
+msgid ""
+"[Match session video frame rate to external timecode]{.dfn} controls the "
+"value of the video frame rate *while chasing* an external timecode source. "
+"When enabled, the session video frame rate will be changed to match that of "
+"the selected external timecode source. When disabled, the session video "
+"frame rate will not be changed to match that of the selected external "
+"timecode source. Instead, the frame rate indication in the main clock will "
+"flash red and Ardour will convert between the external timecode standard and"
+" the session standard."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:711
+msgid "Generate"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:712
+#, python-brace-format
+msgid "{#preferences-transport-generate}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:714
+#, python-brace-format
+msgid "[Linear Timecode (LTC) Generator]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:715
+#, python-brace-format
+msgid ""
+"[Enable LTC generator]{.dfn} when enabled Ardour will output an LTC timecode"
+" signal on its *LTC-out* port. If this option is checked, the two options "
+"below are active:"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:718
+#, python-brace-format
+msgid ""
+"[Send LTC while stopped]{.dfn}, (only available when the previous *Enable "
+"LTC generator* is on) when enabled Ardour will continue to send LTC "
+"information even while the transport (playhead) is not moving."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:722
+#, python-brace-format
+msgid ""
+"[LTC generator level \\[dBFS\\]:]{.dfn} specifies the peak volume of the "
+"generated LTC signal in dbFS. A good value is 0dBu=−18dbFS in an EBU "
+"calibrated system."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:725
+#, python-brace-format
+msgid ""
+"[LTC Output Port:]{.dfn} selects to which port (if any) the LTC generator "
+"will be connected by default."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:727
+#, python-brace-format
+msgid "[MIDI Time Code (MTC) Generator]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:728
+#, python-brace-format
+msgid ""
+"[Enable MTC Generator]{.dfn} when enabled Ardour will generate MIDI time "
+"code on the `ardour:MTC out` MIDI port."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:730
+#, python-brace-format
+msgid ""
+"[Max MTC varispeed (%):]{.dfn} MIDI time code generation will be disabled "
+"when the transport speed is greater than normal speed plus this percentage "
+"or less than normal minus this percentage."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:734
+#, python-brace-format
+msgid ""
+"[Send MMC commands]{.dfn} when enabled Ardour will send MIDI Machine Control"
+" commands on the `ardour:MMC out` MIDI port."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:736
+#, python-brace-format
+msgid ""
+"[Outbound MMC device ID:]{.dfn} is the MIDI device ID Ardour will use when "
+"it sends MMC commands."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:738
+#, python-brace-format
+msgid "[MIDI Beat Clock (Mclk) Generator]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:739
+#, python-brace-format
+msgid ""
+"[Enable Mclk generator]{.dfn} when enabled Ardour will generate a (tempo "
+"dependent) beat clock at a rate of 24 pulses per quarter note on the "
+"`ardour:MIDI clock out` port."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:743
+msgid "Plugins"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:744
+#, python-brace-format
+msgid "{#preferences-plugins}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:746
+msgid ""
+"The content of this preference page varies heavily between versions or "
+"Ardour: both the platform and the build-time options can make Ardour support"
+" some types of plugins and not others. While this documentation tries to "
+"show all possible options, most systems will only show a subset of the "
+"options hereunder, e.g. AudioUnits are macOS only..."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:752
+#, python-brace-format
+msgid "[Scan/Discover]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:753
+#, python-brace-format
+msgid ""
+"[Scan for Plugins]{.dfn} will initiate an immediate scan of the system for "
+"available plugins. Useful to get a newly installed plugin recognised by "
+"Ardour."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:756
+#, python-brace-format
+msgid ""
+"[Scan Time Out]{.dfn} sets the time that Ardour will try to find any plugins"
+" in known paths until it gives up."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:759
+#, python-brace-format
+msgid ""
+"[Scan for \\[new\\] Plugins on Application Start]{.dfn} When enabled new "
+"plugins are searched, tested and added to the cache index on application "
+"start. When disabled new plugins will only be available after triggering a "
+"\\'Scan\\' manually."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:763
+#, python-brace-format
+msgid ""
+"[Always Display Plugin Scan Progress]{.dfn} When enabled a popup window "
+"showing plugin scan progress is displayed for indexing (cache load) and "
+"discovery (detect new plugins)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:766
+#, python-brace-format
+msgid ""
+"[Verbose Plugin Scan]{.dfn}: adds information about the plugin in the [Log "
+"window](@@status-bar)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:768
+#, python-brace-format
+msgid ""
+"[Open Plugin manager window when missing plugins are found]{.dfn}: when "
+"enabled, the Plugin Manager is displayed at session load if the session "
+"contains any plugins that are missing, or plugins have been updated and "
+"require a rescan."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:772
+#, python-brace-format
+msgid ""
+"[Make new plugins active]{.dfn}: when enabled, any plugin added to a track "
+"will be in active mode. If unchecked, the plugins will be added in inactive "
+"mode by default, hence have no processing effect on the track/bus."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:776
+#, python-brace-format
+msgid ""
+"[Setup Sidechain ports when loading plugin with aux inputs]{.dfn}: when "
+"enabled, Ardour will automatically create sidechain ports for plugins that "
+"have sidechain inputs and leave them for the user to connect in the Pin "
+"Configuration dialog (see the [Sidechaining](/signal-routing/sidechaining/) "
+"chapter)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:781
+#, python-brace-format
+msgid "[LV1/LV2]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:782
+#, python-brace-format
+msgid ""
+"[Conceal LADSPA (LV1) Plugins if matching LV2 exists]{.dfn} When enabled, "
+"gives precedence to the LV2 (more up-to-date) version of a plugin over its "
+"LV1 version, if both exists."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:785
+#, python-brace-format
+msgid "[Instrument]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:786
+#, python-brace-format
+msgid ""
+"[Ask to replace existing instrument plugin]{.dfn}: if a MIDI track already "
+"has an instrument (i.e. MIDI to audio converter of some sort) and this "
+"option is checked, Ardour will detect it and offer to replace the existing "
+"instrument with the newly added one, avoiding a possible conflict."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:791
+#, python-brace-format
+msgid ""
+"[Interactively configure instrument plugins on insert]{.dfn}: when inserting"
+" a multichannel instrument plugin, if this option is checked, prompts the "
+"user for the channel configuration for this plugin."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:795
+#, python-brace-format
+msgid "[Statistics]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:796
+#, python-brace-format
+msgid ""
+"[Reset Statistics]{.dfn}: clears the statistics used to determine the most "
+"used and most recently used plugins."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:798
+#, python-brace-format
+msgid ""
+"[Plugin chart (use-count) length:]{.dfn} In the Mixer view\\'s [favorite "
+"plugins](@@favorite-plugins-window) section, determines how many plugins are"
+" displayed when in *Top-10 Plugins* mode."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:801
+#, python-brace-format
+msgid ""
+"[Plugin recent list length:]{.dfn} Same as above, when in *Recent Plugins* "
+"mode."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:804
+msgid "GUI"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:805
+#, python-brace-format
+msgid "{#preferences-plugins-gui}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:807
+#, python-brace-format
+msgid "[Plugin GUI]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:808
+#, python-brace-format
+msgid ""
+"[Automatically open the plugin GUI when adding a new plugin]{.dfn} shows the"
+" plugins GUI as soon as it is added to the processing box. If unchecked, the"
+" plugin will be added in the processor box but the GUI will only be shown "
+"when [double clicking]{.kbd .mouse} it."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:812
+#, python-brace-format
+msgid ""
+"[Automatically open instrument plugin GUI when adding a new MIDI "
+"Track/Bus]{.dfn}: Ardour defaults to automatically showing instrument plugin"
+" GUIs when new tracks/busses with instruments are added. If multiple tracks "
+"are added, Ardour will only show the GUI for the first one. This setting "
+"allows you to opt out of that behavior."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:818
+#, python-brace-format
+msgid ""
+"[Show only one plugin window at a time]{.dfn}: when enabled, only one plugin"
+" window will be displayed on the screen; when disabled, you can open as many"
+" plugin windows as you like."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:821
+#, python-brace-format
+msgid ""
+"[Closing a Plugin GUI Window]{.dfn}: this allows users deciding how Ardour "
+"should treat plugin windows aftre closing them. Hiding means a complex "
+"plugin window can be re-opened fast because it\\'s saved in memory, but it "
+"uses system resources. Destroying means the window isn\\'t saved, which "
+"frees up system resources, however some plugins will take longer to showup "
+"on the screen."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:827
+#, python-brace-format
+msgid "[Mixer Strip Inline Display]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:828
+#, python-brace-format
+msgid ""
+"[Show Plugin Inline Display on Mixer strip by default]{.dfn} allows Ardour "
+"to show, in the [mixer strips](@@audiomidi-mixer-strips), a visual rendering"
+" of the effect. These Inline Display are a special feature of Ardour, so not"
+" all plugins are able to show this display. Most of Ardour\\'s [own "
+"plugins](@@bundled-plugins) have an Inline Display. At any time, the "
+"plugin\\'s inline display can be toggled on or off by []{.kbd .mod3n}double-"
+"clicking it."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:835
+#, python-brace-format
+msgid ""
+"[Don\\'t automatically open the plugin GUI when the plugin has an inline "
+"display mode]{.dfn}: this option, available only if [Automatically open the "
+"plugin GUI when adding a new plugin]{.kbd .option} is checked, supercedes it"
+" and hides the plugin GUI at creation if it has an Inline Display, like "
+"Ardour\\'s own `ACE *` plugins."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:841
+#, python-brace-format
+msgid "[VST3 UI]{.dfn}:"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:842
+#, python-brace-format
+msgid ""
+"[Automatically show \\'Micro Edit\\' tagged controls on the mixer-"
+"strip:]{.dfn} displays the plugin\\'s UI directly inside each mixer strip "
+"(inline), if the plugin has a \\'Micro Edit\\' [tag]{hreg=\"@@plugin-"
+"selector\"}."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:846
+#, python-brace-format
+msgid ""
+"[VST3 Knob Mode:]{.dfn} Enforce a knob mode for VST3 plugins: use plugin "
+"default or switch between linear (depends on vertical movement) and two "
+"variation of circular, with and without a jump to a clicked position."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:851
+msgid "VST"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:852
+#, python-brace-format
+msgid "{#preferences-plugins-vst}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:854
+#, python-brace-format
+msgid "[VST]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:855
+#, python-brace-format
+msgid ""
+"[Enable Mac VST2 support (requires restart or re-scan)]{.dfn} makes a MacOs "
+"system able to run VST-Mac plugins. As stated, a new scan for plugins is "
+"required, be it manually or by restarting Ardour."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:858
+#, python-brace-format
+msgid ""
+"[Enable Linux VST2 support (requires restart or re-scan)]{.dfn} makes a "
+"Linux system able to run VST2 plugins."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:860
+#, python-brace-format
+msgid ""
+"[Enable VST3 support (requires restart or re-scan)]{.dfn} makes any system "
+"able to run VST3 plugins."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:862
+#, python-brace-format
+msgid "[VST 2.x]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:863
+#, python-brace-format
+msgid ""
+"[VST 2 Cache:]{.dfn} Clicking the [Clear]{.kbd .menu} button removes all VST"
+" plugins from the list of plugins available to be inserted into the "
+"processor box. A new VST plugin scan is then required."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:866
+#, python-brace-format
+msgid ""
+"[VST 2 Ignorelist:]{.dfn} Clicking the [Clear]{.kbd .menu} button makes "
+"ignored VST plugins available to be added to the processor box."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:869
+#, python-brace-format
+msgid ""
+"[Linux VST2 Path:]{.dfn} Clicking the [Edit]{.kbd .menu} button pops up a "
+"dialog to manage the directories that will be searched for Linux VST "
+"plugins. When modified, Ardour will offer to scan those paths for plugins."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:873
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:878
+#, python-brace-format
+msgid "[Path:]{.dfn} are the paths chosen above."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:874
+#, python-brace-format
+msgid ""
+"[Windows VST Path:]{.dfn} Clicking the [Edit]{.kbd .menu} button pops up a "
+"dialog to manage the directories that will be searched for Windows VST "
+"plugins. When modified, Ardour will offer to scan those paths for plugins."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:879
+#, python-brace-format
+msgid "[VST 3]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:880
+#, python-brace-format
+msgid "[VST 3 Cache:]{.dfn} Same as above, for VST 3"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:881
+#, python-brace-format
+msgid "[VST 3 Ignorelist:]{.dfn} Same as above, for VST 3"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:882
+#, python-brace-format
+msgid ""
+"[Additional VST3 Path:]{.dfn} The VST 3 specs clearly define where the host "
+"application should look for plugins. Although Ardour provides a way to "
+"search other directories for plugin, it is out of spec and not recommended."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:886
+#, python-brace-format
+msgid "[VST2/VST3]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:887
+#, python-brace-format
+msgid ""
+"[Conceal VST2 Plugin if matching LV3 exists:]{.dfn} When enabled, gives "
+"precedence to the VST3 (more up-to-date) version of a plugin over its VST2 "
+"version, if both exists."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:891
+msgid "Audio Unit"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:892
+#, python-brace-format
+msgid "{#preferences-plugins-audio_unit}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:894
+#, python-brace-format
+msgid "[Audio Unit]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:895
+#, python-brace-format
+msgid ""
+"[Enable Audio Unit support (requires restart or re-scan)]{.dfn} When "
+"enabled, new AU plugins are searched, tested and added to the cache index on"
+" application start. When disabled, new plugins will only be available after "
+"triggering a \\'Scan\\' manually."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:899
+#, python-brace-format
+msgid ""
+"[AU Cache:]{.dfn} Clicking the [Clear]{.kbd .menu} button removes all AU "
+"plugins from the list of plugins available to be inserted into the processor"
+" box. A new AU plugins scan is then required."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:902
+#, python-brace-format
+msgid ""
+"[AU Ignorelist:]{.dfn} Clicking the [Clear]{.kbd .menu} button makes ignored"
+" AU plugins available to be added to the processor box."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:905
+msgid "Monitoring"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:906
+#, python-brace-format
+msgid "{#preferences-monitoring}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:908
+#, python-brace-format
+msgid "[Monitoring]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:909
+#, python-brace-format
+msgid ""
+"[Record monitoring handled by:]{.dfn} determines whether Ardour provides "
+"monitoring of incoming audio or whether monitoring is provided by hardware. "
+"See [Monitoring](@@monitoring) for more information."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:913
+#, python-brace-format
+msgid ""
+"[Auto Input does \\'talkback\\']{.dfn} when enabled, the [Transport \\> Auto"
+" Input]{.kbd .option} option also sets the tracks to monitor its audio input"
+" when transport is not rolling."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:916
+#, python-brace-format
+msgid ""
+"[Solo]{.dfn} contains settings that affect the use of [solo, "
+"muting](@@muting-and-soloing), and [panning](@@panning)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:918
+#, python-brace-format
+msgid ""
+"[Solo controls are Listen controls]{.dfn}: when enabled, the soloed track is"
+" soloed only on the monitor bus, the master fader mix is not affected by the"
+" solo. This option can also be set by enabling pre-fader listen or after-"
+"fader listen in the **Mixer** monitor section."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:923
+#, python-brace-format
+msgid ""
+"[Exclusive solo]{.dfn} when enabled will only solo the last track selected "
+"for solo. Previously soloed tracks will be un-soloed. This setting is also "
+"available from the **Mixer** monitor section."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:926
+#, python-brace-format
+msgid ""
+"[Show solo muting]{.dfn} when enabled outlines the mute button on tracks and"
+" busses when another track is soloed."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:928
+#, python-brace-format
+msgid ""
+"[Soloing overrides muting]{.dfn} when enabled allows a track to be heard "
+"when it is soloed while muted. This setting is also available from the "
+"**Mixer** monitor section."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:931
+#, python-brace-format
+msgid ""
+"[Solo-in-place mute cut (dB):]{.dfn} sets the attenuation of the other "
+"tracks when another track is soloed in place. This setting is also available"
+" from the **Mixer** monitor section. The default is \\\"−inf\\\" for −∞, "
+"meaning the other tracks are totally muted."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:935
+#, python-brace-format
+msgid ""
+"[Listen Position:]{.dfn} determines what is listened to when the solo "
+"controls are used as listen controls. The options are after-fader or pre-"
+"fader."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:938
+#, python-brace-format
+msgid ""
+"[PFL signals come from:]{.dfn} determines whether the pre-fader listen "
+"position is before or after the pre-fader processors."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:940
+#, python-brace-format
+msgid ""
+"[AFL signals come from:]{.dfn} determines whether the after-fader listen "
+"position is before or after the after-fader processors."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:943
+msgid "Signal Flow"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:944
+#, python-brace-format
+msgid "{#preferences-signal_flow}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:946
+#, python-brace-format
+msgid "[Master]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:947
+#, python-brace-format
+msgid ""
+"[Enable master-bus output gain control]{.dfn} adds a gain-stage to the "
+"master-bus and a Loudness Analyzer & Normalizer button that calculates the "
+"Loudness (LUFS) of the session (or a range selection), and normalizes the "
+"loudness according to various standards."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:952
+#, python-brace-format
+msgid ""
+"[I/O Resampler (vari-speed) quality]{.dfn}: resampling on the fly during "
+"playback or recording takes time and thus introduces latency. This setting "
+"accommodates for that and introduces latency predictably and consistently. "
+"Each preset matches a particular level of resampling quality. Restarting "
+"audio engine is required after changing this setting."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:958
+#, python-brace-format
+msgid ""
+"[Default Track / Bus Muting Options]{.dfn} sets the muting options for a "
+"newly created tracks or bus. The mute options for an existing track or bus "
+"are changed by the right-click context menu on a mute button."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:961
+#, python-brace-format
+msgid ""
+"[Mute affects pre-fader sends]{.dfn} when enabled pre-fader sends will be "
+"muted by default."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:963
+#, python-brace-format
+msgid ""
+"[Mute affects post-fader sends]{.dfn} when enabled post-fader sends will be "
+"muted by default."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:965
+#, python-brace-format
+msgid ""
+"[Mute affects control outputs]{.dfn} when enabled control outputs are muted "
+"by default."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:967
+#, python-brace-format
+msgid ""
+"[Mute affects main outputs]{.dfn} when enabled main outputs are muted by "
+"default."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:969
+#, python-brace-format
+msgid "[Send Routing]{.dfn} affects [aux and external sends](@@aux-sends)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:970
+#, python-brace-format
+msgid ""
+"[Link panners of Aux and External Sends with main panner by default]{.dfn} "
+"when enabled, sends follow the channel panner. When disabled, sends can "
+"panned independently of the channel panner and fader. Double clicking the "
+"send in the processor box toggles the main panner and fader between the aux "
+"send and the channel."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:975
+#, python-brace-format
+msgid "[Audio Regions]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:976
+#, python-brace-format
+msgid ""
+"[Replicate missing region channels]{.dfn}: if a track is N-channel, and the "
+"region has fewer channels, this option copies the existing channel\\'s data "
+"for this non-existent one. If left unchecked, the missing channels will stay"
+" silent."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:980
+#, python-brace-format
+msgid "[Track and Bus Connections]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:981
+#, python-brace-format
+msgid ""
+"[Auto-connect main output (master or monitor) bus to physical ports]{.dfn} "
+"auto-connects the outputs to the first N physical ports. In a session "
+"without a [monitor section](@@monitor-section), the master-bus is connected "
+"to the system\\'s playback ports, and if a monitor section exists, the "
+"monitor-bus\\' output are connected."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:986
+#, python-brace-format
+msgid ""
+"[Connect track inputs:]{.dfn} allows to choose when a new track is created "
+"whether its inputs will be automatically connected to the physical inputs of"
+" the system or not (hence the user has to manually connect it)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:990
+#, python-brace-format
+msgid ""
+"[Connect track and bus outputs:]{.dfn} allows to choose, for any new track "
+"or bus created, whether its output will automatically be connected to the "
+"master bus, directly to the physical outputs or to nothing (the user has to "
+"manually connect it)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:994
+#, python-brace-format
+msgid ""
+"[Use \\'Strict-I/O\\' for new tracks or busses]{.dfn} determines the default"
+" choice for the [signal flow](@@trackbus-signal-flow) of a newly created "
+"track or bus. This can be overridden in the [Add Track/Bus/VCA](@@adding-"
+"tracks-busses-and-vcas) dialog"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:999
+msgid "Metronome"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1000
+#, python-brace-format
+msgid "{#preferences-metronome}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1002
+#, python-brace-format
+msgid ""
+"[Metronome]{.dfn} handles the way Ardour\\'s metronome is played when "
+"enabled in the [Transport Bar](@@transport-bar)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1004
+#, python-brace-format
+msgid ""
+"[Emphasis on first beat]{.dfn} plays a different sound when the first beat "
+"is played (e.g. 1/4 in 4/4, 1/3 in 3/4,...). When unchecked, all the beats "
+"are indistinguishable."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1007
+#, python-brace-format
+msgid ""
+"[Use built-in default sounds]{.dfn} when checked, uses Ardour\\'s own sounds"
+" for the metronome click. Unchecking this allows to set some custom sounds "
+"below."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1010
+#, python-brace-format
+msgid ""
+"[Audio file:]{.dfn} selects an audio file for the beats, in any "
+"[format](@@supported-file-formats) Ardour supports."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1012
+#, python-brace-format
+msgid ""
+"[Emphasis audio file:]{.dfn} in conjunction with [Emphasis on first "
+"beat]{.kbd .option}, selects an audio file for the first beats of each bar."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1015
+#, python-brace-format
+msgid ""
+"[Gain level:]{.dfn} allows the metronome\\'s click sounds to be boosted or "
+"attenuated."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1017
+#, python-brace-format
+msgid "[Options]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1018
+#, python-brace-format
+msgid ""
+"[Enable Metronome only while recording]{.dfn}: when enabled, the metronome "
+"will remain silent unless Ardour is recording."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1021
+msgid "Control Surfaces"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1022
+#, python-brace-format
+msgid "{#preferences-control_surfaces}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1024
+msgid "This tab contains settings for [control surfaces](@@control-surfaces)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1026
+#, python-brace-format
+msgid ""
+"It lists all the Control Surface protocols Ardour knows. To enable a "
+"[Control Surface Protocol]{.dfn}, the [Enable]{.kbd .option} checkbox next "
+"to its name should be ticked. Editing the settings related to this protocol "
+"can be done by double-clicking its name or clicking the [Show protocol "
+"settings]{.kbd .menu} (only for Generic MIDI and Open Sound Control)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1033
+msgid "Metering"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1034
+#, python-brace-format
+msgid "{#preferences-metering}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1036
+#, python-brace-format
+msgid "[Metering]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1037
+#, python-brace-format
+msgid ""
+"[Peak hold time:]{.dfn} allows the meter to keep displaying the highest "
+"signal level for a period of time before reverting to showing the actual "
+"instantaneous value (unless an even higher peak occurs). The longer this "
+"time is, the easier it is to spot peaks, at the expense of instantaneous "
+"accuracy."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1042
+#, python-brace-format
+msgid ""
+"[DPM fall-off:]{.dfn} describes how fast the Digital Peak Meters can go from"
+" a high value to a lower one. Faster values are more accurate but less "
+"readable."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1045
+#, python-brace-format
+msgid ""
+"[Meter line-up level; 0 dBu:]{.dfn} chooses a standard for the conversion "
+"between dBFS (Full Scale) which represent the numeric signal level, and dBu "
+"which represents the analog signal level. This value is used to configure "
+"meter-marks and color knee-points, or set the reference levels for various "
+"meter-types."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1050
+#, python-brace-format
+msgid ""
+"[IEC1/DIN Meter line-up level; 0 dBu:]{.dfn} sets the reference level for "
+"the IEC1/DIN Meter"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1052
+#, python-brace-format
+msgid ""
+"[VU Meter standard:]{.dfn} selects which standard to use for the zero value "
+"of the vu-meters, i.e. the analog dBu value that will show as 0 on the VU-"
+"meter."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1055
+#, python-brace-format
+msgid ""
+"[Peak indicator threshold \\[dBFS\\]:]{.dfn} at that value and over, the "
+"signal will make the peak meter to turn red, indicating a level too high."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1058
+#, python-brace-format
+msgid ""
+"[Default Meter Types]{.dfn} sets the default meters when creating a session "
+"or track. These meters can be changed afterwards by [right]{.kbd "
+".mouse}-clicking a meter."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1061
+#, python-brace-format
+msgid ""
+"[Default Meter Type for Master Bus:]{.dfn} defines which kind of "
+"[meter](@@metering-in-ardour) will be used when creating a new session (does"
+" not apply to the current session)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1064
+#, python-brace-format
+msgid ""
+"[Default Meter Type for busses:]{.dfn} defines which kind of meter will be "
+"used when creating a new bus (applies to the bus created after changing the "
+"value)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1067
+#, python-brace-format
+msgid "[Default Meter Type for tracks:]{.dfn} same as above, for tracks."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1068
+#, python-brace-format
+msgid "[Region Analysis]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1069
+#, python-brace-format
+msgid ""
+"[Enable automatic analysis of audio]{.dfn} generates the transient values "
+"(used in e.g. the [Rhythm Ferret](@@rhythm-ferret)) automatically. When "
+"unchecked, the transient values will be generated on demand."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1074
+msgid "Performance"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1075
+#, python-brace-format
+msgid "{#preferences-performance}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1077
+#, python-brace-format
+msgid "[DSP CPU Utilization]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1078
+#, python-brace-format
+msgid ""
+"[Signal processing uses:]{.dfn} sets an upper limit on how many CPU cores or"
+" processors can be used to signal processing. By default Ardour uses all but"
+" one (leaving one core for the GUI, and other tasks)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1082
+#, python-brace-format
+msgid ""
+"[Power Management, CPU DMA latency: ]{.dfn} modern processors try to "
+"aggressively transition to power saving when idle, even for a few "
+"microseconds, hurting realtime performance by needing to wake to a more "
+"active state. This setting counters this behaviour by setting a maximum "
+"response time while low latency operation is desired. [0]{.kbd .menu} is the"
+" fastest response time."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1088
+#, python-brace-format
+msgid ""
+"[CPU/FPU Denormals]{.dfn} are a specific type of very small numbers that can"
+" cause issues with CPU consumption when using some plugins in some "
+"circumstances. Ardour provides two methods of handling the issue. Trying "
+"different combinations of these settings may minimize CPU consumption."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1093
+#, python-brace-format
+msgid ""
+"[Use DC bias to protect against denormals]{.dfn} adds a small constant value"
+" to numbers to move the numbers away from zero."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1095
+#, python-brace-format
+msgid ""
+"[Processor handling:]{.dfn}, if the computer\\'s hardware supports it, "
+"offers two methods that can be used individually or combined. Flush to zero "
+"and denormals are zero."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1098
+#, python-brace-format
+msgid ""
+"[Disk I/O Buffering]{.dfn} settings determine how many seconds of audio off "
+"of disk will be buffered in memory. Longer settings reduce the risk of "
+"buffer under-runs but consume more memory."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1101
+#, python-brace-format
+msgid ""
+"[Preset:]{.dfn} will automatically choose the values for the playback and "
+"recording buffer based on the chosen size of the session. The **Custom** "
+"option allows to manually select the buffers with the two sliders below."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1105
+#, python-brace-format
+msgid ""
+"[Playback (seconds of buffering):]{.dfn} sets how many seconds of audio "
+"Ardour will buffer during playback."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1107
+#, python-brace-format
+msgid ""
+"[Recording (seconds of buffering):]{.dfn} sets how many seconds of audio "
+"Ardour will buffer during recording."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1109
+#, python-brace-format
+msgid "[Memory Usage]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1110
+#, python-brace-format
+msgid ""
+"[Waveform image cache (megabytes):]{.dfn} sets the maximum amount of ram "
+"that can be used to store the images representing the waveforms in the "
+"editor. Past this amount, the images will be regenerated when needed, which "
+"can significantly decrease the system\\'s performance."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1114
+#, python-brace-format
+msgid "[Automation]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1115
+msgid ""
+"**Thinning factor** ranges from 0 to 1000 with larger values sending fewer "
+"automation changes. Thinning is like lossy audio compression, removing data "
+"that is less likely to be noticed, although the more is removed, the more "
+"likely the loss will be noticed. The advantage to thinning is reduced CPU "
+"usage."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1120
+msgid ""
+"**Automation sampling interval** ranges from 1 to 1000 ms. Determines how "
+"frequently the automation input is sampled. The shorter the interval the "
+"higher the accuracy but also the higher the CPU requirements."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1124
+#, python-brace-format
+msgid "[Automatables]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1125
+#, python-brace-format
+msgid ""
+"[Limit automatable parameters per plugin]{.dfn}: as some plugins "
+"(synthesizers, ...) have a lot of parameters, and those parameters can be "
+"automated by Ardour, checking this will limit the number of parameters that "
+"are listed as automatable, hence making the lists shorter and the GUI more "
+"responsive."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1131
+msgid "Video"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1132
+#, python-brace-format
+msgid "{#preferences-video}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1134
+#, python-brace-format
+msgid "[Video Server]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1135
+#, python-brace-format
+msgid ""
+"[Show Video Server Startup Dialog]{.dfn}: when using video inside Ardour, "
+"this video is accessed via Xjadeo from a source file through a Video Server."
+" This options shows the server\\'s startup dialog (useful for debugging a "
+"malfunctioning video)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1139
+#, python-brace-format
+msgid ""
+"[Advanced Setup (remote video server)]{.dfn} can be used when the setup is "
+"more complex than opening a local file with Ardour. The tools used behind "
+"the scene by Ardour allow a lot of flexibility, so for a competent user, the"
+" options below are provided to access a distant file (i.e. on another "
+"machine). The default options for the two following fields "
+"(\\\"http://localhost:1554\\\" and \\\"/\\\") are suitable for local files."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1146
+#, python-brace-format
+msgid ""
+"[Video Server URL:]{.dfn} Base URL of the video server delivering the video "
+"through the network (`http://IP-or-address:port`)."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1148
+#, python-brace-format
+msgid ""
+"[Video folder]{.dfn} is the server\\'s local path to the document-root, i.e."
+" the files that can be delivered by the server."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1150
+#, python-brace-format
+msgid "[Video Monitor]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1151
+#, python-brace-format
+msgid ""
+"[Custom Path to Video Monitor (xjadeo) - leave empty for default:]{.dfn} "
+"Ardour bundles offer xjadeo bundled, so it should run flawlessly. Though, "
+"for custom builds or if a newer version of xjadeo is available, one can "
+"specify a path to the wanted version of xjadeo."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1157
+msgid "Triggering"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1158
+#, python-brace-format
+msgid "{#preferences-triggering}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1160
+#, python-brace-format
+msgid "[Triggering]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1161
+#, python-brace-format
+msgid ""
+"[Default trigger input]{.dfn}: this is where you choose a MIDI device that "
+"will send notes to trigger boxes in the Cue window. This is typically a grid"
+" controller like monome, Novation Launchpad, Ableton Push etc."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1165
+#, python-brace-format
+msgid "[Clip Library]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1166
+#, python-brace-format
+msgid ""
+"[User writable Clip Library]{.dfn}: this is a folder where your custom "
+"reusable clips will be saved to."
+msgstr ""
+
+#: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1168
+#, python-brace-format
+msgid ""
+"[Reset Clip Library Dir]{.dfn}: this will reset the location of your custom "
+"reusable clips to a default location."
+msgstr ""

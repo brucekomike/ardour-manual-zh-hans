@@ -1,0 +1,98 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:1
+msgid "Waveform display"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:2
+#, python-brace-format
+msgid ""
+"The display of [waveforms]{.dfn} (or, more correctly, [peak "
+"envelopes]{.dfn}, since the actual waveform is only visible at the highest "
+"zoom levels) is configurable via the [Edit \\> Preferences \\> Appearance "
+"\\> Editor]{.kbd .menu} dialog, to support different use cases and user "
+"preferences. The following options are available:"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:10
+msgid "Show waveforms in regions"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:10
+msgid ""
+"By default, Ardour draws waveforms within audio regions. Disable this option"
+" to hide them."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:14
+msgid "Waveform scale"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:14
+msgid "Linear"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:14
+#, python-brace-format
+msgid ""
+"This is the traditional [linear]{.dfn} (1:1) display of the peak envelope, "
+"or, at higher zoom levels, the individual samples."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:23
+msgid "Logarithmic"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:23
+#, python-brace-format
+msgid ""
+"Alternatively, a [logarithmic]{.dfn} display of the peak envelope can be "
+"used. This will give a better idea of program loudness (it is similar to "
+"dBs) and plot soft passages more clearly, which is useful for soft "
+"recordings or small track height."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:38
+msgid "Waveform shape"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:38
+msgid "Traditional"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:38
+#, python-brace-format
+msgid ""
+"The [zero]{.dfn} line appears in the middle of the display and waveforms "
+"appear as positive and negative peaks above *and* below."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:47
+msgid "Rectified"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:47
+msgid ""
+"The zero line appears at the bottom of the display and waveforms appear as "
+"absolute peaks *above* the line only."
+msgstr ""

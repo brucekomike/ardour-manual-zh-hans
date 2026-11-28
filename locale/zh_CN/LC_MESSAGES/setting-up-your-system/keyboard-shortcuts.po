@@ -1,0 +1,216 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:1
+msgid "Keyboard Shortcuts"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:2
+#, python-brace-format
+msgid ""
+"The [Keyboard Shortcuts]{.kbd .window} dialog allows easily redefining "
+"existing keyboard shortcuts to operations and creating new ones."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:5
+#, python-brace-format
+msgid ""
+"![Keyboard "
+"Shortcuts](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/keyboard-"
+"shortcuts-window.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:5
+msgid "KeyboardShortcuts"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:8
+#, python-brace-format
+msgid ""
+"A thematic list of the default keyboard shortcuts in Ardour can be found in "
+"the [Appendix](@@default-shortcuts), but the [Print Bindings (to your web "
+"browser)]{.kbd} button show an up-to-date list of the current keyboard "
+"bindings, with customization, nicely laid out by theme and alphabetical."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:14
+msgid "Contexts and Subcontexts"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:15
+#, python-brace-format
+msgid "{#contexts-subcontexts}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:17
+#, python-brace-format
+msgid ""
+"The important concept to understand here is that the same shortcut can be "
+"used for different operations in different contexts. E.g. in the "
+"[Editor]{.dfn} context, the [T]{.kbd} key switches on the [Stretch]{.dfn} "
+"mode to time-stretch clips on the canvas. However, in the MIDI Step Entry "
+"context, [T]{.kbd} inserts an F-sharp note. The contexts are represented by "
+"tabs in this dialog, e.g. Editor, MIDI, Recorder, etc."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:25
+#, python-brace-format
+msgid ""
+"Inside every tab, features are grouped into [subcontexts]{.dfn} that can be "
+"expanded or collapsed by clicking the triangular-shaped button to the left "
+"of the name of each subcontext. E.g. the \\'Snap\\' subcontext lists all "
+"snapping units, while the \\'Region\\' subcontext lists all actions "
+"accessible via the right-click menu."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:31
+#, python-brace-format
+msgid ""
+"The [Search]{.dfn} function at the bottom of the dialog works within the "
+"currently selected context/tab only. If a search returned zero results, "
+"switching to a different context is a viable solution to locating the action"
+" of interest."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:36
+msgid "Setting New Shortcuts"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:37
+#, python-brace-format
+msgid "{#setting-new}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:39
+#, python-brace-format
+msgid ""
+"Once an action of interest is located in the list, all it takes to set a "
+"keybinding to it is selecting the action in the list, then pressing the "
+"sequence of keys. The newly defined keybinding will immediately show up in "
+"the [Shortcut]{.dfn} column."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:44
+msgid "Redefining Existing Shortcuts"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:45
+#, python-brace-format
+msgid "{#redefining-existing}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:47
+#, python-brace-format
+msgid ""
+"An existing shortcut to an action can easily be replaced with a different "
+"one by selecting the action and pressing a new sequence of keys. The newly "
+"defined keybinding will immediately show up in the [Shortcut]{.dfn} column."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:52
+msgid "Handling Collisions"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:54
+msgid ""
+"Once a keybinding is assigned to an action, that keybinding is considered "
+"taken. Attempting to assign that same keybinding to a different action will "
+"result in a collision. Ardour will notify the user that the keybinding is "
+"already taken (and by what action) and will ask to either reconsider or "
+"force-set the keybinding to a new action."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:60
+#, python-brace-format
+msgid ""
+"![A keyboard shortcut "
+"collision](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/keyboard-"
+"shortcuts-collision.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:60
+msgid "A keyboard shortcutcollision"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:63
+msgid ""
+"Force-setting the keybinding of choice to a new action will remove the "
+"keybinding from the action it was previously assigned to. A new keybinding "
+"then can be assigned to that action."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:67
+msgid "Removing Existing Shortcuts"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:68
+#, python-brace-format
+msgid "{#removing-existing}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:70
+#, python-brace-format
+msgid ""
+"In some cases it is desirable to remove a shortcuts entirely. Selecting an "
+"action of interest, then pressing the [Remove shortcut]{.kbd} button at the "
+"bottom of the dialog will do just that. The keybinding will immediately "
+"disappear from the [Shortcut]{.dfn} column."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:75
+msgid "Reverting to Factory Settings"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:76
+#, python-brace-format
+msgid "{#reverting-to-defaults}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:78
+#, python-brace-format
+msgid ""
+"If applied customizations to default keyboard shortcuts didn\\'t work out, "
+"it\\'s possible to revert to \\\"factory settings\\\". Clicking [Reset "
+"Bindings to Defaults]{.kbd} will remove all customizations and bring back "
+"default keybindings. Important: Ardour will not ask for a confirmation!"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:84
+msgid "Using Search Prefixes"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:86
+#, python-brace-format
+msgid "The [Search]{.dfn} function supports the following prefixes:"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:88
+#, python-brace-format
+msgid "[\\\"k:\\\"]{.dfn} search by shortcut name"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:89
+#, python-brace-format
+msgid ""
+"[\\\"p:\\\"]{.dfn} search by action path (as displayed when hovering a "
+"shortcut in the list)"
+msgstr ""

@@ -1,0 +1,181 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:1
+msgid "Mono Panner"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:2
+#, python-brace-format
+msgid ""
+"The default [mono panner]{.dfn} distributes 1 input to 2 outputs. Its "
+"behaviour is controlled by a single parameter, the [position]{.dfn}. By "
+"default, the panner is centered."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:6
+msgid "Mono Panner User Interface"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:13
+msgid ""
+"The mono panner looks quite similar to the [stereo panner](@@stereo-panner) "
+"interface. The difference is that the L/R labels in the lower half of the "
+"mono panner do not move because there is no \\\"width\\\" to control."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:18
+#, python-brace-format
+msgid ""
+"On the adjacent picture, the panner is centered, as shown by the central "
+"position of the slider, called [position indicator]{.dfn}."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:21
+msgid "Using the mouse"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:23
+msgid ""
+"To change the position smoothly, press the right button and drag anywhere "
+"within the panner. *Note: grabbing the position indicator is not needed in "
+"order to drag.*"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:27
+msgid "Reset to defaults"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:27
+#, python-brace-format
+msgid "Click [right]{.kbd .mod3 .mouse}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:27
+msgid "Change to a \\\"hard left\\\""
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:27
+#, python-brace-format
+msgid "Double click [right]{.kbd .mouse} in the left side of the panner"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:27
+msgid "Change to a \\\"hard right\\\""
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:27
+#, python-brace-format
+msgid "Double click [right]{.kbd .mouse} in the right side of the panner"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:27
+msgid "Set the position to center"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:27
+#, python-brace-format
+msgid "Double Click [right]{.kbd .mouse} in the middle of the panner"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:34
+msgid "Keyboard bindings"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:36
+msgid ""
+"When the pointer is within a mono panner user interface, the following "
+"keybindings are available to operate on that panner:"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:39
+#, python-brace-format
+msgid "[←]{.kbd} / [←]{.kbd .mod1}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:39
+msgid "move position 1° / 5° to the left"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:39
+#, python-brace-format
+msgid "[→]{.kbd} / [→]{.kbd .mod1}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:39
+msgid "move position 1° / 5° to the right"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:39
+#, python-brace-format
+msgid "[0]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:39
+msgid "reset position to center"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:45
+msgid "Using the scroll wheel/touch scroll"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:47
+msgid ""
+"When the pointer is within a mono panner user interface, the scroll wheel "
+"may be used as follows:"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:50
+#, python-brace-format
+msgid "[⇑]{.kbd .mouse} or [⇐]{.kbd .mouse}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:50
+msgid "move position to the left by 1°"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:50
+#, python-brace-format
+msgid "[⇑]{.kbd .mod1 .mouse} or [⇐]{.kbd .mod1 .mouse}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:50
+msgid "move position to the left by 5°"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:50
+#, python-brace-format
+msgid "[⇓]{.kbd .mouse} or [⇒]{.kbd .mouse}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:50
+msgid "move position to the right by 1°"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:50
+#, python-brace-format
+msgid "[⇓]{.kbd .mod1 .mouse} or [⇒]{.kbd .mod1 .mouse}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/mono_panner.md:50
+msgid "move position to the right by 5°"
+msgstr ""

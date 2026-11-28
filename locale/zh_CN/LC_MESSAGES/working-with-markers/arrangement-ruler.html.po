@@ -1,0 +1,102 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-markers/arrangement-ruler.html.md:1
+msgid "Arrangement"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/arrangement-ruler.html.md:2
+msgid ""
+"The Arrangement ruler allows creating range sections that separate "
+"meaningful parts of songs form each other and easily creating their copies. "
+"An example of using range sections would recording an intro, then the first "
+"verse, then the chorus, then recording the second verse, the copy/pasting "
+"the chorus with all tracks and automation to follow the second verse."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/arrangement-ruler.html.md:9
+msgid ""
+"On the screenshot below, there\\'s a typical setup with an intro, a verse, a"
+" chorus, a second verse, a chorus, a bridge, a chorus, and an outro:"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/arrangement-ruler.html.md:13
+#, python-brace-format
+msgid ""
+"![Arrangement "
+"example](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/arrangement-"
+"example.png){style=\"width:100%;\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/arrangement-ruler.html.md:13
+msgid "Arrangementexample"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/arrangement-ruler.html.md:16
+msgid "Creating range sections"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/arrangement-ruler.html.md:18
+#, python-brace-format
+msgid ""
+"To start a new range section, press [Ctrl]{.kbd} and single-click on the "
+"Arrangement ruler. Ardour will create a new range section marker named "
+"\\'verseN\\', where N is a number starting at 1 and incremented each time "
+"you create a new range section marker."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/arrangement-ruler.html.md:23
+msgid ""
+"Because range section assume ranges, a second marker should be created the "
+"same way to define the end of the range. Thus, as the song ends with an "
+"\\'outro\\' section, you will need to create the last range section marker "
+"at the end of the song and give it a name like \\'end\\'."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/arrangement-ruler.html.md:28
+msgid "Editing range sections"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/arrangement-ruler.html.md:30
+msgid ""
+"To move the position of a range section marker, single-click and drag it "
+"left or right."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/arrangement-ruler.html.md:33
+#, python-brace-format
+msgid ""
+"To rename a range section marker, either double-click it, or right-click, "
+"then select the [Rename...]{.kbd .menu} menu item. This will open a dialog "
+"for editing the caption/name of the range section."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/arrangement-ruler.html.md:37
+msgid "Removing range sections"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/arrangement-ruler.html.md:39
+#, python-brace-format
+msgid ""
+"To remove a range section marker, right-click it ans select the "
+"[Remove]{.kbd .menu} menu item."
+msgstr ""

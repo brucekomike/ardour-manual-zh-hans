@@ -15,7 +15,14 @@
   cursor: pointer;
   font-weight: 600;
   list-style-position: inside;
+  overflow: hidden;
   padding: 0.35rem 0;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.manual-switcher-options {
+  padding-top: 0.25rem;
 }
 
 .manual-switcher ul {
@@ -53,5 +60,6 @@
 }
 
 .manual-switcher-source {
+  display: block;
   margin-top: 0.4rem;
 }

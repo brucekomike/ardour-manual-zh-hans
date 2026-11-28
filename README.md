@@ -67,8 +67,10 @@ The version/language selector is at the bottom of the left sidebar, after the
 manual navigation, like ROS 2's version selector. Its links are relative, so
 they work both when served from a web server and when opening
 `build/site/<version>/<language>/index.html` directly with `file://`. The site
-root `build/site/index.html` is a version/language landing page and does not
-redirect automatically to Latest.
+root `build/site/index.html` automatically opens the latest version (or the
+first selected version in a partial build) in Simplified Chinese for supported
+Chinese browser locales, and in English otherwise. A version/language chooser
+remains available if JavaScript is disabled.
 
 The GitHub Actions workflow runs the same build and uploads the static site as
 an artifact. It does not deploy Pages yet.

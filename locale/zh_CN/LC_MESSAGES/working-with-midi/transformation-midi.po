@@ -1,0 +1,173 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:1
+msgid "Transforming MIDI with Mathematical Operations"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:8
+msgid ""
+"Considering the numerical nature of MIDI events, it can be useful to "
+"transform a MIDI region by applying mathematical operations to it. Ardour "
+"makes this kind of powerful transformation very easy with the Transform "
+"tool. The tool makes possible things such as humanizing (randomizing the "
+"velocity, start time and duration of all the notes), creating arpeggios, "
+"automating tedious tasks, transposing, etc."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:15
+#, python-brace-format
+msgid ""
+"The Transform tool is accessed by [right]{.kbd .mouse}-clicking the MIDI "
+"region \\> *name_of_the_region* \\> MIDI \\> Transform...."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:18
+#, python-brace-format
+msgid ""
+"First, the property to be modified in the [Set]{.kbd .menu} field is "
+"selected, then the target value is changed using the two fields that follow."
+" If more operands are desired, the [+]{.kbd .menu} button is clicked to "
+"create new lines. Any superfluous line can be removed by clicking on the "
+"[-]{.kbd .menu} button on the right side of the line to be removed. Finally,"
+" once everything is set as desired, the [Transform]{.kbd .menu} button is "
+"pressed to apply the transformation."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:26
+msgid ""
+"In the image above, the Transform tool has been used to add a bit of "
+"humanization, by slightly changing the velocity of each note of the region "
+"by a random number between -19 and +19 from its original velocity. So the "
+"following three operations are applied:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:31
+msgid "Set velocity to this note\\'s velocity"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:32
+msgid "\\+ a random number from 1 to 20"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:33
+msgid "\\- a random number from 1 to 20"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:35
+msgid ""
+"Each note will trigger a unique calculation, where its velocity will be "
+"increased by a random number between 1 and 20, then decreased by a random "
+"number between 1 and 20. This will result in a new velocity being applied to"
+" the note, which will be the original velocity plus or minus a value \\<19."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:41
+msgid "The parameters that can be transformed are:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:43
+msgid ""
+"MIDI note number (e.g. [C2 is note number 24, C#2 is 25, etc.](@@midi-notes-"
+"ref))"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:45
+msgid "MIDI velocity (the volume of the note, between 0 and 127)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:46
+msgid "start time (in beats)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:47
+msgid "length (in beats)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:48
+msgid "MIDI channel"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:50
+msgid "and the transformation can be based on any of the following:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:52
+msgid "this note\\'s"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:53
+msgid "the previous note\\'s"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:54
+msgid ""
+"this note\\'s index (number of the note, i.e. the first one is 0, the second"
+" is 1, etc.)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:56
+msgid "exactly (for a constant value, between 1 and 127)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:57
+msgid ""
+"a random number from *lower* to *higher* (*lower* and *higher* being "
+"constant values between 1 and 127)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:59
+msgid ""
+"equal steps from *lower* to *higher* (*lower* and *higher* being constant "
+"values between 1 and 127)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:62
+msgid "The mathematical operators are:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:64
+msgid "\\+ (addition)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:65
+msgid "\\- (subtraction)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:66
+msgid "\\* (multiplication)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:67
+msgid "/ (euclidean division)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:68
+msgid "mod (remainder of the euclidean division)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/transformation-midi.md:70
+msgid ""
+"While the Transform tool is powerful, it is not infallible. Things like "
+"division by zero (which does nothing), using the note\\'s index and thinking"
+" that it starts at one (instead of zero), etc. can yield unexpected results."
+msgstr ""

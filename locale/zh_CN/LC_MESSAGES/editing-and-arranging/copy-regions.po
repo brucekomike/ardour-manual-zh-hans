@@ -1,0 +1,64 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/editing-and-arranging/copy-regions.md:1
+msgid "Copy Regions"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/copy-regions.md:2
+msgid "Copy a Single Region"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/copy-regions.md:4
+#, python-brace-format
+msgid ""
+"Copying a region is done using the [Grab mouse mode](@@toolbox), by moving "
+"the mouse pointer into the region and [left]{.kbd .mouse .mod1}-dragging. "
+"Ardour creates a new region and follows the mouse pointer as it moves. See "
+"[Move Regions](@@move-regions-with-the-mouse) for more details on moving the"
+" copied region."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/copy-regions.md:10
+msgid "Copy Multiple Regions"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/copy-regions.md:12
+#, python-brace-format
+msgid ""
+"Copying multiple regions requires them to be selected before copying. Then "
+"[left]{.kbd .mouse .mod1}-dragging one of the selected regions will copy the"
+" regions as they move. The copied regions will keep their positions relative"
+" to each other."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/copy-regions.md:17
+msgid "Fixed-Time Copying"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/copy-regions.md:19
+#, python-brace-format
+msgid ""
+"Copying region(s) to other track(s) while keeping the copies at the same "
+"exact position on the timeline as the originals is done by simply using a "
+"[Middle]{.kbd .mouse .mod1}-drag instead."
+msgstr ""

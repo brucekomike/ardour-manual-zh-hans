@@ -1,0 +1,366 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:1
+msgid "The Session Menu"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:2
+#, python-brace-format
+msgid ""
+"The [Session]{.kbd .menu} menu groups together everything related to the "
+"session and the file operations."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:7
+msgid "New..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:7
+msgid "Creates a [new](@@newopen-session-dialog) session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:10
+msgid "Open..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:10
+msgid "Opens an existing session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:12
+msgid "Recent..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:12
+msgid "Opens a list of recent sessions that can be opened"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:15
+msgid "Close"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:15
+msgid "Closes the current session (but not Ardour)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:17
+msgid "Save"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:17
+msgid "Saves the current session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:19
+msgid "Save As..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:19
+msgid "Saves to a new session (with options)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:21
+msgid "Rename..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:21
+msgid "Changes the name of the session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:23
+msgid "Snapshot (& keep working on current version)..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:23
+msgid ""
+"Create a [Snapshot](@@snapshots) but any subsequent change will be saved to "
+"this session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:26
+msgid "Snapshot (& switch to new version)..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:26
+msgid ""
+"Same thing, and any subsequent change will be saved to this new snapshot "
+"session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:29
+msgid "Save Template..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:29
+msgid ""
+"Saves the session as a [template](@@session-templates), without the audio"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:33
+msgid "Archive..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:33
+msgid ""
+"Exports the session as a [compressed file](@@backup-and-sharing-of-sessions)"
+" for archiving or sharing purposes, optionally compressing the audio to FLAC"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:38
+msgid "Add Track, Bus or VCA..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:38
+#, python-brace-format
+msgid ""
+"Adds a [new track/bus/VCA](@@adding-tracks-busses-and-vcas) to the session, "
+"same as the [Track \\> Add Track, Bus or VCA...]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:43
+msgid "Import"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:43
+msgid ""
+"Opens the [Import](@@adding-pre-existing-material) windows, to add media to "
+"the session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:47
+msgid "Import PT session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:47
+msgid ""
+"Import a ProTools© session file. Not everything in the original session can "
+"be imported."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:50
+msgid "Open Video..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:50
+msgid "Imports a [video file](@@video-timeline-and-monitoring) in the session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:54
+msgid "Remove Video"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:54
+msgid "Removes the video part of the session (the video timeline disappears)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:57
+msgid "Loudness Assistant..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:57
+msgid ""
+"Shows the Loudness Analyzer and Normalizer, allowing an in-depth analysis of"
+" the master bus\\' volume for the final export"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:61
+msgid "Export"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:63
+msgid "Quick Audio Export..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:63
+msgid ""
+"[Export](@@quick-audio-export) a selection or the entire session to audio "
+"with just a few settings"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:67
+msgid "Export to Audio File(s)..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:67
+msgid "[Export](@@mixdown) all or part of the session in audio form"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:70
+msgid "Stem export..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:70
+msgid ""
+"[Exports each track](@@export-dialog) as its own audio file (for e.g. DAW "
+"interchange)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:73
+msgid "Export to Video File"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:73
+msgid "Exports the session to a [video file](@@workflow-amp-operations)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:76
+msgid "□ Properties"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:76
+msgid ""
+"Shows the [Session Properties](@@session-properties) dialog, allowing to "
+"fine-tune the parameters of the current session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:81
+msgid "Monitor Section"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:83
+msgid "□ Use Monitor Section"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:83
+msgid ""
+"Shortcut for the homonymous session property, adds a [Monitor "
+"Section](@@monitor-section) to the Mixer"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:87
+msgid "□ Mute"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:87
+msgid ""
+"Shortcut for the global monitor \\\"Mute\\\" control also available in the "
+"mixer\\'s Monitor Section"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:91
+msgid "□ Dim"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:91
+msgid ""
+"Shortcut for the global monitor \\\"Dim\\\" control also available in the "
+"mixer\\'s Monitor Section"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:94
+msgid "□ Mono"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:94
+msgid ""
+"Shortcut for the global monitor \\\"Mono\\\" control also available in the "
+"mixer\\'s Monitor Section"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:98
+msgid "Metadata"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:100
+msgid "Edit Metadata..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:100
+msgid ""
+"Opens the [Metadata](@@metadata) window, where information about the session"
+" can be saved"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:103
+msgid "Import Metadata..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:103
+msgid "Creates the metadata by extracting them from another session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:106
+msgid "Clean-Up"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:108
+msgid "Bring all media into session folder"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:108
+msgid ""
+"Copies all the media files imported from outside the session folder in that "
+"folder, see [Cleaning up Sessions](@@cleaning-up-sessions)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:112
+msgid "Rebuild Peak Files"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:112
+msgid "Reinitializes the buffered images representing the audio files"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:115
+msgid "Clean-up Unused Sources..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:115
+msgid ""
+"Quarantines all the media files not used in the session to a specific sub-"
+"folder of the session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:118
+msgid "Clean-up Unused Regions..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:118
+msgid "Deletes the regions that are not used in the session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:121
+msgid "Flush Wastebasket"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:121
+msgid "Deletes those quarantined files"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:123
+msgid "Lock"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:123
+msgid ""
+"Locks the session by showing an Unlock window that (until clicked) blocks "
+"every action on Ardour\\'s window"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:127
+msgid "Quit"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:127
+msgid "Exits Ardour. Prompts for saving the session if it has been modified."
+msgstr ""

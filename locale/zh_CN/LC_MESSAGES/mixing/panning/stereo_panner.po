@@ -1,0 +1,513 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:1
+msgid "Stereo Panner"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:2
+#, python-brace-format
+msgid ""
+"The default [stereo panner]{.dfn} distributes two inputs to two outputs. Its"
+" behaviour is controlled by two parameters, [width]{.dfn} and "
+"[position]{.dfn}. By default, the panner is centered at full width."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:6
+#, python-brace-format
+msgid ""
+"The stereo panner assumes that the signals to distribute are either "
+"uncorrelated (i.e. totally independent), or that they contain a stereo image"
+" which is [mono-compatible]{.dfn}, such as a co-incident microphone "
+"recording, or a sound stage that has been created with pan "
+"pots.^[\\*](#caveat)^"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:12
+msgid ""
+"With the default values it is not possible to alter the position, since the "
+"width is already spread entirely across both outputs. To alter the position,"
+" the width must first be reduced."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:16
+msgid "Stereo Panner User Interface"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:23
+#, python-brace-format
+msgid ""
+"The [panner user interface]{.dfn} consists of three elements, divided "
+"between the top and bottom half. Clicking and/or dragging in the top half "
+"controls position; clicking and/or dragging in the bottom half controls "
+"width (see below for details)."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:28
+msgid ""
+"In the top half is the position indicator, which shows where the center of "
+"the stereo image is relative to the left and right edges. When this is the "
+"middle of the panner, the stereo image is centered between the left and "
+"right outputs. When it all the way to the left, the stereo image collapses "
+"to just the left speaker."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:34
+#, python-brace-format
+msgid ""
+"In the bottom half are two signal indicators, one marked [L]{.kbd .menu} and"
+" the other [R]{.kbd .menu}. The distance between these two shows the width "
+"of the stereo image. If the width is reduced to zero, there will only be a "
+"single signal indicator marked [M]{.kbd .menu} (for mono), whose color will "
+"change to indicate this special state."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:40
+msgid ""
+"It is possible to invert the outputs (see below) so that whatever would have"
+" gone to the right channel goes to the left and vice versa. When this "
+"happens, the entire movable part of the panner changes color to indicate "
+"clearly that this is the case."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:45
+msgid "Position vs. L/R"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:47
+msgid ""
+"Although the implementation of the panner uses the \\\"position\\\" "
+"parameter, when the user interface displays it numerically, it shows a pair "
+"of numbers that will be familiar to most audio engineers."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:51
+msgid "Position"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:51
+msgid "L/R"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:51
+msgid "English"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:51
+msgid "0"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:51
+msgid "L=50% R=50%"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:51
+msgid "signal image is midway between left and right speakers"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:51
+msgid "-1"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:51
+msgid "L=100% R=0%"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:51
+msgid "signal image is entirely at the left speaker"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:51
+msgid "1"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:51
+msgid "L=0% R=100%"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:51
+msgid "signal image is entirely at the right speaker"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:58
+msgid ""
+"One way to remember this sort of convention is that the middle of the USA is"
+" not Kansas, but \\\"Los Angeles: 50% New York: 50%\\\"."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:61
+msgid "Examples In Use"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:63
+msgid "Appearance"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:63
+msgid "Settings"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:63
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/stereo-"
+"panner.png)"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:66
+msgid "Width=100%, L=50 R=50"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:66
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/stereo-"
+"panner-zero.png)"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:67
+msgid "Width=0%, L=50 R=50"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:67
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/stereo-"
+"panner-inverted.png)"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:68
+msgid "Width=-100%, Position = 0 (center)"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:68
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/stereo-"
+"panner-right.png)"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:69
+msgid "Width=36%, L=44 R=56"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:69
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/stereo-"
+"panner-hard-right.png)"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:70
+msgid "Width=0%, L=0 R=100"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:72
+msgid "Using the mouse"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:74
+msgid ""
+"Mouse operations in the upper half of the panner adjust the position "
+"parameter, constrained by the current width setting."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:77
+msgid ""
+"Mouse operations in the lower half of the panner adjust the width parameter,"
+" constrained by the current position setting."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:80
+msgid ""
+"The position can be changed smoothly, by pressing the right button and "
+"dragging within the top half of the panner, then releasing. The position "
+"will be limited by the current width setting. *Note: it is not necessary to "
+"grab the position indicator in order to drag.*"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:85
+msgid ""
+"The width can also be changed smoothly, by pressing the right button and "
+"dragging within the lower half of the panner, then releasing. The width will"
+" be limited by the current position setting. *Note: it is not necessary to "
+"grab the L/R indicators in order to drag.*"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+msgid "Reset to defaults"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+#, python-brace-format
+msgid "Click [right]{.kbd .mod3 .mouse}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+msgid "Change to hard left"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+#, python-brace-format
+msgid ""
+"Double click [right]{.kbd .mod2 .mouse} in the upper left half of the panner"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+msgid "Change to a hard right"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+#, python-brace-format
+msgid ""
+"Double click [right]{.kbd .mod2 .mouse} in the upper right half of the "
+"panner"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+msgid "Move position as far left as possible, given width"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+#, python-brace-format
+msgid "Double click [right]{.kbd .mouse} in the upper left half of the panner"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+msgid "Move position as far right as possible, given width"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+#, python-brace-format
+msgid ""
+"Double click [right]{.kbd .mouse} in the upper right half of the panner"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+msgid "Set the position to center"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+#, python-brace-format
+msgid "Click [right]{.kbd .mouse} in the upper middle of the panner"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+msgid "Reset to maximum possible width"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+#, python-brace-format
+msgid "Double click [right]{.kbd .mouse} on the lower left side"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+msgid "Invert (flip channel assignments)"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+#, python-brace-format
+msgid "Double click [right]{.kbd .mouse} on the lower right side"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+msgid "Set width to 0°"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:90
+#, python-brace-format
+msgid "Double click [right]{.kbd .mouse} in the lower middle"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:102
+msgid "Keyboard bindings"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:104
+msgid ""
+"When the pointer is within a stereo panner user interface, the following "
+"keybindings are available to operate on that panner:"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:107
+#, python-brace-format
+msgid "[↑]{.kbd} / [↑]{.kbd .mod1}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:107
+#: ../../../docs/source/mixing/panning/stereo_panner.md:121
+msgid "increase width by 1° / 5°"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:107
+#, python-brace-format
+msgid "[↓]{.kbd} / [↓]{.kbd .mod1}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:107
+#: ../../../docs/source/mixing/panning/stereo_panner.md:121
+msgid "decrease width by 1° / 5°"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:107
+#, python-brace-format
+msgid "[←]{.kbd} / [←]{.kbd .mod1}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:107
+#: ../../../docs/source/mixing/panning/stereo_panner.md:121
+msgid "move position 1° / 5° to the left"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:107
+#, python-brace-format
+msgid "[→]{.kbd} / [→]{.kbd .mod1}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:107
+msgid "move position 1° / 5° to the right"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:107
+#, python-brace-format
+msgid "[0]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:107
+msgid "reset position to center"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:107
+#, python-brace-format
+msgid "[↑]{.kbd .mod2}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:107
+msgid "reset width to full (100%)"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:116
+msgid "Using the scroll wheel/touch scroll"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:118
+msgid ""
+"When the pointer is within a stereo panner user interface, the scroll wheel "
+"may be used as follows:"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:121
+#, python-brace-format
+msgid "[⇐]{.kbd .mouse} / [⇐]{.kbd .mod1 .mouse}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:121
+#, python-brace-format
+msgid "[⇒]{.kbd .mouse} / [⇒]{.kbd .mod1 .mouse}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:121
+#, python-brace-format
+msgid "[⇑]{.kbd .mouse} / [⇑]{.kbd .mod1 .mouse}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:121
+#, python-brace-format
+msgid "[⇓]{.kbd .mouse} / [⇓]{.kbd .mod1 .mouse}"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:121
+msgid "move position 1° / 5°to the right"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:128
+#, python-brace-format
+msgid "[]{#caveat}Stereo panning caveats"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:130
+#, python-brace-format
+msgid ""
+"The stereo panner will introduce unwanted side effects on material that "
+"includes a time difference between the channels, such as A/B, ORTF or NOS "
+"microphone recordings, or delay-panned mixes. When the width is reduced, two"
+" highly correlated signals with a delay are effectively summed, which will "
+"cause [comb filtering]{.dfn}."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:136
+msgid ""
+"Let\\'s take a closer look at what happens when a source is recorded at 45° "
+"to the right side with an ORTF stereo microphone array and then the width "
+"manipulated."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:140
+#, python-brace-format
+msgid ""
+"For testing, we apply a [pink noise]{.dfn} signal to both inputs of an "
+"Ardour stereo bus with the stereo panner, and feed the bus output to a two-"
+"channel analyser. Since pink noise contains equal energy per octave, the "
+"expected readout is a straight line, which would indicate that our signal "
+"chain does not color the sound:"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:152
+msgid ""
+"An ORTF is simulated using Robin Gareus\\' stereo balance control LV2 to set"
+" the level difference and time delay. The Trim/Gain can be ignored---its "
+"purpose is just to align the test signal with the 0dB line of the analyser."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:157
+#, python-brace-format
+msgid ""
+"An [ORTF]{.dfn} microphone pair consists of two cardioids spaced 17 cm "
+"apart, with an opening angle of 110°. For a far source at 45° to the right, "
+"the time difference between the capsules is 350 μs or approximately 15 "
+"samples at 44.1 kHz. The level difference due to the directivity of the "
+"microphones is about 7.5 dB (indicated by the distance between the blue and "
+"red lines in the analyser)."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:164
+msgid ""
+"Now for the interesting part: if the width of the signal is reduced to 50%, "
+"the time-delayed signals will be combined in the panner. What happens to the"
+" frequency response of the left and right outputs is shown in the following "
+"picture:"
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:175
+msgid ""
+"It can be argued that all spaced microphone recordings will undergo comb "
+"filtering later, when the two channels recombine in the air between the "
+"speakers. Perceptually however, there is a huge difference: our hearing "
+"system is very good at eliminating comb filters in the real world, where "
+"their component signals are spatially separated. But once they are combined "
+"inside a signal chain, this spatial separation is lost and the brain will no"
+" longer be able to sort out the timbral mess."
+msgstr ""
+
+#: ../../../docs/source/mixing/panning/stereo_panner.md:183
+msgid ""
+"Depending on the material and on how much the width needs to be manipulated,"
+" some degree of comb filtering may be acceptable. Then again, it may not. It"
+" is advised to listen carefully for artefacts when manipulating unknown "
+"stereo signals---many orchestra sample libraries for example do contain "
+"time-delay components."
+msgstr ""

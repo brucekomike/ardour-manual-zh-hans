@@ -1,0 +1,67 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/recording/monitoring/latency-considerations.md:1
+msgid "Latency Considerations"
+msgstr ""
+
+#: ../../../docs/source/recording/monitoring/latency-considerations.md:2
+#, python-brace-format
+msgid ""
+"In the days of analog tape recording, the routing of monitor signals was "
+"performed with relays and other analog audio switching devices. Digital "
+"recorders have the same feature, but may impart some "
+"[[latency]{.dfn}](@@latency-and-latency-compensation) (delay) between the "
+"time a noise is made and the time that it will come back from the recorder."
+msgstr ""
+
+#: ../../../docs/source/recording/monitoring/latency-considerations.md:9
+#, python-brace-format
+msgid ""
+"The latency of *any* conversion from analog to digital and back to analog is"
+" about 1.5--2 ms. Some musicians claim that even the basic [A/D/A]{.abbr "
+"title=\"Analog to Digital to Analog\"} conversion time is objectionable. "
+"However even acoustic instruments such as the piano can have approximately "
+"3 ms of latency, due to the time the sound takes to travel from the "
+"instrument to the musician\\'s ears. Latency below 5 ms should be suitable "
+"for a professional recording setup. Because 2 ms are already used in the "
+"A/D/A process, extremely low [buffer sizes]{.dfn} must be used in the "
+"workstation [I/O]{.abbr title=\"Input/Output\"} setup to keep the overall "
+"latency below 5ms. Not all [computer audio systems](@@the-right-computer-"
+"system-for-digital-audio) are able to work reliably at such low buffer "
+"sizes."
+msgstr ""
+
+#: ../../../docs/source/recording/monitoring/latency-considerations.md:22
+msgid ""
+"For this reason it is sometimes best to route the monitor signal through an "
+"external mixing console while recording, an approach taken by most if not "
+"all professional recording studios. Many computer I/O devices have a "
+"hardware mixer built in which can route the monitor signal \\\"around\\\" "
+"the computer, avoiding the system latency."
+msgstr ""
+
+#: ../../../docs/source/recording/monitoring/latency-considerations.md:28
+msgid ""
+"In either case, the monitoring hardware may be digital or analog. And in the"
+" digital case there will still be the A-D-A conversion latency of 1--2 ms."
+msgstr ""

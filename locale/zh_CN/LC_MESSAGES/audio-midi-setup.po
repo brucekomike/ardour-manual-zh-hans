@@ -1,0 +1,163 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/audio-midi-setup.md:1
+#: ../../../docs/source/audio-midi-setup.md:2
+msgid "Audio/MIDI Setup"
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:3
+#, python-brace-format
+msgid "{#audiomidi-setup .clear}"
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:11
+msgid ""
+"This window exposes the different audio options to be used by Ardour for the"
+" current work session, for hardware and software and is made of:"
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid "Audio System"
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+#, python-brace-format
+msgid ""
+"Depending on the operating system, Ardour can possibly use different audio "
+"systems, e.g. on Linux, both [ ALSA]{.abbr title=\"Advanced Linux Sound "
+"Architecture\"}, PulseAudio, and [JACK]{.abbr title=\"JACK Audio Connection "
+"Kit\"} are available. On Mac OS X this will typically be [CoreAudio]{.kbd "
+".menu}. Advanced users on all platforms may also use [NetJack]{.kbd .menu} "
+"which provides network audio I/O."
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid "Input Device"
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid ""
+"The selector should show all available interfaces provided by the audio "
+"system above and which are capable of capturing audio."
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid "Output Device"
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid ""
+"The selector should show all available interfaces provided by the audio "
+"system above and which are capable of playing audio."
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid "Sample Rate"
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid ""
+"The selector will allow to select from any sample rate supported by the "
+"device selected above it."
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid "Buffer Size"
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid ""
+"The size of the buffer used by the audio interface can be adjusted to allow "
+"for either lower latency, or lower CPU usage and higher latency."
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid "Periods"
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid ""
+"Number of frames between each hardware interrupt (analog-digital or digital-"
+"analog conversion)."
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid "Hardware Monitoring"
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid ""
+"This section allows choosing whether Ardour or auidio hardware should be "
+"handling recording monitoring."
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid "Advanced Settings"
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid "This section contains several lower-level settings listed below."
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid "MIDI System"
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+#, python-brace-format
+msgid ""
+"This allows choosing a MIDI driver. On macOS, this will be [CoreMIDI]{.kbd "
+".menu}. On Linux, the choice will be between ALSA sequencer and ALSA raw "
+"devices. Choosing \\\"None\\\" will disable the connection to the external "
+"MIDI backend and prevent Ardour from being exposed to external MIDI ports "
+"while allowing to route MIDI events inside the program."
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid "Setup & Calibration"
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid ""
+"This button runs a semi-automated guided process to obtain precise hardware "
+"latency measurements for available MIDI ports."
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid "Hardware Input/Output Latency"
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid ""
+"Specify the hardware delay in samples for precise latency compensation."
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid "Calibrate Audio"
+msgstr ""
+
+#: ../../../docs/source/audio-midi-setup.md:14
+msgid ""
+"This button runs a semi-automated guided process to obtain precise hardware "
+"latency measurements for available audio ports."
+msgstr ""

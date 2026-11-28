@@ -1,0 +1,217 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:1
+msgid "Muting and Soloing"
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:2
+#, python-brace-format
+msgid ""
+"Each track and bus has two buttons which have important implications for "
+"signal flow: [mute]{.dfn} and [solo]{.dfn}. The behaviour of these buttons "
+"is configurable in Ardour, to suit different studio set-ups."
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:6
+msgid "Without a monitor bus"
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:8
+msgid ""
+"When using Ardour without a monitor bus, there is only one way in which mute"
+" and solo will work:"
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:11
+msgid ""
+"Mute on a track or bus will mute that track on the master bus, so that it "
+"will not be heard."
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:13
+msgid ""
+"Solo on a track or bus will solo that track or bus and mute all others. "
+"Soloing a bus will also solo any tracks or busses which feed that bus."
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:17
+msgid ""
+"The Solo status indicator button in the Toolbar blinks when one or more "
+"tracks are being soloed. Clicking this button disables any active explicit "
+"and implicit solo on all tracks and busses."
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:21
+msgid "With a monitor bus"
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:23
+#, python-brace-format
+msgid ""
+"For setups with a monitor bus, more options are available, mostly governed "
+"by the setting of the [Solo controls are Listen controls]{.kbd .option} "
+"option in [Edit \\> Preferences \\> Monitoring.]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:27
+#, python-brace-format
+msgid ""
+"With [Solo controls are Listen controls]{.kbd .optoff} unticked, behaviour "
+"is almost exactly the same as the situation without a monitor bus. Mute and "
+"solo behave the same, and the monitor bus is fed from the master bus, so it "
+"sees the same thing."
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:32
+#, python-brace-format
+msgid ""
+"With [Solo controls are Listen controls]{.kbd .option} ticked, the master "
+"and monitor busses behave differently. In this mode, solo controls are more "
+"properly called [listen]{.dfn} controls, and Ardour\\'s solo buttons will "
+"change their legend from [S]{.kbd .menu} for Solo to show the listening "
+"point, either [A]{.kbd .menu} for After fader or [P]{.kbd .menu} for Pre "
+"fader."
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:39
+msgid ""
+"Now, without any mute or listen, the monitor bus remains fed by the master "
+"bus. Also:"
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:42
+msgid ""
+"Mute will mute the track or bus, so that it will not be heard anywhere "
+"(neither on the master nor monitor busses), much as before."
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:44
+msgid ""
+"Listen will disconnect the monitor bus from the master bus, so that the "
+"monitor bus now only receives things that are \\\"listened to\\\". Listen "
+"will not perform any muting, and hence the master bus will not be affected "
+"by a listened track or bus."
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:49
+#, python-brace-format
+msgid ""
+"When solo controls are listen controls, the listening point can be set to "
+"either After-Fade Listen (AFL) or Pre-Fade Listen (PFL). The precise point "
+"to get the signal from can further be configured using the [PFL signals come"
+" from]{.kbd .menu} and [AFL signals come from]{.kbd .menu} options."
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:55
+msgid "The solo-mute arrangement with a monitor bus is shown below:"
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:62
+msgid ""
+"Here we have a number of tracks or busses (in orange). Each one has an "
+"output which feeds the master bus. In addition, each has PFL and AFL "
+"outputs; we have a choice of which to use. PFL/AFL from each track or bus "
+"are mixed. Then, whenever anything is set to AFL/PFL, the monitor out "
+"becomes just those AFL/PFL feeds; the rest of the time, the monitor out is "
+"fed from the master bus."
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:69
+msgid ""
+"In this scheme Solo has no effect other than to mute other non-soloed "
+"tracks; with solo (rather than listen), the monitor out is fed from the "
+"master bus."
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:73
+msgid "Other solo options"
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:75
+#, python-brace-format
+msgid ""
+"[Edit \\> Preferences \\> Monitoring]{.kbd .menu} has some more solo "
+"options:"
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:78
+msgid "Solo-in-place mute cut"
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:80
+msgid ""
+"When using solo-in-place (SiP), in other words when soloed tracks are being "
+"listened to on the master bus, this fader specifies the gain that will be "
+"applied to other tracks in order to mute them. Setting this level to −∞ dB "
+"will mean that other tracks will not be heard at all; setting to some higher"
+" value less than 0dB means that other non-soloed tracks will be heard, just "
+"reduced in volume compared to the soloed tracks. Using a value larger than "
+"−∞ dB is sometimes called \\\"Solo-In-Front\\\" by other DAWs, because the "
+"listener has the sense that soloed material is \\\"in front\\\" of other "
+"material. In Ardour, this is not a distinct mode, but instead the mute cut "
+"control offers any level of \\\"in-front-ness\\\" that is desired."
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:92
+msgid "Exclusive solo"
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:94
+msgid ""
+"If this is enabled, only one track or bus will ever be soloed at once; "
+"soloing track B while track A is currently soloed will un-solo track A "
+"before soloing track B."
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:98
+msgid "Show solo muting"
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:100
+msgid ""
+"If this is enabled, the mute button of tracks and busses will be drawn "
+"outlined to indicate that the track or bus is muted because something else "
+"is soloed. This is enabled by default, and it is recommended to leave it "
+"that way unless extremely comfortable with Ardour\\'s mute/solo behaviour."
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:106
+msgid "Soloing overrides muting"
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:108
+msgid ""
+"If this is enabled, a track or bus that is both soloed and muted will behave"
+" as if it is soloed."
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:111
+msgid "Mute affects..."
+msgstr ""
+
+#: ../../../docs/source/mixing/muting-and-soloing.md:113
+msgid ""
+"These options dictate whether muting the track will affect various routes "
+"out of the track; through the sends, through the control outputs (to the "
+"monitor bus) and to the main outputs."
+msgstr ""

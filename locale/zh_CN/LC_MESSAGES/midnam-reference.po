@@ -1,0 +1,92 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/midnam-reference.md:1
+msgid "MIDNAM Reference"
+msgstr ""
+
+#: ../../../docs/source/midnam-reference.md:2
+msgid ""
+"Add information of how these files are defined instead of telling the user "
+"to go modify an existing file, also, remove the \"you\" language!"
+msgstr ""
+
+#: ../../../docs/source/midnam-reference.md:5
+msgid "Adding a custom MIDNAM file"
+msgstr ""
+
+#: ../../../docs/source/midnam-reference.md:7
+#, python-brace-format
+msgid ""
+"MIDNAM files are [XML]{.abbr title=\"eXtensible Markup Language\"}, and can "
+"be edited using any text editor. When doing so, please ensure to change the "
+"\\\"Model\\\" of the device, as Ardour will only load each model once (i.e. "
+"it will skip files, if there are clashes)."
+msgstr ""
+
+#: ../../../docs/source/midnam-reference.md:12
+msgid ""
+"After you have done modifications to a file, it is a good idea to validate "
+"it. This can be done using the tool *xmllint* as shown below:"
+msgstr ""
+
+#: ../../../docs/source/midnam-reference.md:21
+msgid ""
+"Once you are satisfied with your file, you have to put it at a location "
+"where Ardour picks it up. The best place would be the (hidden) directory "
+"[Ardour configuration directory](@@files-and-directories-ardour-knows-about)"
+" subdirectory patchfiles. in your home-folder. Should the sub-directory "
+"*patchfiles* not exist yet, just create it. The path and file-names are "
+"case-sensitive. The file should end with \\\"*.midnam*\\\"."
+msgstr ""
+
+#: ../../../docs/source/midnam-reference.md:29
+msgid ""
+"After restarting Ardour, hit the small Log-button in the upper right corner "
+"of the main window. It should say something like (this is Linux, MacOS or "
+"Windows will be different):"
+msgstr ""
+
+#: ../../../docs/source/midnam-reference.md:33
+msgid ""
+"\\[INFO\\]: Loading 3 MIDI patches from /home/username/.config/ardour6/patchfiles"
+msgstr ""
+
+#: ../../../docs/source/midnam-reference.md:35
+msgid ""
+"The added device should now show up in the dropdown mentioned in the "
+"previous paragraph."
+msgstr ""
+
+#: ../../../docs/source/midnam-reference.md:38
+msgid ""
+"Should the MIDNAM-file be useful for the general public, it would be nice to"
+" share it: Fork the Ardour-project on "
+"[gitHub](https://github.com/Ardour/ardour) by hitting the "
+"\\\"Fork\\\"-Button. Go to the patchfiles-directory (and read the README)."
+msgstr ""
+
+#: ../../../docs/source/midnam-reference.md:43
+msgid ""
+"You can upload the file using the Web-Interface. Be sure to select "
+"\\\"*Create a new branch for this commit and start a pull request*\\\"."
+msgstr ""

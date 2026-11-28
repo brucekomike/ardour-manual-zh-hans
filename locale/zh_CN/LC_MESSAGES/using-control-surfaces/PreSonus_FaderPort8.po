@@ -1,0 +1,939 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:1
+msgid "Using the PreSonus FaderPort 2/8/16"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:2
+#, python-brace-format
+msgid ""
+"Ardour supports a variety of controllers in the [Presonus "
+"FaderPort](https://www.presonus.com/products/Controllers){rel=\"external\"} "
+"product line. The documentation below is written with FaderPort™ 8 in mind. "
+"However, it equally applies to FaderPort 2 and FaderPort 16 as the main "
+"difference between these units is the amount of motorized faders. For the "
+"documentation on using 1st generation FaderPort devices please refer to "
+"[this chapter](@@using-the-presonus-faderport) instead."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:10
+msgid "Connecting the FaderPort 8"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:12
+msgid ""
+"The FaderPort 8 (FP8) comes with a USB socket on the back. Connect a "
+"suitable USB cable from there to a USB port on your computer. The FP8 will "
+"be automatically recognized by your operating system, and will appear in any"
+" of the lists of possible MIDI ports in both Ardour and other similar "
+"software."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:18
+msgid ""
+"Ardour uses the FaderPort 8 in what PreSonus calls \\\"Studio One\\\" or "
+"\\\"native\\\" mode. To use the FaderPort8 with Ardour\\'s FP8 Control "
+"Surface, make sure that the device is in \\\"Studio One\\\" mode. (If you "
+"would like to change the mode at any point, power on the unit while holding "
+"down the two leftmost Select buttons, see the FaderPort 8 manual for further"
+" details. Also note that at least firmware version 1.01 is required. NB. "
+"\\\"factory default\\\" resets the firmware, see the PreSonus FaderPort8 "
+"Owner\\'s manual chapter 9.4.) While the FaderPort provides a Mackie Control"
+" Universal (MCU) mode, which works with Ardour\\'s Mackie Control Surface, "
+"MCU does not support various elements available on the FP8 (e.g. colored "
+"buttons, and the custom mode scribble strips)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:31
+msgid ""
+"Normally, Ardour should be able to automatically detect a connected "
+"Faderport 8 device and enable it. If it fails, open the Preferences dialog, "
+"select \\\"Control Surfaces\\\" and enable \\\"PreSonus FaderPort 8\\\". "
+"Then open the \\\"Protocol Settings\\\" dialog for the FP8. Which (among "
+"other things) allows to select the the MIDI ports corresponding to the FP8."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:38
+msgid ""
+"Once you select the input and output port, Ardour will initialize the FP8 "
+"and it will be ready to use. You only need do this once: Once these ports "
+"are connected and your session has been saved, the connections will be made "
+"automatically in this and other future sessions."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:50
+msgid "Using the FaderPort 8"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:52
+msgid "The FaderPort\\'s controls can be divided into five groups:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:54
+msgid "Transport buttons"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:55
+msgid "Session Navigation controls"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:56
+msgid "Fader modes"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:57
+msgid "Mix management"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:58
+msgid "Channel strip"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:60
+msgid ""
+"In general the control mapping described in the FaderPort 8 Owner\\'s Manual"
+" for Studio One (chapter 2) applies to Ardour as well. There are however "
+"subtle differences where the DAWs differ."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:64
+msgid ""
+"Buttons generally act on release (not press), with exception of transport-"
+"control (since 6.0pre) and individual exceptions mentioned below."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:68
+msgid "Transport Buttons"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:76
+#, python-brace-format
+msgid ""
+"[Stop]{.kbd .def}: Stops the transport. Press twice to return to session "
+"start."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:78
+#, python-brace-format
+msgid ""
+"[Loop]{.kbd .def}: Toggles loop playback. A loop-range needs to be defined "
+"in the session for looping to be engaged."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:80
+#, python-brace-format, python-format
+msgid ""
+"[Play/Pause]{.kbd .def}: Roll/Stop the transport (note that Ardour has no "
+"\\\"pause\\\" mode: Pause is equivalent to stop). During vari-speed "
+"playback, pressing \\\"play\\\" resets to 100% forward speed."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:83
+#, python-brace-format
+msgid ""
+"[Rewind]{.kbd .def}: Rewind, roll backwards. Successive presses or holding "
+"the button incrementally changes the speed."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:85
+#, python-brace-format
+msgid ""
+"[Fast Forward]{.kbd .def}: Roll forward. Successive presses or holding the "
+"button accumulate speed. Pressing ([Rewind]{.kbd} and [Fast Forward]{.kbd}) "
+"simultaneously stops playback and returns the playhead to zero."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:89
+#, python-brace-format
+msgid "[Record]{.kbd .def}: Toggles the global record enable setting."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:91
+msgid "Session Navigation"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:92
+#, python-brace-format
+msgid "{#session-navigation .clear}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:94
+#, python-brace-format
+msgid ""
+"Session Navigation allows quick navigation and provides access to session-"
+"wide controls. Each of the eight buttons alters the function of the push-"
+"button encoder and the [Prev]{.kbd}, [Next]{.kbd} buttons. With exception of"
+" [Click]{.kbd} the seven modes are exclusive (radio buttons)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:107
+#, python-brace-format
+msgid ""
+"[Channel]{.kbd .def}: The [Prev]{.kbd} / [Next]{.kbd} buttons select the "
+"previous/next mixer-strip. If no strip is selected, [Next]{.kbd} selects the"
+" first, [Prev]{.kbd} the last mixer-strip in the session. Pressing the "
+"encoder knob moves the most recently selected mixer-strip into view on the "
+"FP8. The encoder scrolls the editor-canvas up/down."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:113
+#, python-brace-format
+msgid ""
+"[Master]{.kbd .def}: The encoder controls the master-bus level. If a session"
+" includes a monitor-section, the encoder controls monitor-out by default. "
+"Hold the [Shift]{.kbd} button to control the master-bus level. Press the "
+"encoder knob to reset the gain to 0dB. The [Prev]{.kbd} / [Next]{.kbd} "
+"navigation buttons bank the visible strips on the FP8 by one track "
+"left/right."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:119
+#, python-brace-format
+msgid ""
+"[Zoom]{.kbd .def}: The encoder controls horizontal zoom of the editor. Press"
+" the encoder to *zoom to fit* the session. [Prev]{.kbd} / [Next]{.kbd} "
+"navigation buttons zoom selected track(s) vertically (or all tracks if none "
+"are selected)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:123
+#, python-brace-format
+msgid ""
+"[Click]{.kbd .def}: Toggle the metronome on/off. While holding the "
+"[Click]{.kbd} button, the encoder modifies the volume of the metronome click"
+" (press the encoder while holding [Click]{.kbd} to reset the metronome level"
+" to 0dBFS)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:127
+#, python-brace-format
+msgid ""
+"[Scroll]{.kbd .def}: The encoder scrolls the timeline (hold [Shift]{.kbd} "
+"for finer steps). Pressing the encoder *zooms to fit* the session. The "
+"[Prev]{.kbd} / [Next]{.kbd} navigation buttons bank the visible strips on "
+"the FP8 by one track left/right."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:131
+#, python-brace-format
+msgid ""
+"[Section]{.kbd .def}: The [Prev]{.kbd} / [Next]{.kbd} navigation buttons "
+"nudge the selected region by the time configured in the nudge-clock. If no "
+"region is selected the playhead position is nudged. The encoder always "
+"nudges the playhead position."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:135
+#, python-brace-format
+msgid ""
+"[Bank]{.kbd .def}: Encoder and navigation buttons scroll through mixer-"
+"strips in banks of eight. Pressing the encoder moves the most recently "
+"selected mixer-strip into view on the FP8."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:138
+#, python-brace-format
+msgid ""
+"[Marker]{.kbd .def}: The encoder scrolls the timeline (hold [Shift]{.kbd} "
+"for finer steps). The [Prev]{.kbd} / [Next]{.kbd} navigation buttons jump to"
+" prev/next markers. Press the encoder to drop a new marker."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:143
+#, python-brace-format
+msgid ""
+"When combined with [Shift]{.kbd}, the eight buttons will access custom "
+"functions, which can be configured in the Preference Dialog. The buttons "
+"will light up if an action has been assigned to a button."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:147
+msgid ""
+"The following tables shows a condensed overview of the session-navigation "
+"modes:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+#, python-brace-format
+msgid "[Prev]{.kbd} / [Next]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Encoder knob"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Encoder Press"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Channel"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Select prev/next mixer-strip"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Scroll Editor up/down"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Bank to show selected strip on FP8"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Master"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Bank visible strips on FP8 by 1"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Adjust master/monitor level"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Reset master/monitor to 0dB"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Zoom"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Vertical zoom (editor track-height)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Horizontal timeline zoom (time)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Horizontal zoom to session"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Scroll"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Scroll the timeline (move playhead)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Section"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Nudge the selected region"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Nudge the playhead"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "\\-"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Bank"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Bank visible strips on FP8 by 8"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Marker"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Move to prev/next marker"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Drop a new marker"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+#, python-brace-format
+msgid "Press and hold [Click]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "(mode dependent)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Adjust metronome Level"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
+msgid "Reset metronome level to 0dBFS"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:162
+msgid "Shift Button"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:163
+#, python-brace-format
+msgid "{#shift-button .clear}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:171
+#, python-brace-format
+msgid ""
+"The two [Shift]{.kbd} buttons are identical, they\\'re copied to provide "
+"convenient access to the modifiers. Pressing and holding the [Shift]{.kbd} "
+"button updates the lights (and colors on RGB buttons) to indicate the "
+"modified control. Pressing and holding the [Shift]{.kbd} button for one "
+"second without pressing any other button enters shift-lock mode. Press "
+"[Shift]{.kbd} again to reset. The [Shift]{.kbd} button engages directly on "
+"press. Activating an action while the button is held will void the shift-"
+"lock mode."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:181
+msgid "Fader Modes"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:182
+#, python-brace-format
+msgid "{#fader-modes .clear}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:184
+msgid ""
+"The eight faders on the FP8 can be assigned to various automatable controls "
+"present in the current session. The four fader-mode buttons change the "
+"behavior of the mixer-strip and scribble strip displays. (Note: with the "
+"1.01 firmware these buttons always act on press.)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:196
+#, python-brace-format
+msgid ""
+"[Track]{.kbd .def}: In Track-mode, the motorized faders display and control "
+"a mixer-strip\\'s signal level. The Pan/Param encoder modifies the azimuth "
+"of the panner (hold [Shift]{.kbd} to control the width, if the track\\'s "
+"panner supports it). [Mute]{.kbd} and [Solo]{.kbd} affect the respective "
+"mixer-strip."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:201
+#, python-brace-format
+msgid ""
+"[Edit Plugins]{.kbd .def}: When Edit Plug-ins mode is active, the motorized "
+"faders will control the parameter settings of a given plugin-insert. Press "
+"the [Edit Plugins]{.kbd} button to view all available plugin-inserts on a "
+"strip. If no plugins are available, [Edit Plugins]{.kbd} will not engage and"
+" the FP8 automatically switches back to Track-mode. **Select Plugin Mode**: "
+"Use the [Select]{.kbd} buttons under the scribble strip to pick a plugin to "
+"edit. The [Select]{.kbd} button color indicates the bypass/enable state of "
+"the plugin (red: bypassed, green: enabled). Use [Shift]{.kbd} + "
+"[Select]{.kbd} to toggle the bypass state. Selecting a plugin enters "
+"**Parameter Edit Mode**: The faders and the [Select]{.kbd} buttons will "
+"respectively control the parameters and toggle controls of the selected "
+"plugin (once a plugin has been selected, it stays in edit mode regardless of"
+" track selection). If there are more than eight parameters, the Pan/Param "
+"encoder allows to scroll through available control-parameters (hold "
+"[Shift]{.kbd} to bank by 8). If the plugin has any presets, pressing the "
+"Pan/Param encoder switches to the **plugin-preset display**: Plugin preset "
+"names are displayed on the scribble-displays, the [Select]{.kbd} button "
+"below each loads the preset. The \\\"Pan/Param\\\" encoder can be used to "
+"scroll through presets if there are more than seven (right-most, 8th, slot "
+"is reserved to unload/clear a loaded preset, hold [Shift]{.kbd} to bank by "
+"7). The [Select]{.kbd} button color is used to indicate the currently loaded"
+" preset (if any) and blinks if a parameter has been modified since loading "
+"the preset. Loading a preset or pressing the Pan/Param encoder again "
+"switches back to the Plugin Parameter Edit Mode. In Parameter Edit Mode, the"
+" \\\"Open\\\" ([Shift]{.kbd} + [Macro]{.kbd}) allows to toggle the Plugin "
+"GUI visibility. Press the [Edit Plugins]{.kbd} button again to return to the"
+" Select Plugin Mode."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:235
+#, python-brace-format
+msgid ""
+"[Sends]{.kbd .def}: In Sends mode, each of the faders is mapped to the send-"
+"level of aux-sends of the selected track. If there are more than eight sends"
+" on a given track, the Pan/Param encoder can scroll through them. Send-mode "
+"follow the selection. If there are no sends on a given track, the FP8 "
+"automatically switches back to Track-mode."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:240
+#, python-brace-format
+msgid ""
+"[Pan]{.kbd .def}: When Pan mode is active, the motorized faders will display"
+" and control the panner\\'s azimuth. The Pan/Param controls the pan-width of"
+" the selected mixer-strip."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:244
+#, python-brace-format
+msgid ""
+"[Shift]{.kbd} + [Track]{.kbd} toggles timecode display on/off (middle row of"
+" the scribble-strip). The timecode format can be configured in the Control "
+"Surface Preference Dialog (Timecode, musical-time: bar/beat/tick)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:249
+msgid "Channel Strip"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:250
+#, python-brace-format
+msgid "{#channel-strip .clear}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:258
+msgid ""
+"**Touch-Sensitive Fader**: The fader can be used to control volume levels, "
+"aux send levels, panning, or plugin parameters, depending on the fader-mode "
+"(see above)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:261
+msgid ""
+"**Pan/Param**: The encoder controls panning in Track and Pan mode. In Plugin"
+" and Send fader-modes, the encoder banks parameters. See Fader modes above "
+"for details. When \\\"Link\\\" is engaged, the encoder can control any "
+"automatable parameter (see Miscellaneous below)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:265
+#, python-brace-format
+msgid ""
+"[Mute]{.kbd .def}: Toggle the mute-control of the corresponding mixer-strip."
+" Mute engages on press, and disengages on release. Press and hold the button"
+" for at least 0.5sec for momentary."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:268
+#, python-brace-format
+msgid ""
+"[Solo]{.kbd .def}: Toggle the solo or listen (AFL,PFL) control of the "
+"corresponding mixer-strip. Solo engages on press, and disengages on release."
+" Press and hold the button for at least 500ms for momentary."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:271
+#, python-brace-format
+msgid ""
+"[Select]{.kbd .def}: In Track and Sends and Pan mode the Select button "
+"select/de-select a given mixer-strip. Since selection is not limited to a "
+"single mixer-strip, the button acts in tri-state. A mixer-strip light "
+"indicates selection:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:275
+msgid ""
+"**Any Selected Track**: The select button is lit with the track\\'s color."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:277
+msgid ""
+"**Any Not Selected Track**: The select button is off (dimly showing the "
+"track\\'s color)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:279
+msgid ""
+"**Most Recently Selected Track**: Only one track at a time. The select "
+"button blinks with the track\\'s color."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:282
+#, python-brace-format
+msgid ""
+"Operations such as [Edit Plugins]{.kbd} or [Sends]{.kbd} use the most-"
+"recently-selected (focused) track. To modify the selection, the button\\'s "
+"action depends on the current selection:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:285
+#, python-brace-format
+msgid ""
+"**[Select]{.kbd}**: The track is exclusively selected and also becomes the "
+"most-recently selected."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:287
+#, python-brace-format
+msgid ""
+"**[Shift]{.kbd} + [Select]{.kbd} any selected track**: Deselect the track."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:289
+#, python-brace-format
+msgid ""
+"**[Shift]{.kbd} + [Select]{.kbd} any unselected track**: Adds the given "
+"track to the selection and make it most-recently selected)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:292
+#, python-brace-format
+msgid ""
+"While holding the [ARM]{.kbd} button the [Select]{.kbd} button lights change"
+" to red and the [Select]{.kbd} buttons controls the record-arm of the given "
+"track. Mixer-strips that cannot be record-armed have a dim white light."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:297
+#, python-brace-format
+msgid "[Shift]{.kbd} + [ARM]{.kbd} record-arms all tracks in the session."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:299
+msgid "Mix Management"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:300
+#, python-brace-format
+msgid "{#mix-management .clear}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:302
+msgid ""
+"These buttons allows to select which mixer-strips are spilled on the FP8 "
+"channel-strips."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:312
+#, python-brace-format
+msgid "[Audio]{.kbd .def}: View Audio Tracks only."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:313
+#, python-brace-format
+msgid "[VI]{.kbd .def}: Show tracks with virtual instrument plugins."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:314
+#, python-brace-format
+msgid "[Bus]{.kbd .def}: Display only Busses."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:315
+#, python-brace-format
+msgid "[VCA]{.kbd .def}: Show VCAs."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:316
+#, python-brace-format
+msgid ""
+"[All]{.kbd .def}: Display all Tracks, Busses (incl master-bus) and VCAs."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:319
+#, python-brace-format
+msgid ""
+"In combination with the [Shift]{.kbd} modifier ten total filters are "
+"available:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:322
+#, python-brace-format
+msgid ""
+"[Shift]{.kbd} + [Audio]{.kbd .def} **Inputs**: shows all record-armed tracks"
+" (Audio and MIDI)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:324
+#, python-brace-format
+msgid "[Shift]{.kbd} + [VI]{.kbd .def} **MIDI**: View all MIDI tracks."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:325
+#, python-brace-format
+msgid ""
+"[Shift]{.kbd} + [Bus]{.kbd .def} **Outputs**: Show the Master and Monitor "
+"Bus."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:327
+#, python-brace-format
+msgid "[Shift]{.kbd} + [VCA]{.kbd .def} **FX**: Shows Aux-Busess."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:328
+#, python-brace-format
+msgid ""
+"[Shift]{.kbd} + [All]{.kbd .def} **User**: Display all currently selected "
+"mixer-strips only."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:331
+msgid "Automation Controls"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:332
+#, python-brace-format
+msgid "{#automation-controls .clear}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:334
+#, python-brace-format
+msgid ""
+"The Automation Controls provide access to the currently selected mixer-"
+"strips. The automation enable lights indicates the mode of the most recently"
+" selected mixer-strip (blinking selection button). The action affects all "
+"selected mixer-strips. The automation controls are currently only available "
+"in [Track]{.kbd} and [Pan]{.kbd} fader modes where they affect the fader and"
+" pan automation modes respectively."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:348
+#, python-brace-format
+msgid "[Latch]{.kbd .def}: Currently not available in Ardour."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:349
+#, python-brace-format
+msgid "[Trim]{.kbd .def}: Currently not available in Ardour."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:350
+#, python-brace-format
+msgid "[Off]{.kbd .def}: Select \\\"Manual\\\" automation mode."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:351
+#, python-brace-format
+msgid "[Read]{.kbd .def}: Select \\\"Play\\\" automation mode."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:352
+#, python-brace-format
+msgid ""
+"[Write]{.kbd .def}: Select \\\"Write\\\" automation mode (note at the end of"
+" a write pass, Ardour automatically puts the track into \\\"Touch\\\" mode."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:355
+#, python-brace-format
+msgid "[Touch]{.kbd .def} Select \\\"Touch\\\" automation mode."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:357
+#, python-brace-format
+msgid ""
+"The Automation Controls also double as session state controls when combined "
+"with [Shift]{.kbd}."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:360
+#, python-brace-format
+msgid ""
+"[Shift]{.kbd} + [Latch]{.kbd .def} **Save**: Save the session. The button "
+"lights up red if the session is modified."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:362
+#, python-brace-format
+msgid ""
+"[Shift]{.kbd} + [Trim]{.kbd .def} **Redo**: Redo a previously undone "
+"operation. The button lights up green if redo is possible."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:364
+#, python-brace-format
+msgid ""
+"[Shift]{.kbd} + [Off]{.kbd .def} **Undo**: Undo the most recent operation. "
+"The button lights up green if undo is possible."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:367
+#, python-brace-format
+msgid ""
+"With [Shift]{.kbd}, the bottom row allows to bind three custom user actions."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:370
+msgid "Miscellaneous"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:371
+#, python-brace-format
+msgid "{#miscellaneous .clear}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:378
+#, python-brace-format
+msgid ""
+"[Solo Clear]{.kbd .def}: Reset all solo controls in the session. If the FP8 "
+"was used to clear solo-state, pressing the button again will restore the "
+"previous state (unless solo state was modified manually since)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:382
+#, python-brace-format
+msgid ""
+"[Mute Clear]{.kbd .def}: Unmute all mixer-strips in the session. If the FP8 "
+"was used to clear mute-state, pressing the button again will restore the "
+"previous mute state (unless mute-state was changed manually since)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:386
+#, python-brace-format
+msgid "[Bypass]{.kbd .def}: The behavior depends on the edit-mode:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:387
+msgid ""
+"**Track + Pan Mode**: A/B bypass toggle any plugins on all selected mixer-"
+"strips."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:389
+msgid ""
+"**Edit Plugin Parameter**: Toggle bypass of of the plugin that is currently "
+"being edited. Bypass state is indicated by color: red for bypassed, green "
+"for enabled (not bypassed)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:392
+#, python-brace-format
+msgid ""
+"[Shift]{.kbd} + [Bypass]{.kbd .def} **Bypass All**: A/B bypass toggle any "
+"plugins on all selected mixer-strips."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:397
+#, python-brace-format
+msgid "[Macro]{.kbd .def}: Toggle Editor and Mixer Windows/Tabs."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:398
+#, python-brace-format
+msgid ""
+"[Shift]{.kbd} + [Macro]{.kbd .def} **Open**: The behavior depends on the "
+"edit-mode:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:400
+msgid ""
+"**Edit Plugin Parameter**: Toggle Plugin GUI visibility (if it has a GUI) of"
+" the plugin that is currently being edited."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:402
+msgid "**all other modes**: Show the Import Audio Dialog."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:403
+#, python-brace-format
+msgid ""
+"[Link]{.kbd .def}: Activate Control-Link Mode (only available in Track and "
+"Pan modes). The Pan/Param encoder controls the element over which the mouse-"
+"cursor hovers in the GUI. One can access any parameter which can be "
+"automated. Pressing the Pan/Param encoder resets the control-parameter to "
+"the default value. The buttons color is used to indicate the link-state:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:411
+msgid ""
+"**orange**: Link is enabled, but the mouse-cursor is not over an element "
+"which can be controlled."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:413
+msgid ""
+"**yellow**: Link is enabled, and the cursor is hovering over a controllable "
+"element."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:415
+msgid "**green**: Link is locked to a given element (see below)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:416
+#, python-brace-format
+msgid ""
+"**turquoise**: Link lock is possible (when pressing [Shift]{.kbd} while "
+"link-mode is enabled)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:418
+#, python-brace-format
+msgid ""
+"**red**: Link-lock is not possible (only when pressing [Shift]{.kbd} while "
+"link-mode is enabled without a valid element to control."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:420
+#, python-brace-format
+msgid ""
+"[Shift]{.kbd} + [Link]{.kbd .def} **Lock**: When in Link-mode (see above), "
+"this allows to lock the current control to the Pan/Param encoder. Link will "
+"no longer follow the GUI mouse-cursor. If Link-mode is not enabled, Lock, "
+"locks the GUI (alike Session \\> Lock) to prevent accidental changes."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:426
+#, python-brace-format
+msgid ""
+"Link and Link-Lock mode will automatically disengage when entering "
+"[Sends]{.kbd} or [Edit Plugins]{.kbd} mode."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:429
+msgid "Harrison Mixbus"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:430
+#, python-brace-format
+msgid "{#harrison-mixbus .clear}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:432
+msgid ""
+"The above also applies to Ardour-derivatives Harrison-Mixbus and Mixbus 32C "
+"with a few subtle differences:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:435
+msgid ""
+"Mix Management **Bus** shows Mixbusses only, while **FX** spills Aux-busses."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:437
+msgid ""
+"The Mixbus built-in EQ and Compressor are present on every track and bus and"
+" always available. They are displayed as special plugins on right-side in "
+"**Select Plugin Mode**. When editing those processors, the parameters "
+"follows track selection (for other plugins this is not possible since they "
+"may not be present)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:442
+msgid ""
+"Fader mode **Sends** shows mixbus-assigns first (before any optional aux-"
+"sends). The master-bus-assign is available on the \\\"S\\\"olo button of the"
+" right-most strip."
+msgstr ""

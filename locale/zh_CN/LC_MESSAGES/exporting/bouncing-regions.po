@@ -1,0 +1,210 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/exporting/bouncing-regions.md:1
+msgid "Bouncing Regions"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:2
+msgid ""
+"Selected region or multiple selected regions from any tracks can be exported"
+" to dedicated files. This creates audio files on the disk inside project\\'s"
+" \\'interchange\\' folder and automatically adds them to the Sources list."
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:7
+#, python-brace-format
+msgid ""
+"There are two commands to do so: [Bouncing without processing]{.kbd .menu} "
+"and [Bouncing with processing]{.kbd .menu}, both available in the top-level "
+"[Region]{.kbd .menu} menu, as well as in the context (right-click) menu of "
+"regions."
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:12
+msgid "Bouncing without processing"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:14
+msgid ""
+"This method disables all processing in the mixer channel, including "
+"fader/panner and pre- and post-fader processors. It will however apply non-"
+"destructive gain adjustment and fade in/out envelopes to audio clips."
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:19
+msgid ""
+"Dropping all processing in the mixer channel effectively means that in the "
+"case of MIDI regions, MIDI files will be exported to the disk."
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:22
+msgid ""
+"The dialog with bouncing settings will provide different options based on "
+"several possible scenarios."
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:25
+#: ../../../docs/source/exporting/bouncing-regions.md:72
+msgid "One track, one region"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:27
+msgid ""
+"If just one region is selected, Ardour will automatically suggest using the "
+"region name as is. It will also provide two options:"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:30
+msgid ""
+"Automatically loading the exported file into a respective slot of a cue of "
+"user\\'s choice."
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:32
+msgid ""
+"Bouncing the region to a user-defined Clips folder so that it could be "
+"reused across sessions."
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:35
+#, python-brace-format
+msgid ""
+"![Bouncing a single region without "
+"processing](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bounce-"
+"single-region.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:35
+msgid "Bouncing a single region withoutprocessing"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:38
+msgid "Multiple tracks, one region per each track"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:40
+msgid ""
+"When the selection contains multiple regions, and each region is on a "
+"separate track, this makes it possible to automatically add exported files "
+"to respective slots in a cue. However since multiple regions are selected, "
+"Ardour will use original region names and prepend them with user-given text,"
+" if the user chooses to submit any. E.g. adding \\\"take1-\\\" prefix to "
+"\\\"piano\\\" and \\\"bass\\\" regions of respective mono tracks will create"
+" \\\"take1-piano.wav\\\" and \\\"take1-bass.wav\\\" files."
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:48
+#, python-brace-format
+msgid ""
+"![Bouncing single regions on different "
+"tracks](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bounce-"
+"single-regions-different-tracks.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:48
+msgid "Bouncing single regions on differenttracks"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:51
+msgid "One or more tracks, two and more regions per track"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:53
+msgid ""
+"When the selection contains at least two regions in the same track, the "
+"option to add bounced files to cue slots is not available, as two and more "
+"clips cannot be loaded into the same slot. Ardour will also ask for an "
+"optional prefix and provide an option to bounce to the Clips folder."
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:58
+#, python-brace-format
+msgid ""
+"![Bouncing single regions on the same "
+"track](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bounce-"
+"single-regions-same-track.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:58
+msgid "Bouncing single regions on the sametrack"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:61
+msgid "Bouncing with processing"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:63
+msgid ""
+"This method applies all processing in the mixer channel. If the original "
+"data is MIDI and it passes a virtual instrument that translates it into "
+"audio, an audio file will be exported. Since this changes the nature of the "
+"data, bouncing to trigger slots is unavailable as MIDI tracks cannot contain"
+" audio data."
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:69
+msgid ""
+"Just like in the case of bouncing without processing, availability of "
+"options depends on the use case."
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:74
+msgid ""
+"In this scenario, Ardour will automatically suggest using region\\'s name "
+"and provide an option to bounce to the Clips folder."
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:77
+#, python-brace-format
+msgid ""
+"![Bouncing a single region with "
+"processing](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bounce-"
+"single-region-with-processing.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:77
+msgid "Bouncing a single region withprocessing"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:80
+msgid "Any amount of tracks and regions per track"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:82
+msgid ""
+"In this scenario, Ardour will use an optional user-defined prefix to prepend"
+" original region names with it when creating audio files. There also is an "
+"option to bounce to the Clips folder."
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:86
+#, python-brace-format
+msgid ""
+"![Bouncing multiple regions with "
+"processing](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bounce-"
+"multiple-regions-with-processing.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/exporting/bouncing-regions.md:86
+msgid "Bouncing multiple regions withprocessing"
+msgstr ""

@@ -1,0 +1,133 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:1
+msgid "Starting Ardour"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:2
+msgid "How to Launch Ardour"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:3
+#, python-brace-format
+msgid "{#how-to-start}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:5
+#, python-brace-format
+msgid ""
+"There are several ways of [starting Ardour]{.dfn}, which may vary depending "
+"on which platform it is being used on:"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:8
+msgid ""
+"by double-clicking the Ardour icon in the platform\\'s file manager (e.g. "
+"Nautilus on Linux, Finder on OS X)"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:10
+msgid ""
+"by double-clicking on an Ardour session file in the platform\\'s file "
+"manager"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:12
+msgid "on Linux, Ardour can also be started via the command line (see below)"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:14
+#, python-brace-format
+msgid ""
+"When Ardour is run for the very first time, a special dialog is displayed "
+"that will ask several questions about the system\\'s setup. The questions "
+"will not be asked again, but the choices thus made can always be modified "
+"via the [Edit \\> Preferences]{.kbd .menu} dialog."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:19
+#, python-brace-format
+msgid ""
+"If JACK is needed, in general, it is sensible to start it *before* Ardour is"
+" run. Though this is not strictly necessary, it will provide more control "
+"and options over JACK\\'s operation. JACK can be started through the "
+"[CLI]{.abbr title=\"Command Line Interface\"} of a terminal, or by using a "
+"[GUI]{.abbr title=\"Graphical User Interface\"} program, like "
+"[QjackCtl](https://qjackctl.sourceforge.io/) or "
+"[Cadence](http://kxstudio.linuxaudio.org/Applications:Cadence)."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:27
+#, python-brace-format
+msgid ""
+"If Ardour is opened without specifying an existing session, it will display "
+"the [Session \\> New...]{.kbd .menu} dialog and the [Audio/MIDI Setup]{.kbd "
+".menu} dialog. See [New/Open Session Dialog](@@newopen-session-dialog) for a"
+" description of those dialogs."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:32
+msgid "Starting Ardour From the Command Line (Linux)"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:33
+#, python-brace-format
+msgid "{#from-cli}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:35
+msgid ""
+"Like (almost) any other program on Linux, Ardour can be started on the "
+"command line. Type the following command in a terminal window, adjust the "
+"path for your version of the program:"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:39
+#, python-brace-format
+msgid "[/opt/Ardour-8.6.0/bin/ardour8]{.kbd .cmd .lin}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:41
+msgid "To start Ardour with an existing session, use:"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:43
+#, python-brace-format
+msgid "[/opt/Ardour-8.6.0/bin/ardour8 */path/to/session*]{.kbd .cmd .lin}"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:45
+msgid ""
+"Replace /path/to/session with the actual path of the session. Either the "
+"session folder or any session file inside the folder can be specified, "
+"including snapshots."
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:49
+msgid "To start Ardour with a new, named session, use:"
+msgstr ""
+
+#: ../../../docs/source/setting-up-your-system/starting-ardour.md:51
+#, python-brace-format
+msgid "[/opt/Ardour-8.6.0/bin/ardour8 -N */path/to/session*]{.kbd .cmd .lin}"
+msgstr ""

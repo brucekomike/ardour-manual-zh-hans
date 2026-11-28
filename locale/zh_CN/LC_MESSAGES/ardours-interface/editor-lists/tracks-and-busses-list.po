@@ -1,0 +1,137 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:1
+msgid "The Tracks and Busses List"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:2
+msgid ""
+"This lists the tracks and busses that are present in the session. The list "
+"order reflects the order in the editor, and track or bus names can be "
+"dragged-and-dropped in the editor list to re-order them in the editor. The "
+"columns in the list represent the following:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid "V"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid ""
+"Whether the track or bus is visible; they can be hidden, in which case they "
+"will still play, but just not be visible in the editor; this can be useful "
+"for keeping the display uncluttered."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid "C"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid ""
+"Whether the track is visiable on the Cue page, in which case it can be used "
+"for non-linear sequencing in the Cue window, but any content in the track "
+"visible in the Editor window will not be played."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid "A"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid ""
+"Whether the track or bus is active; inactive tracks will not play, and will "
+"not consume any CPU."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid "I"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid ""
+"For MIDI tracks, whether the MIDI input is enabled; this dictates whether "
+"MIDI data from the track\\'s input ports will be passed through the track."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid "R"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid "Whether the track is record-enabled."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid "RS"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid ""
+"Whether the track is record safe; a record safe track cannot be armed for "
+"recording, to protect against a mistake."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid "M"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid "Whether the track is muted."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid "S"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid "Track solo state."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid "SI"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid "Track solo-isolated state."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid "SS"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
+msgid "Solo safe state."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:20
+msgid ""
+"Each icon in these columns can be clicked to toggle the track/bus state, "
+"which is a very fast way to set multiple tracks/busses state at once."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:23
+msgid ""
+"As with the region list, hovering the mouse pointer over a column heading "
+"shows a tool-tip which can be handy to remember what the columns are for."
+msgstr ""

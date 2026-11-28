@@ -1,0 +1,237 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/appendix/files-and-directories.md:1
+msgid "Files and Directories Ardour Knows About"
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:2
+msgid "Configuration Directory"
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:4
+msgid ""
+"Ardour stores configuration files in two places. The system configuration "
+"directory and the user configuration directory. The system configuration "
+"directory is used for stock configuration files at install time. The user "
+"configuration directory is used by Ardour to store configuration changes "
+"made in the GUI as well as being a place the user can add control surface "
+"device files, scripts etc."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:11
+msgid ""
+"Ardour tries to use standard places for these directories for the platform "
+"it is running on."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:14
+#: ../../../docs/source/appendix/files-and-directories.md:61
+msgid "Linux"
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:16
+#, python-brace-format
+msgid ""
+"The user configuration directory will be somewhere inside the user\\'s home "
+"directory. The home directory on a linux system is normally `/home/$USER/`, "
+"but should also be returned by `$HOME` or `~`. A normal place to find this "
+"is `$HOME/.config/ardour*/` where `*` is the major version. However this can"
+" be set by the system with the `$XDG_CONFIG_HOME` environment variable to "
+"something else. If you cannot find `$HOME/.config/` on your system try `echo"
+" ${XDG_CONFIG_HOME}` to see if your distro is using something else. In any "
+"case Ardour appends the `ardour*` directory to the result where `*` is the "
+"major version number. For example, `ardour5` where the Ardour version is "
+"5.6."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:27
+msgid "In Linux, all path names are lowercase and case-sensitive."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:29
+#: ../../../docs/source/appendix/files-and-directories.md:94
+msgid "macOS"
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:31
+msgid ""
+"The user configuration directory on macOS is "
+"`$HOME/Library/Preferences/Ardour*/` where `*` is the major version number. "
+"For example, `Ardour5` where the Ardour version is 5.6."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:35
+#: ../../../docs/source/appendix/files-and-directories.md:107
+msgid "Windows"
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:37
+msgid ""
+"Windows users are not expected to hand edit configuration files at all. It "
+"is expected configuration options are changed with some sort of GUI tool. "
+"For the most part all of Ardour\\'s configuration is taken care of by the "
+"GUI in preferences. However, there are devices that may need a custom file "
+"and that would be in the users configuration directory."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:43
+#, python-format
+msgid ""
+"Ardour asks the system for this directory and then appends `Ardour*` to the "
+"path where `*` is the major version number. For example, `Ardour5` where the"
+" Ardour version is 5.6. The official path would look like: "
+"`%localappdata%\\Ardour5\\` Windows expands `%localappdata%` to a real path."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:49
+msgid ""
+"An example of a configuration path in Window 10 would be: "
+"`C:\\<User>\\AppData\\Local\\Ardour5\\` The user in the path would be the "
+"user\\'s account name."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:53
+msgid ""
+"The above is only an example and may not even be true for all installations "
+"of Windows 10."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:56
+msgid "Plugins"
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:58
+msgid ""
+"Plugins will be installed in various places, some by standard and some by "
+"developer whim. Some are installed incorrectly by distro policy."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:63
+msgid ""
+"On Linux, there are 4 kinds of plugins Ardour can use: LADSPA, LV2 (LADSPA "
+"version 2), VST2, and VST3."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:66
+msgid "LADSPA"
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:68
+msgid ""
+"LADSPA plugins should be found in `/usr/lib/ladspa/`, "
+"`/usr/local/lib/ladspa/` or in a directory mentioned in your LADSPA_PATH "
+"environment variable. The most common mistake made by distro packagers, is "
+"to use a path like `/usr/lib/$ARCH/ladspa/` and find that Ardour will not "
+"find that by default. The user can either add a link from this actual "
+"directory to the standard directory or add this path to LADSPA_PATH."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:76
+#: ../../../docs/source/appendix/files-and-directories.md:121
+msgid "LV2"
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:78
+msgid ""
+"LV2 plugins should be found in `/usr/lib/lv2/`, `/usr/local/lib/lv2/` or in "
+"a directory mentioned in your LV2_PATH environment variable. The most common"
+" mistake made by distro packagers, is to use a path like "
+"`/usr/lib/$ARCH/lv2/`, `/usr/lib64/lv2` or `/usr/local/lib64/lv2` and find "
+"that Ardour will not find that by default. The user can either add a link "
+"from this actual directory to the standard directory or add this path to "
+"LV2_PATH."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:86
+msgid "Linux VST or lxvst"
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:88
+msgid ""
+"They are typically installed in `/usr/lib/lxvst`, `/usr/local/lib/lxvst` or "
+"a directory mentioned in your LXVST_PATH environment variable. However, this"
+" is not a standard and the VST plugin developer may install the plugin just "
+"about anywhere. Therefore Ardour allows the user to set extra VST paths in "
+"the preferences GUI under Plugins\\>VST."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:96
+msgid ""
+"On the Mac, plugins are expected to be installed correctly Ardour uses the "
+"system tool to scan for AU style plugins and LV2s should be in the right "
+"place. LV2 should be in `$HOME/Library/Audio/Plug-Ins/LV2/` "
+"`/Library/Audio/Plug-Ins/LV2/` `/usr/local/lib/lv2/` `/usr/lib/lv2/` If an "
+"AU or LV2 plugin does not show up on a Mac it is probably a development "
+"fault with the plugin and the plugin will not work with anything. Ardour in "
+"Ardour 5.6 has support for native VST plugins. That is VST plugins built for"
+" OSX. I am not sure if these have a standard place to be, but as with other "
+"VSTs the search path can be edited at Plugins\\>VST."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:109
+msgid ""
+"The most common plugins on Windows are VSTs. However, LADSPA and LV2 plugins"
+" are available for windows as well. In fact Ardour\\'s built in plugins are "
+"LV2s. The biggest advantage of LV2 plugins is that they are the most likely "
+"to be cross platform and therefore allow the same Ardour project to be "
+"worked on in Windows, OSX and Linux."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:115
+msgid "VST"
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:117
+msgid ""
+"As with other platforms, VSTs on Windows do not have a standard place to "
+"reside. Ardour Preferences\\>Plugins\\>VST allows setting the VST path from "
+"the GUI."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:123
+msgid ""
+"The LV2 standard for Windows is `%APPDATA%/LV2/` or "
+"`%COMMONPROGRAMFILES%/LV2/` (On Windows 10: "
+"`C:\\<User>\\AppData\\Roaming\\LV2\\` or `C:\\Program Files\\Common "
+"Files\\LV2\\`)."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:128
+msgid "Project Directory"
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:130
+msgid ""
+"Ardour places a project directory where the user tells it to. This directory"
+" is chosen when creating a project. In most cases the user does not need to "
+"know about the files inside of the project directory. However there are a "
+"few sub-directories worth noting."
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:135
+msgid "export"
+msgstr ""
+
+#: ../../../docs/source/appendix/files-and-directories.md:137
+msgid "This is the sub-directory where exported files end up."
+msgstr ""

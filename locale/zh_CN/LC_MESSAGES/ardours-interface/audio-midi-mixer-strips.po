@@ -1,0 +1,725 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:1
+msgid "Audio/MIDI Mixer Strips"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:7
+#, python-brace-format
+msgid ""
+"A [mixer strip]{.dfn} in Ardour is a vertical view of the track, from a "
+"mixing point of view. This view is convenient to deal with I/O, effects, "
+"panning/muting, gain, etc... It has a general \\\"top to bottom\\\" flow."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:11
+msgid "The mixer strips breaks down into:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:13
+msgid "Header"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:14
+msgid "Track name"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:15
+msgid "Input(s)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:16
+msgid "Polarity *only for audio tracks*"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:17
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:109
+msgid "Processor box"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:18
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:124
+msgid "Panner"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:19
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:141
+msgid "Recording options"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:20
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:157
+msgid "Mute/Solo"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:21
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:176
+msgid "Gain & Meter"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:22
+msgid "Control master"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:23
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:213
+msgid "Fader automation/mix group/metering point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:24
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:248
+msgid "Output(s)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:25
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:253
+msgid "Comments"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:27
+msgid "Headers"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:29
+msgid ""
+"At the top of the window, is the [group tabs](@@the-track-and-bus-group-"
+"list) (here, *recm...*). This allows to group tracks together for common "
+"controls."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:33
+msgid "Below are 3 buttons:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:35
+#, python-brace-format
+msgid ""
+"The double arrow button allows to shrink/expand the width of the strip. "
+"[]{.kbd .mod1n}[]{.kbd .mod3n}[Click]{.kbd .mouse} the button will "
+"shrink/expand all the tracks at once"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:38
+msgid "The color bar shows the color of the track in the editor"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:39
+#, python-brace-format
+msgid ""
+"The [X]{.kbd .menu} button toggles the visibility of the track OFF. To turn "
+"it back ON, one can either go to the [Tracks and Busses list](@@the-tracks-"
+"and-busses-list) in the Editor view and check the \\\"V\\\" column on the "
+"track\\'s line or stay in the Mixer view and check the [Show]{.kbd .menu} "
+"column of this strip in the [Strips list](@@strips-list)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:46
+#, python-brace-format
+msgid ""
+"[Right]{.kbd .mouse} clicking on the color bar will bring up a context menu,"
+" which is exactly the same as clicking on the Track name button."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:49
+msgid "Track Name"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:51
+msgid "Clicking the Track name button will bring up a menu:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
+msgid "Color..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
+msgid "Changes the strip/track color"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
+msgid "Comments..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
+msgid ""
+"Shows an editor to put comments about the track, see below the Comments "
+"button"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
+msgid "Inputs..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
+msgid "Shows the Routing grid for the inputs of the track"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
+msgid "Outputs..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
+msgid "Shows the Routing grid for the outputs of the track"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
+msgid "Save As Template..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
+msgid ""
+"Allows to save the track without its media content (I/O, effects,...) for "
+"later reuse"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
+msgid "Rename..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
+msgid ""
+"Changes the name of the track (effective both in the Mixer and the Editor)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
+#, python-brace-format
+msgid "[Active]{.kbd .option}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
+msgid ""
+"Select the active status of the track. An inactive track won\\'t output any "
+"sound"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
+#, python-brace-format
+msgid "[Strict I/O]{.kbd .option}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
+msgid ""
+"While in [Strict I/O](@@trackbus-signal-flow) mode, a track *always* has as "
+"many output as it has inputs, regardless of the effects. When disabled, a "
+"stereo effect put on a mono track will result in a stereo output for the "
+"strip."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
+msgid "Disk I/O"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
+msgid ""
+"This submenu allows switching between recording pre-fader signal, post-fader"
+" signal, or with custom record and playback positions. Only available for "
+"tracks."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
+msgid "Pin Connections..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
+#, python-brace-format
+msgid ""
+"Shows the [Pin Configuration]{.kbd .menu} window that shows (and allows to "
+"modify) all the signal flows inside the track. Only available for tracks and"
+" busses with at least one processor in the mixer strip."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
+msgid "Patch selector..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
+msgid ""
+"Opens a dialog for selecting a patch provided by MIDNAM. Only available for "
+"MIDI tracks."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
+msgid "Fan out to Busses..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
+msgid ""
+"Creates one bus per each output of a virtual instrument and connects to "
+"created busses. Only available for MIDI tracks where a virtual instrument "
+"has more than two audio outputs."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
+msgid "Fan out to Tracks..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
+msgid ""
+"Creates one track per each output of a virtual instrument and connects to "
+"created tracks. Only available for MIDI tracks where a virtual instrument "
+"has more than two audio outputs."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
+#, python-brace-format
+msgid "[Protect Against Denormals]{.kbd .option}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
+msgid ""
+"Uses a trick to get rid of *denormals*, which are very small numbers the CPU"
+" can have a hard time dealing with. To be used if the CPU consumption for "
+"plugins is noticeably higher than expected"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:68
+msgid "Duplicate..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:68
+msgid "Copies the track to a new one, optionally with its playlist"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:68
+msgid "Remove"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:68
+msgid "Deletes the track and its playlist"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:72
+msgid "Inputs"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:74
+msgid ""
+"The dropdown button shows the current input port(s), i.e. what\\'s plugged "
+"to the \\\"in\\\" of the track. By default, each audio track is connected to"
+" the system inputs, ready for recording, as shown by the number(s). Clicking"
+" the dropdown Inputs button will allow to change the inputs, through a menu:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:80
+msgid "Disconnect"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:80
+msgid "Disconnects everything, i.e. the track has no input"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:80
+msgid "In *n*"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:83
+msgid ""
+"Those are the system inputs, e.g. to record from the soundcard. A mono track"
+" will have *In 1* and *In 2* separated, while a stereo track can have *In "
+"1+2*"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:83
+msgid "*Track n output*"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:84
+msgid ""
+"All the outputs of compatible tracks, e.g., a mono track can only receive a "
+"mono signal, a MIDI track can only receive MIDI signal, ..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:84
+msgid "Add Audio Port"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:84
+msgid ""
+"Adds an audio input to the track, i.e. a mono audio track becomes a stereo "
+"one"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:84
+msgid "Add MIDI Port"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:84
+msgid ""
+"Adds a MIDI input to the track. Adding it to an audio track makes it a mixed"
+" Audio/MIDI track. This can be useful e.g. to feed some plugins with a MIDI "
+"signal to control the audio, like a vocoder"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:84
+msgid "Routing Grid"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:84
+#, python-brace-format
+msgid ""
+"Shows the [[Routing Grid]{.kbd .menu} window](@@patchbay), which allows for "
+"more complex input configuration"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:89
+#, python-brace-format
+msgid ""
+"The [Routing Grid]{.kbd .menu} can also be shown by right clicking the "
+"dropdown Inputs button. It allows to make the connections through a matrix, "
+"and connect things that are not listed in the menu above, or connect to "
+"multiple sources at once, reduce the number of inputs, etc..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:94
+msgid ""
+"On audio tracks, is a Trim knob, as on traditional consoles. It set the base"
+" input level for the track, avoiding any clipping. Notice that it trims both"
+" any input, but (when playing back), also the level of the playlist as "
+"displayed in the Editor. It makes sense as while playing, the input of the "
+"track is the playlist, on which the mixer strip acts."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:100
+msgid ""
+"On midi tracks, it is replaced by a MIDI Input button, that allows/disallows"
+" MIDI input on the track."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:103
+msgid "Polarity"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:105
+msgid ""
+"On audio tracks only, the Polarity button(s), 1 per input, allow to reverse "
+"the signal, i.e. a negative value will be positive and vice-versa. This can "
+"help deal with phasing issues."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:110
+#, python-brace-format
+msgid "{#audio-midi-processor-box}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:112
+msgid ""
+"The processor box is where the effects are added. By default, one effect is "
+"always present: the Fader (see below). The effects can be added *pre*-fader "
+"and appear in brown, or *post*-fader, where they will appear in dark green. "
+"The signal flow is represented by lines, red for the MIDI and green for the "
+"audio."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:118
+msgid ""
+"It is also where the [Sends](@@aux-sends) come from, whether external or "
+"auxiliary."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:121
+msgid ""
+"To learn more about the processor box, see [The Processor Box](@@processor-"
+"box)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:126
+#, python-brace-format
+msgid ""
+"The [Panner]{.dfn} visually displays how the sound will be distributed "
+"between the different outputs. They\\'ll look and behave differently if the "
+"track is mono, stereo, or has multiple channels."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:130
+msgid "Right clicking the Panner will show a menu:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:132
+#, python-brace-format
+msgid "[Bypass]{.kbd .option}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:132
+msgid ""
+"When checked, the panner is grayed, and the signal is not affected by it"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:132
+msgid "Reset"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:132
+msgid ""
+"Resets the panner to its default settings, e.g. for a mono signal, it is "
+"centered"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:132
+msgid "Edit..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:132
+#, python-brace-format
+msgid ""
+"Shows a [Panner]{.kbd .menu} dialog, which allows for fine tuning of the "
+"panner"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:138
+msgid ""
+"See [Panning](@@panning) to learn more about how to control the panner, and "
+"what kind of panners are available inside Ardour."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:143
+#, python-brace-format
+msgid ""
+"The most noticeable button here is the Record Enable one, with a red circle."
+" When enabled, next time the Global record will be armed and playback "
+"started, everything that comes from the input of the track will be recorded."
+" Right clicking a disabled record button allows to enable [Rec-Safe]{.kbd "
+".menu}, thus protecting the track against accidental recording."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:150
+#, python-brace-format
+msgid ""
+"The buttons on the right, [In]{.kbd .menu} and [Disk]{.kbd .menu}, show what"
+" the user is listening to by lighting up, between the *In*put and the actual"
+" content of the playlist on *Disk*."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:154
+msgid ""
+"They also allow to override the automatic switching by pressing them to lock"
+" one source or the other to be what the user is hearing."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:159
+msgid ""
+"These buttons allow to Mute (or silence) the track, or Solo them, shutting "
+"down the gain of the other tracks (totally by default, can be set to "
+"partially in the options). See [Muting and Soloing](@@muting-and-soloing) "
+"for more information."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:164
+msgid ""
+"Notice that by default, Solo overrides Mute, i.e. if a track is both Soloed "
+"and Muted, it will play. That can be changed in the preferences."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:167
+msgid "The two led button above are related to solo:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:169
+msgid ""
+"Solo Isolate, as the name suggests, isolates tracks or busses from the solo "
+"system. When tracks or busses are soloed the isolated ones will not mute."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:172
+msgid ""
+"Solo Lock locks the solo into its current state (i.e. solo on or solo off). "
+"It will not allow the solo state to be changed until the lock is released."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:178
+msgid ""
+"On the right of this part is a [Meter](@@metering-in-ardour), displaying the"
+" level of the track\\'s output after the fader. In can be set to display the"
+" signal at any point, see below *Metering Point*. Right clicking this meter "
+"shows a menu allowing to switch the meter type."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:183
+msgid ""
+"The big Gain slider on the left allows to change the gain of the track. Its "
+"default OdB value is reminded with a white horizontal line, and its precise "
+"value is shown in a text field above it, that doubles as a way to type in a "
+"numeric value."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:188
+msgid ""
+"The text field above the meter shows the \\\"Peak\\\", i.e. the maximum "
+"value that has been reached during playback. To avoid distortion, the value "
+"should stay below OdB, and if it goes above this value, the text field will "
+"turn red. Clicking on this field will reset the Peak value (for a new "
+"measurement or a new part of the track)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:194
+msgid ""
+"Notice that if any gain automation has been set and the automation state is "
+"set on \\\"Play\\\" (see below), then the Gain fader is driven by the "
+"automation, and not by the user. The Gain fader will turn grey to show it is"
+" inactive."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:199
+msgid "VCAs"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:201
+msgid ""
+"If at least one [VCA](@@control-masters-mixer-strips) exists, this button "
+"will show up, allowing the user to link this track to any control master."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:205
+#, python-brace-format
+msgid ""
+"Clicking the button lists all the available control masters, and a menu "
+"option to [Unassign all]{.kbd .menu}. Notice that a track can be a slave to "
+"as many VCAs as they are in the session, hence multiplying the number of VCA"
+" buttons. The displayed number is the number of the VCA, not the count of "
+"VCAs linked to the track. A track with no VCA assigned will show a unique "
+"button with a \\\"[-vca-]{.kbd .menu}\\\" label instead of this number."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:215
+msgid "Fader automation mode"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:217
+msgid "This button allows to choose the mode used regarding automation:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:219
+msgid "Manual"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:219
+msgid "*(default)* The playback won\\'t use the fader automation data"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:221
+msgid "Play"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:221
+msgid "Enables playback/use of fader automation data"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:221
+msgid "Write"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:221
+msgid ""
+"While the transport is rolling, all fader changes will be recorded to the "
+"fader automation lane"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:221
+msgid "Touch"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:221
+msgid ""
+"While the transport is rolling, touching the fader will initiate recording "
+"all fader changes until the fader is released. When the fader is not being "
+"touched, existing automation data will be played/used to control the gain "
+"level."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:226
+msgid "Mix group"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:228
+msgid ""
+"This button displays the mix group information as does the tab in the header"
+" (see above). It is convenient though, as it allows to quickly switch the "
+"track from one group to another with a drop down menu, also allowing to "
+"affect the track to a non-adjacent group (which the tab won\\'t easily "
+"allow)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:234
+msgid "Metering Point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:236
+msgid ""
+"The metering displayed in the meter is by default is \\'Post\\', i.e. Post "
+"fader. It can be changed with this button to Any point of the signal flow:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
+msgid "In"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
+msgid "The input of the track"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
+msgid "Pre"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
+msgid "Pre-fader"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
+msgid "Post"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
+msgid "Post-fader"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
+msgid "Out"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
+msgid "The output of the track"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
+msgid "Custom"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
+msgid ""
+"A *Meter* processor is added to the processor box and can be set anywhere "
+"(by dragging and dropping) to probe the signal flow at that point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:250
+msgid ""
+"This button is exactly the same as the *Input* button, but applies to the "
+"*output* of the track."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:255
+msgid ""
+"This buttons open up a little text editor, that can be used to add some "
+"written notes to the track, as e.g. a particular setting. The button\\'s "
+"caption is replaced by the beginning of the text, so it can be used as a "
+"\\\"sub\\\" name for the track."
+msgstr ""

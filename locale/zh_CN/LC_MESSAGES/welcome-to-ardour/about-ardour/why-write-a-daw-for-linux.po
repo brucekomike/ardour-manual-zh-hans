@@ -1,0 +1,151 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+"X-Translation-Status: AI-assisted draft; human review required\n"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:1
+msgid "Why Write a DAW for Linux?"
+msgstr "为什么要为 Linux 编写数字音频工作站？"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:2
+msgid ""
+"There are already a number of excellent digital audio workstations. To "
+"mention just a few: ProTools, Nuendo, Samplitude, Digital Performer, Logic, "
+"Cubase (SX), Sonar, along with several less well known systems such as "
+"SADIE, SAWStudio and others. Each of these programs has its strengths and "
+"weaknesses, although over the last few years most of them have converged on "
+"a very similar set of core features. However, each of them suffers from two "
+"problems when seen from the perspective of Ardour\\'s development group:"
+msgstr ""
+"市面上已经有许多优秀的数字音频工作站，例如 ProTools、Nuendo、Samplitude、Digital "
+"Performer、Logic、Cubase (SX)、Sonar，以及知名度稍低的 SADIE、SAWStudio "
+"等。每款软件都有优缺点，不过近几年它们大多逐渐形成了非常相似的一组核心功能。然而，从 Ardour 开发团队的角度看，这些软件都有两个问题："
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:11
+msgid "they do not run natively on Linux"
+msgstr "它们不能在 Linux 上原生运行"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:12
+msgid ""
+"they are not available in source code form, making modifications, "
+"improvements, or bugfixes by technically inclined users or their friends or "
+"consultants impossible."
+msgstr "它们不提供源代码，因此技术能力较强的用户及其朋友或顾问无法修改、改进软件或修复缺陷。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:16
+msgid ""
+"It is fairly understandable that most existing proprietary DAWs do not run "
+"on Linux, given the rather small (but growing) share of the desktop market "
+"that Linux has. However, when surveying the landscape of \\\"popular "
+"operating systems\\\", we find:"
+msgstr ""
+"考虑到 Linux 在桌面市场中的份额仍相对较小（但正在增长），大多数现有专有 DAW 不支持 Linux "
+"也可以理解。不过，看看当前“主流操作系统”的情况："
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:21
+msgid ""
+"older versions of Windows: plagued by abysmal stability and appalling "
+"security"
+msgstr "较早版本的 Windows：稳定性很差，安全问题也令人担忧"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:23
+msgid ""
+"newer versions of Windows seem stable but still suffer from security "
+"problems"
+msgstr "较新版本的 Windows 看起来较稳定，但仍存在安全问题"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:25
+msgid ""
+"macOS: a nice piece of engineering that is excellent for audio work but only"
+" runs on proprietary hardware and still lacks the flexibility and "
+"adaptability of Linux."
+msgstr "macOS：设计精良，非常适合音频工作，但只能运行在专有硬件上，灵活性和可适配性仍不及 Linux。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:29
+msgid ""
+"Security matters today, and will matter more in the future as more and more "
+"live or semi-live network based collaborations take place."
+msgstr "安全如今很重要；随着越来越多的实时或准实时网络协作出现，未来它只会更加重要。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:32
+msgid "Let\\'s contrast this with Linux, an operating system which:"
+msgstr "再看看 Linux 这个操作系统："
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:34
+msgid "can stay up for months (or even years) without issues"
+msgstr "可以连续运行数月（甚至数年）而不出问题"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:35
+msgid "is endlessly configurable down to the tiniest detail"
+msgstr "可以灵活配置，细致到最小的设置项"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:36
+msgid ""
+"is not owned by any single corporate entity, ensuring its life and direction"
+" are not intertwined with that of a company (for a contrary example, "
+"consider BeOS)"
+msgstr "不属于任何单一公司，因此它的存续和发展方向不会与某家公司绑定（反例可参考 BeOS）"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:39
+msgid "is fast and efficient"
+msgstr "运行快速而高效"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:40
+msgid ""
+"runs on almost any computing platform ever created, including old "
+"\\\"slow\\\" systems and new \\\"tiny\\\" systems (e.g. Raspberry Pi)"
+msgstr "几乎可以运行在各种计算平台上，包括老旧的“慢速”系统和新型的“小型”系统（例如 Raspberry Pi）"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:42
+msgid "is one of the most secure operating systems \\\"out of the box\\\""
+msgstr "开箱即用时就是最安全的操作系统之一"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:44
+msgid ""
+"More than anything, however, Ardour\\'s primary author uses Linux and wanted"
+" a DAW that ran there."
+msgstr "不过最重要的是，Ardour 的主要作者使用 Linux，也希望有一款能在 Linux 上运行的 DAW。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-write-a-daw-for-linux.md:47
+msgid ""
+"Having written a DAW for Linux, it turned out to be relatively easy to port "
+"Ardour to macOS, mostly because of the excellent work done by the JACK "
+"development group that ported JACK to macOS."
+msgstr ""
+"为 Linux 编写 DAW 之后，将 Ardour 移植到 macOS 反而相对容易。这主要得益于 JACK 开发团队的出色工作：他们先把 JACK "
+"移植到了 macOS。"

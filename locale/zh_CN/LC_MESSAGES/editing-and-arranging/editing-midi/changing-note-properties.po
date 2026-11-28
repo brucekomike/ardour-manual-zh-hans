@@ -1,0 +1,126 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:1
+msgid "Changing Note Properties"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:2
+msgid ""
+"All details about selected notes can be viewed by context-clicking on them. "
+"The dialog that pops up also allows for the modification of all properties "
+"of the selected notes. Individual properties can also be modified more "
+"efficiently using the techniques described below:"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:9
+msgid "Moving notes"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:9
+#, python-brace-format
+msgid "[←]{.kbd} and [→]{.kbd} move selected notes earlier and later in time."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:13
+msgid "Changing pitch values"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:13
+#, python-brace-format
+msgid ""
+"[↑]{.kbd} raises the pitch of the selected notes. [↓]{.kbd} lowers the pitch"
+" of the selected notes. If any of the selected notes are already at their "
+"minimum or maximum values, no changes will be made to them, to preserve "
+"their relative pitches. This can be overridden with [ ]{.kbd .mod2}. The "
+"default shift distance is one semitone. [ ]{.kbd .mod3} alters this to one "
+"octave."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:28
+msgid "Changing velocity values"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:28
+#, python-brace-format
+msgid ""
+"[↑]{.kbd .mod1} increases the velocity of the selected notes. [↓]{.kbd "
+".mod1} reduces the velocity of the selected notes. If any of the selected "
+"notes are already at their minimum or maximum values, no changes will be "
+"made to them, to preserve their relative velocities. This can be overridden "
+"with [ ]{.kbd .mod2}. Also, pressing [v]{.kbd} pops up a dialog that allows "
+"setting the absolute velocity value of all selected notes. Finally, the "
+"scroll wheel [⇑]{.kbd .mouse} [⇓]{.kbd .mouse} will also adjust notes in the"
+" same way as the arrow keys (note that, like the arrow keys, it only affects"
+" selected notes---not the note the pointer is over)."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:50
+msgid "Changing channel"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:50
+#, python-brace-format
+msgid ""
+"Pressing [c]{.kbd} brings up a dialog that allows viewing and/or altering "
+"the MIDI channel of the selected notes. If the selected notes use different "
+"channels, they will all be forced to the newly selected channel."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:58
+msgid "Changing start/end/duration"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:58
+#, python-brace-format
+msgid ""
+"To make the note longer, [,]{.kbd} (comma) will alter the start time of the "
+"note. [.]{.kbd} (period) will alter the end time of the note. To make the "
+"note shorter (move the start later, or end earlier), [,]{.kbd "
+".mod1}/[.]{.kbd .mod1} can be used. Whether shortening or lengthening the "
+"note, its length will be altered by the current grid setting. To change the "
+"start/end positions by 1/128th of a beat, the [ ]{.kbd .mod2} modifier must "
+"be added to these shortcuts."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:75
+msgid "Quantization"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:75
+#, python-brace-format
+msgid ""
+"[q]{.kbd} will display the Quantize dialog to allow editing the current "
+"quantize settings, and then will quantize the selected notes. The default "
+"quantize settings are: quantize note starts to the current grid setting, no "
+"swing, no threshold, full strength."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:85
+msgid "Step Entry, Quantize, etc."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:85
+msgid ""
+"Refer to the [Step Entry](@@step-entry), [Quantizing MIDI](@@quantize-midi),"
+" etc. specific pages."
+msgstr ""

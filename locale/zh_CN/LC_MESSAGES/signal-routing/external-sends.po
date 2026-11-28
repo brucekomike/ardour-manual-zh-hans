@@ -1,0 +1,114 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/signal-routing/external-sends.md:1
+msgid "External Sends"
+msgstr ""
+
+#: ../../../docs/source/signal-routing/external-sends.md:2
+#, python-brace-format
+msgid ""
+"Like a normal aux send, an [external send]{.dfn} taps the signal at a "
+"specific point within a channel strip, but delivers it to an external "
+"application or piece of hardware rather than an Ardour bus. By itself, an "
+"external send has no effect whatsoever on the audio signals within Ardour---"
+"it is a one-way signal routing that leaves all existing signal processing "
+"just as it was."
+msgstr ""
+
+#: ../../../docs/source/signal-routing/external-sends.md:9
+msgid ""
+"Most people will not have much use for this, but it can be useful to "
+"experiment with external applications or hardware signal processing "
+"applications."
+msgstr ""
+
+#: ../../../docs/source/signal-routing/external-sends.md:13
+msgid "Adding an External Send"
+msgstr ""
+
+#: ../../../docs/source/signal-routing/external-sends.md:15
+#, python-brace-format
+msgid ""
+"Context-clicking on the [processor box](@@processor-box) in a channel strip "
+"(at the desired location, pre or post fader) and choosing [Add new External "
+"Send]{.kbd .menu} will show a dialog containing the standard Ardour "
+"[[patchbay]{.dfn}](@@patchbay) to allow to connect the send to the desired "
+"destination."
+msgstr ""
+
+#: ../../../docs/source/signal-routing/external-sends.md:21
+msgid "Removing an External Send"
+msgstr ""
+
+#: ../../../docs/source/signal-routing/external-sends.md:23
+msgid "An external send can be removed in several ways:"
+msgstr ""
+
+#: ../../../docs/source/signal-routing/external-sends.md:25
+#, python-brace-format
+msgid ""
+"[Right]{.kbd .mouse .mod3}-clicking the send in the processor box and "
+"choosing either [Cut]{.kbd .menu} or [Delete]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/signal-routing/external-sends.md:27
+#, python-brace-format
+msgid ""
+"Selecting the send (with a single [left]{.kbd .mouse} click) and pressing "
+"the [Del]{.kbd} key."
+msgstr ""
+
+#: ../../../docs/source/signal-routing/external-sends.md:30
+msgid "Altering Send Levels"
+msgstr ""
+
+#: ../../../docs/source/signal-routing/external-sends.md:32
+msgid ""
+"Just below the send in the processor box is a small fader that can be used "
+"like all other faders in Ardour to control the gain applied to the signal "
+"delivered by the send. Dragging it alters the level, Shift-click restores to"
+" unity (0dB) gain."
+msgstr ""
+
+#: ../../../docs/source/signal-routing/external-sends.md:37
+msgid "Disabling Sends"
+msgstr ""
+
+#: ../../../docs/source/signal-routing/external-sends.md:39
+msgid ""
+"Clicking the small LED in the send display within the processor box turns it"
+" on and off. When turned off, silence will be delivered to the send. When "
+"turned on, the signal within the channel strip will be delivered."
+msgstr ""
+
+#: ../../../docs/source/signal-routing/external-sends.md:44
+msgid "Editing Send Routing"
+msgstr ""
+
+#: ../../../docs/source/signal-routing/external-sends.md:46
+msgid ""
+"Double-clicking on the send in the processor box will re-display the "
+"patchbay dialog that gives full control over the routing of the send, as "
+"well as additional controls: gain fader, panner, signal meter, and phase "
+"inverter."
+msgstr ""

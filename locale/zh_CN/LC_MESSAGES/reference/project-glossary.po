@@ -1,0 +1,139 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/reference/project-glossary.md:1
+msgid "Ardour Project Translation Glossary"
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:3
+msgid ""
+"This structured glossary is maintained in the separate Furo manual "
+"repository and also supplies terminology context to the AI batch workflow. "
+"The English headings must match terms as they appear in gettext `msgid` "
+"values. Keep the status and context explicit; catalog wording is evidence, "
+"not automatically an approved project-wide term."
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:9
+msgid "`track`"
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:11
+msgid "**Translation:** 音轨"
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:12
+msgid ""
+"**Meaning:** A timeline lane and corresponding signal route for audio or "
+"MIDI."
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:13
+msgid "**Context:** Distinguish from a physical or magnetic track."
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:14
+#: ../../../docs/source/reference/project-glossary.md:21
+msgid "**Status:** observed-in-catalog"
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:16
+msgid "`region`"
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:18
+msgid "**Translation:** 区域"
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:19
+msgid ""
+"**Meaning:** An editable timeline object referencing a portion of a source."
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:20
+msgid "**Context:** Not a media file and not a playlist."
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:23
+msgid "`source`"
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:25
+msgid "**Translation:** 来源"
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:26
+msgid "**Meaning:** Underlying audio or MIDI media referenced by a region."
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:27
+msgid ""
+"**Context:** The UI catalog uses “来源”; consider “源” or “源文件” only when the "
+"specific sentence warrants it."
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:28
+msgid "**Status:** observed; context-review-needed"
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:30
+msgid "`route`"
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:32
+msgid "**Translation:** 路由"
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:33
+msgid "**Meaning:** A signal path represented by a track or bus."
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:34
+msgid ""
+"**Context:** Keep distinct from an audio port or physical cable connection."
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:35
+msgid "**Status:** proposed; confirm against current UI usage"
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:37
+msgid "`tempo`"
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:39
+msgid "**Translation:** 速度"
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:40
+msgid "**Meaning:** Musical beat rate, usually measured in BPM."
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:41
+msgid ""
+"**Context:** The current catalog has “节奏” for one standalone Tempo label; "
+"review this discrepancy before normalizing."
+msgstr ""
+
+#: ../../../docs/source/reference/project-glossary.md:42
+msgid "**Status:** terminology-review-needed"
+msgstr ""

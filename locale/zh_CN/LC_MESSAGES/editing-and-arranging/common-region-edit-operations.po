@@ -1,0 +1,191 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:1
+msgid "Common Region Edit Operations"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:2
+#, python-brace-format
+msgid ""
+"This section covers a set of [region editing operations]{.dfn} that are "
+"likely to be used often while working on a session. Depending on work habits"
+" (and experience of other [DAW]{.abbr title=\"Digital Audio "
+"Workstation\"}s), some of these operations will be critical while others are"
+" used only rarely."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:8
+msgid ""
+"All of these operations can be carried out from the keyboard (see [Default "
+"Keyboard Shortcuts](@@default-shortcuts) for a list). Equivalent operations "
+"can be performed with the mouse in most cases."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:12
+msgid ""
+"Some of these operations make use of [the edit point/range](@@edit-point-"
+"control) and [affect specific regions](@@which-regions-are-affected)."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+#, python-brace-format
+msgid "[Spot (Align)]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+msgid "Move selected regions to the edit point."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+#, python-brace-format
+msgid "[Split]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+msgid "Split selected regions at the edit point."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+#, python-brace-format
+msgid "[Trim Start]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+msgid ""
+"Adjust the start of selected regions to the edit point (or as close as "
+"possible)."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+#, python-brace-format
+msgid "[Trim End]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+msgid ""
+"Adjust the end of selected regions to the edit point (or as close as "
+"possible)."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+#, python-brace-format
+msgid "[Duplicate]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+msgid ""
+"Make a copy of each selected region and position it immediately after the "
+"original."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+#, python-brace-format
+msgid "[Crop]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+msgid "Truncate selected regions to the edit range."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+#, python-brace-format
+msgid "[Separate]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+msgid "Split selected regions at both ends of the edit range."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+#, python-brace-format
+msgid "[Set Fade In]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+msgid "Adjust selected audio regions\\' fade in to end at the edit point."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+#, python-brace-format
+msgid "[Set Fade Out]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+msgid "Adjust selected audio regions\\' fade out to end at the edit point."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+#, python-brace-format
+msgid "[Toggle Fade In]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+msgid "Turn selected audio regions\\' fade in on or off."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+#, python-brace-format
+msgid "[Toggle Fade Out]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+msgid "Turn selected audio regions\\' fade out on or off."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+#, python-brace-format
+msgid "[Play Region]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+msgid "Play session from the start of the earliest selected region."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+#, python-brace-format
+msgid "[Zoom To Region]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+msgid ""
+"Zoom horizontally so that the selected regions span the editor track view."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+#, python-brace-format
+msgid "[Set Sync Point]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+msgid "Set the sync point of all selected regions to the edit point."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+#, python-brace-format
+msgid "[Insert]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
+msgid ""
+"Inserts the currently selected regions in the Region List at the edit point."
+msgstr ""

@@ -34,6 +34,7 @@ _language_title = "简体中文" if DOCS_LANGUAGE == "zh_CN" else "English"
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
 
 extensions = [
+    "ardour_sphinx_keyboard",
     "sphinx_copybutton",
     "sphinx_design",
     "sphinx_inline_tabs",
@@ -44,6 +45,7 @@ extensions = [
 
 myst_enable_extensions = [
     "amsmath",
+    "attrs_inline",
     "colon_fence",
     "deflist",
     "dollarmath",

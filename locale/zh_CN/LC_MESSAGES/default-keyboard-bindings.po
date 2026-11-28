@@ -1,0 +1,84 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/default-keyboard-bindings.md:1
+msgid "Default Keyboard Bindings"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-bindings.md:2
+#, python-brace-format
+msgid ""
+"Almost every available function in Ardour can be bound to a keyboard "
+"shortcut (and those few that cannot will usually respond to an [[OSC]{.abbr "
+"title=\"Open Sound Control\"} command](@@controlling-ardour-with-osc)). "
+"Ardour comes with a rich set of default [key bindings]{.dfn} for the most "
+"commonly used functions."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-bindings.md:8
+#, python-brace-format
+msgid ""
+"These bindings strive to be [mnemonic]{.dfn}, that is, easy and intuitive to"
+" remember, and follow widely accepted conventions. As a general rule, the "
+"first letter of an operation will be used for as a shortcut, if available. "
+"This does not necessarily lead to the best ergonomics for rapid editing---"
+"there are alternative binding sets for that---but it does make it simpler "
+"for newcomers to remember some of the most useful ones, for example:"
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-bindings.md:16
+#, python-brace-format
+msgid ""
+"[S]{.kbd} for [Region \\> Edit \\> Split]{.kbd .menu} or [P]{.kbd} for "
+"[Transport \\> Playhead \\> Playhead to Mouse]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-bindings.md:19
+msgid ""
+"Existing key bindings in menus are listed on the right side of the menu "
+"items."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-bindings.md:22
+#, python-brace-format
+msgid ""
+"Almost every key binding in Ardour can be looked for and/or changed in "
+"[Window \\> Keyboard Shortcuts]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-bindings.md:25
+msgid ""
+"Ardour will warn you with a \\\"Colliding Keybindings\\\" message, if you "
+"try to reassign the binding of a key combination that is already in use. "
+"Nevertheless if you do so, consider, that this might lead to confusion when "
+"asking for help---when the explanation is given in terms of a standard key "
+"binding---which will have a completely different effect on the system with "
+"the modified key bindings."
+msgstr ""
+
+#: ../../../docs/source/default-keyboard-bindings.md:32
+#, python-brace-format
+msgid ""
+"The conventions for using modifier keys ([]{.kbd .mod1n}, []{.kbd .mod2n}, "
+"[]{.kbd .mod3n}, etc.) differ among platforms, so different default bindings"
+" for each are provided."
+msgstr ""

@@ -1,0 +1,230 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-markers/punch-range.md:1
+msgid "Punch Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:2
+#, python-brace-format
+msgid ""
+"The [punch range]{.dfn} is a special range used to define where recording "
+"will start and/or stop during a [punch]{.dfn}. Punch range markers show up "
+"on the Region Markers ruler."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:6
+msgid "Creating a Punch Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:8
+msgid "A punch range can be created in multiple ways."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:10
+#, python-brace-format
+msgid ""
+"By [right]{.kbd .mouse}-clicking on the Range Markers ruler at the top of "
+"the timeline, then selecting [Add \\> Punch Range]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:12
+#, python-brace-format
+msgid ""
+"By selecting a range on the timeline, [right]{.kbd .mouse}-clicking, then "
+"selecting [Set Punch from Selection]{.kbd .menu}. This will create punch "
+"range\\'s start and end markers that match the beginning and the end of the "
+"range selection respectively."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:17
+msgid "Editing a Punch Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:19
+msgid "The punch range can be edited in multiple ways as well."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:21
+#, python-brace-format
+msgid ""
+"Individual markers can be dragged on the ruler by [left]{.kbd "
+".mouse}-clicking and dragging. It is also possible to drag both the start "
+"and the end markers togother. [Left]{.kbd .mod3 .mouse}-click and select "
+"both markers, then drag them."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:25
+msgid ""
+"Positions of the start and the end markers can be edited numerically in the "
+"[Ranges & Marks](@@the-ranges-and-marks-lists) sidebar."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:27
+#, python-brace-format
+msgid ""
+"Positions of the start and the end markers can also be reset from another "
+"range selection by making that selection, then [right]{.kbd .mod1 "
+".mouse}-clicking and selecting the [Set Range from Selection]{.kbd .menu} "
+"menu item."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:32
+msgid "Removing a Punch Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:34
+msgid "There are two ways to delete a punch range:"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:36
+#, python-brace-format
+msgid ""
+"[Right]{.kbd .mouse}-click on one of the punch range markers and select the "
+"[Remove Range]{.kbd .menu} menu item."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:38
+#, python-brace-format
+msgid ""
+"Click the [X]{.kbd} button in the list of ranges in the [Ranges & "
+"Marks](@@the-ranges-and-marks-lists) sidebar."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:41
+msgid "More Options"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:43
+msgid ""
+"The right-click menu mostly copies that of a regular pair of range markers. "
+"The following options are available in addition to the ones mentioned above."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid "Play Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid ""
+"Starts playback at the left marker in the pair and stops at the right "
+"marker."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid "Locate to Marker"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid "Moves the playhead to the selected marker."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid "Play from Marker"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid "Moves the playhead to the selected marker and starts playback."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid "Loop Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid ""
+"Creates a loop range off the selected range markers pair and starts "
+"playback."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid "Set Marker from Playhead"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid "Changes the position of the selected marker to that of the playhead."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid "Zoom to Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid ""
+"Changes the zoom so that the area defined by the range markers would be "
+"maximized yet visible entirely within Ardour\\'s window."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid "Loudness Assistant..."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid ""
+"Launches the Loudness Assistant to analyze the selection defined by the "
+"selected pair of range markers."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid "Export Range..."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid "Exports the selection defined by the selected pair of range markers."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid "Promote to Time Origin"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:47
+msgid ""
+"This makes the position of the chosen range marker the origin time. This is "
+"mostly useful when the *Display delta to origin marker* clock mode is "
+"enabled to display the difference between current playhead position and the "
+"origin time. Absolute time stays unaffected."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:57
+msgid "Separate Regions in Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:57
+msgid "Cuts all regions crossing the positions of the range markers."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:57
+msgid "Select All in Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:57
+msgid "Select entire regions that cross the borders of the range markers."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:57
+msgid "Select Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/punch-range.md:57
+msgid ""
+"Create a selection from the range markers in all selected tracks and busses."
+msgstr ""

@@ -1,0 +1,748 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:1
+msgid "The Edit Menu"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:2
+#, python-brace-format
+msgid ""
+"The [Edit]{.dfn} menu groups together the actions related to the edition, "
+"and so will be mostly used while in Editor mode."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:7
+msgid "Undo (*action*)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:7
+msgid "Reverts the last editing operation, namely *action*"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:9
+msgid "Redo"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:9
+msgid "Does the last editing operation again, after an Undo"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:11
+msgid "Undo Selection Change"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:11
+msgid "Reverts the last selection operation"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:13
+msgid "Redo Selection Change"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:13
+msgid "Does the last selection operation again after an Undo Selection Change"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:16
+msgid "Cut"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:16
+msgid ""
+"Deletes the current selection, but puts it in memory ready to be pasted"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:19
+msgid "Copy"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:19
+msgid "Copies the current selection to memory"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:21
+msgid "Paste"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:21
+msgid ""
+"Pastes the memory at the [edit point](@@edit-point-control), after a Cut or "
+"Copy operation"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:25
+msgid "Select"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:27
+msgid "Select All Objects"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:27
+msgid "Selects all the regions and automation points in the session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:30
+msgid "Select All Tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:30
+msgid "Selects all the tracks, busses and control masters in the session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:33
+msgid "Select All Visible Lanes"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:33
+#, python-brace-format
+msgid ""
+"Selects all the visible tracks, busses and control masters, i.e. those "
+"marked [v]{.kbd .check} in the [Editor List](@@editor-lists)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:37
+msgid "Deselect All"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:37
+msgid "Deselects all objects or tracks, nothing is selected"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:39
+msgid "Invert Note Selection"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:39
+msgid ""
+"Select the previously unselected regions, and deselect the previously "
+"selected ones"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:42
+msgid "Set Range to Loop Range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:42
+msgid ""
+"Creates a range selection on the selected tracks, based on the selected loop"
+" markers, and switches to [Range Mode tool](@@toolbox)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:46
+msgid "Set Range to Punch Range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:46
+msgid "Same as above, based on the selected punch markers"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:48
+msgid "Set Range to Selected Regions"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:48
+msgid ""
+"Same as above, based on the selected regions (i.e. from the start of the "
+"earliest region to the end of the latest one)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:52
+msgid "Select All After Edit Point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:52
+msgid ""
+"Select all the regions and automation points that exist after the Edit "
+"Point, even if the region starts before it. If some tracks are selected, "
+"only selects on these tracks."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:57
+msgid "Select All Before Edit Point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:57
+msgid "Same as above, but before the Edit point (i.e. to the left of it)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:60
+msgid "Select All Overlapping Edit Range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:60
+msgid ""
+"Select all the regions and automation points of which at least a part is in "
+"the current selection range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:63
+msgid "Select All Inside Edit Range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:63
+msgid ""
+"Selects all the regions that are completely inside the selection range, i.e."
+" their start and end are inside the range. If some tracks are selected, only"
+" selects on these tracks."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:68
+msgid "Select All in Punch Range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:68
+msgid ""
+"Selects all the regions of which a part in in the punch range. If some "
+"tracks are selected, only selects on these tracks."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:72
+msgid "Select All in Loop Range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:72
+msgid "Same as above, based on the loop range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:74
+msgid "Move Range Start to Previous Region Boundary"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:74
+msgid ""
+"Extends the left boundary of the range to the left to the next region start "
+"or end. The region must be in the range."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:78
+msgid "Move Range Start to Next Region Boundary"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:78
+msgid "Same as above, to the right (reduces the selection)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:81
+msgid "Move Range End to Previous Region Boundary"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:81
+msgid ""
+"Same as above, with the right edge of the range, to the left (reduces the "
+"selection)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:84
+msgid "Move Range End to Next Region Boundary"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:84
+msgid ""
+"Same as above, with the right edge, to the right (extends the selection)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:87
+msgid "Start Range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:87
+msgid "Sets the left edge of the range to the Edit point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:89
+msgid "Finish Range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:89
+msgid "Sets the right edge of the range to the Edit point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:91
+msgid "Select Next Track or Bus"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:91
+msgid ""
+"Select the track or bus under the currently selected one. If multiple tracks"
+" are selected, only the first one is considered"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:95
+msgid "Select Previous Track or Bus"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:95
+msgid "Same as above, with the track/bus above the first one selected."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:98
+msgid "Delete"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:98
+msgid "Deletes all that is currently selected"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:100
+msgid "Crop"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:100
+msgid ""
+"Cuts the parts of the regions that are outside the range boundaries. Only "
+"applies on the regions that belong at least in part to the range."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:104
+msgid "Split/Separate"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:104
+msgid ""
+"Cuts the selected regions at the Edit point, separating them in two regions"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:107
+msgid "Separate"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:109
+msgid "Separate Under"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:109
+msgid ""
+"Removes all the parts of the regions that are under the selected one. Once "
+"done, the selected region is alone on its part of the track."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:113
+msgid "Separate Using Loop Range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:113
+msgid ""
+"Cuts the selected regions or the regions on the selected tracks along the "
+"Loop range\\'s start and end markers. If nothing is selected, acts on all "
+"tracks at once."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:118
+msgid "Separate Using Punch Range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:118
+msgid "Same as above, with the Punch range markers"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:120
+msgid "Consolidate"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:122
+msgid "Consolidate Range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:122
+msgid ""
+"Group all parts of regions in the range and on the same track as one (Audio "
+"or MIDI but not both). Optionally, add it to the Cue Grid and/or to the Clip"
+" library."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:127
+msgid "Consolidate Range (with processing)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:127
+msgid ""
+"Same as above, with processing (effects, plugins, gain&hellip) applied "
+"before grouping."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:130
+msgid "Combine"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:130
+msgid ""
+"Group all the selected regions belonging to the same track as one (Audio or "
+"MIDI but not both)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:133
+msgid "Uncombine"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:133
+msgid "(Audio only) splits back a compound into its original regions."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:136
+msgid "Align"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:138
+msgid "Align Start"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:138
+msgid ""
+"Moves the selected regions to align the beginning of the regions to the Edit"
+" point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:141
+msgid "Align Start Relative"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:141
+msgid ""
+"When multiple regions are selected, moves all the regions together as a "
+"block to align the beginning of the earliest one to the Edit point."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:145
+msgid "Align End"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:145
+msgid ""
+"Moves the selected regions to align the end of the regions to the Edit point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:148
+msgid "Align End Relative"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:148
+msgid ""
+"When multiple regions are selected, moves all the regions together as a "
+"block to align the end of the latest one to the Edit point."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:152
+msgid "Align Sync"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:152
+msgid ""
+"Moves the selected regions to align the Sync point of the regions to the "
+"Edit point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:155
+msgid "Align Sync Relative"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:155
+msgid ""
+"When multiple regions are selected, moves all the regions together as a "
+"block to align the earliest Sync point to the Edit point."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:159
+msgid "Fade"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:161
+msgid "Fade Range Selection"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:161
+msgid ""
+"For all the regions that either begin or end in the range, create a fade in "
+"or out on the regions length."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:164
+msgid "Set Fade In Length"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:164
+msgid ""
+"If the edit point is within the region boundaries, adjusts selected audio "
+"regions\\' fade in to end at the edit point."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:168
+msgid "□ Fade In"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:168
+msgid "Toggles the fade in on the selected region on or off"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:170
+msgid "Set Fade Out Length"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:170
+msgid "Same as above, for the fade out"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:172
+msgid "□ Fade Out"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:172
+msgid "Toggles the fade out on the selected region on or off"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:174
+msgid "Analyze"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:176
+msgid "Spectral Analysis"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:176
+msgid ""
+"For the selected range and tracks, shows the Spectral analysis, showing a "
+"frequency vs dBFS graph."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:179
+msgid "Loudness Analysis"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:179
+msgid ""
+"For the selected range, one tab per track, shows the [Audio "
+"Report/Analysis](@@export-dialog#export_analyze), showing in particular a "
+"time vs dBFS graph."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:184
+msgid "Loudness Assistant"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:184
+msgid ""
+"For the selected range and tracks, shows the [Loudness Analyzer and "
+"Normalizer](@@loudness-analyzer)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:187
+msgid "Tag Last Capture"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:187
+msgid ""
+"Prompts for a text to tag the last record, this tag is visible in the "
+"[Region list](@@the-region-list)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:190
+msgid "Remove Last Capture"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:190
+msgid ""
+"Destroy the last recording. A prompt reminds the user this *cannot* be "
+"undone."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:193
+msgid "Edit point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:195
+msgid "Change Edit Point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:195
+msgid "Toggles between the mouse and the playhead as the Edit point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:198
+msgid "Change Edit Point Including Marker"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:198
+msgid "Toggles between the mouse, the playhead and marker as the Edit point"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:201
+msgid "Toggle Snap"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:201
+msgid ""
+"Activates/deactivates snapping, which aligns region boundaries to the "
+"closest selected time marker when moved"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:205
+msgid "Snap & Grid"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:207
+msgid "Previous Quantize Grid Choice"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:207
+msgid "Changes the snap quantization to the previous one in the list below"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:210
+msgid "Next Quantize Grid Choice"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:210
+msgid "Changes the snap quantization to the next one in the list below"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:213
+msgid "○ No Grid"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:213
+msgid ""
+"Disables [snapping](@@grid-controls), i.e. allows free movement of regions "
+"and boundaries"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:216
+msgid "○ Bar"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:216
+msgid ""
+"Snaps to the closest musical bar, bars can be set and seen in the "
+"[Ruler](@@ruler)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:219
+msgid "○ 1/4 Note → 1/28 (32nd septuplet)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:219
+msgid "Selects the division of musical time to snap to"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:222
+msgid "○ Timecode"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:222
+msgid ""
+"Snaps to the closest frame, a timecode being Hrs:Min:Sec:Frame. The number "
+"of frames per second is defined in the [Session Properties](@@session-"
+"properties#properties-timecode)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:227
+msgid "○ MinSec"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:227
+msgid "Snaps to the closest second in the timeline."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:229
+msgid "○ CD Frames"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:229
+msgid ""
+"Snaps to the closest CD Frame, one CD frame being 1/75^th^ of a second."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:232
+msgid "Tempo"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:234
+msgid "Set Tempo from Region = Bar"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:234
+msgid ""
+"Computes the tempo so that the duration of the first selected region is 1 "
+"bar. Ardour prompts if the user wants it to be the global tempo, or a tempo "
+"marker at the beginning of the region used"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:239
+msgid "Set Tempo from Edit Range = Bar"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:239
+msgid "Same thing, with the current Range instead of a region"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:241
+msgid "□ Smart Mode"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:241
+msgid ""
+"Toggles the Smart Mode, allowing the mouse to be in Range Mode in the upper "
+"half of a region, and in Grab Mode in the lower half"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:245
+msgid "□ Show Automation Lane on Touch"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:245
+msgid ""
+"When toggled on, clicking on a plugin parameter, hardware controller, etc..."
+" makes Ardour show the relevant [automation](@@automation) lane"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:249
+msgid "Lua Scripts"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:251
+msgid "□ Script Manager"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:251
+msgid ""
+"Shows the [Script manager](@@lua-scripting), allowing to use and manage the "
+"Lua scripts in the session"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:254
+msgid "*Action script #n*"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:254
+msgid ""
+"Executes the *n*th script. The script list is defined in the Script Manager."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:257
+msgid "Preferences"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:257
+msgid ""
+"Displays the [Preferences](@@preferences) panels, allowing to change "
+"Ardour\\'s behaviour"
+msgstr ""

@@ -1,0 +1,482 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-midi/step-entry.md:1
+msgid "Step Entry"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:2
+msgid ""
+"Entering notes in Ardour can be done by using a connected MIDI device like a"
+" MIDI keyboard or pad controller, or by using the mouse. A third option, "
+"which provides for fine-grained control, precision and speed comes from "
+"using Ardour\\'s Step Entry dialog."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:7
+#, python-brace-format
+msgid ""
+"![Ardour\\'s Step Entry "
+"dialog.](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/step_entry.png){.fit"
+" alt=\"Ardour's Step Entry dialog\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:7
+msgid "Ardour's Step Entry dialog."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:10
+#, python-brace-format
+msgid ""
+"The step entry dialog is accessed by [right]{.kbd .mouse}-clicking on the "
+"[●]{.kbd .menu style=\"color:red;\"} (Rec-Enable) button of the [MIDI "
+"track](@@midi-track-controls) to be edited and selecting [Step Entry]{.kbd "
+".menu} from the menu that appears."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:15
+msgid ""
+"Step editing and recording MIDI via the track\\'s MIDI port cannot happen "
+"simultaneously."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:18
+msgid "The dialog (closely modelled on Logic\\'s) contains:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:20
+msgid ""
+"Chord entry switch (successive notes are stacked in a chord until it is "
+"released)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:22
+msgid "Note length selectors"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:23
+msgid "Triplet toggle"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:24
+msgid "Normal, single, double and triple dotted note selectors"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:25
+msgid "Sustain button"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:26
+msgid "Buttons to:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:27
+msgid "Insert a rest of the current selected note duration"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:28
+msgid "Insert a rest of the current grid step size"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:29
+msgid "Move back to the last inserted note"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:30
+msgid "Move forward to the next beat, or bar"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:31
+msgid "Move to the edit point"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:32
+msgid "Dynamics controls from pianississimo to fortississimo"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:33
+msgid "Channel selector"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:34
+msgid ""
+"Explicit numerical velocity selector, for more precise control than the "
+"dynamics selectors offer"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:36
+msgid "Octave selector"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:37
+msgid "A full 10-octave virtual keyboard"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:39
+msgid ""
+"Almost all actions in the step entry dialog can be driven directly from the "
+"keyboard, so that moving back and forth from the keyboard to the mouse is "
+"typically not necessary---even for complex data entry. The default key "
+"bindings are:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[\\`]{.kbd} (grave accent)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set octave 0"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[1]{.kbd} to [9]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set octave 1 to 9"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[0]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set octave 10"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[f1]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set note length to whole"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[f2]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set note length to half"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[f3]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set note length to third"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[f4]{.kbd} to [f8]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set note length to quarter to sixtyfourth"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[a]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Insert C"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[w]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Insert C♯"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[s]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Insert D"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[e]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Insert D♯"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[d]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Insert E"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[f]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Insert F"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[t]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Insert F♯"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[g]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Insert G"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[y]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Insert G♯"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[h]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Insert A"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[u]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Insert A♯"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[j]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Insert B"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[tab]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Insert a one note length rest"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[tab]{.kbd .mod1}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Insert a one grid unit rest"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[backspace]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Moves the cursor back one note length"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[z]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set note velocity 𝆏𝆏𝆏"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[x]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set note velocity 𝆏𝆏"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[c]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set note velocity 𝆏"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[v]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set note velocity 𝆐𝆏"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[b]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set note velocity 𝆐𝆑"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[n]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set note velocity 𝆑"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[m]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set note velocity 𝆑𝆑"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[,]{.kbd} (comma)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set note velocity 𝆑𝆑𝆑"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[↑]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set next note velocity"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[↓]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set prev note velocity"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[↑]{.kbd .mod1}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set next note length"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[↓]{.kbd .mod1}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set prev note length"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[\\']{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Toggle triplet"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[.]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Set single dotted"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[.]{.kbd .mod1}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Clear dotted"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+#, python-brace-format
+msgid "[|]{.kbd} (bar)"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/step-entry.md:44
+msgid "Toggle chord"
+msgstr ""

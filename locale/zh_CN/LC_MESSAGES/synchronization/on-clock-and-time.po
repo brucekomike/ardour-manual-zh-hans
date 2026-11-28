@@ -1,0 +1,99 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/synchronization/on-clock-and-time.md:1
+msgid "On Clock and Time"
+msgstr ""
+
+#: ../../../docs/source/synchronization/on-clock-and-time.md:2
+#, python-brace-format
+msgid ""
+"[Synchronization]{.dfn} in multimedia involves two concepts which are often "
+"confused: [clock]{.dfn} (or speed) and [time]{.dfn} (location in time)."
+msgstr ""
+
+#: ../../../docs/source/synchronization/on-clock-and-time.md:6
+#, python-brace-format
+msgid ""
+"A [clock]{.dfn} determines the speed at which one or more systems operate. "
+"In the audio world this is generally referred to as [Word "
+"Clock](https://en.wikipedia.org/wiki/Word_clock "
+"\"https://en.wikipedia.org/wiki/Word_clock\"). It does not carry any "
+"absolute reference to a point in time: A clock is used to keep a system\\'s "
+"sample rate regular and accurate. Word clock is usually at the frequency of "
+"the sample rate---at 48 kHz, its period is about 20 μs. Word Clock is the "
+"most common sample rate based clock but other clocks do exist such as Black "
+"and Burst, Tri-Level and DARS. Sample rates can be derived from these clocks"
+" as well."
+msgstr ""
+
+#: ../../../docs/source/synchronization/on-clock-and-time.md:16
+#, python-brace-format
+msgid ""
+"Time or [timecode]{.dfn} specifies an absolute position on a timeline, such "
+"as `01:02:03:04` (expressed as Hours:Mins:Secs:Frames). It is actual *data* "
+"and not a clock *signal* per se. The granularity of timecode is [Video "
+"Frames]{.dfn} and is an order of magnitude lower than, say, Word Clock which"
+" is counted in [samples]{.dfn}. A typical frame rate is 25 [fps]{.abbr "
+"title=\"frames   per second\"} with a period of 40 ms. In the case of 48 kHz"
+" and 25 fps, there are 1920 audio samples per video frame."
+msgstr ""
+
+#: ../../../docs/source/synchronization/on-clock-and-time.md:25
+msgid "The concepts of clock and timecode are reflected in JACK and Ardour:"
+msgstr ""
+
+#: ../../../docs/source/synchronization/on-clock-and-time.md:27
+msgid ""
+"JACK (Ardour does this internally if using the ALSA backend) provides clock "
+"synchronization and is not concerned with time code (this is not entirely "
+"true, more on jack-transport later). On the software side, jackd provides "
+"sample-accurate synchronization between all JACK applications. On the "
+"hardware side, JACK and Ardour use the clock of the audio-interface. "
+"Synchronization of multiple interfaces requires hardware support to sync the"
+" clocks. If two interfaces run at different clocks the only way to align the"
+" signals is via re-sampling (SRC---Sample Rate Conversion), which is "
+"expensive in terms of CPU usage and may decrease fidelity if done "
+"incorrectly."
+msgstr ""
+
+#: ../../../docs/source/synchronization/on-clock-and-time.md:38
+msgid ""
+"Timecode is used to align systems already synchronized by a clock to a "
+"common point in time, this is application specific and various standards and"
+" methods exist to do this."
+msgstr ""
+
+#: ../../../docs/source/synchronization/on-clock-and-time.md:42
+#, python-brace-format
+msgid ""
+"To make things confusing, there are possibilities to synchronize clocks "
+"using timecode. e.g. using mechanism called [jam-sync]{.dfn} and a [phase-"
+"locked loop]{.dfn}."
+msgstr ""
+
+#: ../../../docs/source/synchronization/on-clock-and-time.md:46
+msgid ""
+"An interesting point to note is that LTC (Linear Time Code) is a Manchester "
+"encoded, frequency modulated signal that carries both clock and time. It is "
+"possible to extract absolute position data and speed from it."
+msgstr ""

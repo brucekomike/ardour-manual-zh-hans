@@ -1,0 +1,134 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:1
+msgid "Generic MIDI Learn"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:2
+msgid "Philosophy"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:4
+msgid ""
+"There are no \\\"best\\\" ways to map an arbitrary MIDI controller for "
+"controlling Ardour. There may be very legitimate reasons for different users"
+" to prefer quite different mappings."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:8
+msgid "Basics"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:10
+#, python-brace-format
+msgid ""
+"Enable Generic MIDI control: [Edit \\> Preferences \\> Control Surfaces \\> "
+"Generic MIDI]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:12
+#, python-brace-format
+msgid ""
+"Connect Ardour\\'s MIDI port named `control`{.sample} to whatever hardware "
+"or software you want (using a MIDI patchbay app)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:14
+#, python-brace-format
+msgid ""
+"[Middle]{.kbd .mod1 .mouse}-click on whatever on-screen fader, plugin "
+"parameter control, button etc. you want to control"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:16
+msgid "A small window appears that says \\\"Operate Controller now\\\""
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:17
+msgid "Move the hardware knob or fader, or press the note/key."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:18
+msgid ""
+"The binding is complete. Moving the hardware should control the Ardour fader"
+" etc."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:21
+msgid ""
+"There\\'s a complication to this story, however. You cannot use MIDI learn "
+"with the GUI provided by the plugin. This is true no matter what the plugin "
+"format or platform is. When we refer to \\\"whatever on-screen fader "
+"\\...\\\" above, we are referring to an \"Ardour-owned\" control of some "
+"sort. You can get access to that in one of 3 ways:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:27
+msgid ""
+"right click on the processor element in the mixer strip, and choose \"Edit "
+"with Generic GUI\""
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:29
+msgid ""
+"right click on the processor element in the mixer strip, and from "
+"\"Controls\", make the desired parameter visible inline in the mixer strip"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:32
+msgid ""
+"in the editor, click on the \"A\" (automation) button for the track, find "
+"the desired parameter. This will make the automation lane for that parameter"
+" visible, and it comes with a fader you can use for MIDI learn."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:37
+msgid ""
+"You can't just \"click the GUI\" because the plugin owns the GUI, and cannot"
+" (and should not) be a part of the MIDI learn process."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:40
+msgid "Cancelling a Learned MIDI Binding"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:42
+#, python-brace-format
+msgid ""
+"To unlearn a learned MIDI binding, [Middle]{.kbd .mod1 .mouse}-click on the "
+"control in the same way as you did to learn it in the first place, but click"
+" on the popup to cancel it."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:46
+msgid "Avoiding work in the future"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:48
+#, python-brace-format
+msgid ""
+"If you want the bindings you set up to be used automatically in every "
+"session, the simplest thing to do is to use [Session \\> Save Template]{.kbd"
+" .menu}. Then, when creating new sessions, select that template and all the "
+"bindings will be automatically set up for you."
+msgstr ""

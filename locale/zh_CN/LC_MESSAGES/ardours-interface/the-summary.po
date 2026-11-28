@@ -1,0 +1,87 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/the-summary.md:1
+msgid "Summary"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-summary.md:2
+#, python-brace-format
+msgid ""
+"![Ardour\\'s "
+"Summary](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/summary.png){width=\"100%\"}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-summary.md:2
+msgid "Ardour's Summary"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-summary.md:4
+#, python-brace-format
+msgid ""
+"The [Summary]{.dfn} is a global overview of the session, allowing for a good"
+" \\\"bird\\'s eye\\\" view of where in time and tracks the work happens."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-summary.md:7
+msgid ""
+"Each horizontal line represents a track in the session, with the colored "
+"bars being the audio and MIDI regions, colored as per their track\\'s color "
+"setting."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-summary.md:11
+msgid ""
+"Two vertical lines show the position of the *Start* and *End* markers, "
+"defining the session\\'s length. Their color changes depending on the color "
+"theme selected. The red line shows the playhead\\'s position."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-summary.md:15
+msgid ""
+"The transparent white rectangle represents what\\'s actually displayed in "
+"the Editor window, i.e. what part of the session is being looked at on "
+"screen."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-summary.md:19
+msgid "The Summary also doubles as a navigator:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-summary.md:21
+msgid ""
+"The white rectangle can be dragged anywhere on the session, moving the view "
+"accordingly."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-summary.md:23
+msgid ""
+"The right and left borders of the white square can be resized, zooming in "
+"and out accordingly."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-summary.md:25
+msgid ""
+"The toolbar on the right of the Summary pane has several controls: scrolling"
+" left and right, zooming out, zooming in, and zooming to fit the entire "
+"session (Start to End markers) on the screen."
+msgstr ""

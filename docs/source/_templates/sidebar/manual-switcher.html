@@ -1,35 +1,44 @@
-<nav class="manual-switcher" aria-label="Manual language and version">
-  <details class="manual-switcher-group" open>
-    <summary>Language: {% for item in docs_language_links if item.current %}{{ item.name }}{% endfor %}</summary>
-    <ul>
-      {% for item in docs_language_links %}
-      <li>
-        {% if item.current %}
-        <span aria-current="page">{{ item.name }}</span>
-        {% else %}
-        <a href="{{ '../' * (pagename.count('/') + 1) }}{{ item.code }}/{{ pagename }}.html">{{ item.name }}</a>
-        {% endif %}
-      </li>
-      {% endfor %}
-    </ul>
-  </details>
+<nav class="manual-switcher" aria-label="Manual language and version selector">
+  <details class="manual-switcher-disclosure">
+    <summary>
+      {% for item in docs_language_links if item.current %}{{ item.name }}{% endfor %}
+      <span aria-hidden="true"> · </span>
+      {% for item in docs_version_links if item.current %}{{ item.name }}{% endfor %}
+    </summary>
+    <div class="manual-switcher-options">
+      <section class="manual-switcher-group" aria-label="Language">
+        <strong>Language</strong>
+        <ul>
+          {% for item in docs_language_links %}
+          <li>
+            {% if item.current %}
+            <span aria-current="page">{{ item.name }}</span>
+            {% else %}
+            <a href="{{ '../' * (pagename.count('/') + 1) }}{{ item.code }}/{{ pagename }}.html">{{ item.name }}</a>
+            {% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
 
-  <details class="manual-switcher-group">
-    <summary>Version: {% for item in docs_version_links if item.current %}{{ item.name }}{% endfor %}</summary>
-    <ul>
-      {% for item in docs_version_links %}
-      <li>
-        {% if item.current %}
-        <span aria-current="page">{{ item.name }}</span>
-        {% else %}
-        <a href="{{ '../' * (pagename.count('/') + 2) }}{{ item.slug }}/{{ docs_language_code }}/index.html">{{ item.name }}</a>
-        {% endif %}
-      </li>
-      {% endfor %}
-    </ul>
-  </details>
+      <section class="manual-switcher-group" aria-label="Version">
+        <strong>Version</strong>
+        <ul>
+          {% for item in docs_version_links %}
+          <li>
+            {% if item.current %}
+            <span aria-current="page">{{ item.name }}</span>
+            {% else %}
+            <a href="{{ '../' * (pagename.count('/') + 2) }}{{ item.slug }}/{{ docs_language_code }}/index.html">{{ item.name }}</a>
+            {% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
 
-  {% if docs_source_url %}
-  <a class="manual-switcher-source" href="{{ docs_source_url }}">Upstream source</a>
-  {% endif %}
+      {% if docs_source_url %}
+      <a class="manual-switcher-source" href="{{ docs_source_url }}">Upstream source</a>
+      {% endif %}
+    </div>
+  </details>
 </nav>

@@ -1,0 +1,724 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/lua-scripting.md:1
+msgid "Lua Scripting"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:2
+msgid "Starting with version 4.7.213, Ardour supports Lua scripts."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:4
+msgid ""
+"This Documentation is Work in Progress and far from complete. Also the "
+"documented API may be subject to change."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:7
+msgid "Preface"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:8
+#, python-brace-format
+msgid "{#Preface}"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:10
+msgid ""
+"There are cases that Ardour cannot reasonably cater to with core "
+"functionality alone, either because they\\'re session-specific or user-"
+"specific edge cases."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:14
+msgid ""
+"Examples for these include voice-activate (record-arm specific tracks and "
+"roll transport depending on signal levels), rename all regions after a "
+"specific timecode, launch an external application when a certain track is "
+"soloed, generate automation curves or simply provide a quick shortcut for a "
+"custom batch operation."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:20
+msgid ""
+"Handling cases like these requires extending the DAW without actually "
+"changing the DAW itself. This is where scripting comes in."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:23
+msgid ""
+"\\\"Scripting\\\" refers to automating tasks that would normally be done "
+"interactively by a human operator."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:26
+msgid ""
+"Lua is a tiny and simple language which is easy to learn, yet allows for "
+"comprehensive solutions. Lua also allows tying existing Ardour components "
+"together in unprecedented ways, and most importantly Lua is one of the few "
+"scripting languages which can be safely used in a real-time environment."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:32
+msgid ""
+"A good introduction to Lua is the book [Programming in "
+"Lua](http://www.lua.org/pil/). The first edition is available online for "
+"free, but if you have the means we recommend you buy a copy of the book - it"
+" helps support the Lua project and provides a much nicer reading and "
+"learning experience."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:38
+msgid "Overview"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:39
+#, python-brace-format
+msgid "{#Overview}"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:41
+msgid ""
+"The core of Ardour is a real-time audio engine that runs and processes "
+"audio. One interfaces with an engine by sending it commands. Scripting can "
+"be used to interact with or modify the active Ardour session, just like a "
+"user uses the Editor/Mixer GUI to modify the state or parameters of the "
+"session."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:47
+msgid ""
+"Doing this programmatically requires some knowledge about the objects used "
+"internally. Most Ardour C++ objects and their methods are directly exposed "
+"to Lua and one can call functions or modify variables:"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:53
+#, python-brace-format
+msgid "C++ ` session->set_transport_speed (1.0); `{.cxx}"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:58
+#, python-brace-format
+msgid "Lua ` Session:set_transport_speed (1.0) `{.lua}"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:66
+msgid ""
+"You may notice that there is only a small syntactic difference in this case."
+" While C++ requires recompiling the application for every change, Lua script"
+" can be loaded, written or modified while the application is running. Lua "
+"also abstracts away many of the C++ complexities such as object lifetime, "
+"type conversion and null-pointer checks."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:72
+msgid ""
+"Close ties with the underlying C++ components is where the power of "
+"scripting comes from. A script can orchestrate interaction of lower-level "
+"components which take the bulk of the CPU time of the final program."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:77
+msgid ""
+"At the time of writing Ardour integrates Lua 5.3.5: [Lua 5.3 reference "
+"manual](http://www.lua.org/manual/5.3/manual.html)."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:80
+msgid "Integration"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:81
+#, python-brace-format
+msgid "{#Integration}"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:83
+msgid ""
+"Like Control surfaces and the GUI, Lua Scripts are confined to certain "
+"aspects of the program. Ardour provides the framework and runs Lua (not the "
+"other way around)."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:87
+msgid "In Ardour\\'s case Lua is available:"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:89
+#: ../../../docs/source/lua-scripting.md:127
+msgid "Editor Action Scripts"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:89
+msgid "User initiated actions (menu, shortcuts) for batch processing"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:89
+#: ../../../docs/source/lua-scripting.md:127
+msgid "Editor Hooks/Callbacks"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:89
+msgid "Event triggered actions for the Editor/Mixer GUI"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:89
+#: ../../../docs/source/lua-scripting.md:127
+#: ../../../docs/source/lua-scripting.md:192
+msgid "Session Scripts"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:89
+msgid "Scripts called at the start of every audio cycle (session, real-time)"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:89
+#: ../../../docs/source/lua-scripting.md:127
+#: ../../../docs/source/lua-scripting.md:291
+msgid "DSP Scripts"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:89
+msgid ""
+"Audio/Midi processor - plugins with access to the Ardour session (per "
+"track/bus, real-time)"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:89
+#: ../../../docs/source/lua-scripting.md:127
+msgid "Script Console"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:89
+msgid "Action Script commandline"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:97
+msgid "There are is also a special mode:"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:101
+msgid "Commandline Tool"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:101
+msgid ""
+"Replaces the complete Editor GUI, direct access to libardour (no GUI) from "
+"the commandline. *Be aware that the vast majority of complex functionality "
+"is provided by the Editor UI.*"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:110
+msgid "Managing Scripts"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:111
+#, python-brace-format
+msgid "{#Managing Scripts}"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:113
+msgid ""
+"Ardour searches for Lua scripts in the `scripts` folder in "
+"`$ARDOUR_DATA_PATH`, Apart from scripts included directly with Ardour, this "
+"includes"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:117
+msgid "GNU/Linux"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:117
+msgid "`$HOME/.config/ardour8/scripts`"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:119
+msgid "Mac OS X"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:119
+msgid "`$HOME/Library/Preferences/Ardour8/scripts`"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:120
+msgid "Windows"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:120
+#, python-format
+msgid "`%localappdata%\\ardour8\\scripts`"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:123
+msgid "Files must end with `.lua` file extension."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:125
+msgid "Scripts are managed via the GUI"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:127
+msgid ""
+"Menu → Edit → Scripted Actions → Manage ; or alternatively right-click on an"
+" action-script button top-right in the toolbar"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:127
+msgid "Menu → Edit → Scripted Actions → Manage"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:127
+msgid "Menu → Session → Scripting → Add/Remove Script"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:127
+msgid "Are added like other plugins to a mixer-strip\\'s processor box"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:127
+msgid "Menu → Window → Scripting"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:135
+msgid "Script Layout"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:136
+#, python-brace-format
+msgid "{#Script Layout}"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:138
+msgid ""
+"Every script must include an `ardour` descriptor table. Required fields are "
+"\\\"Name\\\" and \\\"Type\\\"."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:140
+msgid ""
+"A script must provide a *Factory method*: A function with optional "
+"instantiation parameters which returns the actual script."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:142
+msgid "\\[optional\\]: list of parameters for the \\\"factory\\\"."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:143
+msgid ""
+"in case of DSP scripts, an optional list of automatable parameters and "
+"possible audio/midi port configurations, and a `dsp_run` function, more on "
+"that later."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:147
+msgid "A minimal example script looks like:"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:165
+msgid ""
+"The common part for all scripts is the \\\"Descriptor\\\". It\\'s a Lua "
+"function which returns a table (key/values) with the following keys (the "
+"keys are case-sensitive):"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:169
+msgid "type \\[required\\]"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:169
+msgid ""
+"one of \\\"`DSP`\\\", \\\"`Session`\\\", \\\"`EditorHook`\\\", "
+"\\\"`EditorAction`\\\" (the type is not case-sensitive)"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:171
+msgid "name \\[required\\]"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:171
+msgid "Name/Title of the script"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:171
+msgid "author"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:171
+msgid "Your Name"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:171
+msgid "license"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:171
+msgid "The license of the script (e.g. \\\"GPL\\\" or \\\"MIT\\\")"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:171
+msgid "description"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:171
+msgid "A longer text explaining to the user what the script does"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:177
+msgid ""
+"Scripts that come with Ardour (currently mostly examples) can be found in "
+"the [Source "
+"Tree](https://github.com/Ardour/ardour/tree/master/share/scripts)."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:181
+msgid "Action Scripts"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:182
+#, python-brace-format
+msgid "{#Action Scripts}"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:184
+msgid ""
+"Action scripts are the simplest form. An anonymous Lua function is called "
+"whenever the action is triggered. A simple action script is shown above."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:188
+msgid ""
+"There are 10 action script slots available, each of which is a standard GUI "
+"action available from the menu and hence can be bound to a keyboard "
+"shortcut."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:193
+#, python-brace-format
+msgid "{#Session Scripts}"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:195
+msgid ""
+"Session scripts similar to Actions Scripts, except the anonymous function is"
+" called periodically every process cycle. The function receives a single "
+"parameter - the number of audio samples which are processed in the given "
+"cycle"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:240
+msgid "Action Hooks"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:241
+#, python-brace-format
+msgid "{#Action Hooks}"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:243
+msgid ""
+"Action hook scripts must define an additional function which returns a *Set*"
+" of Signal that which trigger the callback (documenting available slots and "
+"their parameters remains to be done)."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:292
+#, python-brace-format
+msgid "{#DSP Scripts}"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:294
+msgid "See the scripts folder for examples for now."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:296
+msgid "Some notes for further doc:"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:298
+msgid ""
+"required function: `dsp_ioconfig ()`: return a list of possible audio I/O "
+"configurations - follows Audio Unit conventions."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:300
+msgid ""
+"optional function: `dsp_dsp_midi_input ()`: return true if the plugin can "
+"receive midi input"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:302
+msgid ""
+"optional function: `dsp_params ()`: return a table of possible parameters "
+"(automatable)"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:304
+msgid ""
+"optional function: `dsp_init (samplerate)`: called when instantiation the "
+"plugin with given samplerate."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:306
+msgid ""
+"optional function: `dsp_configure (in, out)`: called after instantiation "
+"with configured plugin i/o."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:308
+msgid ""
+"required function: `dsp_run (ins, outs, n_samples)` OR `dsp_runmap (bufs, "
+"in_map, out_map, n_samples, offset)`: DSP process callback. The former is a "
+"convenient abstraction that passes mapped buffers (as table). The latter is "
+"a direct pass-through matching Ardour\\'s internal `::connect_and_run()` "
+"API, which requires the caller to map and offset raw buffers."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:314
+msgid "plugin parameters are handled via the global variable `CtrlPorts`."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:315
+msgid ""
+"midi data is passed via the global variable `mididata` which is valid during"
+" `dsp_run` only. (dsp_runmap requires the script to pass raw data from the "
+"buffers according to in_map)"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:318
+msgid ""
+"The script has access to the current session via the global variable "
+"Session, but access to the session methods are limited to realtime safe "
+"functions"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:322
+msgid "Accessing Ardour Objects"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:323
+#, python-brace-format
+msgid "{#Accessing Ardour Objects}"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:325
+msgid ""
+"The top most object in Ardour is the `ARDOUR::Session`. Fundamentally, a "
+"Session is just a collection of other things: Routes (tracks, busses), "
+"Sources (Audio/Midi), Regions, Playlists, Locations, Tempo map, Undo/Redo "
+"history, Ports, Transport state and controls, etc."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:330
+msgid "Every Lua interpreter can access it via the global variable `Session`."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:332
+msgid ""
+"GUI context interpreters also have an additional object in the global "
+"environment: The Ardour `Editor`. The Editor provides access to high level "
+"functionality which is otherwise triggered via GUI interaction such as "
+"undo/redo, open/close windows, select objects, drag/move regions. It also "
+"holds the current UI state: snap-mode, zoom-range, etc. The Editor also "
+"provides complex operations such as \\\"import audio\\\" which under the "
+"hood, creates a new Track, adds a new Source Objects (for every channel) "
+"with optional resampling, creates both playlist and regions and loads the "
+"region onto the Track all the while displaying a progress information to the"
+" user."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:343
+msgid ""
+"Documenting the bound C++ methods and class hierarchy is somewhere on the "
+"ToDo list. Meanwhile "
+"[luabindings.cc](https://github.com/Ardour/ardour/blob/master/libs/ardour/luabindings.cc)"
+" is the best we can offer."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:348
+msgid "Concepts"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:349
+#, python-brace-format
+msgid "{#Concepts}"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:351
+msgid ""
+"There are no bound constructors: Lua asks Ardour to create objects (e.g. add"
+" a new track), then receives a reference to the object to modify it."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:354
+msgid ""
+"Scripts, once loaded, are saved with the Session (no reference to external "
+"files). This provides for portable Sessions."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:356
+msgid ""
+"Lua Scripts are never executed directly. They provide a \\\"factory\\\" "
+"method which can have optional instantiation parameters, which returns a Lua"
+" closure."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:359
+msgid ""
+"No external Lua modules/libraries can be used, scripts need to be self "
+"contained (portable across different systems (libs written in Lua can be "
+"used, and important c-libs/functions can be included with Ardour if needed)."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:364
+msgid ""
+"Ardour is a highly multithreaded application and interaction between the "
+"different threads, particularly real-time threads, needs to to be done with "
+"care. This part has been abstracted away by providing separate Lua "
+"interpreters in different contexts and restricting available interaction:"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:370
+msgid "Editor Actions run in a single instance interpreter in the GUI thread."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:371
+msgid ""
+"Editor Hooks connect to libardour signals. Every Callback uses a dedicated "
+"Lua interpreter which is in the GUI thread context."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:373
+msgid ""
+"All Session scripts run in a single instance in the main real-time thread "
+"(audio callback)"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:375
+msgid ""
+"DSP scripts have a separate instance per script and run in one of the DSP "
+"threads."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:378
+msgid ""
+"The available interfaces differ between contexts. For example, it is not "
+"possible to create new tracks or import audio from real-time context; while "
+"it is not possible to modify audio buffers from the GUI thread."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:382
+msgid "Current State"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:383
+#, python-brace-format
+msgid "{#Current State}"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:385
+msgid "Fully functional, yet still in a prototyping stage:"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:387
+msgid "The GUI to add/configure scripts is rather minimalistic."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:388
+msgid ""
+"The interfaces may change (particularly DSP, and Session script `run()`."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:390
+msgid "Further planned work includes:"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:391
+msgid "Built-in Script editor (customize/modify Scripts in-place)"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:392
+msgid ""
+"convenience methods (wrap more complex Ardour actions into a library). e.g "
+"set plugin parameters, write automation lists from a Lua table"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:395
+msgid "Add some useful scripts and more examples"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:396
+msgid ""
+"Documentation (Ardour API), also usable for tab-expansion, syntax "
+"highlighting"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:398
+msgid "bindings for GUI Widgets (plugin UIs, message boxes, etc)"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:401
+#: ../../../docs/source/lua-scripting.md:406
+msgid "\\-"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:403
+msgid "Examples"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:404
+#, python-brace-format
+msgid "{#Examples}"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:408
+msgid ""
+"Please see the example [scripts included with the source-"
+"code](https://github.com/Ardour/ardour/tree/master/share/scripts). All the "
+"files that start with a leading underscore are not included with releases, "
+"but are intended as example snippets."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:413
+msgid "Commandline Session"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:414
+#, python-brace-format
+msgid "{#Commandline Session}"
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:416
+msgid ""
+"The standalone tool `luasession` allows one to access an Ardour session "
+"directly from the commandline. It can also be used as #! interpreter for "
+"scripted sessions. Interaction is limited by the fact that most actions in "
+"Ardour are provided by the Editor GUI."
+msgstr ""
+
+#: ../../../docs/source/lua-scripting.md:421
+msgid ""
+"`luasession` provides only two special functions `load_session` and "
+"`close_session` and exposes the `AudioEngine` instance as global variable."
+msgstr ""

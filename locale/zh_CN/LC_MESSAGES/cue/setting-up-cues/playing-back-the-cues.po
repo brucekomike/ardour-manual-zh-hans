@@ -1,0 +1,185 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:1
+msgid "Playing Back the Cues"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:2
+msgid "It is possible to play both individual clips and entire cues."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:4
+msgid "Playing and Stopping Individual Clips"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:6
+msgid "There are generally two ways to trigger a slot with a clip inside."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:8
+msgid ""
+"Pressing a mouse button over the button to the left of the clip\\'s name "
+"(Ardour defaults to Trigger launch style which has a classical triangle "
+"playback icon)"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:11
+msgid "Sending a note-on event from an external or a virtual MIDI controller"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:14
+msgid ""
+"How Ardour responds to releasing the mouse button or sending a note-off "
+"event depends on the trigger launch style. [This chapter](@@clip-launch-"
+"options) covers that topic."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:18
+msgid ""
+"Once the clip starts playing, the playback indication panel for that track "
+"lights up with some information:"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:21
+#, python-brace-format
+msgid ""
+"![Playback "
+"indication](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/trigger-"
+"slot-playing.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:21
+msgid "Playbackindication"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:24
+msgid "Left to right:"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:26
+msgid "Clip progress, in the form of a sliding pie chart"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:27
+msgid "Which cue is playing (it\\'s C on the screenshot)"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:28
+msgid "MIDI clip indication, an icon representing two beamed 1/16 notes"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:29
+msgid ""
+"Follow count, e.g. \\'1/2\\' on the screenshot means the clip is currently "
+"being played the first time out of two times total"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:32
+msgid ""
+"One way to stop a playing clip is to click the square-shaped icon in any of "
+"the empty slots in the track of interest."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:35
+msgid ""
+"Ardour allows assigning arbitrary keys on MIDI controllers to trigger cue "
+"slots by:"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:38
+#, python-brace-format
+msgid "[Right]{.kbd .mouse}-clicking on the trigger slot of interest"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:39
+#, python-brace-format
+msgid "Choosing [MIDI Learn]{.kbd .menu} in the newly opened window"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:40
+msgid "Pressing a key on the MIDI controller"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:42
+#, python-brace-format
+msgid ""
+"An existing assignment can be removed using the [MIDI un-Learn]{.kbd .menu} "
+"command in the same right-click menu."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:45
+msgid ""
+"This use of MIDI devices and its learning function is separate from, "
+"functions differently to, and is not to be confused with the use of MIDI "
+"devices as control surfaces."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:49
+#, python-brace-format
+msgid ""
+"For a MIDI device to be used to trigger clips it must be defined as Default "
+"trigger input in the [Triggering]{.kbd .menu} page of the [Preferences]{.kbd"
+" .menu} dialog and/or be connected to the `ardour:Cue Control in` MIDI port."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:54
+msgid "Playing and Stopping Entire Cues"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:56
+msgid ""
+"Clicking a round-shaped button with a Latin letter inside launches the "
+"playback of the entire cue, that is, all clips in all trigger slots of a "
+"cue."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:60
+#, python-brace-format
+msgid ""
+"![Entire Cue "
+"Playback](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/entire-"
+"cue-playback.png){style=\"width:75%;\"}"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:60
+msgid "Entire CuePlayback"
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:63
+msgid ""
+"The time when playback of each slot starts depends on the launch "
+"quantization setting. If there is no quantization selected, playback will "
+"start immediately regardless of the playhead\\'s position. However, if the "
+"launch quantization is set to 1 bar, playback will only start once the "
+"playhead passes the start of the closest bar. This ensures that however long"
+" each clip is when measured in beats, all clips in one cue will play in "
+"sync."
+msgstr ""
+
+#: ../../../docs/source/cue/setting-up-cues/playing-back-the-cues.md:71
+msgid ""
+"Clicking the square-shaped button under the last letter-coded cue (**P**) "
+"will stop playback of all cues and all clips in all trigger slots. Just like"
+" with playback, the time playback stops depends on quantization settings of "
+"each trigger slot."
+msgstr ""

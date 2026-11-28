@@ -1,0 +1,116 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:1
+msgid "Mixing Linear and Non-Linear Workflows"
+msgstr ""
+
+#: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:2
+msgid ""
+"It\\'s possible to combine the linear workflow, i.e. working with regions on"
+" the timeline, and the non-linear workflow, i.e. launching clips from "
+"trigger slots."
+msgstr ""
+
+#: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:6
+msgid "The general steps to do so are:"
+msgstr ""
+
+#: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:8
+msgid ""
+"Setting up the trigger slots grid: loading clips into slots and grouping "
+"them into cues."
+msgstr ""
+
+#: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:10
+msgid ""
+"Setting up follow actions to make transitions from one cue to another, "
+"although in some cases this would be fairly optional as it is possible to "
+"trigger specific cues from the timeline."
+msgstr ""
+
+#: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:13
+#, python-brace-format
+msgid ""
+"Adding cue markers on the ruler where repeatable clips should start playing."
+" This will launch an entire cue sans the isolated slots. ![Adding a cue "
+"marker](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-"
+"marker-add.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:13
+msgid "Adding a cuemarker"
+msgstr ""
+
+#: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:17
+msgid "Adding the \\\"Stop all cues\\\" marker where all cues should stop playing."
+msgstr ""
+
+#: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:20
+msgid ""
+"In the example below, cue A starts at bar 3, followed by cue B at bar 7, "
+"then all cues are stopped at bar 11. After that, cue C is triggered on bar "
+"15, then cue D on bar 19, then all cues are stopped at bar 23."
+msgstr ""
+
+#: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:24
+#, python-brace-format
+msgid ""
+"![Using Cue "
+"markers](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-"
+"markers-ruler-example.png){style=\"width:75%;\"}"
+msgstr ""
+
+#: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:24
+msgid "Using Cuemarkers"
+msgstr ""
+
+#: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:27
+msgid ""
+"Just like any other markers, cue markers can be repositioned. Moreover, "
+"right-clicking on an existing marker allows changing the cue that should be "
+"triggered."
+msgstr ""
+
+#: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:31
+#, python-brace-format
+msgid ""
+"![Changing the triggered "
+"cue](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-"
+"marker-change.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:31
+msgid "Changing the triggeredcue"
+msgstr ""
+
+#: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:34
+msgid ""
+"The rest of the composition would be written the usual way, by adding "
+"consecutive audio and/or MIDI regions to the canvas."
+msgstr ""
+
+#: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:37
+msgid ""
+"A session that is set up in such a way can be exported just like any other, "
+"into a single audio file or through stem exporting."
+msgstr ""

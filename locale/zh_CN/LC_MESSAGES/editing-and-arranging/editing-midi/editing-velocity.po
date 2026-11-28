@@ -1,0 +1,140 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:1
+msgid "Editing Velocity"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:2
+msgid "Velocity lane"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:4
+#, python-brace-format
+msgid ""
+"To open the velocity lane, right-click on the MIDI track header and select "
+"[Automation \\> Velocity]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:7
+#, python-brace-format
+msgid ""
+"![Velocity lane below a MIDI "
+"track](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/velocity-"
+"lane.png){width=\"75%\"}"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:7
+msgid "Velocity lane below a MIDItrack"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:10
+msgid ""
+"Each notes\\'s velocity is represented as a lollipop-shaped object. Each "
+"lollipop object has two characteristics that represent the velocity value:"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:14
+msgid ""
+"The vertical position: the lower the lollipop head is, the lower is the "
+"velocity value, and vice versa."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:16
+msgid ""
+"The color: just like with notes on the timeline, it goes from pale yellow "
+"(low velocity) to bright red (high velocity)."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:19
+msgid "Editing single notes"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:21
+msgid ""
+"To edit a single note\\'s velocity *on the timeline*, click to select the "
+"note in either Draw or Edit mode, then scroll the mouse wheel up or down. "
+"The new value will be displayed in an overlay."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:25
+msgid ""
+"To edit a single note\\'velocity *on the velocity lane*, switch to the Edit "
+"mode, grab the note\\'s velocity lollipop, then drag it up or down:"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:28
+msgid ""
+"To edit a single note in a chord *on the velocity lane*, switch to the Edit "
+"mode, select the note in the timeline, then draw its velocity lollipop up or"
+" down:"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:32
+msgid "Editing multiple notes"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:34
+#, python-brace-format
+msgid ""
+"To edit velocities of multiple notes *on the timeline*, in the Edit mode, do"
+" a rubberband selection to select adjacent notes or press [Ctrl]{.kbd} to "
+"select non-adjacent notes ([Shift]{.kbd} will select entire chords), then "
+"hover one of the selected notes and rotate the mouse wheel up or down. "
+"Velocities will be adjusted in all selected notes relatively, i.e. by the "
+"same amount."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:41
+msgid ""
+"It\\'s also possibly to edit the velocity of multiple notes in a MIDI region"
+" by drawing free or straight lines in the velocity lane."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:44
+msgid ""
+"To draw a free line, in Draw mode, click and draw the mouse pointer over the"
+" velocity lane from left to right:"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:47
+#, python-brace-format
+msgid ""
+"To draw a straight line, in Draw mode, press and hold [Ctrl]{.kbd}, then "
+"click and drag the mouse pointer to draw a straight line. Once you get the "
+"line you expected, release the mouse button and then the [Ctrl]{.kbd} key."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:52
+#, python-brace-format
+msgid ""
+"Just like with automation lines, you can also combine free and straight "
+"lines in one go. Draw a free line, then press [Ctrl]{.kbd} to draw straight "
+"line, release the [Ctrl]{.kbd} key, continue drawing free lines, release the"
+" mouse button when you are\\'done drawing."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:57
+msgid ""
+"When multiple notes are selected on the pianoroll, free and straight lines "
+"in the velocity lane will only affect selected notes."
+msgstr ""

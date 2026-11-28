@@ -1,0 +1,358 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:1
+msgid "Other Toolbar Items"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:2
+msgid "Plugin Delay Compensation"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:3
+#, python-brace-format
+msgid "{#latency-compensation-info}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:5
+#, python-brace-format
+msgid ""
+"![Latency Compensation "
+"Info](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/latency-"
+"compensation-info.png){alt=\"The Latency Compensation Info\"}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:5
+msgid "Latency CompensationInfo"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:8
+msgid ""
+"This section shows information about the latency compensation Ardour sets to"
+" align all signals in time whatever their route (and processing applied)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:12
+#, python-brace-format
+msgid ""
+"The only button [Disable PDC]{.kbd .menu} allows to enable/disable the "
+"*P*lugin *D*elay *C*ompensation. Enabling it will make all signal perfectly "
+"aligned, while disabling it will reduce the delay, at the expense of "
+"slightly misaligned signals for tracks that have plugins introducing "
+"latency."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:18
+msgid "The two infos are:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:20
+msgid "the maxium reported latency by a plugin chain (worst route latency)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:21
+msgid ""
+"the I/O latency, i.e. how long does it take for a signal arriving at any "
+"physical input to be played back again."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:24
+msgid "The Cue Options"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:25
+#, python-brace-format
+msgid "{#cue_options}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:27
+#, python-brace-format
+msgid ""
+"![The cue "
+"options](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue_options.png){alt=\"The"
+" Cue options\"}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:27
+msgid "The cue options"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:29
+msgid "Those two buttons control how Ardour deals with cue markers:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:31
+#, python-brace-format
+msgid ""
+"[Rec Cues]{.dfn}: when enabled, every time you click on a cue in the Cue "
+"window during playback, Ardour will insert the correspinding cue marker at "
+"the current playhead position. Only use it when programming cue sequences to"
+" align with timeline content."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:35
+#, python-brace-format
+msgid ""
+"[Play Cues]{.dfn}: when enabled, Ardour will play the corresponding cue "
+"every time the playhead passes its cue marker. This option is useful to be "
+"on by default."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:39
+#: ../../../docs/source/ardours-interface/status-indicators.md:42
+msgid "The Master Level Meter"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:40
+#, python-brace-format
+msgid "{#tb_master_level_meter}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:42
+msgid ""
+"![The Master Level "
+"Meter](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/master-"
+"level-meter.png)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:44
+#, python-brace-format
+msgid ""
+"The global meter shows the levels of the master\\'s output. Its the same "
+"meter that sits in the [Master\\'s Mixer strip](@@master-bus-strip), and "
+"also shows a peak indicator, that turns red when any level exceeds 0dB. It "
+"can be reset by a [Left]{.kbd .mouse} click."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:49
+msgid "The Monitor Section Info"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:50
+#, python-brace-format
+msgid "{#monitor_section_info}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:52
+msgid ""
+"![Monitor Section "
+"Info](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/monitor-"
+"section-info.png)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:52
+msgid "Monitor Section Info"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:54
+msgid ""
+"This section is only useful and active if the session has a [Monitor "
+"section](@@monitor-section). The three buttons are exactly linked to their "
+"counterparts in the Monitor slice of the mixer, but as they sit in the "
+"toolbar, remain visible even in Editor mode."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:59
+msgid "The three buttons are:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:61
+#, python-brace-format
+msgid ""
+"[Mono]{.dfn}: sums all of the paths to a single mono signal and applies it "
+"to all Monitor Section outputs."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:63
+#, python-brace-format
+msgid ""
+"[Dim All]{.dfn}: Reduces overall monitor level by the amount set with the "
+"Dim level control."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:65
+#, python-brace-format
+msgid "[Mute All]{.dfn}: Mutes all monitoring."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:67
+msgid "The Status Indicators"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:68
+#, python-brace-format
+msgid "{#status_indicators}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:70
+msgid ""
+"![The Status "
+"buttons](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/status_buttons.png)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:70
+msgid "The Status buttons"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:72
+#, python-brace-format
+msgid "The [Status]{.dfn} buttons show the current session state:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:74
+msgid "Solo"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:74
+msgid ""
+"Blinks when one or more tracks are being soloed, see [Muting and "
+"Soloing](@@muting-and-soloing). Clicking this button disables any active "
+"explicit and implicit solo on all tracks and busses."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:76
+msgid "Audition"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:76
+#, python-brace-format
+msgid ""
+"Blinks when some audio is auditioned, e.g. by using the import dialog, or "
+"using the [Audition]{.kbd .menu} context menu in the [Regions List](@@the-"
+"region-list). Clicking this button stops the auditioning."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:77
+msgid "Feedback"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:77
+#, python-brace-format
+msgid ""
+"Blinks when Ardour detects a [feedback loop]{.dfn}, which happens when the "
+"output of an audio signal chain is plugged back to its input. This is "
+"probably not wanted and can be dangerous for the hardware and the listener."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:80
+msgid "Script/Shortcut buttons"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:81
+#, python-brace-format
+msgid "{#tb_script_buttons}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:83
+#, python-brace-format
+msgid ""
+"![The script / shortcuts "
+"buttons](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/script-"
+"buttons.png){alt=\"The Script buttons\"}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:83
+msgid "The script / shortcutsbuttons"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:86
+msgid ""
+"The buttons in between the Mode Selector and the Master Level Meter are "
+"script or shortcuts buttons, which are user-definable buttons to attach any "
+"session [lua-script](@@lua-scripting) to, or any action shortcut (e.g. for "
+"tasks that are used often and buried deep inside nested menus)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:92
+msgid ""
+"The number of buttons (precisely, the number of columns of two buttons) can "
+"be set in the [Preferences](@@preferences#preferences-appearance-toolbar)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:96
+#, python-brace-format
+msgid ""
+"[Left]{.kbd .mouse}-clicking an affected button launches the script or "
+"shortcut, while [right]{.kbd .mouse}-clicking or clicking an unaffected "
+"button allows change the script/shortcut the button should execute."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:100
+#: ../../../docs/source/ardours-interface/status-indicators.md:103
+msgid "Pane controls"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:101
+#, python-brace-format
+msgid "{#appbar-pane-controls}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:103
+msgid ""
+"![Pane "
+"controls](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/pane-"
+"controls.png)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:105
+msgid "These buttons control the visibility of panes in Ardour windows:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:107
+msgid ""
+"The right sidebar (Editor list) and the bottom pane in the Editor window"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:109
+msgid "The bottom pane and the right sidebar (Cue list) in the Cue window"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:110
+msgid "The left sidebar in the Mixer window"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:112
+msgid "The Recorder window currrently has no panes to control."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:114
+#: ../../../docs/source/ardours-interface/status-indicators.md:117
+msgid "The Mode Selector"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:115
+#, python-brace-format
+msgid "{#mode_selector}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:117
+msgid ""
+"![The Mode "
+"Selector](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/mode_selector.png)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/status-indicators.md:119
+msgid ""
+"The Mode Selector allows switching between the Editor, Mixer, Cue, and "
+"Recording windows. If a window is detached, the corresponding button is lit."
+" Clicking the button switches the detached window visibility."
+msgstr ""

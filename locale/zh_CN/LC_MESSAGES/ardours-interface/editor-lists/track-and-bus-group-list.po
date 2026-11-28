@@ -1,0 +1,321 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:1
+msgid "The Track and Bus Group List"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:2
+msgid ""
+"This docks helps manage track/bus groups that exist in the session. These "
+"groups allow related tracks to share various properties (such as mute or "
+"record enable state). For full details, see the section called [Track and "
+"Bus Groups](@@track-and-bus-groups)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:7
+msgid "Columns"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:8
+#, python-brace-format
+msgid "{#track-and-bus-group-list-columns}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:10
+msgid "The columns in this list are as follows:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "Col"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "the colour that the group uses for its tab in the editor."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "Name"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "the group name."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "V"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "whether the tracks and busses in the group are visible."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "On"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "whether the group is enabled."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "G"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "ticked if the constituents of the group are sharing gain settings."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "Rel"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "ticked if shared gains are relative."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "M"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "ticked if the constituents share mute status."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "S"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "ticked if the constituents share solo status."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "Rec"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "ticked if the constituents share record-enable status."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "Mon"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "whether the constituents share monitor settings."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "Sel"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "whether the constituents are selected together."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "A"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
+msgid "whether the constituents share active status."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:27
+msgid "Buttons"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:28
+#, python-brace-format
+msgid "{#track-and-bus-group-list-buttons}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:30
+#, python-brace-format
+msgid ""
+"The [+]{.kbd .menu} button under the list allows the creation of an (empty) "
+"group, while the [−]{.kbd .menu} button deletes the selected group (but not "
+"the tracks in this group)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:34
+msgid "Right-click menu"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:35
+#, python-brace-format
+msgid "{#track-and-bus-group-list-right-click-menu}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:37
+#, python-brace-format
+msgid ""
+"The context menu, reached by [right]{.kbd .mouse}-clicking a group, allows "
+"for multiple mixing actions:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:42
+msgid "Create New Group From..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:42
+msgid "Creates a new group based on some track properties. The choice is:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:45
+#, python-brace-format
+msgid "[Selection...]{.kbd .menu} to create a group of all selected tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:48
+#, python-brace-format
+msgid ""
+"[Record Enabled...]{.kbd .menu} to create a group of all the tracks that are"
+" record enabled"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:51
+#, python-brace-format
+msgid "[Soloed...]{.kbd .menu} to create a group of all the soloed tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:55
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:86
+msgid "Create New Group with Master From..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:55
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:86
+msgid ""
+"Acts exactly as the previous choice, but also creates a Control Master tied "
+"to these tracks."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:60
+msgid "Assign Selection to Control Master..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:60
+msgid ""
+"Allows to link all the selected tracks to a chosen Control Master, whether "
+"or not they belong to a group."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:65
+msgid "Assign Record Enabled to Control Master..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:65
+msgid "Allows to link all the record armed tracks to a chosen Control Master."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:69
+msgid "Assign Soloed to Control Master..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:69
+msgid "Allows to link all the soloed tracks to a chosen Control Master."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:73
+msgid "Enable All Groups"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:73
+msgid ""
+"Enable all the groups, i.e. their selected properties are synchronized."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:77
+msgid "Disable All Groups"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:77
+msgid ""
+"Disable all the groups, i.e. changing a property in a track won\\'t affect "
+"the others."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:83
+#, python-brace-format
+msgid ""
+"When a group is selected, [right]{.kbd .mouse} clicking it adds the "
+"following menu entries:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:86
+msgid "Edit Group..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:86
+#, python-brace-format
+msgid ""
+"Shows the [Track/bus Group]{.kbd .menu} [window](@@the-track-and-bus-group-"
+"list)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
+msgid "Collect Group"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
+msgid ""
+"Rearranges the tracks/busses order to visually group together the tracks "
+"belonging to the same group."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
+msgid "Remove Group"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
+msgid "Deletes the group (but not the tracks/busses belonging to this group)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
+msgid "Assign Group to Control Master..."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
+msgid "Allows to link all the tracks in the group to a chosen VCA."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
+msgid "Add/Remove Subgroup Bus"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
+msgid ""
+"Creates/removes a new bus connected to the Master, and send the output of "
+"all the tracks in the group to this new bus."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
+msgid "Add New Aux Bus (pre/post-fader)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
+msgid ""
+"Creates a new bus connected to the Master, and create [Aux Sends](@@aux-"
+"sends) (pre or post-fader) in all the tracks in the group to this new bus."
+msgstr ""

@@ -1,0 +1,298 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-markers.md:1
+msgid "Markers Basics"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:2
+msgid ""
+"Ardour supports multiple types of markers, all designed for particular "
+"tasks: single markers that define a location, single markers that change a "
+"value, paired markers that define a range on a timeline etc."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:6
+msgid "Creating New Markers"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:8
+msgid "There are several ways to create markers in Ardour."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:10
+#, python-brace-format
+msgid ""
+"The most common way is to right-click over a ruler and select a menu item "
+"called like [Add \\> Loop Range]{.kbd .menu} (for the [Range Markers]{.kbd "
+".title} ruler) or [Add New Tempo]{.kbd .menu} (for the [Tempo]{.kbd .title} "
+"ruler)."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:15
+#, python-brace-format
+msgid ""
+"![Adding a New Range "
+"Marker](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/new-"
+"range-markers.gif){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:15
+msgid "Adding a New RangeMarker"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:18
+#, python-brace-format
+msgid ""
+"Some of the markers can be created from context menus on the canvas. E.g. "
+"range markers can be created by creating a range, opening the context "
+"(right-click) menu and choosing [Add Range Markers]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:22
+#, python-brace-format
+msgid ""
+"Additionally, location markers and range markers can be created from the "
+"[Ranges & Marks]{.kbd .title} sidebar by clicking [Ranges & Marks]{.kbd "
+".title} or [Ranges & Marks]{.kbd .title} respectively."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:26
+msgid "Moving Markers"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:28
+msgid ""
+"Once a single or a paired marker has been added, it can be moved around."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:30
+msgid "Single marker"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:31
+#, python-brace-format
+msgid "{#moving-single-marker}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:33
+#, python-brace-format
+msgid ""
+"[Left]{.kbd .mouse}-clicking and dragging moves a single marker to a new "
+"location on the timeline."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:36
+#, python-brace-format
+msgid ""
+"Additionally, markers can be moved to playhead position by right-clicking "
+"and choosing the [Move Mark to Playhead]{.kbd .menu} menu item."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:40
+msgid "Multiple markers"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:41
+#, python-brace-format
+msgid "{#moving-multiple-marker}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:43
+#, python-brace-format
+msgid ""
+"It is possible to move multiple markers by the same distance. [Left]{.kbd "
+".mouse .mod1}-clicking each discrete marker, or [Left]{.kbd .mouse "
+".mod3}-clicking the first and last markers of a range of markers selects "
+"them, then dragging one to a new location will move all selected markers "
+"together."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:49
+msgid ""
+"The markers are bounded by the zero point on the timeline. In other words, "
+"the first marker in the selection cannot move to the left of zero on the "
+"timeline."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:53
+msgid "Both ends of a range marker"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:54
+#, python-brace-format
+msgid "{#moving-entire-range-marker}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:56
+#, python-brace-format
+msgid ""
+"By [left]{.kbd .mod1 .mouse}-dragging either end of the range marker, the "
+"other end will move by the same distance."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:59
+msgid "Renaming Markers"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:61
+msgid ""
+"Some markers on the ruler can have unique names: location markers, CD "
+"markers, range markers. Double-clicking on them opens a dialog where a "
+"different name can be submitted."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:65
+#, python-brace-format
+msgid ""
+"![Renaming a "
+"Marker](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/renaming-"
+"a-marker.gif){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:65
+msgid "Renaming a Marker"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:67
+#, python-brace-format
+msgid ""
+"Alternatively, right-clicking on a marker will open a context menu with a "
+"menu item called [Rename\\...]{.kbd .title} or [Rename Range\\...]{.kbd "
+".title}, depending on the type of the marker. The same dialog for submitting"
+" a new name will appear."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:72
+msgid "Editing Marker\\'s Properties"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:73
+#, python-brace-format
+msgid "{#editing-marker-properties}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:75
+#, python-brace-format
+msgid ""
+"Markers on rulers such as [Time Signature]{.kbd .title} or [Tempo]{.kbd "
+".title} don\\'t have unique names, however they do have other properties "
+"that can be edited. The principle is the same as with renaming: double-"
+"clicking on a marker or right-clicking and choosing the [Edit\\...]{.kbd "
+".title} menu item."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:81
+#: ../../../docs/source/working-with-markers.md:88
+msgid "Hiding Markers"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:83
+#, python-brace-format
+msgid ""
+"Most marker types can be temporarily hidden from the ruler if the user "
+"chooses to do so. The user interface for that is available in the [Ranges & "
+"Marks]{.kbd .title} sidebar: it is a simple [Hide]{.kbd .title} checkbox for"
+" each marker."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:88
+#, python-brace-format
+msgid ""
+"![Hiding "
+"Markers](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/regions-"
+"and-marks.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:90
+#, python-brace-format
+msgid ""
+"Clicking the respective [Hide]{.kbd .title} checkbox again will reveal the "
+"marker on the ruler again."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:93
+msgid "Removing Markers"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:95
+#, python-brace-format
+msgid ""
+"There are three ways to permanently delete a marker. The first one is to "
+"right-click the marker of choice, then select [Remove]{.kbd .menu} in the "
+"menu."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:99
+#, python-brace-format
+msgid ""
+"![Removing a Location "
+"Marker](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/remove-"
+"a-marker.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:99
+msgid "Removing a Location Marker"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:101
+#, python-brace-format
+msgid ""
+"The second one is to click a marker to select it, keep hovering the mouse "
+"pointer, then press [Del]{.kbd .key}."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:104
+#, python-brace-format
+msgid ""
+"The third way is to click the markers\\' [x]{.kbd .button} button in the "
+"*Ranges & Marks* sidebar."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:107
+msgid "Controlling markers visibility"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:109
+#, python-brace-format
+msgid ""
+"Right-clicking on the ruler displays two submenus: [Show Locations]{.kbd "
+".menu} and [Show Ranges]{.kbd .menu}. You can select to display all types of"
+" location or range markers, or just one particular type."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:113
+msgid "Additional Actions"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:114
+#, python-brace-format
+msgid "{#additional actions}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers.md:116
+msgid ""
+"Depending on the type of a marker additional actions are possible, such as "
+"moving the playhead to a location marker\\'s position or zooming to a range "
+"saved with range markers. This is covered in dedicated subchapters for "
+"respective ruler/marker types."
+msgstr ""

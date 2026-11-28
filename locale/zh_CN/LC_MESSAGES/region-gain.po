@@ -1,0 +1,193 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/region-gain.md:1
+msgid "Region Gain"
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:2
+msgid ""
+"Ardour allows adjusting region gain by a constant amount as opposed to "
+"adjusting gain envelope where it\\'s possible to change it gradually over "
+"time. Like everything in Ardour, this is a non-destructive change. The "
+"result can be adjusted at any a later time or discarded altogether. "
+"Internally, region gain is an inherent property of regions, it can be edited"
+" directly in the region properties dialog."
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:9
+#, python-brace-format
+msgid ""
+"![Region "
+"Properties](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/region-"
+"properties-gain-adjusted.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:9
+msgid "RegionProperties"
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:12
+msgid ""
+"There are two additional ways to adjust region gain: by boosting or cutting "
+"gain with a 1dB step, or by normalizing audio."
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:15
+msgid "Boosting and Cutting Gain"
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:17
+msgid ""
+"The quickest way to increase or decrease gain of selected regions without "
+"involving the gain envelope is to use *Boost Gain* and *Cut Gain* commands "
+"respectively."
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:21
+msgid ""
+"These commands can be accessed via the main *Region \\> Gain* menu or "
+"region\\'s context menu. A much easier way is to use shortcuts: **Alt+6** "
+"boosts gain by 1dB, **Alt+7** cuts gain by 1dB."
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:25
+msgid ""
+"When gain is boosted or cut, the region caption in the bottom of the "
+"affected region specifies the amount in parentheses. In an example below, "
+"gain was cut by 2dB."
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:29
+#, python-brace-format
+msgid ""
+"![Gain "
+"cut](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/gain-"
+"cut-example.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:29
+msgid "Gain cut"
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:31
+msgid "Normalizing Audio Regions"
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:33
+msgid ""
+"Audio normalization is a way to bring the amplitude of a signal to a target "
+"level by applying the same amount of gain to an entire piece of audio data. "
+"Unlike other ways to treat perceived loudness, such as compression, "
+"normalization retains the original dynamic range."
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:38
+msgid ""
+"Normalization is a common step in exporting an entire project to an audio "
+"file. However, with Ardour, it\\'s also possible to normalize some of the "
+"regions. This effectively changes the region gain setting, the same one that"
+" the boost/cut gain commands change."
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:43
+msgid ""
+"Region-level normalization in Ardour can be accessed via the *Region \\> "
+"Gain \\> Normalize...* menu command"
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:46
+#, python-brace-format
+msgid ""
+"![Normalize "
+"Region](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/normalize-"
+"region-settings.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:46
+msgid "NormalizeRegion"
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:49
+msgid ""
+"The normalization tool locates the part of the audio region that has the "
+"largest amplitude and adjusts the whole region so that that part matches the"
+" normalization target. In an example below, an audio region was normalized "
+"to -3dBFS, which led to -2.5dB gain reduction, and this is the part with the"
+" largest amplitude hitting the exact -3dBFS target:"
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:55
+#, python-brace-format
+msgid ""
+"![Normalized region, zoomed "
+"in](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/peak-"
+"normalization-zoomed-in.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:55
+msgid "Normalized region, zoomedin"
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:58
+msgid ""
+"It\\'s also possible to apply additional constraints by analyzing perceieved"
+" loudness of the material. The first option is to constraint root mean "
+"square (RMS) to a certain amplitude value. The second option is to constrain"
+" loudness units (LUFS) to a certain value."
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:63
+msgid ""
+"The normalization tool will use the peak amplitude value, but will also "
+"correct the calculated gain adjustment when the constraint demands that. In "
+"the example below the same region as in example above was normalized to the "
+"same peak amplitude of -3dB but with an additional constraint of -21LUFS. "
+"The normalization tool took the peak amplitude into account and made sure it"
+" wouldn\\'t exceed the target value of -3dBFS, then adjusted the region gain"
+" further from -2.5dB to -3.3dB to meet the LUFS constraint demands. This "
+"resulted in the peak amplitude hitting -4.2dBFS rather than the target "
+"-3dBFS."
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:73
+#, python-brace-format
+msgid ""
+"![Normalization with LUFS constraint, zoomed "
+"in](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/peak-"
+"normalization-with-lufs-zoomed-in.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:73
+msgid "Normalization with LUFS constraint, zoomedin"
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:76
+msgid "Resetting Gain"
+msgstr ""
+
+#: ../../../docs/source/region-gain.md:78
+msgid ""
+"To reset gain correction for a region entirely you can either set it to `0` "
+"in the region properties dialog or use the *Region \\> Gain \\> Reset Gain* "
+"menu command."
+msgstr ""

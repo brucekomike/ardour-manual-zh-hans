@@ -1,0 +1,42 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/troubleshooting/performance-meters.md:1
+msgid "Performance Meters"
+msgstr ""
+
+#: ../../../docs/source/troubleshooting/performance-meters.md:2
+#, python-brace-format
+msgid ""
+"The [Performance Meters]{.dfn} window provides low-level metering of the "
+"digital signal processing taking place inside Ardour. One of the scenarios "
+"where this is useful is when you need to determine whether Ardour is in "
+"charge for excessive xruns."
+msgstr ""
+
+#: ../../../docs/source/troubleshooting/performance-meters.md:14
+msgid ""
+"This window displays worst case scenario measurements that do not "
+"necessarily match the DSP meter in the top right corner of the window. To "
+"see average and standard deviation values, hover either the Engine or the "
+"Session values with the mouse pointer to see the tooltip."
+msgstr ""

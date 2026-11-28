@@ -1,0 +1,90 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-midi/copy-midi-region.md:1
+msgid "Independent and Dependent MIDI Region Copies"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/copy-midi-region.md:2
+#, python-brace-format
+msgid ""
+"When [copying a MIDI region]{.dfn}, Ardour has to decide whether to make the"
+" copy refer to the same data as the original or not. If it does refer to the"
+" same data, then editing either the copy or the original will affect the "
+"both of them. If it refers to an independent copy of the data then each one "
+"can be edited without affecting the other."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/copy-midi-region.md:8
+msgid "Changing dependent/independent copying for the entire session"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/copy-midi-region.md:10
+#, python-brace-format
+msgid ""
+"[Session \\> Properties \\> MIDI \\> MIDI region copies are "
+"independent]{.kbd .menu} can be used to control the default behaviour when "
+"making a copy of a MIDI region."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/copy-midi-region.md:14
+msgid ""
+"When enabled, every new copy of a MIDI region results in a copy being made "
+"of the MIDI data used by the region, and the new copy of the region will "
+"refer to that data."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/copy-midi-region.md:18
+msgid ""
+"When disabled, every new copy of a MIDI region will refer to the same MIDI "
+"data, and thus editing any copy will change the contents of all of them."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/copy-midi-region.md:22
+msgid ""
+"Changing the status of this option has no effect on the existing "
+"dependent/independent status of existing region copies."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/copy-midi-region.md:25
+msgid "Making an existing copy of a MIDI region independent"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/copy-midi-region.md:27
+#, python-brace-format
+msgid ""
+"[Right]{.kbd .mouse} clicking on the MIDI region to be independent then "
+"selecting [MIDI \\> Unlink From Other Copies]{.kbd .menu} makes it "
+"independent: the copy is now using its own version of the data, and edits to"
+" the copy will affect only the copy. Other copies will continue to share "
+"data."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/copy-midi-region.md:33
+msgid ""
+"Note that the copied data only covers the extent of the region when the copy"
+" is made. If the region was already trimmed and then a copy is made, an "
+"independent copy will have no access to data that is earlier or later than "
+"the bounds of the region it was copied from. Put differently, making an "
+"independent copy of a trimmed MIDI region only retains the visible part of "
+"it."
+msgstr ""

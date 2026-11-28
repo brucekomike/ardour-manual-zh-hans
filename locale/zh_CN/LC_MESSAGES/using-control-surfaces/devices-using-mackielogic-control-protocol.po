@@ -1,0 +1,135 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:1
+msgid "Devices Using Mackie/Logic Control Protocol"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:2
+#, python-brace-format
+msgid ""
+"This will walk you through the process of configuring and using a MIDI "
+"control surface with Ardour that uses the [Mackie Control protocol]{.dfn} "
+"(MCP) or [Logic Control protocol]{.dfn}. Devices that have been tested and "
+"are known to work include the SSL Nucleus, Mackie Control Pro (plus "
+"extenders), Behringer devices in Mackie/Logic mode, and Steinberg CMC "
+"devices."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:9
+msgid "Enabling Mackie Control in Ardour"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:11
+#, python-brace-format
+msgid ""
+"Navigate to [Edit \\> Preferences \\> Control Surfaces]{.kbd .menu}. Tick "
+"the [Mackie]{.kbd .option} option and click on the [Show Protocol "
+"Settings]{.kbd .menu} button to see the setup dialog:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:15
+msgid ""
+"![The Mackie Control Setup "
+"Dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/mackie-"
+"control-protocol-settings.png)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:15
+msgid "The Mackie Control SetupDialog"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:18
+msgid ""
+"From the selector at the top, choose the type of device you are using. ( "
+"[What to do if your device is not listed](@@what-to-do-if-your-device-is-"
+"not-listed))."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:22
+msgid "Update the controls description"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:24
+msgid ""
+"Once your setup is complete, click \\\"OK\\\" to close the dialog. Now click"
+" on the enable checkbox for \\\"Mackie Control\\\"."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:27
+msgid "Devices using ipMIDI"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:29
+msgid ""
+"If you are using a device that uses ipMIDI, such as the SSL Nucleus, no MIDI"
+" port connections are required---Ardour and your control surface will be "
+"able to talk to each other automatically so long as your control surface and"
+" computer are both connected to the same network."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:34
+msgid "Connecting control surface and Ardour MIDI ports"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:36
+msgid ""
+"Before attempting to use a Mackie Control device that communicates via a "
+"standard MIDI cable or a USB cable, you should ensure that [your MIDI "
+"environment is setup](@@configuring-midi). If you are using a device that "
+"uses normal MIDI (via a standard MIDI or USB cable), you need to connect "
+"Ardour\\'s Mackie Control in and out ports to the MIDI ports leading to and "
+"coming from the control surface."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:43
+msgid ""
+"When you have made these connections once, Ardour will recreate them for you"
+" in the future, as long as you leave Mackie Control enabled."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:46
+msgid "Customizing your control surface"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:48
+msgid ""
+"Every possible global Mackie Control button can be bound to any "
+"[action](@@list-of-menu-actions) present in Ardour\\'s GUI. Please check "
+"your control surface page for suggestions."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:52
+msgid "Preparing your device for use with Ardour"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:54
+msgid ""
+"Most interfaces will require some configuration to send and respond to MCP."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:57
+msgid ""
+"When setting up the control surface, do *not* use \\\"Pro Tools\\\" mode. "
+"Pro Tools is the only DAW that still requires HUI. The rest of world uses "
+"Mackie Control Protocol. Ardour does not support HUI at this time."
+msgstr ""

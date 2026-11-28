@@ -1,0 +1,213 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/plugins-inline-scopes.md:1
+msgid "Inline Scopes"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:2
+msgid "ACE Inline Scope"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:4
+msgid ""
+"This inline scope displays the waveform of audio being played in the track "
+"or streamed into track\\'s input. The waveform moves downwards."
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:7
+#, python-brace-format
+msgid ""
+"![Inline "
+"Scope](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-"
+"scope.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:7
+msgid "Inline Scope"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:9
+msgid "The scope has a few settings:"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:11
+msgid ""
+"**Timescale**. How many seconds of audio fit into the display at any time."
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:13
+#: ../../../docs/source/plugins-inline-scopes.md:34
+msgid "**Height (Aspect)**. The aspect ratio of the inline display."
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:15
+#, python-brace-format
+msgid ""
+"![Inline Scope "
+"Options](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-"
+"scope-options.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:15
+msgid "Inline ScopeOptions"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:18
+msgid "ACE Inline Spectrogram"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:20
+msgid ""
+"This plugin displays a spectrogram of audio signal being played in the track"
+" or streamed into track\\'s input."
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:23
+#, python-brace-format
+msgid ""
+"![ACE Inline "
+"Spectrogram](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-"
+"spectrogram.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:23
+msgid "ACE InlineSpectrogram"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:26
+msgid "The plugin has a number of options:"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:28
+msgid ""
+"**Logscale**. Whether the plugin should use a logarithmic rather than a "
+"linear scale."
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:30
+msgid ""
+"**1/f scale**. Whether the spectrum analyzer should adjust for 1/f aka "
+"\\\"pink noise\\\" to provide a more useful representation of the signal."
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:32
+msgid ""
+"**FFT size**. This is the frequency resolution. The more bins in analysis "
+"window, the better resolution."
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:35
+msgid "**Range**. The dynamic range of the spectrum analyzer in dB."
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:36
+msgid ""
+"**Offset**. Optional gain correction of the original signal if it\\'s too "
+"quiet or too loud."
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:39
+#, python-brace-format
+msgid ""
+"![Inline Spectrogram "
+"options](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-"
+"spectrogram-options.png){alt=\"Inline Spectrogram \" style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:39
+msgid "Inline Spectrogramoptions"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:43
+msgid "ACE MIDI Monitor"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:45
+msgid ""
+"This inline tool displays all incoming or outgoing MIDI events in a track or"
+" a bus."
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:48
+#, python-brace-format
+msgid ""
+"![ACE MIDI "
+"Monitor](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-"
+"midi-monitor.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:48
+msgid "ACE MIDIMonitor"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:51
+msgid "There are several options:"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:53
+msgid ""
+"**Hexadecimal**. Whether values should be displayed in hexadecimal notation,"
+" e.g. 1E00 instead of 7680."
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:55
+msgid ""
+"**System messages**. Whether the Monitor should display system control and "
+"real-time messages"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:57
+msgid ""
+"**Numeric notes**. Whether the Monitor should display notes in the numeric "
+"notation, e.g. 48 instead of C3."
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:59
+msgid "**Font size**. The font size used to display events."
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:60
+msgid ""
+"**Line count**. How many lines the MIDI MOnitor should display in the mixer "
+"strip."
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:63
+#: ../../../docs/source/plugins-inline-scopes.md:69
+msgid "LTC Reader"
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:65
+msgid ""
+"This is a Linear Timecode (LTC) decoder with an inline display in the mixer "
+"strip. It can display either the LTC data from regions in a track or any LTC"
+" data streamed into track\\'s input."
+msgstr ""
+
+#: ../../../docs/source/plugins-inline-scopes.md:69
+#, python-brace-format
+msgid ""
+"![LTC "
+"Reader](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-"
+"ltc-reader.png){style=\"width:50%;\"}"
+msgstr ""

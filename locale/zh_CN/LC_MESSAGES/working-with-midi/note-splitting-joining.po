@@ -1,0 +1,133 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:1
+msgid "Note Splitting and Joining"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:2
+msgid ""
+"It is possible to evenly split (tuple) and join notes in both the **Draw** "
+"and the **Internal Edit** modes."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:5
+msgid "Splitting notes"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:7
+msgid ""
+"To split a note or a group of notes into tuplets, first select the notes."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:10
+#, python-brace-format
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-"
+"split-select.gif){width=\"50%\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:12
+#, python-brace-format
+msgid ""
+"Press [S]{.kbd .button} to split selected notes into two tuplets. In the "
+"example below, each note with a duration of two whole notes will be split "
+"into two notes, each with a duration of one whole note. For each newly "
+"created note, Ardour will display its velocity inherited from the original "
+"notes."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:18
+#, python-brace-format
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-"
+"split-into-two.gif){alt=\"Split notes into two\" width=\"50%\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:21
+#, python-brace-format
+msgid ""
+"Repeatedly pressing [S]{.kbd .button} will increment the amount of tuplets. "
+"Thus, the next key press will divide the original note into 3 notes 2 and "
+"2/3 beats long each, then 4 notes 2 beats long each etc. Ardour will display"
+" a temporary message at the bottom of the MIDI region to tell how many "
+"subdivisions have been created."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:27
+#, python-brace-format
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-"
+"split-sequential.gif){width=\"50%\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:29
+#, python-brace-format
+msgid ""
+"To stop incrementing the amount of subdivisions, deselect notes by clicking "
+"elsewhere in the MIDI region or by pressing [Esc]{.kbd .button}."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:33
+msgid "Joining notes"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:35
+#, python-brace-format
+msgid ""
+"To join several notes into one, select the notes, then press [J]{.kbd "
+".button}:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:38
+#, python-brace-format
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-"
+"join-simple.gif){alt=\"Joining adjacent notes\" width=\"50%\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:41
+msgid ""
+"If non-adjacent notes are selected, and there is a blank space between them,"
+" the note will extend from the beginning of the earliest note to the end of "
+"the latest note and fill the blank spaces with itself:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:45
+#, python-brace-format
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-"
+"join-extend.gif){alt=\"Joining and extending notes\" width=\"50%\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:48
+msgid ""
+"If non-adjacent notes are selected, and there is at least one note between "
+"them, newly created note will overlay the existing note:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/note-splitting-joining.md:51
+#, python-brace-format
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-"
+"join-overlap.gif){alt=\"Joining non-adjacent notes\" width=\"50%\"}"
+msgstr ""

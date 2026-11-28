@@ -1,0 +1,307 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:1
+msgid "Range Markers"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:2
+#, python-brace-format
+msgid ""
+"[Range markers]{.dfn} are essentially two [location markers](@@creating-"
+"location-markers) that appear in the [Range Markers](@@ruler) ruler, and are"
+" grouped together to mark the beginning and end of a section on the "
+"timeline."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:7
+msgid ""
+"Ardour combines regular range markers, loop ranges, and punch ranges in the "
+"same Range Markers ruler."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:10
+msgid "Creating a Range on the Timeline"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:11
+#, python-brace-format
+msgid "{#creating-range-on-timeline}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:13
+msgid "There are multiple ways to create range markers:"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:15
+#, python-brace-format
+msgid ""
+"[Right]{.kbd .mouse}-clicking on the Range Markers ruler at the top of the "
+"timeline, then selecting [Add \\> Range]{.kbd .menu}. For loop ranges and "
+"punch ranges, please select [Add \\> Loop Range]{.kbd .menu} and [Add \\> "
+"Punch Range]{.kbd .menu} respectively."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:19
+#, python-brace-format
+msgid ""
+"Selecting a range in the Editor window, then [right]{.kbd .mouse}-clicking "
+"and selecting [Add Range Markers]{.kbd .menu}, [Set Loop from "
+"Selection]{.kbd .menu} or [Set Punch from Selection]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:23
+#, python-brace-format
+msgid ""
+"Clicking [New Range]{.kbd .button} button at the bottom of the [Ranges & "
+"Marks]{.kbd .window} sidebar. The markers will be created around the "
+"playhead position, unless the playhead in at the time origin (in which case "
+"the markers will be placed at the time origin position)."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:28
+#, python-brace-format
+msgid ""
+"[Right]{.kbd .mouse}-clicking a location or a CD marker and selecting "
+"[Create Range to Next Marker]{.kbd .menu}. This will create a pair of range "
+"markers that start at the selected marked and end at the position of the "
+"next location or CD marker (both rulers are taken into account)."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:34
+msgid "Editing a Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:35
+#, python-brace-format
+msgid "{#editing-range}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:37
+#, python-brace-format
+msgid ""
+"Both markers of a range can be independently moved along the timeline by "
+"clicking and dragging them to the desired location. They can also be moved "
+"together by []{.kbd .mod2n}-dragging one of the markers."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:41
+#, python-brace-format
+msgid ""
+"Any pair or range markers, including session start/end markers, can be "
+"repositioned to the extents of an existing range selection on the timeline "
+"by [right]{.kbd .mouse}-clicking on either of the markers and selecting [Set"
+" Range from Selection]{.kbd .menu} in the menu."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:46
+msgid "Renaming Range Markers"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:48
+msgid ""
+"Ardour provides several ways to rename an existing pair of range markers:"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:51
+msgid ""
+"Double-clicking either of the two range markers will show a dialog for "
+"setting a new caption for the markers."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:53
+#, python-brace-format
+msgid ""
+"The same can be achieved by right-clicking on either of the markers and "
+"selecting the [Rename Range...]{.kbd .menu} menu item."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:55
+#, python-brace-format
+msgid ""
+"Additionally, the name can be edited in the [Ranges & Marks]{.kbd .window} "
+"sidebar."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:58
+msgid "Removing Range Markers"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:60
+msgid "Range markers can be deleted in several ways:"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:62
+#, python-brace-format
+msgid "By clicking on one of the markers and pressing the [Del]{.kbd} key."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:63
+#, python-brace-format
+msgid ""
+"By right-clicking on one of the markers and selecting [Remove Range]{.kbd "
+".menu}."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:65
+#, python-brace-format
+msgid ""
+"By clicking the markers\\' [x]{.kbd .button} button in the *Ranges & Marks* "
+"sidebar."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:68
+#, python-brace-format
+msgid ""
+"Additionally, all ranges can be removed at once by [right]{.kbd "
+".mouse}-clicking on an empty part of the Range Markers ruler and selecting "
+"the [Clear All Ranges]{.kbd .menu} menu item."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:72
+msgid "More Options"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:74
+msgid ""
+"The context (right-click) menu for range markers has more options than the "
+"ones mentioned above:"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid "Play Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid ""
+"Starts playback at the left marker in the pair and stops at the right "
+"marker."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid "Locate to Marker"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid "Moves the playhead to the selected marker."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid "Play from Marker"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid "Moves the playhead to the selected marker and starts playback."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid "Loop Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid ""
+"Creates a loop range off the selected range markers pair and starts "
+"playback."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid "Set Marker from Playhead"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid "Changes the position of the selected marker to that of the playhead."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid "Zoom to Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid ""
+"Changes the zoom so that the area defined by the range markers would be "
+"maximized yet visible entirely within Ardour\\'s window."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid "Loudness Assistant..."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid ""
+"Launches the Loudness Assistant to analyze the selection defined by the "
+"selected pair of range markers."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid "Export Range..."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid "Exports the selection defined by the selected pair of range markers."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid "Promote to Time Origin"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:77
+msgid ""
+"This makes the position of the chosen range marker the origin time. This is "
+"mostly useful when the *Display delta to origin marker* clock mode is "
+"enabled to display the difference between current playhead position and the "
+"origin time. Absolute time stays unaffected."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:87
+msgid "Hide Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:87
+msgid ""
+"This hides the range from the Range Markers ruler. Marker\\'s visibility can"
+" be restored in the *Ranges & Marks* sidebar."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:88
+msgid "Separate Regions in Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:88
+msgid "Cuts all regions crossing the positions of the range markers."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:88
+msgid "Select All in Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:88
+msgid "Select entire regions that cross the borders of the range markers."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:88
+msgid "Select Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/creating-range-markers.md:88
+msgid ""
+"Create a selection from the range markers in all selected tracks and busses."
+msgstr ""

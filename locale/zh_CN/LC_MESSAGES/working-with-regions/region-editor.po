@@ -1,0 +1,261 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-regions/region-editor.md:1
+msgid "Region Editor Pane"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:2
+msgid ""
+"The region editor is located at the bottom of Editor and Cue windows. To "
+"open a MIDI region for editing, make sure the [bottom pane is "
+"enabled](@@other-toolbar-items) and click on a region in the timeline."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:6
+msgid ""
+"The user interface largely resembles that of in-place editing in the main "
+"window on the timeline and is the same as in the [pianoroll "
+"windows](@@pianoroll-window)."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:16
+#: ../../../docs/source/working-with-regions/region-editor.md:21
+msgid "Region properties pane"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:17
+#: ../../../docs/source/working-with-regions/region-editor.md:41
+msgid "Editor toolbar"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:18
+msgid "Note editing area"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:19
+msgid "Automation editing area"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:29
+msgid "Displays essential information about the MIDI region:"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:31
+msgid "Name: the name of the region"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:32
+msgid "Source: the MIDI file where the notes are stored"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:33
+msgid "Position: where on the timeline the region starts"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:34
+msgid "End: where on the timeline the region ends"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:35
+msgid "Length: the duration of the region"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:36
+msgid ""
+"File start: where the visible part of the region begins, counting from the "
+"region\\'s start"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:38
+msgid "Sync point (relative to the region)"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:39
+msgid "Sync point (absolute)"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:43
+msgid "The editor toolbar provides playback, editing, and zoom controls."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:50
+msgid "Playback controls:"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:52
+msgid "Play once starting at the beginning of the region"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:53
+msgid "Loop-playback the region until stopped"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:54
+msgid "Solo toggle for the track where the region is located"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:56
+msgid "Note display controls:"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:58
+msgid ""
+"Select visible MIDI channel: notes on this channel will be editable, notes "
+"on other channels will be displayed as ghost notes that cannot be edited"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:61
+msgid ""
+"Note mode selector: whether to display notes in regular or drum (diamond-"
+"shaped) mode"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:63
+msgid ""
+"Follow playhead: whether the pianoroll window should automatically scroll "
+"horizontally to follow the playhead"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:66
+msgid "Note editing controls:"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:68
+msgid "Draw vs Edit mode selection"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:69
+msgid "Snapping toggle: enables or disables snapping to selected grid units"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:70
+msgid "Grid mode: allows selecting a specific grid unit or no grid at all"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:71
+msgid ""
+"Length: default note length for notes created by single-clicking on the "
+"timeline"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:73
+msgid ""
+"Velocity: default note velocity. The \\'Auto\\' option inherits the velocity"
+" from the nearest note"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:76
+msgid "Zoom controls:"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:78
+msgid "Zoom in"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:79
+msgid "Zoom out"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:80
+msgid "Zoom to show the entire region"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:81
+msgid "Zoom focus mode"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:83
+msgid "Note or audio waveform area"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:85
+msgid ""
+"For MIDI regions or clips, this areas displays all editable notes and "
+"provides control for panning between staves and tweaking the beginning and "
+"the end of the region."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:94
+msgid ""
+"The area on the left controls the visible note range. [See "
+"here](@@controlling-midi-range) for the detailed explanation how to use the "
+"widget."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:98
+msgid ""
+"The orange handles on the left and on the right control the start and the "
+"end of the region\\'s visible part. For example, dragging the orange start "
+"marker (on the left) to the right is equivalent to using the Grab tool to "
+"pick the left side of the region and trim the beginning of the region."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:104
+msgid ""
+"Drawing and editing MIDI notes works the same way as in the main window:"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:106
+#, python-brace-format
+msgid ""
+"Select the Draw mode and then click and drag to add a note. Alternatively, "
+"press and hold [Shift]{.kbd} and click and drag to brush notes at the "
+"interval defined by global quantization."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:109
+msgid ""
+"Select the Edit mode, click on a note or rubberband-select multiple note, "
+"then click and drag notes by their middle to move them, or click and drag on"
+" the left or the right side of one note to trim or extend."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:113
+msgid "Automation area"
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:115
+msgid ""
+"For MIDI regions and clips, this area displays note velocity and controllers"
+" and is disabled by default. Clicking on any of the available controller "
+"options (Velocity, Bender, Pressure, Modulation) enables it."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:124
+msgid ""
+"To enable or disable an automation lane, click on the small LED indicator to"
+" the left of its name on the bottom toolbar."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:127
+msgid ""
+"The area can display data from multiple controllers, overlaid on top of each"
+" other, but only one automation lane is editable at the time."
+msgstr ""
+
+#: ../../../docs/source/working-with-regions/region-editor.md:130
+msgid ""
+"To select the automation lane to edit, click on the controller name. The "
+"lane data will become editable, and the relevant button will get a red "
+"outline (Velocity on the screenshot above)."
+msgstr ""

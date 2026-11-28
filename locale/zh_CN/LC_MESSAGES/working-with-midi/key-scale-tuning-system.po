@@ -1,0 +1,211 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:1
+msgid "Key, scale, and tuning system"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:2
+msgid ""
+"Ardour allows setting session-level and track-level key/scale, visualizing "
+"out-of-scale notes, and choosing whether out-of-scale notes should be "
+"automatically corrected."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:6
+msgid "Tuning system, root note, and scale"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:7
+#, python-brace-format
+msgid "{#tuning-system-root-note-scale}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:9
+msgid ""
+"The three ingredients of a key are a tuning system, a root note, and a "
+"scale. The interface for selecting them is largely the same for both "
+"sessions and tracks."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:13
+#, python-brace-format
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/session-"
+"properties-scale-and-tuning.png){style=\"width:75%\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:15
+msgid ""
+"**Tuning system** (or temperament) is the framework of pitches and intervals"
+" used to define the specific frequencies of notes in music. It determines "
+"how an octave is divided and how clean or consonant different intervals "
+"sound relative to one another. As of v9.8, Ardour only supports a 12-tone "
+"tuning system (not the same as 12-TET)."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:20
+msgid ""
+"**Root note**, or tonic, is the starting pitch or central note chosen from "
+"that tuning system. For a 12-tone tuning system, it goes from A to G#/Ab."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:23
+msgid ""
+"**Scale** is a specific pattern of step intervals selected from the tuning "
+"system. For example, the Major scale uses Whole-Whole-Half-Whole-Whole-"
+"Whole-Half steps. As of v9.8, Ardour supports 34 commonly used scales."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:28
+msgid ""
+"The bracelet-like diagram below represents how the selected scale maps to "
+"the selected tuning system. In-scale notes are rendered with a dark fill, "
+"and out-of-scale notes are rendered in the background color."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:32
+msgid "Key/scale hierarchy"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:33
+#, python-brace-format
+msgid "{#key-hierarchy}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:35
+msgid ""
+"As of v9.8, key/scale is set on two levels of a session hierarchy in Ardour."
+" Key.scale as a session property is at the top level. Key/scale as an "
+"individual track\\'s property is at a lower level and inherits session\\'s "
+"key by default."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:40
+msgid ""
+"Selecting a new session-level key/scale does not modify key/scale selection "
+"of existing tracks, it only affects newly created tracks."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:43
+msgid ""
+"You can override session\\'s key/scale by right-clicking on a MIDI track\\'s"
+" header, selecting Scale, and changing the root note and the scale."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:47
+msgid "Key enforcement options"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:49
+msgid ""
+"Ardour offers several key enforcement options available through the right-"
+"click menu of MIDI tracks."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:52
+msgid ""
+"**Show notes-in-scale in MIDI backgrounds**: Adjusts the rendering of "
+"background notes on the timeline so that it\\'s possible to see where notes "
+"in regions are in-scale and where they are out-of-scale."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:56
+#, python-brace-format
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/key-"
+"viz-on-off.gif){alt=\"Key vizualization on and off\" width=\"75%\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:59
+msgid ""
+"Instead of rendering light notes for white keys and dark notes for black "
+"keys (the traditional piano keyboard notes), Ardour uses a three-color "
+"palette:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:63
+msgid "Light color is for in-scale white keys."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:64
+msgid "Dark color is for in-scale black keys."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:65
+msgid ""
+"Medium gray color is for non-scale notes whether they are white keys or "
+"black keys."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:68
+msgid ""
+"**Don\\'t show non-scale ghost notes while drawing/editing**: Displays all "
+"existing non-scale notes as pale, ghost notes when you are in either Draw or"
+" Internal Edit mode. As of v9.8, you need to start editing for this option "
+"to take effect."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:73
+#, python-brace-format
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/non-"
+"scale-ghost-notes-viz.gif){alt=\"Non-scale ghost notes\" width=\"75%\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:76
+msgid ""
+"**Don\\'t allow mouse edits to create non-scale notes**: Forbids creating "
+"non-scale notes with a mouse (as opposed to recording from a MIDI device)."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:80
+msgid ""
+"The next group of options controls how Ardour responds to non-scale notes "
+"coming from MIDI input:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:83
+msgid ""
+"**No scale-based editing**: Ardour will capture all notes as they are "
+"whether they are in-scale or out-of-scale. This is the default mode."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:85
+msgid ""
+"**Force edits of non-scale notes to next lower note**: Snaps any non-scale "
+"note down to the nearest lower scale degree in the active scale."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:88
+msgid ""
+"**Force edits of non-scale notes to next higher note**: Snaps any non-scale "
+"note up to the nearest higher scale degree in the active scale."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:91
+msgid ""
+"**Force edits of non-scale notes to nearest note**: Snaps a non-scale note "
+"to whichever in-scale pitch is closest (up or down). If a non-scale note "
+"sits exactly halfway between two scale degrees, it defaults to standard "
+"rounding rules."
+msgstr ""

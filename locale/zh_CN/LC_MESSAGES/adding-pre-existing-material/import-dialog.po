@@ -1,0 +1,368 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:1
+msgid "Import Dialog"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:8
+#, python-brace-format
+msgid ""
+"Many sessions will require the use of [existing material]{.dfn}, whether it "
+"consists of audio and/or MIDI data. Using existing samples, loops and riffs "
+"from files stored on the system can be the basis for a new session, or a way"
+" to deepen and improve one that is already underway."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:13
+#, python-brace-format
+msgid ""
+"Importing audio and MIDI data into the session is done with the [Add "
+"Existing Media]{.dfn} dialog, accessed either by the [ Session \\> "
+"Import]{.kbd .menu} menu or, if any tracks have already been added, by "
+"right-clicking on the canvas of the [Editor]{.dfn} window and choosing "
+"[Insert Existing Media]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:19
+msgid "The Soundfile Information Box"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:21
+msgid "This box will display information about the currently selected file:"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:23
+msgid "number of channels,"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:24
+msgid "sample rate,"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:25
+msgid "file format,"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:26
+msgid "length,"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:27
+msgid ""
+"embedded timestamp (applies to some professional formats such as Broadcast "
+"WAVE), and"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:29
+msgid ""
+"[tags](@@searching-for-files-using-tags) (attached metadata to help "
+"categorize files in a library)."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:32
+msgid ""
+"If the sample rate differs from the current session rate, it is displayed in"
+" red, which indicates that the file must be resampled before importing."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:36
+#, python-brace-format
+msgid ""
+"Resampling is controlled by the [Conversion quality]{.kbd .menu} option "
+"described below."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:39
+msgid "Auditioner"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:41
+msgid ""
+"Files can be auditioned before importing. The slider under the play and stop"
+" buttons allows to scrub around, a fader on the right side allows to control"
+" the playback volume."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:45
+#, python-brace-format
+msgid ""
+"Auditioning MIDI files requires a MIDI instrument to be chosen in the [ "
+"Instrument]{.kbd .menu} dropdown list."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:48
+msgid "Importing options"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:50
+#, python-brace-format
+msgid ""
+"Through the [Add files...]{.kbd .menu} option, imported files can be "
+"inserted in the session:"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:53
+msgid "as new tracks"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:53
+msgid "automatically creates new tracks and import the files in it"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:53
+msgid "to region list"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:53
+msgid ""
+"adds the files to the [region list](@@the-region-list), from where then can "
+"be manually dragged into a track"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:56
+msgid "as new tape tracks"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:56
+msgid "adds the files as [Tape tracks.](@@track-types)"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:59
+#, python-brace-format
+msgid ""
+"The [Insert at]{.kbd .menu} option chooses where in time the file will be "
+"imported, amongst:"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:62
+#, python-brace-format
+msgid "the [file timestamp]{.dfn} (if available, zero by default)"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:63
+#, python-brace-format
+msgid "at the [[edit point]{.dfn}](@@edit-point-control)"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:64
+#, python-brace-format
+msgid "at the [playhead]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:65
+#, python-brace-format
+msgid "at the [session start]{.dfn}."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:67
+#, python-brace-format
+msgid ""
+"The Channel [Mapping]{.kbd .menu} option is only available for multi-channel"
+" files (i.e. all but mono ones). It is either"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:70
+msgid "one track/region per file"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:70
+msgid "Creates a multi channel track for each imported file"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:70
+msgid "one track/region per channel"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:70
+msgid ""
+"Creates only mono channels, as many as there are channels in the imported "
+"files"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:70
+msgid "sequence files"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:70
+msgid ""
+"If multiple files are imported, they can be sequenced into a single track in"
+" the order of selection"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:76
+#, python-brace-format
+msgid ""
+"The [Conversion quality]{.kbd .menu} drop-down controls the quality of the "
+"resampling process, if the sampling rate of the source file differs from the"
+" session rate."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:80
+msgid ""
+"There are three MIDI-specific options as well. First off, you can set a "
+"track naming scheme:"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:83
+msgid "by track number"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:83
+msgid ""
+"will automatically assign every track a name that consists of the imported "
+"file name and a track number"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:83
+msgid "by track name"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:83
+msgid ""
+"will automatically assign every track a name that consists of the imported "
+"track\\'s name and number"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:83
+msgid "by instrument name"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:83
+msgid ""
+"will automatically assign every track a name that consists of the imported "
+"instrument\\'s name and a track number"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:89
+#, python-brace-format
+msgid ""
+"You can also optionally import a tempo map from a MIDI file. The [Use MIDI "
+"Tempo Map]{.kbd .menu} option appears when a MIDI file is selected in the "
+"file selection dialog."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:93
+#, python-brace-format
+msgid ""
+"The last MIDI-specific option is [Import MIDI Markers]{.kbd .menu}. If those"
+" are present in a MIDI file, they will be rendered right above MIDI clips on"
+" the canvas. Editing the MIDI markers is currently unavailable. If MIDI "
+"lyrics is available in the file, it was also be imported as region markers "
+"(that can be later promoted to location markers)."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:106
+#, python-brace-format
+msgid ""
+"Finally, and most importantly, the files can be linked or copied to the "
+"session with the [Copy files to session]{.kbd .option} checkbox. Please read"
+" [Copying versus Linking](@@copying-versus-linking) for details."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:110
+msgid "Importing from FreeSound.org"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:112
+msgid ""
+"Ardour can import sounds from the public library at FreeSound.org. This "
+"feature requires an account with the online service."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:115
+msgid ""
+"Sound clips on FreeSound.org typically have metadata in form of tags that "
+"give a general idea what sound is recorded in a clip. Ardour will use that "
+"metadata to find sound clips that match your request."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:126
+msgid "There are two more options for the search:"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:128
+#, python-brace-format
+msgid ""
+"[Sort]{.dfn}: allows sorting all sound clips that match your request in a "
+"particular order. Changing the type of sorting requires running the search "
+"again."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:131
+#, python-brace-format
+msgid ""
+"[License]{.dfn}: allows limiting your search by choosing a particular "
+"license depending on how you license your own work."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:134
+#, python-brace-format
+msgid ""
+"Ardour will list all sounds clips that match your request right in the "
+"window. If there are a lot of option, click the [More]{.kbd .button} button "
+"to load the next page with results."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:138
+msgid ""
+"When you click on any sound clip in the list for the first time, a "
+"FreeSound.org login page will open in your preferred web browser."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:147
+msgid "You will then be asked to grant access to Ardour."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:155
+msgid ""
+"Once you do that, FreeSound.org will generate authorization code that you "
+"need to select and copy to the clipboard."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:164
+#, python-brace-format
+msgid ""
+"Finally, insert the code into the entry box here and click [OK]{.kbd "
+".button}."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:173
+#, python-brace-format
+msgid ""
+"After that, Ardour will be able to download clips for preview in a folder "
+"for temporary files that you can select in the [Preferences]{.kbd .window} "
+"dialog on the [General]{.kbd .windows} page."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:177
+msgid ""
+"You can preview and insert clips from FreeSound.org like any other sound "
+"files."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/import-dialog.md:180
+msgid ""
+"Please note that authorization code only works as long as Ardour is running."
+" The next time you start Ardour, you will need to authorize it again. This "
+"is implementation specifics of FreeSound.org."
+msgstr ""

@@ -1,0 +1,125 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:1
+msgid "Favorite Plugins Window"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:7
+#, python-brace-format
+msgid ""
+"The [Favorite Plugins]{.dfn} window is on the top-left side of the [Mixer "
+"Window]{.dfn}."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:10
+msgid ""
+"A selector at the top allows to switch between different views of the "
+"favorites:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:13
+#, python-brace-format
+msgid "[Favorite Plugins]{.dfn} which have been selected by the user as such,"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:14
+#, python-brace-format
+msgid ""
+"[Recent Plugins]{.dfn} which are the *n* last used plugins, *n* being a "
+"chosen value in the *Statistics* section of the "
+"[Preferences](@@preferences#preferences-plugins),"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:17
+#, python-brace-format
+msgid ""
+"[Top-10 Plugins]{.dfn} which are the *n* most used plugins, *n* being also "
+"chosen value in the Preferences (so it is more of a \\\"Top-*n*\\\")."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:20
+msgid ""
+"At the bottom of the window is a search field to look for a specific plugin."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:23
+msgid "Features"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:25
+msgid ""
+"The Favorite Plugins window provides easy access to frequently used plugins:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:28
+msgid ""
+"Plugin names that have a right facing triangle (▷) next to them have presets"
+" associated with them; clicking on the triangle will cause all presets "
+"associated with the plugin to show in the list."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:31
+#, python-brace-format
+msgid ""
+"Plugins can be dragged from the window to any track or bus [[processor "
+"box]{.dfn}](@@processor-box), which will add the plugin to that track or bus"
+" at the given position."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:34
+msgid ""
+"The list includes user-presets for the plugins. Dragging a preset to a given"
+" track or bus will load that preset after adding the plugin."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:36
+msgid ""
+"Double-clicking on a plugin or preset adds the given plugin to all selected "
+"tracks/busses pre-fader. Other insert positions are available from the "
+"context menu (right click)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:39
+msgid ""
+"Dragging a plugin from a track into the window will add it to the list and "
+"optionally create a new preset from the current settings. The horizontal "
+"line in the list shows the spot where the plugin will land."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:42
+msgid ""
+"The context-menu allows the deletion of presets or removal of the plugin "
+"from the list."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:44
+msgid ""
+"Plugins in the list can be re-ordered using drag & drop. The custom order is"
+" saved."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/favorite-plugins-window.md:47
+msgid ""
+"When favorites are added with the [Plugin Selector](@@plugin-selector), they"
+" are appended to the bottom of the list."
+msgstr ""

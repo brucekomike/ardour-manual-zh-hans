@@ -1,0 +1,140 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:1
+msgid "The Sources List"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:2
+msgid ""
+"The Sources list shows all the original audio and MIDI files in the session,"
+" either recorded in takes or imported from existing files. Any column "
+"caption can be clicked to sort the list according to the clicked value:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
+msgid "Name"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
+msgid "The name of the region, can be modified by double-clicking it."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
+msgid "\\# Ch"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
+msgid ""
+"The number of channels, only displayed for audio files (it is 0 for MIDI "
+"files)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
+msgid "Captured for"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
+msgid "The name of the track the source was originally captured in."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
+msgid "\\# Xruns"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
+msgid "How many dropouts occured while capturing the source."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
+msgid "Tags"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
+msgid ""
+"All the [tags](@searching-for-files-using-tags) assigned to the source."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:13
+msgid "Take ID"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:13
+msgid ""
+"The unique ID of the source. Uses the timestamp for when the capturing of "
+"source was started. E.g. `2023-10-16 14.08.58` means the capturing started "
+"on October 16, 2023, at 2.08pm. This is only used for audio and MIDI sources"
+" that were captured, not imported."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:14
+msgid "Orig Pos"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:14
+msgid ""
+"The original position at which the capturing of the source was started. The "
+"time format is whatever the user chose for the primary clock when the source"
+" was captured. Switching between time formats when capturing sources means "
+"the time format will not be the same for all captured sources."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:14
+msgid "Path"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:14
+msgid "File name of the captured or imported source."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:18
+msgid ""
+"Hovering the mouse pointer over a column heading shows a tool-tip which can "
+"be handy to remember what the columns are for."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:21
+#, python-brace-format
+msgid ""
+"[right]{.kbd .mouse}-clicking on a source in the list brings up a context "
+"menu with just one item: [Remove the selected Sources]{.kbd .menu}. Choosing"
+" it gives several options to the user:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:25
+msgid "Canceling the requested action and doing nothing."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:26
+msgid ""
+"Removing just the regions that use the selected source, but not the sources "
+"themselves."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:28
+#, python-brace-format
+msgid ""
+"Removing both the regions that use selected sources and deleting the "
+"selected sources. The latter action cannot be undone and requires using the "
+"[Session \\> Cleanup \\> Flush Wastebasket]{.kbd .menu} command to "
+"physically delete the sources."
+msgstr ""

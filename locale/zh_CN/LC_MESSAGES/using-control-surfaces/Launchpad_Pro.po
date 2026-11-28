@@ -1,0 +1,79 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:1
+msgid "Using the Novation Launchpad Pro Mk3"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:2
+#, python-brace-format
+msgid ""
+"![The Novation Launchpad "
+"Pro](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/lppro.png){alt=\"The"
+" Novation Launchpad Pro Mk3\"}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:2
+msgid "The Novation LaunchpadPro"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:5
+msgid ""
+"Since version 8.0, Ardour has had extensive support for the Novation "
+"Launchpad Pro Mk3, a relatively inexpensive grid/pad controller that unlike "
+"some similar has its own internal capabilities in addition to those provided"
+" by DAW interactions."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:10
+msgid "Connecting the Launchpad Pro"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:12
+msgid ""
+"Plug the USB cable from the Launchpad Pro into a USB2 or USB3 port on your "
+"computer."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:15
+msgid ""
+"The Launchpad Pro will be automatically recognized by your operating system,"
+" and will appear in any of the lists of possible MIDI ports in both Ardour "
+"and other similar software."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:19
+msgid ""
+"Normally, Ardour should be able to automatically detect a connected "
+"Launchpad Pro device. If it fails, open the Preferences dialog, and then "
+"click on \\\"Control Surfaces\\\". Click on the \\\"Enable\\\" button in the"
+" line that says \\\"Launchpad Pro\\\" in order to activate Ardour\\'s "
+"Launchpad Pro support."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:25
+msgid ""
+"Once you select the input and output port, Ardour will initialize the "
+"Launchpad Pro and it will be ready to use. You only need do this once: once "
+"these ports are connected and your session has been saved, the connections "
+"will be made automatically in this and other future sessions."
+msgstr ""

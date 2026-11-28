@@ -1,0 +1,87 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/mini-timeline.md:1
+msgid "Mini-Timeline"
+msgstr ""
+
+#: ../../../docs/source/mini-timeline.md:7
+msgid ""
+"The mini-timeline allows, as the [Summary](@@summary) does, navigating a "
+"session. Its main advantage, though, is that it stays visible even when in "
+"Mixer mode."
+msgstr ""
+
+#: ../../../docs/source/mini-timeline.md:11
+#, python-brace-format
+msgid ""
+"The range of time covered by the mini-timeline is set by [right]{.kbd "
+".mouse} clicking the timeline, and choosing a time span from 30 seconds up "
+"to 20 minutes."
+msgstr ""
+
+#: ../../../docs/source/mini-timeline.md:15
+msgid ""
+"The mini-timeline shows all markers (*start*, *end* and any user defined "
+"ones). Clicking a marker jumps to that point on the timeline, allowing for "
+"quick access to key timings in the session. The next and previous markers "
+"out of the mini-timeline range are indicated by arrows, as the *end* marker "
+"in the screenshot above."
+msgstr ""
+
+#: ../../../docs/source/mini-timeline.md:21
+msgid ""
+"[Cue markers](@@mixing-linear-nonlinear-workflows) are also displayed, with "
+"their play time duration shown by a line."
+msgstr ""
+
+#: ../../../docs/source/mini-timeline.md:24
+msgid "While hovering with the mouse over the mini-timeline:"
+msgstr ""
+
+#: ../../../docs/source/mini-timeline.md:26
+#, python-brace-format
+msgid ""
+"[left]{.kbd .mouse} clicking moves the playhead to the time under the mouse "
+"cursor"
+msgstr ""
+
+#: ../../../docs/source/mini-timeline.md:28
+#, python-brace-format
+msgid ""
+"using the [scroll wheel]{.kbd .mouse} scrolls the playhead back and forth "
+"inside the session"
+msgstr ""
+
+#: ../../../docs/source/mini-timeline.md:30
+#, python-brace-format
+msgid ""
+"using []{.kbd .mod1}[scroll wheel]{.kbd .mouse} scrolls more finely inside "
+"the session"
+msgstr ""
+
+#: ../../../docs/source/mini-timeline.md:32
+#, python-brace-format
+msgid ""
+"using []{.kbd .mod1}[]{.kbd .mod2}[scroll wheel]{.kbd .mouse} scrolls even "
+"more finely inside the session"
+msgstr ""

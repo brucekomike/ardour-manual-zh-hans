@@ -1,0 +1,104 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:1
+msgid "The Arrangement List"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:2
+msgid ""
+"The Arrangement list shows all range sections in the session, with start and"
+" end time for each of them in the time domain of the first clock."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:5
+#, python-brace-format
+msgid ""
+"![Arrangement "
+"list](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/arrangement-"
+"list.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:5
+msgid "Arrangement list"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:7
+msgid ""
+"Selecting a range section in the list opens a small window below that "
+"display range section timing: end, start, and duration. Its time domain can "
+"be selected in the right-click menu."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:11
+#, python-brace-format
+msgid ""
+"![Selected range section in the Arrangement "
+"list](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/arrangement-"
+"list-selected-section.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:11
+msgid "Selected range section in the Arrangementlist"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:14
+msgid "Copying and pasting range sections"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:16
+msgid ""
+"An existing range section can be easily copied and pasted using this list "
+"editor. Simply pick a range section and drag it up or down to insert between"
+" two other existing sections, before the first section, or after the last "
+"section."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:21
+msgid "Renaming range sections"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:23
+#, python-brace-format
+msgid ""
+"To rename an existing range section, either double-click its name or right-"
+"click it and select the [Rename the selected Section]{.kbd .menu} menu item,"
+" then input the new caption of the range section, and press [Enter]{.kbd} to"
+" confirm."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:28
+#, python-brace-format
+msgid ""
+"To cancel the renaming before the confirmation, press the [Esc]{.kbd} key."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:31
+msgid "Removing range sections"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:33
+#, python-brace-format
+msgid ""
+"To remove an existing range section, either press the [Del]{.kbd} key or "
+"select the [Remove the selected Section]{.kbd .menu} menu item."
+msgstr ""

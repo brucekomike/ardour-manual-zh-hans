@@ -1,0 +1,185 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:1
+msgid "Transport Clocks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:2
+msgid ""
+"![The transport clocks in "
+"Ardour](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/new_main_clocks.png)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:2
+msgid "The transport clocks in Ardour"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:4
+#, python-brace-format
+msgid ""
+"[Clocks]{.dfn} in Ardour are used to display time values precisely. In many "
+"cases, they are also one way to edit (change) time values."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:7
+#, python-brace-format
+msgid ""
+"In the transport bar of the editor window there are two clocks by default, "
+"that display the current position of the playhead and additional information"
+" related to transport control and the timeline. These are called the "
+"[transport clocks]{.dfn}; the left one is the [primary transport "
+"clock]{.dfn} (always showing the playhead position) and the right one is the"
+" [secondary transport clock]{.dfn}."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:14
+#, python-brace-format
+msgid ""
+"Having two transport clocks allows seeing the playhead position in two "
+"different time units without having to change any settings. For example, one"
+" can see the playhead position in both timecode units and BBT time. The "
+"secondary transport clock can nevertheless be hidden in the "
+"[Preferences](@@preferences#preferences-appearance-toolbar), at [Appearance "
+"\\> Toolbar \\> Display Secondary Clock]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:21
+msgid ""
+"All the clocks in Ardour share the same powerful way of editing time. Refer "
+"to [Editing Clocks](@@editing-clocks) to learn how. Editing the time in the "
+"transport clocks will reposition the playhead in the same way that various "
+"other editing operations will."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:26
+msgid "The transport clocks have special attributes due to their function:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:28
+msgid "Information panel"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:30
+msgid ""
+"Under each clock is an information panel, that offers information about the "
+"current [clock mode](@@editing-clocks#clock-modes):"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:33
+msgid "Mode"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:33
+msgid "Information"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:33
+msgid "Timecode / Minutes:Second / Seconds"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:33
+#, python-brace-format
+msgid ""
+"Source of Timecode (`INT`{.sample} means that Ardour is its own timecode "
+"source)"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:35
+msgid "Bars:Beats"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:35
+msgid ""
+"Current tempo and current time signature. Clicking one of this button allows"
+" changing the value."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:35
+msgid "Samples"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:35
+#, python-brace-format
+msgid ""
+"Sample rate (`SR`{.sample}) and pull-up/down, as defined in the [session "
+"properties](@@session-properties#properties-timecode)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:39
+msgid "Time origin"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:41
+#, python-brace-format
+msgid ""
+"In the [Right]{.kbd .mouse}-click menu, it is possible to change the time "
+"origin, i.e. the zero-point in time, amongst :"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:44
+#, python-brace-format
+msgid "[Display absolute time]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:44
+msgid ""
+"The zero point is the absolute start of the timeline (ignoring the session "
+"start and any timecode offsets)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:44
+#, python-brace-format
+msgid "[Display delta to edit cursor]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:44
+msgid ""
+"The zero point is the Edit Point as chosen from the [Edit Point "
+"selector](@@edit-point-control), e.g. a selected marker."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:47
+#, python-brace-format
+msgid "[Display delta to origin marker]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:47
+msgid "The zero point is the *start* marker of the session."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:50
+msgid ""
+"The transport clock may display a positive or negative value depending on "
+"the temporal order of the chosen zero value and the playhead."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:52
+msgid ""
+"The clocks will use a different color when in *delta to edit* or *delta to "
+"origin* mode to avoid confusion."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:54
+msgid ""
+"Also, when in the two later modes, the value of the clock can not be edited."
+msgstr ""

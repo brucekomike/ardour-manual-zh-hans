@@ -1,0 +1,128 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:1
+msgid "Controlling Visible Note Range"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:2
+msgid ""
+"The visible note range in a MIDI track can be controlled in two principle "
+"ways: the note scroomer, or the scroll wheel of your mouse."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:5
+msgid "Setting the defaults"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:6
+#, python-brace-format
+msgid "{#controlling-note-range-defaults}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:8
+#, python-brace-format
+msgid ""
+"The default note range shown in new MIDI tracks is controllable in [Edit \\>"
+" Preferences \\> MIDI]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:11
+#, python-brace-format
+msgid ""
+"![MIDI note range defaults in "
+"Preferences](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/midi-"
+"note-range-prefs.png){alt=\"MIDI note range prefs\" style=\"width:75%\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:11
+msgid "MIDI note range defaults inPreferences"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:15
+msgid "Using the scroomer"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:16
+#, python-brace-format
+msgid "{#controlling-note-range-using-the-mouse}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:18
+msgid "The scroomer offers two kinds of control."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:20
+msgid "Shift the note range"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:22
+msgid ""
+"\\\"Grab\\\" the scroomer in the middle and move it up or down---this "
+"adjusts the absolute note range displayed up or down."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:25
+msgid "Expand or shrink the note range"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:27
+msgid ""
+"\\\"Grab\\\" the top or bottom handle of the scroomer, and move that up or "
+"down---this adjusts the extent of the note range displayed."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:30
+msgid "Using your scroll wheel"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:31
+#, python-brace-format
+msgid "{#controlling-note-range-using-scroll}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:33
+msgid ""
+"While in internal edit mode (used for editing MIDI), several scroll "
+"operations can be used to control the visible note range:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:36
+msgid ""
+"With *no notes selected*, unmodified scrolling will move the visible range "
+"up and down."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:38
+#, python-brace-format
+msgid ""
+"[scroll]{.kbd .mod1} will increase and decrease the visible range (zoom out "
+"and in)."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/controlling-midi-range.md:40
+#, python-brace-format
+msgid ""
+"[scroll]{.kbd .mod13} will expand either the top or bottom of the visible "
+"note range (depending on scroll direction). Think of this as \\\"show me "
+"higher pitches\\\" or \\\"show me lower pitches\\\"."
+msgstr ""

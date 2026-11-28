@@ -1,0 +1,103 @@
+/* Inline attributes such as [x]{.kbd .mod1} are parsed by MyST attrs_inline. */
+.kbd {
+  display: inline-block;
+  min-width: 1em;
+  padding: 0.12em 0.38em;
+  border: 1px solid var(--color-foreground-border, #aeb4bb);
+  border-radius: 0.3em;
+  background: linear-gradient(
+    to bottom,
+    var(--color-background-primary, #fff),
+    var(--color-background-secondary, #e8eaed)
+  );
+  box-shadow: 0 1px 0 var(--color-foreground-border, #aeb4bb);
+  color: var(--color-foreground-primary, #202124);
+  font: 0.88em/1.35 system-ui, sans-serif;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.kbd.menu,
+.kbd.option,
+.kbd.optoff,
+.kbd.title {
+  border-radius: 0.15em;
+  background: var(--color-background-secondary, #eee);
+  box-shadow: none;
+}
+
+.kbd.option::before {
+  content: "☑ ";
+}
+
+.kbd.optoff::before {
+  content: "☐ ";
+}
+
+.kbd.mouse {
+  border-radius: 0.55em;
+}
+
+.kbd.button,
+.kbd.fader,
+.kbd.knob {
+  background: linear-gradient(to bottom, #f1f1ff, #c8c8e8);
+  color: #20204a;
+}
+
+.kbd.button {
+  border-radius: 0.5em;
+  box-shadow: 0 2px 0 #8888aa;
+}
+
+.kbd.fader {
+  border-radius: 0.15em;
+  box-shadow: 2px 2px 0 #8888aa;
+}
+
+.kbd.knob {
+  border-radius: 50%;
+  box-shadow: 2px 2px 0 #8888aa;
+}
+
+/* Modifier prefixes are attached to the same inline span as the key. */
+.kbd.mod1::before { content: "Ctrl "; }
+.kbd.mod2::before { content: "Alt "; }
+.kbd.mod3::before { content: "Shift "; }
+.kbd.mod4::before { content: "Win "; }
+.kbd.mod12::before { content: "Ctrl Alt "; }
+.kbd.mod13::before { content: "Ctrl Shift "; }
+.kbd.mod14::before { content: "Ctrl Win "; }
+.kbd.mod23::before { content: "Alt Shift "; }
+.kbd.mod123::before { content: "Ctrl Alt Shift "; }
+
+/* No-space forms are used for adjacent, empty modifier keycaps. */
+.kbd.mod1n::before { content: "Ctrl"; }
+.kbd.mod2n::before { content: "Alt"; }
+.kbd.mod3n::before { content: "Shift"; }
+.kbd.mod4n::before { content: "Win"; }
+.kbd.mod12n::before { content: "Ctrl Alt"; }
+.kbd.mod13n::before { content: "Ctrl Shift"; }
+.kbd.mod14n::before { content: "Ctrl Win"; }
+.kbd.mod23n::before { content: "Alt Shift"; }
+.kbd.mod123n::before { content: "Ctrl Alt Shift"; }
+.kbd.kp::before { content: "Keypad "; }
+
+html.mac .kbd.mod1::before { content: "Cmd "; }
+html.mac .kbd.mod2::before { content: "Ctrl "; }
+html.mac .kbd.mod4::before { content: "Opt "; }
+html.mac .kbd.mod12::before { content: "Cmd Ctrl "; }
+html.mac .kbd.mod13::before { content: "Cmd Shift "; }
+html.mac .kbd.mod14::before { content: "Cmd Opt "; }
+html.mac .kbd.mod23::before { content: "Ctrl Shift "; }
+html.mac .kbd.mod123::before { content: "Cmd Ctrl Shift "; }
+
+html.mac .kbd.mod1n::before { content: "Cmd"; }
+html.mac .kbd.mod2n::before { content: "Ctrl"; }
+html.mac .kbd.mod4n::before { content: "Opt"; }
+html.mac .kbd.mod12n::before { content: "Cmd Ctrl"; }
+html.mac .kbd.mod13n::before { content: "Cmd Shift"; }
+html.mac .kbd.mod14n::before { content: "Cmd Opt"; }
+html.mac .kbd.mod23n::before { content: "Ctrl Shift"; }
+html.mac .kbd.mod123n::before { content: "Cmd Ctrl Shift"; }

@@ -1,0 +1,218 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:1
+msgid "Cue Markers"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:2
+#, python-brace-format
+msgid ""
+"[Cue markers]{.dfn} allow bridging linear and non-linear approaches to "
+"composing music. The idea is that a user can set up entire cues, then place "
+"a cue marker on the timeline to launch a cue of choice at a particular point"
+" in time. The workflow is explained in more details in the [Mixing Linear "
+"and Non-Linear Workflows](@@mixing-linear-nonlinear-workflows) section."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:9
+msgid "Cue markers are displayed in the Location Markers ruler."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:11
+#, python-brace-format
+msgid ""
+"![Cue Markers on the Location Markers "
+"ruler](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-"
+"markers-ruler-example.png){alt=\"Cue Markers Ruler\" style=\"width:75%;\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:11
+msgid "Cue Markers on the Location Markersruler"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:15
+msgid "Adding Cue Markers"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:16
+#, python-brace-format
+msgid "{#adding-cure-markers}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:18
+#, python-brace-format
+msgid ""
+"To add a cue marker, right-click on the Location Markers ruler, then "
+"selecting [Add \\> Cue Marker]{.kbd .menu}, and then selecting a marker "
+"between A and P in the submenu."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:22
+#, python-brace-format
+msgid ""
+"![Right-click menu for creating a cue "
+"marker](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-"
+"marker-ruler-right-click-menu.png){.hdimage alt=\"Right-click menu for the "
+"Cue Markers ruler\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:22
+msgid "Right-click menu for creating a cuemarker"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:26
+msgid "Moving Cue Markers"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:27
+#, python-brace-format
+msgid "{#moving-cure-markers}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:29
+#: ../../../docs/source/working-with-markers/cue-markers.md:39
+#, python-brace-format
+msgid ""
+"[Left]{.kbd .mouse}-clicking and dragging moves a single marker to a new "
+"location on the timeline."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:32
+#, python-brace-format
+msgid ""
+"It is possible to move multiple markers by the same distance. [Left]{.kbd "
+".mouse .mod1}-clicking each marker creates a selection of markers that can "
+"be dragged left or right together."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:36
+msgid "Single marker"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:37
+#, python-brace-format
+msgid "{#moving-single-marker}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:42
+msgid "Multiple markers"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:43
+#, python-brace-format
+msgid "{#moving--multiple-markers}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:45
+#, python-brace-format
+msgid ""
+"It is possible to move multiple markers by the same distance. [Left]{.kbd "
+".mouse .mod1}-clicking each discrete marker, or [Left]{.kbd .mouse "
+".mod3}-clicking the first and last markers of a range of markers selects "
+"them, then dragging one to a new location will move all selected markers "
+"together."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:51
+msgid "Stopping All Cues"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:53
+#, python-brace-format
+msgid ""
+"Ardour has a special kind of a marker that immediately stops all playing "
+"cues. This marker ([Stop All Cues]{.kbd .menu}) can be added via the right-"
+"click menu on the Cue Markers ruler."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:57
+msgid "Removing Cue Markers"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:58
+#, python-brace-format
+msgid "{#removing-cure-markers}"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:60
+#, python-brace-format
+msgid ""
+"Right-clicking on an existing cue marker opens the context menu with a "
+"number of options. Choosing [Remove]{.kbd .menu} will delete the cue marker "
+"of choice."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:64
+#, python-brace-format
+msgid ""
+"When all existing cue markers have to be removed, the best option is to "
+"right-click on the Cue Markers ruler (any place except an existing marker) "
+"and choose [Clear All Cues]{.kbd .menu}. This will delete all cue markers in"
+" the session."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:69
+msgid "More Options"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:71
+msgid "The context menu for existing markers provides several more options:"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:73
+msgid "Set Cue:"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:73
+msgid ""
+"Picking a cue from the list here will replace the selected marker with a "
+"marker for a different cue."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:73
+msgid "Locate to Here"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:73
+msgid "This will move the playhead to the cue marker\\'s position."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:73
+msgid "Play from Here"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:73
+msgid ""
+"This will move the playhead to the cue marker\\'s position and start "
+"playback."
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:73
+msgid "Move Mark to Playhead"
+msgstr ""
+
+#: ../../../docs/source/working-with-markers/cue-markers.md:73
+msgid ""
+"This will move the selected cue marker to the current position of the "
+"Playhead."
+msgstr ""

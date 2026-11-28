@@ -1,0 +1,72 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-midi/pianoroll-window-multiple-regions.md:1
+msgid "Editing Multiple MIDI Regions"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/pianoroll-window-multiple-regions.md:2
+msgid ""
+"Ardour allows to open and edit multiple regions in the same pianoroll "
+"interface. To do that, follow these steps"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/pianoroll-window-multiple-regions.md:5
+msgid ""
+"Select multiple MIDI regions that start at the same time on the timeline."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/pianoroll-window-multiple-regions.md:7
+#, python-brace-format
+msgid ""
+"Right-click, then select [Selected Regions \\> Edit in a separate "
+"window...]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/pianoroll-window-multiple-regions.md:10
+msgid ""
+"This will open one MIDI region as the currently active one and display the "
+"contents of other regions in faded colors for reference."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/pianoroll-window-multiple-regions.md:21
+msgid ""
+"The name of the currently active MIDI region is displayed at the top in a "
+"drop-down list:"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/pianoroll-window-multiple-regions.md:31
+msgid ""
+"Clicking on the drop-down list displays the full list of MIDI regions you "
+"had selected when you opened the pianoroll interface. Choosing a different "
+"region will make it the active one, inactive regions\\' contents will be "
+"rendered in faded colors."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/pianoroll-window-multiple-regions.md:36
+#, python-brace-format
+msgid ""
+"In cases when notes are neatly spread out across octaves between regions, it"
+" may be a good idea to enable viewing and editing all regions at once. To do"
+" that, click on [Active Region]{.kbd .menu} in the toolbar and select [All "
+"Regions]{.kbd .menu} instead:"
+msgstr ""

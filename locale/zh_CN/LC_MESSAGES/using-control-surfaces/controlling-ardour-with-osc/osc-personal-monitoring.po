@@ -1,0 +1,343 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:1
+msgid "Personal Monitoring Control"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:2
+msgid ""
+"Personal monitoring can allow a performer with a smart phone to set their "
+"personal monitor mix for a floor wedge or in-ear monitoring. In Ardour 5.6 "
+"OSC commands to allow this were added for use with aux buses. Ardour 6.0 "
+"added Foldback buses for this purpose and these commands work directly for "
+"those."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:8
+msgid "Setup"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:10
+#, python-brace-format
+msgid ""
+"Foldback buses can be added from the GUI (see: [Foldback "
+"section](@@foldback-strip)) or using the [/cue/new_bus]{.kbd .osc} OSC "
+"command."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:14
+msgid ""
+"Create a bus for each performer who will have personal monitoring. A good "
+"practice is to name the bus with the performers name."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:16
+msgid ""
+"Connect the output of that bus to one of the audio interface\\'s playback "
+"ports that is not otherwise used."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:18
+msgid ""
+"Add a foldback send to each channel the performer needs to hear in their "
+"personal mix. Many performers only need three or four sources to be mixed. "
+"If the performer needs to hear a a set of inputs that are combined into a "
+"bus, adding the foldback send to that bus may make more sense than adding "
+"ten drum channels for example."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:23
+msgid ""
+"If the performer wishes to hear effects in their monitor, an extra send from"
+" the effects bus or a plugin can be added in line in the foldback bus "
+"itself. Foldback sends are always just before the Fader."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:27
+msgid "This gives stage or studio monitoring for the performer."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:29
+msgid "The OSC commands and feedback for personal monitoring"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:31
+msgid ""
+"All of the personal monitoring commands and feedback start with a */cue*. It"
+" is expected that a surface used as a personal monitor control will use only"
+" */cue* commands."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:35
+msgid ""
+"There is one OSC command apart from the `/cue` commands: "
+"[`/select/add_fldbck_send`](#select-fldbck)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:38
+msgid ""
+"Most phone OSC applets (TouchOSC, Control) require manual port to be set. "
+"There are certainly more controls than needed. Using send enables for "
+"example, may lead to wasted time discovering why a send has no sound. A good"
+" easy to use controller that fits on most phones while still being "
+"controllable even with big fingers might look like:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:51
+msgid ""
+"Ardour is not limited to talking to one personal monitor controller at a "
+"time, but is able to deal with many simultaneously, each controlling its own"
+" foldback bus."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:55
+msgid ""
+"The send controls and feedback all have the send id (1 to n) in line as part"
+" of the OSC path. So the path for the second send would be "
+"*/cue/send/fader/2* to set the level. It is considered that most surfaces "
+"used for this will only be able to handle one parameter."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:60
+msgid "Commands"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:62
+#, python-brace-format
+msgid "[/cue/connect]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:62
+msgid "Returns a list of foldback busses and connects to the first."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:62
+#, python-brace-format
+msgid "[/cue/bus *index*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:65
+msgid ""
+"where *index* is an integer or float which is the foldback bus number this "
+"surface will use."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:65
+#, python-brace-format
+msgid "[/cue/next_bus]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:65
+msgid "Sets the the foldback bus to one bus higher."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:65
+#, python-brace-format
+msgid "[/cue/previous_bus]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:65
+msgid ""
+"Sets the foldback bus to one bus lower. This can also be used as a "
+"\\\"connect\\\" button to save space in a phone layout."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:65
+#, python-brace-format
+msgid "[/cue/connect_output *output*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:68
+msgid ""
+"where *output* is a string that is the name of an output port or the number "
+"of the output port if the port is a system:playback port to connect the "
+"foldback bus to."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:68
+#, python-brace-format
+msgid "[/cue/new_bus *name* *l-output* *r-output*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:69
+msgid ""
+"where *name* is the name for the new foldback bus as a string, *l-output* "
+"(optional) is the name of the output port to connect to. And *r-output* (if "
+"present) will make the new foldback bus stereo and connect the right output "
+"port to the named port. All parameters are string type."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:69
+#, python-brace-format
+msgid "[/cue/new_send *strip*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:70
+msgid ""
+"where *strip* is a string with the name of the strip to add a foldback send "
+"to that sends to the current foldback bus."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:70
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:81
+#, python-brace-format
+msgid "[/cue/fader *position*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:71
+msgid ""
+"where *position* is a float for the position of the fader between 0.0 and "
+"1.0."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:71
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:82
+#, python-brace-format
+msgid "[/cue/mute *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:72
+msgid ""
+"where *state* is a float of 0.0 for mute off and 1.0 for the foldback bus "
+"mute on."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:72
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:85
+#, python-brace-format
+msgid "[/cue/send/fader/*id* *position*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:73
+msgid ""
+"where *position* is a float for the position of the send fader between 0.0 "
+"and 1.0."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:73
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:86
+#, python-brace-format
+msgid "[/cue/send/enable/*id* *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:74
+msgid "where *state* is a float of 0.0 for disable and 1.0 for enable."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:76
+msgid "Feedback"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:78
+#, python-brace-format
+msgid "[/cue/name *name*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:80
+msgid ""
+"where *name* is a string that is the name of the currently selected foldback"
+" bus."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:80
+#, python-brace-format
+msgid "[/cue/name/*id* *name*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:81
+msgid ""
+"where *name* is a string that is the name of the foldback bus that *id* "
+"belongs to."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:82
+msgid ""
+"where *position* is a float from 0.0 to 1.0 that shows the fader position "
+"for the selected foldback bus."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:83
+msgid ""
+"where *state* is a float of 0.0 or 1.0 that shows the state of the mute for "
+"the selected foldback bus."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:83
+#, python-brace-format
+msgid "[/cue/signal *activity*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:84
+msgid ""
+"where *activity* is a float of 0.0 or 1.0 that shows audio activity for the "
+"selected foldback bus."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:84
+#, python-brace-format
+msgid "[/cue/send/name/*id* *name*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:85
+msgid ""
+"where *name* is a string that is the name of the channel that send *id* "
+"belongs to."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:86
+msgid ""
+"where *position* is a float from 0.0 to 1.0 that is the position for the "
+"fader for the send that *id* belongs to."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:87
+msgid ""
+"where *state* is a float of 0.0 or 1.0 that is the state of the enable for "
+"the send that *id* belongs to."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:89
+msgid ""
+"While a fader is being adjusted, the corresponding */\\*/name* text will "
+"give the level in db."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:92
+msgid "Setting up a Foldback bus from a selected strip"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:93
+#, python-brace-format
+msgid "{#select-fldbck}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:95
+#, python-brace-format
+msgid ""
+"A selected or expanded strip can create a foldback send and create a "
+"foldback bus at the same time using: [/select/add_fldbck_send *name*]{.kbd "
+".osc} where *name* is a string with the name of the desired foldback bus. If"
+" the name matches an existing foldback bus the new send will be added to the"
+" selected or expanded strip that feeds that bus. If there is no strip of "
+"that name, one will be created."
+msgstr ""

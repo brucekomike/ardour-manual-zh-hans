@@ -1,0 +1,220 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:1
+msgid "Playlist Operations"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:2
+#, python-brace-format
+msgid ""
+"In the [track header](@@audio-track-controls) (editor window, left pane) is "
+"a button labelled [p]{.kbd .menu} (for \\\"Playlist\\\"). A click on this "
+"button displays the following menu:"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:6
+msgid "*(Local Playlists)*"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid ""
+"Shows all of the playlists associated with this track, and indicates the "
+"currently selected playlist"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid "Select..."
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid ""
+"Allows switching playlists, either for this track or multiple ones (more "
+"about that later)"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid "Rename..."
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid "Displays a dialog to rename the current playlist"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid "New Playlist..."
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid ""
+"Creates a new empty playlist, and the track switches to the new playlist"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid "Copy Playlist..."
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid ""
+"Creates a new playlist that is an independent copy of the current playlist; "
+"the track switches to the new playlist"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid "Clear Current"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid "Removes all regions from the current playlist"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid "Advanced"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid "Copy from ..."
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid ""
+"Creates a new playlist that is an independent copy of a playlist from this "
+"track or another one; the track switches to the new playlist"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid "Share with ..."
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid ""
+"Uses a playlist from this track or another one; any edit to this playlist "
+"will be reflected on the other track(s) that use this playlist"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid "Steal from ..."
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:8
+msgid ""
+"Uses a playlist from this track or another one and removes it from the local"
+" playlists in the \\\"robbed\\\" track. Otherwise, behaves like \\\"Share "
+"with ...\\\""
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:19
+msgid ""
+"When *Stealing* a playlist, it does not remove the playlist from the robbed "
+"track. The playlist now belongs to the current track, and the robbed track "
+"uses the playlist as a shared playlist with the new owner. Hence, this "
+"playlist won\\'t be in the *(Local Playlists)* list from the robbed track "
+"anymore, but will now appear in the current track\\'s local playlists."
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:26
+msgid "Sharing vs copying Playlists"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:28
+#, python-brace-format
+msgid ""
+"It is entirely possible to [share playlists]{.dfn} between tracks. The only "
+"slightly unusual thing that should be noted when sharing is that edits to "
+"the playlist made in one track will magically appear in the other. It is an "
+"obvious consequence of sharing. One application of this attribute is "
+"parallel processing, described in [Playlist Use Cases](@@playlist-usecases)."
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:35
+#, python-brace-format
+msgid ""
+"To avoid this kind of behaviour, and nevertheless use the same (or "
+"substantially the same) playlist on two tracks, the desired playlist must be"
+" copied and not shared. This generates an [independent copy]{.dfn} of it for"
+" that track, which can then be edited without affecting the original."
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:41
+msgid "Select menu"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:43
+#, python-brace-format
+msgid ""
+"![The Select playlist "
+"menu.](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/playlist_select.png){alt=\"The"
+" Select playlist menu\"}"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:43
+msgid "The Select playlistmenu."
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:46
+#, python-brace-format
+msgid "In its most basic use, the [Select ...]{.kbd .menu} menu allows:"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:48
+msgid ""
+"to switch from one playlist to another (with the added benefit, compared to "
+"switching directly from the *Local Playlists* list, to see the creation date"
+" and time),"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:51
+#, python-brace-format
+msgid ""
+"to create a new, empty playlist, with the [New Playlist(s)]{.kbd .menu} "
+"button,"
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:53
+#, python-brace-format
+msgid ""
+"or to create an independent copy of the current one, with the [Copy "
+"Playlist(s)]{.kbd .menu} button."
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:56
+#, python-brace-format
+msgid ""
+"When used for [Only this track/group]{.kbd .option}, in the selector below, "
+"it is the same as using the [New Playlist ...]{.kbd .menu} and [Copy "
+"Playlist ...]{.kbd .menu} from the Playlist menu."
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:60
+#, python-brace-format
+msgid ""
+"But the selector also allows to apply these operation (changing playlist, "
+"creating an empty new one or creating an independent copy) for [Rec-armed "
+"tracks]{.kbd .option} or [ALL tracks]{.kbd .option}. This can be useful in a"
+" recording situation with many microphones and multiple takes to deal with."
+msgstr ""
+
+#: ../../../docs/source/working-with-playlists/playlist-operations.md:66
+msgid ""
+"These playlist operations, on multiple tracks, are also available directly "
+"on the secondary toolbar in [Recorder](@@recorder) mode."
+msgstr ""

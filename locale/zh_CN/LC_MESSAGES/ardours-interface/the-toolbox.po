@@ -1,0 +1,518 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:1
+msgid "Toolbox"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:2
+#, python-brace-format
+msgid ""
+"![Editor toolbar\\'s tools, AKA "
+"toolbox.](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/toolbar-"
+"tools.png){alt=\"Editor toolbar's tools, aka toolbox\" width=\"50%\"}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:2
+msgid "Editor toolbar's tools, AKAtoolbox."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:6
+msgid "Global Edit mode"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:8
+#, python-brace-format
+msgid ""
+"Ardour has a global [Edit Mode]{.dfn} selector at the left side of the "
+"Editing toolbar, which affects how regions are moved or copied:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:11
+#, python-brace-format
+msgid "[Slide]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:11
+msgid "Regions move freely. Ardour creates overlaps when necessary."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:11
+#, python-brace-format
+msgid "[Ripple]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:11
+msgid "Editing affects the regions to the \\\"right\\\" of the edit (see below)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:11
+#, python-brace-format
+msgid "[Lock]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:11
+msgid "No region motion is permitted (except for \\\"nudge\\\")."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:17
+msgid "The general idea behind the Ripple edit mode is this:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:19
+msgid ""
+"Deleting a range will move later regions to compensate for the deleted time"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:21
+msgid ""
+"Deleting a region will move later regions to compensate for the deleted "
+"region\\'s length"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:23
+msgid ""
+"Moving a region will move later regions to compensate for the length of the "
+"move"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:25
+msgid ""
+"Inserting a new region (via dragging or via Paste) will move later regions "
+"to the right to compensate"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:28
+msgid ""
+"Within this general behavior several variations are available as Ripple edit"
+" modes:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:31
+#, python-brace-format
+msgid ""
+"[Selected]{.dfn}. Only applies the ripple logic to currently selected "
+"tracks. After making a selection, you can use the [Alt]{.kbd .button} "
+"modifier and click on tracks to add or remove them to/from the selection. "
+"Markers will stay intact."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:35
+#, python-brace-format
+msgid ""
+"[All]{.dfn}. Applies the ripple logic to all tracks on the timeline and "
+"shifts location, CD, and cue markers accordingly. Selecting a range with "
+"this mode will automatically make a time-constrained selection in all tracks"
+" of the project."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:39
+#, python-brace-format
+msgid ""
+"[Interview]{.dfn}. This mode works just like the [Selected]{.dfn} mode with "
+"one exception: when you select a range and press [Del]{.kbd .button}, this "
+"will remove the selected portion of either audio or MIDI without shifting "
+"other clips to the left to match the freed space on the timeline. The main "
+"use case for this mode is editing interviews where you want the ripple "
+"behavior to edit out e.g. periods of silence, while being able to just "
+"delete e.g. an out-of-place noise or an exclamation by the interviewer."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:48
+#, python-brace-format
+msgid ""
+"If [Snap To Grid]{.kbd .menu} is enabled, then regions can only move so that"
+" they align with locations determined by the current snap settings (beats, "
+"or seconds, or other region boundaries, etc). See [Snap To the Grid](@@grid-"
+"controls) for details."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:53
+msgid "The Edit Point selector"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:54
+#, python-brace-format
+msgid "{#edit-point}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:56
+msgid ""
+"Numerous editing operations require the definition of an Edit Point, that is"
+" chosen in this selector. More information about the Edit Point can be found"
+" [here](@@edit-point-control)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:60
+msgid "The *Smart* mode toggle switch"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:61
+#, python-brace-format
+msgid "{#smart-mode}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:63
+#, python-brace-format
+msgid ""
+"The [Smart Mode]{.dfn} toggle button (shortcut: [y]{.kbd}) to the left of "
+"the mouse mode buttons modifies the behavior of [Grab Mode]{.dfn}: when "
+"enabled, the mouse behaves as if it is in [Range Mode]{.dfn} in the upper "
+"half of a region, while behaving as if it is in [Grab Mode]{.dfn} in the "
+"lower half. This makes it possible to avoid constant switching between these"
+" two modes."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:70
+msgid "Mouse Modes"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:72
+#, python-brace-format
+msgid ""
+"Editing [regions](@@working-with-regions) and their contents is very complex"
+" and, by virtue of this, requires different [Mouse Modes]{.dfn} in order to "
+"be able to perform typical editing chores in a way that is powerful and "
+"makes sense."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:77
+msgid "**Mode**"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+msgid "**Keyboard Shortcut**"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+msgid "Grab"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+#, python-brace-format
+msgid "[G]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+msgid "Range"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+#, python-brace-format
+msgid "[R]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+msgid "Cut"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+#, python-brace-format
+msgid "[C]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+msgid "Audition"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+msgid "None"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+msgid "Stretch"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+#, python-brace-format
+msgid "[T]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+msgid "Grid"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+#, python-brace-format
+msgid "[Y]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+msgid "Draw"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+#, python-brace-format
+msgid "[D]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+msgid "Internal Edit"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:79
+#, python-brace-format
+msgid "[E]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:89
+#, python-brace-format
+msgid ""
+"Changes to the mouse pointer only occur when hovering over the track canvas;"
+" the mouse pointer *always* changes to a hand in the ruler area regardless "
+"of what mode is selected, and always moves the [playhead](@@controlling-"
+"playback) to the position [left]{.kbd .mouse}-clicked on---as long as there "
+"is no marker or other tag under the mouse position clicked on."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:96
+msgid "Grab Mode"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:97
+#, python-brace-format
+msgid "{#object}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:99
+#, python-brace-format
+msgid ""
+"[Grab Mode]{.dfn} is used for selecting, moving, deleting and copying "
+"objects. In this mode, the mouse pointer appears as a hand and can be used "
+"to select and perform various operations on objects such as regions, markers"
+" etc.... This is the most common mode to work in, as it allows the for "
+"selection and moving of [regions](@@working-with-regions), as well as the "
+"modification of control points in [automation lanes](@@automation-lanes)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:107
+msgid "Range Mode"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:108
+#, python-brace-format
+msgid "{#range}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:110
+#, python-brace-format
+msgid ""
+"In [Range Mode]{.dfn}, the mouse pointer appears as a vertical line; "
+"[left]{.kbd .mouse}-clicking on the track canvas will display the time at "
+"the position clicked on. [left]{.kbd .mouse}-clicking and dragging on the "
+"track canvas will create a time range for the track clicked and dragged on; "
+"adjacent tracks can be selected as well by dragging the mouse into them. "
+"Once a time range has been defined, it can be resized by [left]{.kbd "
+".mouse}-clicking on either the left-hand or right-hand side of the range and"
+" dragging the mouse to the desired position."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:119
+msgid "Cut Tool Mode"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:120
+#, python-brace-format
+msgid "{#cut}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:122
+#, python-brace-format
+msgid ""
+"In [Cut Tool Mode]{.dfn}, the mouse pointer appears as a pair of scissors "
+"and allows for the separation of any region into two distinct regions by "
+"[left]{.kbd .mouse}-clicking at the desired point of separation. If more "
+"than one track is selected, then all the regions on the selected tracks will"
+" be split at the point clicked on. If no track is selected, then only the "
+"region hovered by the mouse cursor will be split."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:130
+msgid "Stretch Mode"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:131
+#, python-brace-format
+msgid "{#stretch}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:133
+#, python-brace-format
+msgid ""
+"In [Stretch Mode]{.dfn}, the mouse pointer appears as an expanding square "
+"symbol and is used to resize regions using a timestretch algorithm. Resizing"
+" a region is done by [left]{.kbd .mouse}-clicking on the right-hand side of "
+"the region and dragging the edge to the desired position; once the button is"
+" released a [Time Stretch Audio]{.kbd .menu} dialog will appear, as detailed"
+" in the dedicated [Stretching](@@stretching) page."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:141
+msgid "Audition Mode"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:142
+#, python-brace-format
+msgid "{#audition}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:144
+#, python-brace-format
+msgid ""
+"[left]{.kbd .mouse}-clicking on a given region using [Audition Mode]{.dfn} "
+"will play the the session for the time span of that region. The regions can "
+"also be [scrubbed]{.dfn} by [left]{.kbd .mouse}-clicking and dragging in the"
+" direction desired; the amount dragged in one direction or the other will "
+"determine the playback speed."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:150
+msgid "Grid Mode"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:151
+#, python-brace-format
+msgid "{#grid}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:153
+msgid "The Grid mode has been designed to easily create and edit tempo maps."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:155
+#, python-brace-format
+msgid ""
+"[Left]{.kbd .mouse}-clicking on the timeline above a bar line creates a new "
+"tempo marker."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:158
+#, python-brace-format
+msgid ""
+"[Left]{.kbd .mouse}-clicking and dragging on the timeline above a bar line "
+"when a tempo marker already exists in that position changes the value of the"
+" current and the previous markers to accomodate for."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:162
+#, python-brace-format
+msgid ""
+"[Left]{.kbd .mouse}-clicking and dragging on the timeline anywhere between "
+"two bar lines creates a tempo ramp."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:165
+msgid "Draw Mode"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:166
+#, python-brace-format
+msgid "{#draw}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:168
+#, python-brace-format
+msgid ""
+"In [Draw Mode]{.dfn}, the mouse pointer will change to a pencil; the effect "
+"it will have depends on the type of track or region it is utilized in."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:172
+#, python-brace-format
+msgid ""
+"In an [audio track](@@audio-track-controls), a green line will appear in the"
+" region which is that region\\'s [[gain envelope]{.dfn}](@@gain-envelopes). "
+"[left]{.kbd .mouse}-clicking anywhere in a given region between two existing"
+" [control points]{.dfn} will add one to the region at the X-coordinate "
+"clicked on with the Y-coordinate being on the line connecting the control "
+"points on either side of the new one. [left]{.kbd .mouse}-clicking on a "
+"control point will allow it to be moved to any point in the region in "
+"between the control points that bound it on either side of itself. And "
+"finally, [left]{.kbd .mouse}-clicking on a control point and pressing the "
+"[delete]{.kbd} key or holding down the []{.kbd .mod3n} key while "
+"[right]{.kbd .mouse}-clicking on it will delete the control point."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:185
+msgid ""
+"In an [automation lane](@@automation-lanes), if any automation is defined in"
+" it, a green line connecting its control points will appear in the lane. "
+"Control points in the lane are manipulated in exactly the same way as they "
+"are in a region\\'s gain envelope (see previous paragraph for details)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:191
+msgid "In a [MIDI track](@@midi-track-controls),"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:193
+#, python-brace-format
+msgid ""
+"[left]{.kbd .mouse}-clicking in a part of the track that has no region, "
+"creates a one-bar long region, while [left]{.kbd .mouse}-dragging will "
+"create a region of arbitrary length."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:196
+#, python-brace-format
+msgid ""
+"[left]{.kbd .mouse}-clicking on a region in Percussive mode creates a "
+"diamond indicating a hit."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:198
+#, python-brace-format
+msgid ""
+"[left]{.kbd .mouse}-clicking on a region in Sustained mode creates a note "
+"whose duration is one [Grid unit](@@grid-controls), while [left]{.kbd "
+".mouse}-dragging creates a note of arbitrary Grid units length."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:203
+msgid "Internal Edit Mode"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:204
+#, python-brace-format
+msgid "{#edit-internal}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:206
+#, python-brace-format
+msgid ""
+"In [Internal Edit Mode]{.dfn}, the mouse pointer will change to cross-hairs."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:209
+msgid ""
+"On an automation lane, it allows to edit the automation like the Draw tool."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:211
+msgid "On a MIDI region, it allows to lasso-select multiple notes at a time."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-toolbox.md:212
+msgid ""
+"On an audio region, it displays the current level of the signal and allows "
+"to edit the region gain like the Draw tool."
+msgstr ""

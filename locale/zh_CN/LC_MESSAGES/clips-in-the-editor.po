@@ -1,0 +1,73 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/clips-in-the-editor.md:1
+msgid "Clips in the Editor"
+msgstr ""
+
+#: ../../../docs/source/clips-in-the-editor.md:2
+msgid "There are two main uses for the Clips browser in the Editor window:"
+msgstr ""
+
+#: ../../../docs/source/clips-in-the-editor.md:4
+#: ../../../docs/source/clips-in-the-editor.md:7
+msgid "Reusing existing clips"
+msgstr ""
+
+#: ../../../docs/source/clips-in-the-editor.md:5
+msgid "Creating new clips from content in the timeline"
+msgstr ""
+
+#: ../../../docs/source/clips-in-the-editor.md:9
+msgid "You have two options how to reuse a clip in the Editor."
+msgstr ""
+
+#: ../../../docs/source/clips-in-the-editor.md:11
+msgid ""
+"Add to an existing track. Dragging and dropping a clip from the browser on "
+"an existing track will add this clip to a location on the timeline where you"
+" released the mouse button, snapping options apply. Audio clips can only be "
+"placed on audio tracks, MIDI clips can only be placed on MIDI tracks. "
+"Additionally, placing a single-channel (mono) clip on a multi-channel track "
+"will create a clip where only one channel is filled with the content of the "
+"original clip, the rest of the channels will be silent."
+msgstr ""
+
+#: ../../../docs/source/clips-in-the-editor.md:19
+msgid ""
+"Create a new track. Dragging and dropping a clip below the bottom track will"
+" create a new track from the clip and name it after the clip\\'s file name. "
+"Ardour will make a few judgements based on clip properties: the track will "
+"contain as many channels as the audio file has. And for a MIDI clip, Ardour "
+"will automatically add the \\\"preview\\\" virtual instrument of choice to "
+"the processor box."
+msgstr ""
+
+#: ../../../docs/source/clips-in-the-editor.md:26
+msgid "Creating new clips"
+msgstr ""
+
+#: ../../../docs/source/clips-in-the-editor.md:28
+msgid ""
+"You can create new clips for further reuse in the Editor window. Please see "
+"the [Managing Custom Clips](@@managing-custom-clips) page for more detail."
+msgstr ""

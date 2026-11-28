@@ -1,0 +1,333 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:1
+msgid "Track and Bus Groups"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:2
+#, python-brace-format
+msgid ""
+"Tracks and busses can be put into [groups]{.dfn}. Members of a group can "
+"share various settings---useful for managing tracks that are closely related"
+" to each other. Examples might include tracks that contain multiple-"
+"microphone recordings of a single source (an acoustic guitar, perhaps, or a "
+"drum kit)."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:13
+msgid ""
+"Tracks and busses can be grouped in various ways. In the editor window, a "
+"track\\'s controls might look like the adjacent image."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:16
+#, python-brace-format
+msgid ""
+"The green tab to the left of the track header indicates that this track is "
+"in a group called `Fred`{.sample}. These tabs can be dragged to add adjacent"
+" tracks to a group."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:20
+msgid "Create New Groups"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:22
+#, python-brace-format
+msgid "There are several ways to [create groups]{.dfn} for tracks and busses:"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:24
+#, python-brace-format
+msgid ""
+"[Right]{.kbd .mouse}-clicking on the group tab and using one of the "
+"[Create...]{.kbd .menu} options there. A group can be created with no "
+"members, or one that starts with the currently selected tracks, or record-"
+"enabled tracks, or soloed tracks."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:28
+#, python-brace-format
+msgid ""
+"Alternatively, clicking the [g]{.kbd .menu} button on a track header to open"
+" the Group menu. The menu lists the available groups. Selecting one of these"
+" groups will add the track or bus to that group. The menu also allows "
+"creating a new group."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:32
+#, python-brace-format
+msgid ""
+"Finally, the [Track and Bus Groups list](@@the-track-and-bus-group-list) has"
+" a [plus (+)]{.kbd .menu} button at the bottom of the list that can be "
+"clicked on to create a new group."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:37
+msgid "Remove Groups"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:39
+#, python-brace-format
+msgid ""
+"Context-clicking on a [group tab]{.dfn} and selecting [Remove Group]{.kbd "
+".menu} from the menu removes it. Removing a group does *not* remove the "
+"members of a group."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:43
+#, python-brace-format
+msgid ""
+"Groups can also be removed by selecting them in the [Track and Bus Groups "
+"list](@@the-track-and-bus-group-list) and then pressing the [minus (−)]{.kbd"
+" .menu} button at the bottom of the list."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:47
+msgid "Add/Remove Tracks and Busses From a Group"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:49
+#, python-brace-format
+msgid ""
+"Clicking the [g]{.kbd .menu} button displays a menu with a list of the "
+"available groups. Selecting one of these groups adds the track or bus to "
+"that group. Selecting [No Group]{.kbd .menu} removes it."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:53
+msgid ""
+"Alternatively, a group tab can be dragged to add or remove tracks from the "
+"group."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:56
+msgid "Activate/Deactivate Groups via the Group Tab"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:58
+msgid ""
+"Clicking on a group tab toggles the group between being active and inactive."
+" An inactive group has no effect when editing its members. An active group "
+"will share its configured properties across its members. Tabs for disabled "
+"groups are coloured grey."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:63
+msgid "Modify Group Properties"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:71
+#, python-brace-format
+msgid ""
+"Edit the properties of a group is done by [right]{.kbd .mouse}-clicking on "
+"its tab and choosing [Edit Group...]{.kbd .menu}. This opens the track/bus "
+"group dialog, which is also used when creating new groups."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:75
+msgid "Group Color"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:77
+#, python-brace-format
+msgid ""
+"Clicking on the color selector button changes a group\\'s color. This "
+"affects the color of the group\\'s tab in the editor and mixer windows. The "
+"color does *not* affect the color of the group members unless the shared "
+"[Color]{.kbd .menu} property is enabled."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:82
+msgid "Shared Properties"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:84
+#, python-brace-format
+msgid ""
+"[Gain]{.kbd .option} means that the track faders will be synced to always "
+"have the same value; [Relative]{.kbd .option} means that the gain changes "
+"are applied relative to each member\\'s current value. If, for example, "
+"there are two tracks in a group with relative gain sharing, and their faders"
+" are set to −3 dB and −1 dB, a change of the first track to a gain of −6 dB "
+"will result in the second track having a gain of −4 dB (the *difference* of "
+"the gains remains the same)."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:92
+#, python-brace-format
+msgid ""
+"[[Muting]{.kbd .option}](@@bus-controls), [[Soloing]{.kbd .option}](@@bus-"
+"controls), [[record enable]{.kbd .option}](@@audio-track-"
+"controls#audiotrack-record), [[active state]{.kbd .option}](@@the-tracks-"
+"and-busses-list), [[color]{.kbd .option}](@@track-color) and "
+"[[monitoring]{.kbd .option}](@@monitoring) are all straightforward. They "
+"simply mean that all member tracks or busses will share the same settings in"
+" these respects."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:100
+#, python-brace-format
+msgid ""
+"[Selection]{.kbd .option} means that if a region is selected or deselected "
+"on one member track, [corresponding regions](@@corresponding-regions-"
+"selection) on other member tracks will be similarly selected. Since region "
+"editing operations are applied to all currently selected regions, this is "
+"the way to make edits apply across all tracks in the group."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:107
+msgid "Overriding grouped status"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:109
+#, python-brace-format
+msgid ""
+"It\\'s possible to override the shared status of any properties of a group. "
+"Holding []{.kbd .mod3} while clicking on a grouped channel\\'s Mute, Record "
+"Enable, In & Out monitoring controls, or fader, will invert the sense of "
+"sharing of that control."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:114
+#, python-brace-format
+msgid ""
+"For example, if a channel is a member of an active group with \\\"Record "
+"Enable\\\" shared, []{.kbd .mod3}+click on that channel\\'s Record Enable "
+"button will toggle only that channel\\'s record enabled status. If a channel"
+" is a member of an inactive group, or of an active group that does not have "
+"\\\"Record Enable\\\" shared, []{.kbd .mod3}+click on that channel\\'s "
+"Record Enable button will enable or disable the record enable status of all "
+"channels in the same group."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:122
+msgid "Group Tab Context Menu"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:124
+msgid ""
+"Context-clicking on the group tab offers a further menu of group-related "
+"actions."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "Create a New Group"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "create a new group"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "Create New Group from..."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "create a new group and automatically add ..."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "Selected"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "all currently selected tracks and busses"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "Rec-enabled"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "all currently record-enabled tracks"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "Soloed"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "all currently soloed tracks and busses"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "Collect Group"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid ""
+"moves all the member tracks so that they are together in the editor window"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "Remove Group"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "removes the group (and only the group, not its members)."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "Add New Subgroup Bus"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid ""
+"creates a bus (giving it the name of the group) and connects the output of "
+"each member to the new bus."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "Add New Aux Bus"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid ""
+"adds a bus and gives each member a send to that bus. There are two options "
+"for this, specifying whether the sends should be placed pre- or post-fader."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "Fit to Window"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "will zoom the member tracks so that they fill the editor window."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "Enable All Groups"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "makes all group active, including any hidden groups."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "Disable All Groups"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
+msgid "makes all groups inactive, including any hidden groups."
+msgstr ""

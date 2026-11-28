@@ -1,0 +1,244 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/reference/ui-string-reference.md:1
+msgid "UI String Reference / 界面字符串索引"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:3
+msgid ""
+"Use the live Ardour gettext catalogs to identify an English UI string, its "
+"current Simplified Chinese translation, and the source file/line where "
+"Ardour marks it as translatable. Then inspect that source location and "
+"follow the relevant manual entry point below. A catalog source reference is "
+"a locator, not a complete description of the screen or interaction; verify "
+"it in the running application before changing wording."
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:10
+msgid "Search the current catalogs"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:12
+msgid ""
+"The finder searches the five catalogs used by the private translation "
+"overlay. It matches the English `msgid`, existing `msgstr`, and translator "
+"context, and prints catalog names, source references, and a nearby source-"
+"code line when available."
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:23
+msgid ""
+"If the checkout is at `~/Workspace/ardour/ardour-custom-build-ci/ardour`, "
+"the `--source` option can be omitted. Add `--exact` to match a complete "
+"message, `--limit 100` to show more results, or `--no-manual` to skip "
+"searching the checked-in manual text for the phrase. The current UI wording "
+"is read directly from the PO files, so the results stay in step with the "
+"working source checkout."
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:29
+msgid "For a quick exact lookup, search the catalog as well:"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:36
+msgid "After the finder reports a `file.cc:line` reference:"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:38
+msgid ""
+"Open that source location and inspect nearby code to understand whether the "
+"text is a menu item, dialog title, button, status label, or explanatory "
+"message. Search the file or related UI code for the surrounding widget."
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:41
+msgid ""
+"Open the corresponding manual topic and check the visible label in context. "
+"Catalog references identify code locations; they do not prove which window "
+"is currently visible or which action produced it."
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:44
+msgid ""
+"Check `ui-translation-glossary.md` and the shared [pro-audio "
+"glossary](https://github.com/brucekomike/pro-audio-"
+"reference/blob/main/docs/source/glossary/pro-audio.md)."
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:46
+msgid ""
+"Record useful manual cross-links in the maintained entry-point table below "
+"when a string has a stable, user-facing manual location."
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:48
+msgid ""
+"Edit only the intended PO overlay. Keep `msgid`, references, placeholders, "
+"and markup intact, then run `msgfmt --check --check-format` and rebuild."
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:51
+msgid ""
+"If the finder returns no catalog entry, the phrase may not be marked for "
+"translation yet. Search the UI implementation directly before concluding it "
+"does not exist:"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:60
+msgid ""
+"Strings that should be translated but are absent from the catalogs are "
+"source issues to report upstream; do not silently add an AI-authored source "
+"change to the Ardour checkout."
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:64
+msgid "Maintained manual entry points"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:66
+msgid ""
+"These are maintained starting points for manual authors, not claims that a "
+"phrase occurs only in one location. The machine-readable list is the [`ui-"
+"string-manual-map.json`](https://github.com/brucekomike/ardour-manual-zh-"
+"hans/blob/main/docs/source/_static/ui-string-manual-map.json). Use the "
+"finder for the exact current string and consult the surrounding source and "
+"UI."
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:72
+msgid "UI area or common string"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:72
+msgid "Manual starting point"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:72
+msgid "Notes"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:72
+msgid "Audio/MIDI Setup, Audio Connections"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:72
+msgid "[Audio/MIDI Setup](../audio-midi-setup.md)"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:74
+msgid "Device and engine configuration dialogs"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:74
+msgid "Preferences"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:74
+msgid ""
+"[Preferences dialog](../preferences-and-session-properties/preferences-"
+"dialog.md)"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:75
+msgid "Options are grouped by page and may require restart"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:75
+msgid "Editor, Mixer"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:75
+msgid ""
+"[Mixer and editor strips](../ardours-interface/audio-midi-mixer-strips.md)"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:76
+msgid "Strip labels depend on selected view and route type"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:76
+msgid "Track, Bus"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:76
+msgid "[Tracks](../working-with-tracks/index.md)"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:77
+msgid "Track and bus labels share some controls"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:77
+msgid "Region"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:77
+msgid "[Region list](../ardours-interface/editor-lists/region-list.md)"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:78
+msgid "A region is not the same object as its source or playlist"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:78
+msgid "Playlist"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:78
+msgid "[Playlists](../working-with-playlists/index.md)"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:79
+msgid "Track-associated ordered region collections"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:79
+msgid "Source"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:79
+msgid "[Sources list](../ardours-interface/editor-lists/sources-list.md)"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:80
+msgid "Source labels refer to underlying media objects"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:80
+msgid "Tempo"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:80
+msgid "[Tempo](../tempo.md)"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:81
+msgid "Check whether the UI means a tempo value, map, or operation"
+msgstr ""
+
+#: ../../../docs/source/reference/ui-string-reference.md:83
+msgid ""
+"When a translation choice is still uncertain, leave the catalog entry "
+"untranslated and add a question/context note to the glossary rather than "
+"guessing from the English string alone."
+msgstr ""

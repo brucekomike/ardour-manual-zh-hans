@@ -1,0 +1,276 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/navigating-the-editor.md:1
+msgid "Navigating the Editor"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:2
+msgid ""
+"Navigating the Editor window is obviously a very frequent operation. Ardour "
+"sticks with a lot of the usual conventions in this regard, to allow for a "
+"quick learning. As those operations are so common, it is worth taking the "
+"time to learn most of the keyboard and mouse shortcuts in order for these to"
+" become fast and natural."
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:8
+msgid ""
+"The keyboard shortcuts can, as always, be edited, so the defaults are shown "
+"here."
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:11
+msgid "Scrolling"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:13
+msgid "Scrolling can be done on-canvas, or with the [Summary](@@summary)."
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:15
+#: ../../../docs/source/navigating-the-editor.md:48
+msgid "On Canvas"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+msgid "Action"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+msgid "Mouse"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+msgid "Keyboard"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+msgid "Scrolling up"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+#, python-brace-format
+msgid "[⇑]{.kbd .mouse}"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+#, python-brace-format
+msgid "[↑]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+msgid "Scrolling down"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+#, python-brace-format
+msgid "[⇓]{.kbd .mouse}"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+#, python-brace-format
+msgid "[↓]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+msgid "Scrolling up one page"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+#, python-brace-format
+msgid "[⇞]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+msgid "Scrolling down one page"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+#, python-brace-format
+msgid "[⇟]{.kbd}"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+msgid "Scrolling left"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+#, python-brace-format
+msgid "[⇑]{.kbd .mod3 .mouse}"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+msgid "Scrolling right"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:17
+#, python-brace-format
+msgid "[⇓]{.kbd .mod3 .mouse}"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:26
+#, python-brace-format
+msgid ""
+"Moving the playhead outside the view may scroll the screen accordingly, so "
+"using [←]{.kbd .mod2} or [→]{.kbd .mod2}, while not *scrolling* per se, will"
+" result in scrolling if [Transport \\> Follow playhead]{.kbd .option} is "
+"checked. This is also true with the [Navigation Timeline](@@mini-timeline), "
+"and anything that moves the Playhead."
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:32
+#: ../../../docs/source/navigating-the-editor.md:55
+#: ../../../docs/source/navigating-the-editor.md:86
+msgid "In the Summary"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:34
+msgid ""
+"Clicking and dragging in the Summary will scroll the view left and right. If"
+" the screen view is clicked (the white rectangle) and dragged, the view can "
+"also be scrolled vertically."
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:38
+#, python-brace-format
+msgid ""
+"Additionally, on the left and the right of the Summary, the two [\\<]{.kbd "
+".menu} and [\\>]{.kbd .menu} arrows buttons allow to scroll one screen "
+"either left or right."
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:42
+msgid "Zooming"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:44
+msgid ""
+"Zooming (on time) can be done on-canvas (which will always be centered "
+"around the mouse cursor), with the Summary, or with the [Zoom "
+"Controls](@@zoom-controls)."
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:50
+msgid "Zooming in"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:50
+#, python-brace-format
+msgid "[⇑]{.kbd .mod1 .mouse}"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:50
+msgid "Zooming out"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:50
+#, python-brace-format
+msgid "[⇓]{.kbd .mod1 .mouse}"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:57
+msgid ""
+"Resizing the screen view in the Summary (the white rectangle) changes the "
+"zoom accordingly."
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:60
+#: ../../../docs/source/navigating-the-editor.md:92
+msgid "With the Zoom Controls"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:62
+#, python-brace-format
+msgid ""
+"With the Zoom Focus set, the [−]{.kbd} and [+]{.kbd} buttons will zoom out "
+"or in around this focus. The [\\[ \\]]{.kbd} button zooms to the whole "
+"session as defined by the start and end markers."
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:66
+#, python-brace-format
+msgid ""
+"These controls are bound to the keyboard [−]{.kbd} and [=]{.kbd} "
+"respectively by default."
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:69
+msgid "Height of the tracks"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:71
+msgid ""
+"Changing the height of the tracks results in more or less tracks on screen. "
+"This can be done on canvas, with the Summary or with the Zoom Controls."
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:75
+msgid "On canvas"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:77
+#, python-brace-format
+msgid ""
+"Using [⇓]{.kbd .mod2 .mouse} or [⇑]{.kbd .mod2 .mouse} while hovering over a"
+" track reduces or enhances its height, i.e. zooms on the hovered track, "
+"regardless of the selection."
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:81
+#, python-brace-format
+msgid ""
+"The [F]{.kbd} key resizes the tracks so that only the selected one(s) are "
+"displayed. If some unselected tracks are in-between those selected tracks, "
+"their [visibility](@@the-tracks-and-busses-list) will be toggled off."
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:88
+msgid ""
+"Resizing the screen view in the Summary (the white rectangle) changes the "
+"number of tracks displayed (hence their heights) accordingly. It behaves "
+"more like a zoom as the relative height of the tracks are kept."
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:94
+msgid ""
+"The three rightmost buttons of the Zoom Control bar, while not zoom buttons,"
+" act upon the height of the tracks:"
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:97
+msgid ""
+"The first selector directly selects how many tracks are currently on screen."
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:99
+msgid ""
+"The second one reduces the height of the selected track(s). If none are "
+"selected, all the tracks are affected, while maintaining (as long as it is "
+"possible) their relative heights."
+msgstr ""
+
+#: ../../../docs/source/navigating-the-editor.md:102
+msgid ""
+"The third one enlarges the tracks, and is the counterpart of the previous "
+"one."
+msgstr ""

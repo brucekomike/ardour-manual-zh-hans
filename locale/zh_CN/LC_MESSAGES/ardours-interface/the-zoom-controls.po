@@ -1,0 +1,146 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:1
+msgid "Zoom Controls"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:7
+msgid ""
+"The zoom controls allow to navigate the session along both the time and "
+"track axes. The controls are described from right to left :"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:10
+msgid "Along the time axis"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:11
+#, python-brace-format
+msgid "{#zoom-along-time-axis}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:13
+#, python-brace-format
+msgid ""
+"The drop down *Zoom Focus* ([Playhead]{.kbd .menu} by default) menu allows "
+"to select a focus point for the zoom, i.e. the center of the zoom, to choose"
+" amongst:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:17
+#, python-brace-format
+msgid "[Left]{.dfn} of the screen"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:18
+#, python-brace-format
+msgid "[Right]{.dfn} of the screen"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:19
+#, python-brace-format
+msgid "[Center]{.dfn} of the screen"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:20
+#, python-brace-format
+msgid "[Playhead]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:21
+#, python-brace-format
+msgid "[Mouse]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:22
+#, python-brace-format
+msgid ""
+"[Edit Point]{.dfn} as set in the [Edit point](@@edit-point-control) control."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:25
+#, python-brace-format
+msgid ""
+"The two zoom buttons ([−]{.kbd .menu} and [+]{.kbd .menu}) use this zoom "
+"focus to zoom out and in respectively."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:28
+#, python-brace-format
+msgid ""
+"The [\\[ \\]]{.kbd .menu} *Zoom to session* button is a handy shortcut to "
+"zoom out or in until all the session (as defined by its [start/end "
+"markers](@@working-with-markers)) fits horizontally."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:32
+msgid "Along the tracks axis"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:33
+#, python-brace-format
+msgid "{#zoom-along-track-axis}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:35
+#, python-brace-format
+msgid ""
+"Two buttons [Shrink tracks]{.kbd .menu} and [Expand tracks]{.kbd .menu} "
+"reduce or expand the vertical size of the selected tracks. If no track is "
+"selected, all the tracks will be shrunk or expanded each time the button is "
+"pushed."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:40
+#, python-brace-format
+msgid ""
+"Last, the dropdown menu ([\\*]{.kbd .menu} by default) allows changing the "
+"number of visible tracks to fit vertically on screen."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:43
+msgid ""
+"There *is* a minimal track height to keep it visible, so according to the "
+"vertical screen size, some high number can have no effect."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:46
+msgid ""
+"Besides numbers that correspond to the number of tracks to show, there are "
+"two special choices:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:49
+#, python-brace-format
+msgid ""
+"[Selection]{.dfn} that focus on the selected tracks. If the selected tracks "
+"are not contiguous, the unselected tracks inbetween will be hidden, see the "
+"[Track and Bus list](@@the-tracks-and-busses-list)."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-zoom-controls.md:52
+#, python-brace-format
+msgid ""
+"[All]{.dfn} that fits all the tracks of the sessions vertically (provided "
+"there\\'s enough screen estate)."
+msgstr ""

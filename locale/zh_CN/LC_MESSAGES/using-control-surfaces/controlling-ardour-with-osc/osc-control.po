@@ -1,0 +1,2135 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:1
+msgid "Basics"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:2
+#, python-brace-format
+msgid ""
+"[[OSC]{.dfn}]{.abbr title=\"Open Sound Control\"} lets synthesizers and "
+"other devices communicate with Ardour. OSC devices can send commands "
+"relating to playback (such as play or stop), performance (such as volume, "
+"play, stop), and almost any other function (such as Edit, or Undo)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:8
+msgid ""
+"*Note:* OSC control has changed dramatically since Ardour 4.7. The Path "
+"structure has been completely redone, Banking has been introduced, The "
+"controller is now able to tell Ardour what kind of feedback it can work with"
+" (including bank size) and the gain controls have new math calculations."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:14
+msgid "[Control Surface Set](#osc_set-up)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:15
+msgid "[Master or Global messages](#osc_global)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:16
+msgid "[Transport Control](#osc_transport)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:17
+msgid "[Recording control](#osc_recording)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:18
+msgid "[Transport Information](#osc_information)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:19
+msgid "[Editing-related](#osc_editing)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:20
+msgid "[Master and Monitor strip control](#osc_Master-strip)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:21
+msgid "[Track specific operations](#osc_strips)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:22
+msgid "[Selected Strip Operations](#osc_select)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:23
+msgid "[Selected Plugin Operations](#osc_plugins)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:24
+msgid "[Menu actions](#osc_menu)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:26
+#, python-brace-format
+msgid ""
+"Ardour is probably one of the most OSC-controllable audio applications "
+"around, but as with all OSC-controllable apps, you can\\'t do much without "
+"knowing what [messages]{.dfn} can be sent. This document describes the "
+"various categories of messages that Ardour understands. It is subject to "
+"change, particularly the \\\"Actions\\\" part below, since this relates to "
+"the GTK GUI for Ardour rather than the backend."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:33
+msgid "Connecting to Ardour via OSC"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:35
+#, python-brace-format
+msgid ""
+"OSC support is not enabled by default, but can be turned on via [Edit \\> "
+"Preferences \\> Control Surfaces]{.kbd .menu}. Once enabled, Ardour will "
+"listen on port `3819` by default. This port number can be changed by editing"
+" `$ARDOUR_CONFIG` and adding this line within the `<Config>` section:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:41
+#, python-brace-format
+msgid "[\\<Option name=\\\"osc-port\\\" value=\\\"*Your choice here*\\\"/\\>]{.kbd .input}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:44
+msgid ""
+"Ardour sends any feedback to the port and address that sent any feedback "
+"request or to a port set manually in the setup dialog. The port does not "
+"have to match Ardour\\'s port. In fact it is better not to. This means that "
+"Ardour can deal with more than one controller at a time. The two controllers"
+" can bank independently and even use different math for faders. This could "
+"be used to allow talent to adjust their own monitor mix using a tablet or "
+"phone that can run an OSC controller. For a full explanation of how "
+"Ardour\\'s feedback works please read [OSC feedback In "
+"Ardour.](@@osc58-feedback)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:54
+msgid "Control Surface Set Up"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:55
+#, python-brace-format
+msgid "{#osc_set-up}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:57
+msgid ""
+"Control surface set up allows the controller to tell Ardour about its "
+"capabilities. The surface can tell Ardour how many control strips it has for"
+" banking, if it is capable of setting its faders or buttons to values set by"
+" Ardour\\'s GUI or automation, What kind of math the faders use and more."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:63
+msgid ""
+"Any time the */set_surface* command is sent, the current bank is "
+"recalculated and if feedback is turned on, the values of each strip\\'s "
+"controls are sent (or refreshed) as well. This will also refresh the Master "
+"feedback setup."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:68
+msgid ""
+"As of Ardour 5.1, There is now a GUI setup in response to those using "
+"tablets with applications such as touchOSC or AndrOSC who need to be able to"
+" set a port for Ardour to send to. It can also change the default setting "
+"for set_surface. For more information about Ardour\\'s OSC configuration GUI"
+" please read [Ardour\\'s Setup Dialog.](@@osc58-using-the-setup-dialog)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:75
+msgid "If /set_surface is not sent, the default values are used:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:77
+msgid "*Bank Size*: 0 --- No banking (or infinite bank size)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:78
+msgid "*Strip Types*: 159 --- All strip types except hidden and special."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:79
+msgid "*Feedback*: 0 --- All off."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:80
+msgid "*Fader Mode*: 0 --- gain in dB (not relevant with feedback off)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:81
+msgid "*Send Page Size*: 0 --- No Send Paging."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:82
+msgid "*Plugin Page Size*: 0 --- No Plugin (parameter) Paging."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:83
+msgid ""
+"*reply port*: 8000 --- control surface will receive feedback on port 8000"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:85
+msgid "*Link set*: 0 --- no linking for this control surface"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:86
+msgid "*Link ID*: 0 --- no link ID"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:88
+msgid ""
+"These values give the same behaviour as prior versions of Ardour. (or the "
+"closest possible)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:91
+#, python-brace-format
+msgid ""
+"[/set_surface *bank_size* *strip_types* *feedback* *fadermode* "
+"*send_page_size* *plugin_page_size* *port* *linkset* *linkid*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:95
+msgid "See below for an explanation of each parameter."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:97
+msgid ""
+"The /set_surface message may have all values except the last in-line. For "
+"example: `/set_surface/8/31/8403/0/8 i 16` would be valid. Do be careful of "
+"switches which send a 0 on release, it may be necessary to set the value as "
+"the release value rather than the press value."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:102
+msgid ""
+"The /set_surface message may have less than the full set of parameters. "
+"those left out will remain as they were before the /set_surface message was "
+"sent. All parameters included must be valid. For example, setting send page "
+"size would require also setting bank_size, strip_types, feedback and gain "
+"mode. using only two parameters will set bank_size and strip_types. Sending "
+"/set_surface with no parameters will result in Ardour returning a "
+"/set_surface message with the current settings. Surfaces using /set_surface "
+"iiii b st fb gm as was the case in versions of Ardour older than 5.10 will "
+"continue to work."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:112
+msgid "bank_size"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:114
+msgid ""
+"Bank Size is the number of channel strips the controller supports without "
+"banking. Setting this to 0 turns banking off by setting the bank size to "
+"infinite."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:118
+msgid "Bank size can also be set with */set_surface/bank_size size.*"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:120
+msgid "strip_types"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:122
+msgid ""
+"strip_types is an integer made up of bits. The easy way to deal with this is"
+" to think of strip_types items being worth a number and then adding all "
+"those numbers together for a value to send. Strip Types will determine what "
+"kind of strips will be included in bank. This would include: Audio, MIDI, "
+"busses, VCAs, Master, Monitor and hidden or selected strips."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:129
+msgid ""
+"Aside from setting the track types for the main mix assignments, using "
+"/set_surface/strip_types with more than one surface button will allow "
+"switching between modes for example: inputs only, busses only, selected "
+"only, hidden only, by having the buttons send values of: 3, 12, 256, 512. A "
+"full mix button might have a value 31."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:135
+msgid ""
+"While Master and Monitor are listed as possibilities, most surfaces will not"
+" use them. Using /master and /monitor makes more sense. However, in the case"
+" where there are no master or monitor fader strips on the surface, it may be"
+" necessary to include them in the banked strips."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:140
+msgid ""
+"Please see: [Calculating Feedback and Strip-types Values.](@@osc58-feedback-"
+"and-strip-types-values)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:143
+msgid "Strip types can also be set with */set_surface/strip_types types.*"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:145
+msgid "feedback"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:147
+msgid ""
+"Feedback is an integer made up of bits. The easy way to deal with this is to"
+" think of feedback items being worth a number and then adding all those "
+"numbers together for a value to send."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:151
+msgid ""
+"Please see: [Calculating Feedback and Strip-types Values.](@@osc58-feedback-"
+"and-strip-types-values#feedback)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:154
+msgid "Feedback can also be set with */set_surface/feedback feedback.*"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:156
+msgid "gainmode"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:158
+msgid "Gainmode is an int:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:160
+#, python-brace-format
+msgid ""
+"*0:* dB value as a float from -193 to +6. Sent as [/strip/gain SSID "
+"value]{.kbd .osc}. (-193 or below are the same as −∞)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:162
+#, python-brace-format
+msgid ""
+"*1:* A positional fader based on the same math as Ardour\\'s GUI. A Float "
+"from 0 to 1. Sent as [/strip/fader SSID value]{.kbd .osc}. At the same time "
+"the gain value in dB is sent to the channel name as text. The name will be "
+"restored after a short timeout."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:166
+#, python-brace-format
+msgid ""
+"*2:* A positional fader based on the same math as Ardour\\'s GUI. A Float "
+"from 0 to 1. Sent as [/strip/fader SSID value]{.kbd .osc}. At the same time "
+"the gain value in dB is sent as [/strip/gain SSID value]{.kbd .osc}."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:170
+#, python-brace-format
+msgid ""
+"*3:* A positional fader based on the same math as Ardour\\'s GUI. A Float "
+"from 0 to 1. Sent as [/strip/fader SSID value]{.kbd .osc}."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:173
+msgid ""
+"Gainmode applies only to feedback values. The controller can choose which "
+"gain math to use by choosing to use the /\\*/gain or /\\*/fader path to send"
+" to Ardour. This makes sure a controller that doesn\\'t set up Ardour\\'s "
+"OSC can still use either math. The gainmode for feedback also determines the"
+" path Ardour uses for feedback so that the feedback messages match the "
+"control messages."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:180
+msgid "Gain mode can also be set with */set_surface/gainmode gainmode.*"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:182
+msgid "send_page_size"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:184
+msgid ""
+"Send_page_size is an int for the number of send channels that can be "
+"controlled at one time. Each channel has a name, level and enable control. "
+"(added in Ardour 5.10)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:188
+msgid ""
+"Send page size can also be set with */set_surface/send_page_size "
+"send_page_size.*"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:191
+msgid "plugin_page_size"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:193
+msgid ""
+"plugin_page_size is an int for the number of plugin controls that can be "
+"controlled at one time. Each control has a name and level. As each plugin is"
+" different (as is each parameter), the surface should expect to control the "
+"plugin parameters with a variable control (pot or slider) with a float value"
+" from 0 to 1 (even on/off switches). (added in Ardour 5.10)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:200
+msgid ""
+"Plugin page size can also be set with */set_surface/plugin_page_size "
+"plugin_page_size.*"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:203
+msgid "port"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:205
+msgid ""
+"The port the controller would like to receive it\\'s feedback on. Starting "
+"with Ardour 6.0, the surface can directly set the manual port or set it\\'s "
+"host to `auto` port mode."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:209
+msgid ""
+"The value for `port` can be 0 for `auto` port mode or any port value above "
+"1024. It is suggested not to use Ardour\\'s port number of 3819 as "
+"controllers on the same machine that try to use the same port will fail."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:213
+msgid ""
+"If the surface does not tell Ardour which port to use, the default is 8000 "
+"or the setting set up in the OSC setup GUI. There can only be one port "
+"setting per host. If that setting is `auto`, than more than one controller "
+"can be run on that host, but if a manual port is set there can only be one. "
+"In the case of `auto` mode, the control surface must set it\\'s receive port"
+" to be the same as it\\'s send port. If that is not possible, then manual "
+"port mode must be used. This allows a smart controller to use a number of "
+"ports on the same ip while a smartphone set up as a personal monitor control"
+" can use the default manual port."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:223
+msgid "The host\\'s port can also be set with */set_surface/port port.*"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:225
+msgid ""
+"Changing the port will remove feedback from a device on the same host using "
+"a different port."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:228
+msgid "Link set and Link ID"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:230
+msgid ""
+"Please see [Linking Surfaces](@@osc58-linking-surfaces) For more "
+"information."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:233
+msgid "Querying Ardour for information"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:235
+msgid ""
+"The control Surface may wish to control the type a frequency of updates it "
+"receives. It can do this with querying commands. See: [Querying Ardour with "
+"OSC.](@@osc58-querying-ardour)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:239
+msgid "Using more than one surface"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:241
+msgid ""
+"Ardour can use more than one surface at a time that both control the same "
+"controls in Ardour. It is also possible to use two surfaces in concert with "
+"each other. See: [Linking Surfaces](@@osc58-linking-surfaces) for more "
+"information."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:246
+msgid "List of OSC messages"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:248
+msgid ""
+"Parameter types show how the value will be used. However, they may be sent "
+"as a different type if needed, see: [Parameter Types in "
+"OSC.](@@osc58-parameter-types)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:252
+msgid ""
+"This list shows all messages that can be sent to Ardour to control it. Most "
+"of these messages are also sent back as feedback when the corresponding "
+"value changes. There exist additional feedback-only messages, see: "
+"[Feedback](@@osc58-feedback) for more information."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:257
+msgid "Master or Global messages"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:258
+#, python-brace-format
+msgid "{#osc_global}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:260
+msgid "Transport Control"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:261
+#, python-brace-format
+msgid "{#osc_transport}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
+#, python-brace-format
+msgid "[/transport_stop]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
+msgid "Stops a rolling transport"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
+#, python-brace-format
+msgid "[/transport_play]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
+msgid "Puts transport in play mode"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
+#, python-brace-format
+msgid "[/toggle_roll]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
+msgid "Toggles between play and stop"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
+#, python-brace-format
+msgid "[/stop_forget]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
+msgid "Stop transport and delete/forget last take"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
+#, python-brace-format
+msgid "[/set_transport_speed *speed*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
+msgid "where *speed* is a float ranging from -8.0f to 8.0f"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
+#, python-brace-format
+msgid "[/ffwd]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
+msgid "Adds 1.5 times to transport speed to maximum +8 times normal speed"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
+#, python-brace-format
+msgid "[/rewind]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
+msgid "Adds -1.5 times to transport speed to maximum -8 times normal speed"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
+#, python-brace-format
+msgid "[/goto_start]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
+msgid "Move playhead to start of session"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
+#, python-brace-format
+msgid "[/goto_end]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
+msgid "Move playhead to end of session"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
+#, python-brace-format
+msgid "[/jump_bars *bars*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:274
+msgid "Where *bars* is a float (+/-) of the number of bars to jump"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:274
+#, python-brace-format
+msgid "[/jump_seconds *seconds*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:275
+msgid "Where *seconds* is a float (+/-) of the number of seconds to jump"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:275
+#, python-brace-format
+msgid "[/toggle_click]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:275
+msgid "Toggle metronome click on and off"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:275
+#, python-brace-format
+msgid "[/marker *marker*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
+msgid ""
+"Where *marker* may be a float or int of the nth marker or a string with the "
+"marker name to locate to (new Ardour 6.0). If the playhead is at a marker "
+"and the *marker* is unique, the marker at the playhead will be renamed to "
+"the string sent"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
+#, python-brace-format
+msgid "[/add_marker]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
+msgid "(adds marker to the current transport position)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
+#, python-brace-format
+msgid "[/remove_marker]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
+msgid "Removes marker at the current transport position (if there is one)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
+#, python-brace-format
+msgid "[/next_marker]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
+msgid "Move playhead to next marker"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
+#, python-brace-format
+msgid "[/prev_marker]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
+msgid "Move playhead to previous marker"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
+#, python-brace-format
+msgid "[/locate *spos* *roll*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:282
+msgid ""
+"where *spos* is the target position in samples and *roll* is a bool/integer "
+"defining whether you want transport to be kept rolling or not"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:282
+#, python-brace-format
+msgid "[/loop_toggle]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:282
+msgid "Toggle loop mode on and off"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:282
+#, python-brace-format
+msgid "[/loop_location *start* *end*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:284
+msgid ""
+"*start* is the beginning of a loop and *end* is the end of a loop both are "
+"integer frame positions."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:284
+#, python-brace-format
+msgid "[/midi_panic]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:284
+msgid "Ardour will send an all notes off to all midi tracks"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:284
+#, python-brace-format
+msgid "[/cancel_all_solos]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:284
+msgid "Cancel All Solos/PFLs/AFLs"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:288
+msgid "New for Ardour 5.9."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:290
+#, python-brace-format
+msgid "[/scrub *delta*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:292
+msgid ""
+"Where *delta* is a float indicating forward or reverse movement. See [OSC "
+"Scrub Modes](@@osc58-jog-modes#scrub)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:292
+#, python-brace-format
+msgid "[/jog *delta*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:293
+msgid "Where *delta* is a float indicating forward or reverse movement"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:293
+#, python-brace-format
+msgid "[/jog/mode *mode*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:294
+msgid ""
+"Where *mode* is an int from 0 to 7 indicating what the */jog* command "
+"controls. See [OSC Jog Modes](@@osc58-jog-modes)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:296
+msgid "Recording control"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:297
+#, python-brace-format
+msgid "{#osc_recording}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:299
+#, python-brace-format
+msgid "[/toggle_punch_in]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:299
+#, python-brace-format
+msgid "[/toggle_punch_out]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:299
+#, python-brace-format
+msgid "[/rec_enable_toggle]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:299
+msgid "Toggles master record enable"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:305
+msgid "Transport Information"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:306
+#, python-brace-format
+msgid "{#osc_information}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:308
+#, python-brace-format
+msgid "[/transport_frame]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:308
+msgid "Ardour sends /transport_frame *current_frame*"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:310
+#, python-brace-format
+msgid "[/transport_speed]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:310
+msgid "Ardour sends /transport_speed *speed*"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:311
+#, python-brace-format
+msgid "[/record_enabled]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:311
+msgid "Ardour sends /record_enabled *recordenable_status*"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:314
+msgid "Editing-related"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:315
+#, python-brace-format
+msgid "{#osc_editing}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:317
+#, python-brace-format
+msgid "[/undo]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:317
+#, python-brace-format
+msgid "[/redo]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:317
+#, python-brace-format
+msgid "[/save_state]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:317
+#, python-brace-format
+msgid "(this is the regular [Session \\> Save]{.kbd .menu} operation)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:317
+#, python-brace-format
+msgid "[/session_name *new_name*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:322
+msgid "Set session name to *new_name* (if new_name is legal and unique)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:324
+msgid "Master and Monitor strip control"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:325
+#, python-brace-format
+msgid "{#osc_Master-strip}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:327
+#, python-brace-format
+msgid "[/master/gain *dB*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:329
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:336
+msgid "dB is a float indicating the desired gain in dB"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:329
+#, python-brace-format
+msgid "[/master/fader *position*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:330
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:337
+msgid ""
+"position is a float between 0 and 1 setting the desired position of the "
+"fader"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:330
+#, python-brace-format
+msgid "[/master/db_delta *delta*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:331
+msgid ""
+"where *delta* is a float that will increase or decrease the gain of master "
+"by the amount of the delta. (Ardour 5.11+)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:331
+#, python-brace-format
+msgid "[/master/trimdB *dB*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:332
+msgid "dB is a float from -20 to +20 representing the desired trim gain in dB"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:332
+#, python-brace-format
+msgid "[/master/pan_stereo_position *position*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:333
+msgid "position is a float from 0 to 1 representing the desired pan position"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:333
+#, python-brace-format
+msgid "[/master/mute *key*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:334
+msgid "key is an optional float 1 representing a master bus select"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:334
+#, python-brace-format
+msgid "[/master/select *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:335
+msgid "state is an int of o or 1 representing the desired mute state"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:335
+#, python-brace-format
+msgid "[/monitor/gain *dB*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:336
+#, python-brace-format
+msgid "[/monitor/fader *position*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:337
+#, python-brace-format
+msgid "[/monitor/db_delta *delta*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:338
+msgid ""
+"where *delta* is a float that will increase or decrease the gain of monitor "
+"by the amount of the delta. (Ardour 5.11+)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:338
+#, python-brace-format
+msgid "[/monitor/mute *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:339
+msgid "state is an int of 0 or 1 where 1 is muted"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:339
+#, python-brace-format
+msgid "[/monitor/dim *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:340
+msgid "state is an int of 0 or 1 where 1 is dimmed"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:340
+#, python-brace-format
+msgid "[/monitor/mono *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:341
+msgid "state is an int of 0 or 1 where 1 is mono mode"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:343
+msgid "Track specific operations"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:344
+#, python-brace-format
+msgid "{#osc_strips}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:346
+msgid ""
+"For each of the following, *ssid* is the Surface Strip ID for the track"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:348
+msgid ""
+"As of Ardour 6.0, the user may use a subset all available strips. See: "
+"[Making a user selected strip list.](@@osc58-custom-strips)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:351
+msgid ""
+"SSID has a different meaning than RID in Ardour version 4.7 and before. "
+"Effectively, banking is always being used and the SSID is generated on the "
+"fly. The SSID is the position of the strip within bank as an int 1 to bank "
+"size. There are no gaps as there have been in the past. Depending on the "
+"value of strip_types sent to Ardour, Master and Monitor, may be included in "
+"the list of SSIDs or not as set in */set_surface*."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:359
+msgid ""
+"Some Surfaces (many Android applets) are not able to deal with more than one"
+" parameter in a command. However, the two parameter commands below can also "
+"be sent as /strip/command/ssid param. In this case the param should be a "
+"float even if an int is required below."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:364
+#, python-brace-format
+msgid "[/bank_up]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:364
+msgid "Change bank to the next higher bank."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:364
+#, python-brace-format
+msgid "[/bank_up *delta*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:367
+msgid ""
+"Where *delta* is a float of 1 to bank up and -1 is bank down for use with an"
+" encoder (Ardour 5.11+)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:367
+#, python-brace-format
+msgid "[/bank_down ]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:367
+msgid "Change bank to the next lower bank."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:367
+#, python-brace-format
+msgid "[/use_group *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:369
+msgid ""
+"Where *state* is a float of 1 to use group or 0 to not use group. [more info"
+" on use_group](@@osc58-feedback-and-strip-types-values#use-group)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:369
+#, python-brace-format
+msgid "[/strip/spill *ssid*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:370
+msgid ""
+"Use strips this strip is grouped with or those that feed this bus (if this "
+"strip is a bus) or that this vca (if this is a VCA) controls. See [Spill "
+"Strips](#osc_spill) for more details"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:370
+#, python-brace-format
+msgid "[/strip/hide *ssid* *y/n*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:371
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:435
+msgid ""
+"Where *y/n* = 1 hide this strip, 0 for show this track. [Hiding "
+"strips.](@@osc58-feedback-and-strip-types-values#hidden)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:371
+#, python-brace-format
+msgid "[/strip/name *ssid* *strip_name*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:372
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:436
+msgid ""
+"where *strip_name* is a string representing the desired name for the strip"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:372
+#, python-brace-format
+msgid "[/strip/group *ssid* *group_name*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:373
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:438
+msgid ""
+"where *group_name* is a string representing the name of the group desired. "
+"See [groups](#osc_groups) for more details"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:373
+#, python-brace-format
+msgid "[/strip/mute *ssid* *mute_st*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:374
+msgid ""
+"where *mute_st* is a bool/int representing the desired mute state of the "
+"track"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:374
+#, python-brace-format
+msgid "[/strip/solo *ssid* *solo_st*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:375
+msgid ""
+"where *solo_st* is a bool/int representing the desired solo state of the "
+"track"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:375
+#, python-brace-format
+msgid "[/strip/solo_iso *ssid* *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:376
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:453
+msgid ""
+"where *state* is a bool/int representing the desired solo isolate state of "
+"the track"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:376
+#, python-brace-format
+msgid "[/strip/solo_safe *ssid* *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:377
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:454
+msgid ""
+"where *state* is a bool/int representing the desired solo safe/lock state of"
+" the track"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:377
+#, python-brace-format
+msgid "[/strip/monitor_input *ssid* *monitor_st*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:378
+msgid "where *monitor_st* is a bool/int where 1 is forced input monitoring."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:378
+#, python-brace-format
+msgid "[/strip/monitor_disk *ssid* *monitor_st*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:379
+msgid ""
+"where *monitor_st* is a bool/int where 1 is forced disk monitoring. When "
+"input and disk are both off, Auto monitoring is enabled."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:379
+#, python-brace-format
+msgid "[/strip/recenable *ssid* *rec_st*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:380
+msgid ""
+"where *rec_st* is a bool/int representing the desired rec state of the track"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:380
+#, python-brace-format
+msgid "[/strip/record_safe *ssid* *rec_st*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:381
+msgid ""
+"where *rec_st* is a bool/int representing the desired record safe state of "
+"the track"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:381
+#, python-brace-format
+msgid "[/strip/polarity *ssid* *invert*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:382
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:457
+msgid ""
+"where *invert* is a bool/int representing the desired polarity of the track"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:382
+#, python-brace-format
+msgid "[/strip/gain *ssid* *gain*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:383
+msgid ""
+"where *gain* is a float ranging from -193 to 6 representing the desired gain"
+" of the track in dB."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:383
+#, python-brace-format
+msgid "[/strip/fader *ssid* *position*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:384
+msgid ""
+"where *position* is a float ranging from 0 to 1 representing the fader "
+"control position."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:384
+#, python-brace-format
+msgid "[/strip/db_delta *ssid* *delta*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:385
+msgid ""
+"where *delta* is a float that will increase or decrease the gain of a track "
+"by the amount of the delta. (Ardour 5.11+)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:385
+#, python-brace-format
+msgid "[/strip/\\*/automation *ssid* *mode*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:386
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:464
+msgid ""
+"where *mode* is an int ranging from 0 to 3 representing the desired "
+"automation mode for the control. [See OSC Automation.](@@osc58-automation)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:386
+#, python-brace-format
+msgid "[/strip/\\*/touch *ssid* *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:387
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:465
+msgid ""
+"where *state* is an int of 1 for touched and 0 for released. [See OSC "
+"Automation.](@@osc58-automation)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:387
+#, python-brace-format
+msgid "[/strip/trimdB *ssid* *trim_db*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:388
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:466
+msgid ""
+"where *trim_db* is a float ranging from -20 to 20 representing the desired "
+"trim of the track in dB."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:388
+#, python-brace-format
+msgid "[/strip/pan_stereo_position *ssid* *position*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:389
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:467
+msgid ""
+"where *position* is a float ranging from 0 to 1 representing the desired pan"
+" position of the track"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:389
+#, python-brace-format
+msgid "[/strip/pan_stereo_width *ssid* *width*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:390
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:468
+msgid ""
+"where *width* is a float ranging from 0 to 1 representing the desired pan "
+"width of the track"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:390
+#, python-brace-format
+msgid "[/strip/send/gain *ssid* *sendid* *send_gain*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:391
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:472
+msgid ""
+"where *sendid* = nth_send, *send_gain* is a float ranging from -193 to +6 "
+"representing the desired gain in dB for the send"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:391
+#, python-brace-format
+msgid "[/strip/send/fader *ssid* *sendid* *send_gain*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:392
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:473
+msgid ""
+"where *sendid* = nth_send, *send_gain* is a float ranging from 0 to 1 "
+"representing the desired position for the send as a fader"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:392
+#, python-brace-format
+msgid "[/strip/send/enable *ssid* *sendid* *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:393
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:474
+msgid "where *sendid* = nth_send, *state* is 1 for enabled and 0 for disabled"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:393
+#, python-brace-format
+msgid "[/strip/list ]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:393
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:395
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:396
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:397
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:398
+msgid "see: [Querying Ardour with OSC.](@@osc58-querying-ardour)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:394
+#, python-brace-format
+msgid "[/strip/sends *ssid*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:395
+#, python-brace-format
+msgid "[/strip/receives *ssid*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:396
+#, python-brace-format
+msgid "[/strip/plugin/list *ssid*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:397
+#, python-brace-format
+msgid "[/strip/plugin/descriptor *ssid*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:398
+#, python-brace-format
+msgid "[/strip/plugin/reset *ssid* *piid* ]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:399
+msgid ""
+"where *piid* = nth Plugin, will reset all values to the plugin\\'s original "
+"values"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:399
+#, python-brace-format
+msgid "[/strip/plugin/activate *ssid* *piid* ]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:400
+msgid "where *piid* = nth Plugin, will set the plugin\\'s state to active"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:400
+#, python-brace-format
+msgid "[/strip/plugin/deactivate *ssid* *piid* ]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:401
+msgid "where *piid* = nth Plugin, will set the plugin\\'s state to inactive"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:401
+#, python-brace-format
+msgid "[/strip/plugin/parameter *ssid* *piid* *param* *value*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:402
+msgid ""
+"where *piid* = nth Plugin, *param* = nth param, *value* is a float ranging "
+"from 0 to 1 representing the desired parameter value"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:402
+#, python-brace-format
+msgid "[/strip/name *ssid* *name*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:403
+msgid "where *name* is a string for the desired name of the track"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:405
+msgid "Selected Strip Operations"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:406
+#, python-brace-format
+msgid "{#osc_select}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:408
+msgid ""
+"New for Ardour 5, A whole set of operations that work on the selected or "
+"expanded strip."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:411
+msgid ""
+"Selected strip operations are complex enough for their own page. Please "
+"read: [Selection Considerations in OSC.](@@osc58-selection-and-expansion-"
+"considerations) This is most important if more than one OSC surface is being"
+" used with Ardour."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:416
+msgid ""
+"There are two kinds of selection in OSC. GUI selection and local expansion. "
+"By default expansion follows selection."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:419
+msgid ""
+"GUI selection: Use */strip/select* to set. Selecting a strip in the GUI will"
+" set OSC surface select and the surface will set GUI selection as well."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:422
+msgid ""
+"Local expansion: Use */strip/expand* to expand a strip without changing "
+"overall selection. When /strip/expand is set to 0 or false, the select "
+"channel will go back to using the strip selected by the GUI. While expand is"
+" turned on, selecting a strip on the GUI does not select the OSC strip. "
+"Sending a /strip/select message will override the expand as if it had been "
+"set to false. Good for more than one OSC controller at a time."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:430
+#, python-brace-format
+msgid "[/strip/select *ssid* *y/n*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:432
+msgid ""
+"Where *y/n* = 1 for select. Sets both GUI select and strip to expanded mode."
+" (0 is ignored)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:432
+#, python-brace-format
+msgid "[/strip/expand *ssid* *y/n*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:433
+msgid ""
+"Where *y/n* = 1 for expanded mode. Sets only local strip to Expanded. "
+"Setting to 0 resets the expansion to follow selection."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:433
+#, python-brace-format
+msgid "[/select/expand *y/n*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:434
+msgid "Where *y/n* = 1 for expanded mode, 0 for Select mode."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:434
+#, python-brace-format
+msgid "[/select/hide *y/n*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:435
+#, python-brace-format
+msgid "[/select/name *strip_name*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:436
+#, python-brace-format
+msgid "[/select/comment *comment*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:437
+msgid ""
+"where *comment* is a string representing the desired comment for the strip"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:437
+#, python-brace-format
+msgid "[/select/group *group_name*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:438
+#, python-brace-format
+msgid "[/select/group/enable *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:439
+msgid ""
+"where *state* is an int representing the desired enable state of the group "
+"the selected strip is a part of"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:439
+#, python-brace-format
+msgid "[/select/group/gain *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:440
+msgid ""
+"where *state* is an int which sets the gain sharing of the group the strip "
+"belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
+"details"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:440
+#, python-brace-format
+msgid "[/select/group/relative *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:441
+msgid ""
+"where *state* is an int which sets relative state of thew group the strip "
+"belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
+"details"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:441
+#, python-brace-format
+msgid "[/select/group/mute *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:442
+msgid ""
+"where *state* is an int which sets the mute sharing of the group the strip "
+"belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
+"details"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:442
+#, python-brace-format
+msgid "[/select/group/solo *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:443
+msgid ""
+"where *state* is an int which sets the solo sharing of the group the strip "
+"belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
+"details"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:443
+#, python-brace-format
+msgid "[/select/group/recenable *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:444
+msgid ""
+"where *state* is an int which sets the recenable sharing of the group the "
+"strip belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for "
+"more details"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:444
+#, python-brace-format
+msgid "[/select/group/select *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:445
+msgid ""
+"where *state* is an int which sets the select sharing of the group the strip"
+" belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
+"details"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:445
+#, python-brace-format
+msgid "[/select/group/active *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:446
+msgid ""
+"where *state* is an int which sets the route active sharing of the group the"
+" strip belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for "
+"more details"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:446
+#, python-brace-format
+msgid "[/select/group/color *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:447
+msgid ""
+"where *state* is an int which sets the color sharing of the group the strip "
+"belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
+"details"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:447
+#, python-brace-format
+msgid "[/select/group/monitoring *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:448
+msgid ""
+"where *state* is an int which sets the monitoring sharing of the group the "
+"strip belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for "
+"more details"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:448
+#, python-brace-format
+msgid "[/select/recenable *y/n*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:449
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:451
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:452
+msgid "Where *y/n* is 1 for enabled and 0 for disabled"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:449
+#, python-brace-format
+msgid "[/select/record_safe *y/n*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:450
+msgid "Where *y/n* is 1 for safe and 0 for unlocked"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:450
+#, python-brace-format
+msgid "[/select/mute *y/n*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:451
+#, python-brace-format
+msgid "[/select/solo *y/n*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:452
+#, python-brace-format
+msgid "[/select/solo_iso *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:453
+#, python-brace-format
+msgid "[/select/solo_safe *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:454
+#, python-brace-format
+msgid "[/select/monitor_input *y/n*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:455
+msgid "Where *y/n* is 1 for monitor from input and 0 for auto"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:455
+#, python-brace-format
+msgid "[/select/monitor_disk *y/n*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:456
+msgid "Where *y/n* is 1 for monitor from disk and 0 for auto"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:456
+#, python-brace-format
+msgid "[/select/polarity *invert*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:457
+#, python-brace-format
+msgid "[/select/gain *gain*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:458
+msgid ""
+"Where *gain* is a float ranging from -193 to 6 representing the desired gain"
+" of the track in dB."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:458
+#, python-brace-format
+msgid "[/select/fader *position*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:459
+msgid ""
+"Where *position* is an float ranging from 0 to 1 representing the fader "
+"control position."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:459
+#, python-brace-format
+msgid "[/select/db_delta *delta*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:460
+msgid ""
+"where *delta* is a float that will increase or decrease the gain of the "
+"selected track by the amount of the delta. (Ardour 5.11+)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:460
+#, python-brace-format
+msgid "[/select/vca *name* *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:461
+msgid ""
+"where *name* is a string with the name of the VCA, and *state* is an int "
+"that determines if the named VCA will control this strip. (Ardour 6.0)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:461
+#, python-brace-format
+msgid "[/select/vca/toggle *name*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:462
+msgid ""
+"where *name* is a string with the name of the VCA. This toggles the use of "
+"the named vca with this strip. Any trailing \\\"\\[\\_\\]\\\" will be "
+"ignored. (Ardour 6.0)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:462
+#, python-brace-format
+msgid "[/select/spill]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:462
+msgid ""
+"show only strips this strip is grouped with or those that feed this bus or "
+"that this vca controls. See [Spill Strips](#osc_spill) for more details"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:463
+#, python-brace-format
+msgid "[/select/\\*/automation *mode*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:464
+#, python-brace-format
+msgid "[/select/\\*/touch *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:465
+#, python-brace-format
+msgid "[/select/trimdB *trim_db*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:466
+#, python-brace-format
+msgid "[/select/pan_stereo_position *position*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:467
+#, python-brace-format
+msgid "[/select/pan_stereo_width *width*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:468
+#, python-brace-format
+msgid "[/select/pan_elevation_position *position*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:469
+msgid ""
+"where *position* is a float ranging from 0 to 1 representing the desired pan"
+" elevation of the track"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:469
+#, python-brace-format
+msgid "[/select/pan_frontback_position *position*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:470
+msgid ""
+"where *position* is a float ranging from 0 to 1 representing the desired "
+"front to back position of the track"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:470
+#, python-brace-format
+msgid "[/select/pan_lfe_control *value*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:471
+msgid ""
+"where *value* is a float ranging from 0 to 1 representing the desired LFE "
+"control value for the track"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:471
+#, python-brace-format
+msgid "[/select/send_gain *sendid* *send_gain*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:472
+#, python-brace-format
+msgid "[/select/send_fader *sendid* *send_gain*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:473
+#, python-brace-format
+msgid "[/select/send_enable *sendid* *state*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:474
+#, python-brace-format
+msgid "[/select/send_page *delta*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:475
+msgid ""
+"where *delta* is an int or float selecting another send as a delta from the "
+"current send."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:477
+msgid ""
+"`/select/send_page` and `/select/plugin_page` may be used with a page up and"
+" page down switch by using a switch with a value of `1` for page up and a "
+"switch with a value of `-1` for page down. An encoder can be used as well. "
+"(these commands were added in Ardour version 5.10)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:482
+msgid "Selected Plugin Operations"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:483
+#, python-brace-format
+msgid "{#osc_plugins}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:485
+#, python-brace-format
+msgid ""
+"These operations control the selected plugin on the selected strip. Plugins "
+"and parameters are specified by their position in the list of plugins and "
+"controllable parameters. Parameters are paged to allow accessing all "
+"parameters on a surface with limited inputs, the plugin (parameter) page "
+"size is configured with [/set_surface]{.kbd .osc}."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:491
+msgid ""
+"When the selected strip is changed, the plugin in the same position in the "
+"newly selected strip is made the selected plugin (even if it is a different "
+"type of plugin). If the new strip has fewer plugins, the last plugin is "
+"selected. If the new strip has no plugins, no plugin is selected."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:499
+#, python-brace-format
+msgid "[/select/plugin *delta*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:499
+msgid ""
+"where *delta* is an int or float selecting another plugin as a delta from "
+"the currently selected plugin index."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:502
+#, python-brace-format
+msgid "[/select/plug_page *up_or_down*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:502
+msgid ""
+"where *up_or_down* is 1 for page up or -1 for page down (0 is ignored)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:505
+#, python-brace-format
+msgid "[/select/plugin/activate *y/n*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:505
+msgid ""
+"where *y/n* is 1 for activating and 0 for deactivating the selected plugin. "
+"(new Ardour 6.0)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:508
+#, python-brace-format
+msgid ""
+"[/select/plugin/parameter *piid* *paid* *value*]{.kbd .osc} "
+"[/select/plugin/parameter *paid* *value*]{.kbd .osc} "
+"[/select/plugin/parameter/*piid*/*paid* *value*]{.kbd .osc} "
+"[/select/plugin/parameter/*paid* *value*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:508
+msgid ""
+"where *piid* = nth plugin, *paid* = nth parameter and *value* is a float "
+"from 0 to 1. If *piid* is omitted, the currently selected plugin is used. "
+"Otherwise, the specified plugin is made the selected plugin and its "
+"parameter modified. Feedback messages omit the *piid* argument. The *paid* "
+"is normally passed as an argument (second form) but can be put in the path "
+"(last form) using the /set_surface/feedback state command. See [Calculating "
+"Feedback and Strip-types Values.](@@osc58-feedback-and-strip-types-"
+"values#feedback)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:522
+#, python-brace-format
+msgid ""
+"The *paid* argument is specified as a 1-based index into the list of "
+"*controllable* parameters only (as specified by the controllable flag in the"
+" [[/strip/plugin/descriptor]{.kbd .osc} query message](@@osc58-querying-"
+"ardour), skipping non-controllable-only parameters)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:528
+msgid "Using groups with strip and select (new for Ardour 6.0)"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:529
+#, python-brace-format
+msgid "{#osc_groups}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:531
+#, python-brace-format
+msgid ""
+"No grouping will occur unless `use_group` is set either by using "
+"[/set_surface/strip_types]{.kbd .osc} with the use groups bit set or by "
+"using [/use_group i 1]{.kbd .osc}."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:535
+#, python-brace-format
+msgid ""
+"The result for [/strip/group]{.kbd .osc} or [/select/group]{.kbd .osc} is "
+"determined by the parameter passed in the command and the current group and "
+"available list of groups. The group name the control surface sends may be:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:540
+msgid ""
+"\\\"none\\\", \\\"\\\" or \\\" \\\" will remove this strip from this group. "
+"If this was the only strip in this group, the group is deleted. Some OSC "
+"controllers have trouble sending an empty string and a list of groups "
+"contains \\\"none\\\" as well so a dropdown can just send a text item and "
+"work."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:545
+msgid ""
+"The name of a group this strip does not belong to will remove this strip "
+"from it\\'s current group and add it to the named group. If this strip was "
+"the only strip in the group it was removed from, that group will be deleted."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:549
+msgid ""
+"An unused name when this strip is not part of a group will create a new "
+"group with the group name sent and add this strip to that group"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:551
+msgid ""
+"An unused name when this strip is already a part of a group will rename this"
+" group to the name sent."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:554
+msgid ""
+"To create a new group from a strip that is already joined to a group, the "
+"strip must first remove itself from the current group."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:557
+msgid "Spill Strips"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:558
+#, python-brace-format
+msgid "{#osc_spill}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:560
+#, python-brace-format
+msgid "[/select/spill]{.kbd .osc} or [/strip/spill]{.kbd .osc} will:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:562
+msgid ""
+"set the current set of strips in use to include only the strips that are a "
+"part of the group the strip is a part of so long as that strip is a track."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:565
+msgid ""
+"set the current set of strips to the set of strips that feed this strip if "
+"it is a bus. In the case where this strip is being fed by sends rather than "
+"strip outputs, the strips that feed this bus will have their names set to "
+"the name of the strip with *-send* appended to it and the fader, pan and "
+"mute will control the send rather than the strip. The other strip controls "
+"will be disabled in this mode. This only happens when the strip that calls "
+"spill is a bus. In the case where a strip that is part of a group is chosen "
+"as above where the group all sends to a common bus this will not happen. "
+"This can be useful for a group that uses \\\"Add New Aux Bus\\\" to switch "
+"from sends to faders."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:576
+msgid ""
+"set the current set of strips to the set of strips that are controlled by "
+"the VCA if this strip is a VCA."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:579
+msgid ""
+"spill/group, spill/bus or spill/vca can also be used to force the type of "
+"spilling that is done. This may be useful if the strip is a bus that is a "
+"part of a group and the group variation is required."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:583
+msgid ""
+"In all cases, if there is a bus or VCA attached to the group of strips it "
+"will be included as well."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:586
+#, python-brace-format
+msgid ""
+"What is less obvious, is how to return to the normal set of strips. There "
+"are a number of ways of doing so depending on the operator\\'s wishes. The "
+"most obvious way is to use [/set_surface/strip_types]{.kbd .osc} to set the "
+"strip list as desired. It is expected that a control surface may have more "
+"than one strip types button in any case to see only inputs or only busses "
+"etc and of course one to give a full mix. Another option is to reselect the "
+"custom set of strips with [/strip/custom/mode *mode*]{.kbd .osc}."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:595
+msgid "Controlling plugins"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:596
+#, python-brace-format
+msgid "{#osc_plugins_details}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:598
+msgid "Menu actions"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:599
+#, python-brace-format
+msgid "{#osc_menu}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:601
+msgid ""
+"Every single menu item in Ardour\\'s GUI is accessible via OSC. There is a "
+"single common syntax to trigger the action as if it was selected with the "
+"mouse (or keyboard):"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:605
+#, python-brace-format
+msgid "[/access_action *action_name*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:607
+msgid ""
+"As of Ardour 5.9, *access_action* can be inlined for control surfaces that "
+"are unable to send string parameters. The *action_name* is composed of a "
+"group and an action in the form of *Group/action* which fits very well as an"
+" OSC path extension:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:612
+#, python-brace-format
+msgid "[/access_action/*Group/action* *key_pressed*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:614
+msgid ""
+"The key_pressed is optional, but if present is a float 1 or 0 where the "
+"command is ignored if key_pressed is 0."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:617
+msgid ""
+"Some of the Menu Actions duplicate other OSC commands. In all cases it is "
+"better to use the OSC commands rather than the Menu Actions if possible as "
+"the OSC commands are more direct."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:621
+msgid ""
+"The [list of actions](@@list-of-menu-actions) shows all available values of "
+"*action-name* for Ardour."
+msgstr ""

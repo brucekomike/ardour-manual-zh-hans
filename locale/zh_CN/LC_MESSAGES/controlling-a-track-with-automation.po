@@ -1,0 +1,221 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:1
+msgid "Controlling a Track with Automation"
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:7
+#, python-brace-format
+msgid ""
+"A parameter on a given track can be automated by clicking on the track\\'s "
+"[A]{.kbd .menu} button and selecting a parameter to control from the menu "
+"that appears. The same menu is displayed in the [Automation]{.kbd .menu} "
+"submenu in track\\'s [right]{.kbd .mouse}-click menu."
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:13
+msgid ""
+"Once a parameter has been selected, an automation lane for that parameter "
+"will appear beneath the track. The lane thus shown will be empty; from here "
+"an automation curve must be defined."
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:17
+#, python-brace-format
+msgid ""
+"If the height of the automation lane is too small to see all of its "
+"controls, the height can be increased by [left]{.kbd .mouse}-clicking on the"
+" bottom border of the lane and dragging it down."
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:21
+msgid "There are three ways to define an automation curve:"
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:23
+#, python-brace-format
+msgid "Recording it using [Write]{.kbd .menu} mode"
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:24
+#, python-brace-format
+msgid "Recording it using [Touch]{.kbd .menu} mode"
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:25
+msgid "Drawing it using the mouse"
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:27
+msgid "Recording an Automation Curve Using Write Mode"
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:29
+#, python-brace-format
+msgid ""
+"To create an automation curve using [Write]{.kbd .menu} mode, first set the "
+"lane\\'s mode selector to [Write]{.kbd .menu}, then set the playhead to the "
+"position where the automation curve should start, then set the transport to "
+"play. While the playhead is moving, Ardour will continuously record any "
+"changes made with the lane\\'s fader. Even if no changes are made to the "
+"fader, they will overwrite anything that existed in the lane where the "
+"playhead is moving. When the desired automation curve has been recorded, "
+"stop the transport."
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:38
+#, python-brace-format
+msgid ""
+"After the transport is stopped, the lane\\'s mode selector will "
+"automatically switch to [Touch]{.kbd .menu} mode---it is generally a bad "
+"idea to leave an automation lane in [Write]{.kbd .menu} mode, as it is a "
+"destructive operation that makes it easy to inadvertently overwrite existing"
+" automation curves."
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:44
+msgid "Recording an Automation Curve Using Touch Mode"
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:45
+#, python-brace-format
+msgid "{#track-automation-record-curve}"
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:47
+#, python-brace-format
+msgid ""
+"Creating an automation curve using [Touch]{.kbd .menu} mode is similar to "
+"the method employed in creating one using [Write]{.kbd .menu} mode; the only"
+" difference is that changes are written to the automation curve *only* when "
+"the lane\\'s fader is moved---at all other times, whatever was in the "
+"automation curve will remain as it was."
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:53
+#, python-brace-format
+msgid ""
+"[Touch]{.kbd .menu} mode is useful when only small parts of the automation "
+"curve need touching up versus [Write]{.kbd .menu} mode, which is usually "
+"used to create the automation curve in the first place."
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:57
+msgid "Drawing an Automation Curve Using the Mouse"
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:58
+#, python-brace-format
+msgid "{#track-automation-draw-curve}"
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:60
+#, python-brace-format
+msgid ""
+"In [[Draw]{.dfn} mode](@@toolbox), [control points]{.dfn} can be entered in "
+"the automation lane in multiple ways."
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:63
+#, python-brace-format
+msgid ""
+"By [left]{.kbd .mouse}-clicking in the lane at a point where there is no "
+"existing control point. Once added, a control point can be [left]{.kbd "
+".mouse}-clicked and dragged to any desired location. Hovering over a control"
+" point will show its current value. **Warning:** creating a verbose "
+"automation with many control points can cause some plugins to overuse "
+"available system resources."
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:69
+#, python-brace-format
+msgid ""
+"By [left]{.kbd .mouse}-clicking in the lane and drawing a free line from "
+"left to right."
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:71
+#, python-brace-format
+msgid ""
+"By pressing [Ctrl]{.kbd}, then pressing [left]{.kbd .mouse} in the lane and "
+"moving the mouse pointer from left to right or from right to left to preview"
+" a line segment, then releasing the mouse button to complete the action."
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:76
+#, python-brace-format
+msgid ""
+"It\\'s possible to combine free and straight lines in one go by pressing "
+"[Ctrl]{.kbd} for when you need a straight line and releasing the button when"
+" you\\'re done drawing a straight line segment."
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:80
+msgid "Controlling the Track"
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:81
+#, python-brace-format
+msgid "{#track-automation-controlling-track}"
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:83
+#, python-brace-format
+msgid ""
+"Once an automation curve has been defined through any of the methods "
+"outlined above, the track won\\'t do anything with it until the lane that "
+"the curve was defined in is set to [Play]{.kbd .menu} mode. Then, during "
+"playback, as the playhead moves through the automation curve, the lane\\'s "
+"control will move in accord with the curve."
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:89
+#, python-brace-format
+msgid ""
+"The lane\\'s fader will *not* be responsive to manual input while it is in "
+"[Play]{.kbd .menu} mode."
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:92
+msgid "Removing Automation"
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:93
+#, python-brace-format
+msgid "{#track-automation-removing}"
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:95
+#, python-brace-format
+msgid ""
+"To remove a control point, [left]{.kbd .mouse}-click it and press "
+"[Delete]{.kbd}, or []{.kbd .mod3n} [right]{.kbd .mouse}-click on it."
+msgstr ""
+
+#: ../../../docs/source/controlling-a-track-with-automation.md:103
+#, python-brace-format
+msgid ""
+"Clearing the entire automation lane is done by [right]{.kbd .mouse}-clicking"
+" on the lane to be cleared, and selecting [Clear]{.kbd .menu} from the menu "
+"that appears."
+msgstr ""

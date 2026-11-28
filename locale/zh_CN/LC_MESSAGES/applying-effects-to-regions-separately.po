@@ -1,0 +1,125 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:1
+msgid "Applying effects to regions separately"
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:6
+msgid ""
+"With Ardour, it\\'s possible to apply effects to separate regions rather "
+"than entire tracks. The effect and its automation remain with the region, "
+"even when it is moved around on the timeline."
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:10
+msgid ""
+"Applying effects directly to regions on the timeline is convenient for many "
+"workflows. The given effect is rendered into memory and does not add any "
+"additional DSP load during playback."
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:14
+#, python-brace-format
+msgid ""
+"The controls for region FX are available in the bottom pane when it\\'s "
+"enabled and the region properties dialog ([Region \\> Properties]{.kbd "
+".menu} in the menu)."
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:18
+msgid "Adding a region effect"
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:20
+msgid ""
+"To add a new region effect, right-click in the processor box of the Region "
+"Properties dialog or bottom pane, then select an effect from the list or use"
+" Plugin Selector."
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:24
+#, python-brace-format
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/region-"
+"fx-add.png){alt=\"Adding region effects\" width=\"75%\"}"
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:26
+msgid "The selected effect will be added to the processor box:"
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:28
+#, python-brace-format
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/region-"
+"fx-added-fx.png){alt=\"Added region effect\" width=\"50%\"}"
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:31
+msgid "Editing a region effect"
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:33
+msgid ""
+"To edit the effect parameters, double-click its name in the processor box."
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:36
+msgid "Reordering region effects"
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:38
+msgid ""
+"To reorder region effects, pick and effect in the processor box, then drag "
+"and drop it to the desired position."
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:41
+msgid "Removing a region effect"
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:43
+#, python-brace-format
+msgid ""
+"To remove a region effect, right-click on its name in the processor box and "
+"select [Delete]{.kbd .menu} in the menu."
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:46
+msgid "Selecting region line"
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:48
+msgid ""
+"Ardour defaults to displaying the gain automation line in the Internal Edit "
+"mode. To choose an effect parameter instead, click on the Region Line drop-"
+"down list in the Region Properties dialog, select an effect, then a "
+"parameter."
+msgstr ""
+
+#: ../../../docs/source/applying-effects-to-regions-separately.md:53
+#, python-brace-format
+msgid ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/region-"
+"fx-region-line.png){alt=\"Region line\" width=\"50%\"}"
+msgstr ""

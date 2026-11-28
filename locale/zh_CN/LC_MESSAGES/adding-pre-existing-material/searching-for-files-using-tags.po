@@ -1,0 +1,85 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:1
+msgid "Searching for Files Using Tags"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:2
+#, python-brace-format
+msgid ""
+"A [tag]{.dfn} is bit of information, or metadata, that is associated with a "
+"data file. Specifically, tags are texts, keywords or terms that have some "
+"relevance to a particular sound file. Ardour can store these tags in a "
+"searchable [database]{.dfn} so that they can quickly be searched for to "
+"retrieve sounds based on the tags that have been assigned to them."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:9
+#, python-brace-format
+msgid ""
+"For example if the term [120bpm]{.kbd .input} has been assigned to a sound, "
+"search later for this tag will make the file appear in the search list. Tags"
+" are independent of the filename or anything else about the file. Tags, and "
+"the file paths that they are associated with, are stored in a file called "
+"`sfdb`{.sample} in the Ardour user folder."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:15
+msgid "Creating and adding tags"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:17
+#, python-brace-format
+msgid ""
+"Adding tags to a given file is done by opening the [Session \\> Import]{.kbd"
+" .menu} dialog, selecting the file in the browser, and typing new tags into "
+"the tag area in the soundfile information box on the right."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:22
+msgid ""
+"Tags are stored when the input box loses focus, there is no need to "
+"explicitly save them."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:25
+#, python-brace-format
+msgid ""
+"To have more than one tag for a file, new tags can either be added on new "
+"lines (meaning the [Enter]{.kbd} key is pressed between two tags) or they "
+"can be separated from the previous ones by a comma ([,]{.kbd .input}), with "
+"or without spaces."
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:30
+msgid "Searching for files by tag"
+msgstr ""
+
+#: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:32
+#, python-brace-format
+msgid ""
+"Searching for specific tags is done in the [Search Tags]{.kbd .menu} tab of "
+"the same dialog. Files which have been tagged with the relevant terms will "
+"appear in the results window. Selected files can be auditioned and marked "
+"with additional tags if required."
+msgstr ""

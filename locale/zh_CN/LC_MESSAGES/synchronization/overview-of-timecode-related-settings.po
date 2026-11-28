@@ -1,0 +1,248 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:1
+msgid "Overview of all Timecode related settings"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:2
+msgid "Timecode settings are accessed from the menu in three places:"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:4
+#, python-brace-format
+msgid "[Session \\> Properties \\> Timecode]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:5
+#, python-brace-format
+msgid "[Edit \\> Preferences \\> Transport]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:6
+#, python-brace-format
+msgid "[Edit \\> Preferences \\> MIDI]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:8
+msgid "Timecode Settings"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:9
+#, python-brace-format
+msgid "{#tc-settings}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:11
+#, python-brace-format
+msgid "[Timecode frames-per-second]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:11
+msgid ""
+"Configure timecode frames-per-second (23.976, 24, 24.975, 25, 29.97, 29.97 "
+"drop, 30, 30 drop, 59.94, 60). Note that all fractional framerates are "
+"actually fps\\*(1000.0/1001.0)."
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:11
+#, python-brace-format
+msgid "[Pull up/down]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:11
+msgid ""
+"Video pull-up modes change the effective samplerate of Ardour to allow for "
+"changing a film soundtrack from one frame rate to another. See "
+"[Telecine](http://en.wikipedia.org/wiki/Telecine)"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:14
+#, python-brace-format
+msgid "[Slave Timecode offset]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:14
+msgid "The specified offset is added to the received timecode (MTC or LTC)."
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:14
+#, python-brace-format
+msgid "[Timecode Generator offset]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:14
+msgid ""
+"Specify an offset which is added to the generated timecode (so far only "
+"LTC)."
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:14
+#, python-brace-format
+msgid "[JACK Time Master]{.kbd .option}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:14
+msgid "Provide Bar|Beat|Tick and other information to JACK."
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:19
+msgid "These settings are session specific."
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:21
+msgid "Transport Preferences"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:22
+#, python-brace-format
+msgid "{#transports-prefs}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:24
+#, python-brace-format
+msgid "[External timecode source]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:24
+msgid "Select timecode source: JACK, LTC, MTC, MIDI Clock"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:24
+#, python-brace-format
+msgid "[Match session video frame rate to external timecode]{.kbd .option}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:24
+msgid ""
+"This option controls the value of the video frame rate *while chasing* an "
+"external timecode source. When enabled, the session video frame rate will be"
+" changed to match that of the selected external timecode source. When "
+"disabled, the session video frame rate will not be changed to match that of "
+"the selected external timecode source. Instead the frame rate indication in "
+"the main clock will flash red and Ardour will convert between the external "
+"timecode standard and the session standard."
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
+#, python-brace-format
+msgid "[External timecode is sync locked]{.kbd .option}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
+msgid ""
+"Indicates that the selected external timecode source shares sync (Black & "
+"Burst, Wordclock, etc) with the audio interface."
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
+#, python-brace-format
+msgid "[Lock to 29.9700 fps instead of 30000/1001]{.kbd .option}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
+msgid ""
+"The external timecode source is assumed to use 29.97 fps instead of "
+"30000/1001. SMPTE 12M-1999 specifies 29.97df as 30000/1001. The spec further"
+" mentions that drop-frame timecode has an accumulated error of -86ms over a "
+"24-hour period. Drop-frame timecode would compensate exactly for a NTSC "
+"color frame rate of 30 \\* 0.9990 (ie 29.970000). That is not the actual "
+"rate. However, some vendors use that rate---despite it being against the "
+"specs---because the variant of using exactly 29.97 fps has zero timecode "
+"drift."
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
+#, python-brace-format
+msgid "[LTC incoming port]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
+msgid "Offers a session agnostic way to retain the LTC port connection."
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
+#, python-brace-format
+msgid "[Enable LTC generator]{.kbd .option}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
+msgid "Does just what it says."
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
+#, python-brace-format
+msgid "[Send LTC while stopped]{.kbd .option}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
+msgid ""
+"Enable to continue to send LTC information even when the transport "
+"(playhead) is not moving. This mode is intended to drive analog tape "
+"machines which unspool the tape if no LTC timecode is received."
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
+#, python-brace-format
+msgid "[LTC generator level]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
+msgid ""
+"Specify the Peak Volume of the generated LTC signal in dbFS. A good value is"
+" 0 dBu (which is -18 dbFS in an EBU calibrated system)."
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:35
+msgid "These settings are common to all sessions."
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:37
+msgid "MIDI Preferences"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:38
+#, python-brace-format
+msgid "{#midi-prefs}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:40
+#, python-brace-format
+msgid "[Send MIDI Timecode]{.kbd .option}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:40
+msgid "Enable MTC generator"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:40
+#, python-brace-format
+msgid "[Send MIDI Clock]{.kbd .option}"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:40
+msgid "Enable MIDI Clock generator"
+msgstr ""
+
+#: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:45
+msgid "These settings are also common to all sessions."
+msgstr ""

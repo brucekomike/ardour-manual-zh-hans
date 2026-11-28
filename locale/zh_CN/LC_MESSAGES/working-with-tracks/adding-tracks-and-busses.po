@@ -1,0 +1,175 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:1
+msgid "Adding Tracks, Busses and VCAs"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:8
+msgid "A track, bus or VCA can be added to a session by either:"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:10
+#, python-brace-format
+msgid "Choosing [Track \\> Add Track, Bus or VCA...]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:11
+#, python-brace-format
+msgid ""
+"[Right]{.kbd .mouse}-clicking in an empty part of the track controls area"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:13
+#, python-brace-format
+msgid ""
+"Clicking the [Plus (+)]{.kbd .menu} button underneath the list of tracks in "
+"the mixer"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:16
+msgid "Any of these actions will open the Add Track/Bus/VCA dialog."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:18
+#, python-brace-format
+msgid ""
+"The list of available track templates (both factory and user-created ones) "
+"in the left panel allows for choosing the [track\\'s type](@@track-types) "
+"(e.g. Audio, MIDI, bus, VCA, etc.). Some templates can do even more, like "
+"the factory-provided [Live Band]{.kbd .menu} that automatically creates a "
+"typical number of tracks for a common band setup. See [New "
+"Session](@@newopen-session-dialog) for more information about templates."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:26
+msgid "Any template can be fine-tuned using the controls in the dialog:"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:28
+msgid "Add"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:28
+msgid "Selects the number of tracks, busses or VCAs to create."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:28
+msgid "Name"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:28
+msgid ""
+"Defines the name of the new track. If multiple tracks are to be created, or "
+"if a track with the same name already exists, a space and number will be "
+"appended to the end (e.g.: Audio 1, Audio 2...)."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:28
+msgid "Configuration"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:28
+#, python-brace-format
+msgid ""
+"This menu allows choosing from a number of routing templates, which "
+"determines the number of input ports and optionally contains plugins and "
+"other mixer strip configurations. The most common choices here are *Mono* "
+"and *Stereo*. When the *Custom* option is selected, upon clicking "
+"[Add]{.kbd}, Ardour will ask for the number of channels to initiate a new "
+"audio track, bus, or foldback bus with."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:32
+msgid "Instrument"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:32
+msgid ""
+"This option is only available for MIDI tracks and busses and allows the "
+"selection of a default instrument from the list of available plugins."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:32
+msgid "Group"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:32
+msgid ""
+"Tracks and busses can be assigned to groups so that a selected range of "
+"operations are applied to all members of the group at the same time "
+"(selecting record enable, or editing, for example). This option assigns the "
+"new track/bus to an existing group, or creates a new group."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:32
+msgid "Pin Mode"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:32
+msgid ""
+"Defines how the number of output responds to adding a plugin with a "
+"different number of outputs than the track itself. In *Strict I/O* mode, "
+"plugins cannot alter the track\\'s channel count, while in *Flexible I/O* "
+"mode, it will automatically adapt to the I/O of its plugins. See [Signal "
+"flow](@@trackbus-signal-flow) for details."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:35
+msgid "Position"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:35
+msgid ""
+"Defines where in the track list is the track created. The default is *Last*,"
+" i.e. after all the tracks and busses, and can also be *First*, *Before "
+"Selection* (to place it just above the selected track) or *After selection*."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:38
+#, python-brace-format
+msgid ""
+"Multiple tracks of different types can be created by using the [Add selected"
+" items (and leave dialog open)]{.kbd .menu} button, which, when used in "
+"conjunction with the [Add]{.kbd .menu} field, allows for a very fast and "
+"efficient way to create an initial track setup."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:43
+msgid ""
+"New tracks appear in both the editor and mixer windows. The editor window "
+"shows the timeline, with any recorded data, and the mixer shows just the "
+"processor elements of the track (its plugins, fader, etc)."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:47
+msgid "Removing Tracks and Busses"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:49
+#, python-brace-format
+msgid ""
+"[Removing]{.dfn} tracks and busses is done by selecting them, [right]{.kbd "
+".mouse}-clicking and choosing [Remove]{.kbd .menu} from the menu. A warning "
+"dialog will ask for confirmation as track removal cannot be undone; this "
+"option should be used with care!"
+msgstr ""

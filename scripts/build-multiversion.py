@@ -83,6 +83,79 @@ def build_version(
         render_source(version, source, output, base_path, languages, gettext_only)
 
 
+def write_landing_page(output: Path, versions: list[dict[str, str]]) -> None:
+    output.mkdir(parents=True, exist_ok=True)
+    default_version = next(
+        (item for item in versions if item["slug"] == "latest"), versions[0]
+    )
+    redirect_prefix = json.dumps(f"{default_version['slug']}/").replace("<", "\\u003c")
+    version_rows = []
+    for version in versions:
+        slug = html.escape(version["slug"], quote=True)
+        title = html.escape(version["title"])
+        language_links = " ".join(
+            f'<a href="{slug}/{locale}/index.html">{label}</a>'
+            for locale, label in (("en", "English"), ("zh_CN", "简体中文"))
+        )
+        version_rows.append(
+            f"<tr><th scope=\"row\">{title}</th><td>{language_links}</td></tr>"
+        )
+
+    landing_page = f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ardour Manual — choose a version</title>
+  <style>
+    body {{ font: 16px/1.5 system-ui, sans-serif; margin: 3rem auto; max-width: 52rem; padding: 0 1.25rem; }}
+    table {{ border-collapse: collapse; width: 100%; }}
+    th, td {{ border-bottom: 1px solid #bbb; padding: .8rem; text-align: left; }}
+    td a {{ margin-right: 1.25rem; }}
+  </style>
+</head>
+<body>
+  <h1>Ardour Manual</h1>
+  <p>Select the manual version and language to open. This page lists the versions included in this build.</p>
+  <table>
+    <thead><tr><th scope="col">Version</th><th scope="col">Language</th></tr></thead>
+    <tbody>{''.join(version_rows)}</tbody>
+  </table>
+  <script>
+    (() => {{
+      const languages = navigator.languages?.length
+        ? navigator.languages
+        : [navigator.language || ""];
+      let destinationLanguage = "en";
+
+      for (const language of languages) {{
+        const parts = language.replaceAll("_", "-").toLowerCase().split("-");
+        if (parts[0] === "en") {{
+          destinationLanguage = "en";
+          break;
+        }}
+        if (parts[0] !== "zh") continue;
+
+        const script = parts.find((part) => part === "hans" || part === "hant");
+        const region = parts.slice(1).find((part) => /^[a-z]{{2}}$/.test(part));
+        if (script === "hant" || (!script && ["tw", "hk", "mo"].includes(region))) {{
+          continue;
+        }}
+        if (script === "hans" || !region || ["cn", "sg", "my"].includes(region)) {{
+          destinationLanguage = "zh_CN";
+          break;
+        }}
+      }}
+
+      window.location.replace({redirect_prefix} + destinationLanguage + "/index.html");
+    }})();
+  </script>
+</body>
+</html>
+"""
+    (output / "index.html").write_text(landing_page, encoding="utf-8")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "build" / "site")
@@ -116,43 +189,7 @@ def main() -> int:
         )
 
     if not args.gettext_only:
-        output.mkdir(parents=True, exist_ok=True)
-        version_rows = []
-        for version in versions:
-            slug = html.escape(version["slug"], quote=True)
-            title = html.escape(version["title"])
-            language_links = " ".join(
-                f'<a href="{slug}/{locale}/index.html">{label}</a>'
-                for locale, label in (("en", "English"), ("zh_CN", "简体中文"))
-            )
-            version_rows.append(
-                f"<tr><th scope=\"row\">{title}</th><td>{language_links}</td></tr>"
-            )
-
-        landing_page = f"""<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ardour Manual — choose a version</title>
-  <style>
-    body {{ font: 16px/1.5 system-ui, sans-serif; margin: 3rem auto; max-width: 52rem; padding: 0 1.25rem; }}
-    table {{ border-collapse: collapse; width: 100%; }}
-    th, td {{ border-bottom: 1px solid #bbb; padding: .8rem; text-align: left; }}
-    td a {{ margin-right: 1.25rem; }}
-  </style>
-</head>
-<body>
-  <h1>Ardour Manual</h1>
-  <p>Select the manual version and language to open. This page lists the versions included in this build.</p>
-  <table>
-    <thead><tr><th scope="col">Version</th><th scope="col">Language</th></tr></thead>
-    <tbody>{''.join(version_rows)}</tbody>
-  </table>
-</body>
-</html>
-"""
-        (output / "index.html").write_text(landing_page, encoding="utf-8")
+        write_landing_page(output, versions)
     return 0
 
 

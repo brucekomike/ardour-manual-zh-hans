@@ -1,0 +1,157 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:1
+msgid "Cleaning Up Sessions"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:2
+#, python-brace-format
+msgid ""
+"Recording and editing any serious session might leave the session with some "
+"unused or misplaced files here and there. Ardour can help deal with this "
+"clutter thanks to the tools located in the [Session \\> Clean-up]{.kbd "
+".menu} menu."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:7
+msgid "Bring all media into session folder"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:8
+#, python-brace-format
+msgid "{#bring_all_media_into_session_folder}"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:10
+#, python-brace-format
+msgid ""
+"When [importing media files](@@adding-pre-existing-material), if the [Copy "
+"files to session]{.kbd .option} has not been checked, Ardour uses the source"
+" file from its original destination, which can help avoiding file "
+"duplication. Nevertheless, when the session needs to be archived or "
+"transferred to another computer, moving the session folder will not move "
+"those *external* files as they are not in the folder, as seen in [Backup and"
+" sharing of sessions](@@backup-and-sharing-of-sessions)."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:18
+#, python-brace-format
+msgid ""
+"Using the [Bring all media into session folder]{.kbd .menu} menu ensures "
+"that all media files used in the session are located inside the session\\'s "
+"folder, hence avoiding any missing files when copied."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:22
+msgid "Reset Peak Files"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:23
+#, python-brace-format
+msgid "{#reset_peak_files}"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:25
+msgid ""
+"Ardour represents audio waveforms with peak files, that are graphical images"
+" generated from the sound files. This generation can be time and CPU "
+"consuming, so it uses a cache of the generated images to speed up the "
+"display process. To watch for files modification, Ardour relies on the file-"
+"modification time. If an external file is embedded in the session and that "
+"file changes, but the system-clock is skewed or it is stored on an external "
+"USB disk (VFAT), Ardour can\\'t know the change happened, and will still use"
+" its deprecated peak files."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:34
+#, python-brace-format
+msgid ""
+"Using the [Reset Peak Files]{.kbd .menu} menu allows to reset this cache, "
+"which frees up disk space, and forces the re-creation of the peak files used"
+" in the session. It can prove useful if some waveforms are not used anymore,"
+" or if a graphical or time glitch happens."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:39
+msgid "Clean-up Unused Sources..."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:40
+#, python-brace-format
+msgid "{#clean_up_unused_sources}"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:42
+msgid ""
+"Recording usually leaves a lot of unused takes behind, be it in midi or "
+"audio form, that can clutter the Region List, and eat up a lot of hard drive"
+" space. While its generally a good practice to keep as many things as "
+"possible while recording, when transferring or archiving the session, some "
+"clean up can help a lot in reducing the sessions clutter and size."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:48
+#, python-brace-format
+msgid ""
+"Selecting [Clean-up Unused Sources...]{.kbd .menu} will force Ardour to "
+"detect those unused waveforms by looking for unused regions, and (through a "
+"prompt) for unused playlists. The media files will not be destroyed, though."
+" At this stage, they are just copied in a particular place of the session "
+"path (namely, in the `dead sounds/` sub-folder)."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:54
+msgid "Flush Wastebasket"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:55
+#, python-brace-format
+msgid "{#flush_wastebasket}"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:57
+#, python-brace-format
+msgid ""
+"Although Ardour is a *non-destructive* audio-editor, it allows for a very "
+"careful destruction of unused media materials. This function is closely "
+"linked to the previous one. When the unused sources have been cleaned up and"
+" quarantined, the [Flush Wastebasket]{.kbd .menu} menu will allow for their "
+"physical destruction."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:63
+msgid ""
+"As a safeguarding mechanism though, Flushing the wastebasket in impossible "
+"in the same working session as the Cleaning up of unused sources: the user "
+"needs to close the session and reload it before flushing. It allows to test "
+"the playback of the session and ensure both that Ardour did not commit any "
+"mistake (unlikely, but better safe than sorry), and that the user is "
+"absolutely sure of what he does."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/cleaning_up.md:70
+msgid ""
+"All media destroyed this way is not sent to the system\\'s *trash can* but "
+"permanently deleted. If a file is mistakenly destroyed this way, the user "
+"will have to rely on data recovery techniques to try getting it back."
+msgstr ""

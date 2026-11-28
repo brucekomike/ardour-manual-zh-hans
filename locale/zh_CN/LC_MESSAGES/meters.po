@@ -1,0 +1,343 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/meters.md:1
+msgid "Metering in Ardour"
+msgstr ""
+
+#: ../../../docs/source/meters.md:2
+msgid "Introduction"
+msgstr ""
+
+#: ../../../docs/source/meters.md:4
+msgid ""
+"An engineer reading and using audio level meters compares to a musician "
+"reading or writing sheet-music. Just like there are virtuoso musicians who "
+"can\\'t read a single note, there are great sound-engineers who just go by "
+"their ears and produce great mixes and masters without ever looking at a "
+"single meter."
+msgstr ""
+
+#: ../../../docs/source/meters.md:10
+msgid ""
+"Yet, in order to work in or with the broadcast industry, it is usually "
+"unavoidable to use meters."
+msgstr ""
+
+#: ../../../docs/source/meters.md:13
+msgid ""
+"Audio level meters are very powerful tools that are useful in every part of "
+"the entire production chain:"
+msgstr ""
+
+#: ../../../docs/source/meters.md:16
+#, python-brace-format
+msgid ""
+"When tracking, meters are used to ensure that the input signal does not "
+"[overload]{.dfn} and maintains reasonable [headroom]{.dfn}."
+msgstr ""
+
+#: ../../../docs/source/meters.md:18
+#, python-brace-format
+msgid ""
+"Meters offer a [quick visual indication]{.dfn} of an activity when working "
+"with a large number of tracks."
+msgstr ""
+
+#: ../../../docs/source/meters.md:20
+#, python-brace-format
+msgid ""
+"During mixing, meters provide an rough estimate of the [loudness]{.dfn} of "
+"each track."
+msgstr ""
+
+#: ../../../docs/source/meters.md:22
+#, python-brace-format
+msgid ""
+"At the mastering stage, meters are used to check compliance with upstream "
+"[level]{.dfn} and [loudness standards]{.dfn} and to optimize the [loudness "
+"range]{.dfn} for a given medium."
+msgstr ""
+
+#: ../../../docs/source/meters.md:26
+msgid "Meter Types"
+msgstr ""
+
+#: ../../../docs/source/meters.md:28
+msgid ""
+"A general treatise on metering is beyond the scope of this manual. It is a "
+"complex subject with a history... For background information and further "
+"reading we recommend:"
+msgstr ""
+
+#: ../../../docs/source/meters.md:32
+msgid ""
+"[How To Make Better Recordings in the 21st Century---An Integrated Approach "
+"to Metering, Monitoring, and Leveling Practices](http://www.digido.com/how-"
+"to-make-better-recordings-part-2.html) by Bob Katz. Has a good historic "
+"overview of meters and motivates the K-meter"
+msgstr ""
+
+#: ../../../docs/source/meters.md:37
+msgid ""
+"[Wikipedia: Peak programme "
+"meter](https://en.wikipedia.org/wiki/Peak_programme_meter#Table_of_characteristics)---overview"
+" of meter types."
+msgstr ""
+
+#: ../../../docs/source/meters.md:40
+msgid ""
+"\\\"Audio Metering: Measurements, Standards and Practice\\\", by Eddy "
+"Brixen. ISBN: 0240814673"
+msgstr ""
+
+#: ../../../docs/source/meters.md:42
+msgid "\\\"Art of Digital Audio\\\", by John Watkinson. ISBN: 0240515870"
+msgstr ""
+
+#: ../../../docs/source/meters.md:44
+msgid ""
+"There are different metering standards, most of which are available in "
+"Ardour. In short:"
+msgstr ""
+
+#: ../../../docs/source/meters.md:49
+msgid "Digital peak-meter"
+msgstr ""
+
+#: ../../../docs/source/meters.md:49
+msgid ""
+"A [Digital Peak Meter]{.dfn} displays the absolute maximum signal of the raw"
+" audio PCM signal (for a given time). It is commonly used when tracking to "
+"make sure the recorded audio never clips. To that end, DPMs are always "
+"calibrated to 0 [dBFS]{.abbr title=\"DeciBel Full"
+msgstr ""
+
+#: ../../../docs/source/meters.md:54
+msgid "Scale\"}, or the maximum level that can be represented"
+msgstr ""
+
+#: ../../../docs/source/meters.md:55
+#, python-brace-format
+msgid ""
+"digitally in a given system. This value has no musical reason whatsoever and"
+" depends only on the properties of the signal chain or target medium. There "
+"are conventions for [fall-off-time]{.dfn} and [peak-hold]{.dfn}, but no "
+"exact specifications."
+msgstr ""
+
+#: ../../../docs/source/meters.md:61
+#, python-brace-format
+msgid ""
+"Various conventions for DPM fall-off times and dBFS line-up level can be "
+"chosen in [Edit \\> Preferences \\> Metering]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/meters.md:65
+msgid "RMS meters"
+msgstr ""
+
+#: ../../../docs/source/meters.md:65
+#, python-brace-format
+msgid ""
+"An [[RMS]{.abbr title=\"Root Mean Square\"}-type meter]{.dfn} is an "
+"averaging meter that looks at the energy in the signal. It provides a "
+"general indication of loudness as perceived by humans. Ardour features three"
+" RMS meters, all of which offer additional peak indication."
+msgstr ""
+
+#: ../../../docs/source/meters.md:72
+#, python-brace-format
+msgid ""
+"[K20]{.dfn}: A meter according to the K-system introduced by Bob Katz, scale"
+" aligned to -20 dBFS, rise/fall times and color schema according to spec."
+msgstr ""
+
+#: ../../../docs/source/meters.md:75
+#, python-brace-format
+msgid "[K14]{.dfn}: Same as K20 with scale aligned to -14 dBFS."
+msgstr ""
+
+#: ../../../docs/source/meters.md:77
+#, python-brace-format
+msgid ""
+"[K12]{.dfn}: Same as K20 with scale aligned to -12 dBFS (since 3.5.143)."
+msgstr ""
+
+#: ../../../docs/source/meters.md:79
+#, python-brace-format
+msgid ""
+"[Peak + RMS]{.dfn}: standard RMS, customizable via [Edit \\> Preferences \\>"
+" Metering]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/meters.md:82
+msgid "IEC PPMs"
+msgstr ""
+
+#: ../../../docs/source/meters.md:82
+msgid ""
+"[[IEC]{.abbr title=\"International Electrontechnical Commission\"}-type "
+"[PPM]{.abbr title=\"Peak Programme Meters\"}s]{.dfn} are a mix between DPMs "
+"and RMS meters, created mainly for the purpose of interoperability. Many "
+"national and institutional varieties exist ([EBU]{.abbr title=\"European "
+"Broadcasting Union\"}, [BBC]{.abbr title=\"British Broadcasting"
+msgstr ""
+
+#: ../../../docs/source/meters.md:90
+msgid "Corporation\"}, [DIN]{.abbr"
+msgstr ""
+
+#: ../../../docs/source/meters.md:91
+msgid "title=\"Deutsche Industrie-Norm\"})."
+msgstr ""
+
+#: ../../../docs/source/meters.md:93
+msgid ""
+"These loudness and metering standards provide a common point of reference "
+"which is used by broadcasters in particular so that the interchange of "
+"material is uniform across their sphere of influence, regardless of the "
+"equipment used to play it back."
+msgstr ""
+
+#: ../../../docs/source/meters.md:99
+msgid ""
+"For home recording, there is no real need for this level of "
+"interoperability, and these meters are only strictly required when working "
+"in or with the broadcast industry. However, IEC-type meters have certain "
+"characteristics (rise-time, ballistics) that make them useful outside the "
+"context of broadcast."
+msgstr ""
+
+#: ../../../docs/source/meters.md:106
+msgid ""
+"Their specification is very exact, and consequently, there are no "
+"customizable parameters."
+msgstr ""
+
+#: ../../../docs/source/meters.md:109
+msgid "VU meters"
+msgstr ""
+
+#: ../../../docs/source/meters.md:109
+#, python-brace-format, python-format
+msgid ""
+"[[VU]{.abbr title=\"Volume Unit\"} meters]{.dfn} are the dinosaurs (1939) "
+"amongst the meters. They react very slowly, averaging out peaks. Their "
+"specification is very strict (300ms rise-time, 1--1.5% overshoot, flat "
+"frequency response). Ardour\\'s VU meter adheres to that spec, but for "
+"visual consistency it is displayed as a bar-graph rather than needle-style "
+"(more below)."
+msgstr ""
+
+#: ../../../docs/source/meters.md:119
+msgid "Ardour Specifics"
+msgstr ""
+
+#: ../../../docs/source/meters.md:127
+msgid "Meters are available in various places in Ardour:"
+msgstr ""
+
+#: ../../../docs/source/meters.md:129
+#, python-brace-format
+msgid ""
+"The mixer window features fixed height meters for each [channel "
+"strip]{.dfn}."
+msgstr ""
+
+#: ../../../docs/source/meters.md:131
+#, python-brace-format
+msgid ""
+"There are small (narrow) meters on each [track-header]{.dfn} in the editor "
+"window."
+msgstr ""
+
+#: ../../../docs/source/meters.md:133
+#, python-brace-format
+msgid "There are variable height meters in the [meterbridge window]{.dfn}."
+msgstr ""
+
+#: ../../../docs/source/meters.md:134
+#, python-brace-format
+msgid ""
+"Optionally, a fixed-size [master meter]{.dfn} can be displayed in the main "
+"toolbar."
+msgstr ""
+
+#: ../../../docs/source/meters.md:136
+#, python-brace-format
+msgid ""
+"Various other locations ([file import]{.dfn}, [sends]{.dfn}) have level-"
+"meters."
+msgstr ""
+
+#: ../../../docs/source/meters.md:139
+#, python-brace-format
+msgid ""
+"They all share the same configuration and color-theme which is available in "
+"preferences and the theme-manager. Settings for the Peak and RMS+Peak meters"
+" as well as VU meter standards are found in [Edit \\> Preferences \\> "
+"Metering]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/meters.md:144
+#, python-brace-format
+msgid ""
+"The type of meter and the [metering point]{.dfn} (the place in the signal "
+"chain where the meter taps the signal) are configurable in the context menu "
+"of each meter. Depending on the [Edit \\> Preferences \\> Mixer]{.kbd .menu}"
+" settings, the metering point is also accessible via a button in each Mixer "
+"strip."
+msgstr ""
+
+#: ../../../docs/source/meters.md:150
+msgid ""
+"Regardless of meter type and standard the meter display will highlight red "
+"if the signal on the given channel exceeds the configured peak threshold."
+msgstr ""
+
+#: ../../../docs/source/meters.md:154
+#, python-brace-format
+msgid ""
+"[Left]{.kbd .mouse} clicking on the peak-indicator button resets the [peak-"
+"hold indicator]{.dfn} of a single channel. [Left]{.kbd .mod1 .mouse} "
+"clicking resets a whole [group]{.dfn}, and [Left]{.kbd .mod13 .mouse} "
+"clicking resets all meters."
+msgstr ""
+
+#: ../../../docs/source/meters.md:159
+msgid "Overview of meter types"
+msgstr ""
+
+#: ../../../docs/source/meters.md:174
+msgid ""
+"The figure on the left shows all available meter-types in Ardour when fed "
+"with a -18 dBFS 1 kHz sine wave."
+msgstr ""
+
+#: ../../../docs/source/meters.md:177
+msgid ""
+"Due to layout concerns and consistent look and feel all meters available in "
+"Ardour itself are bar-graph type meters. Corresponding needle-style meters"
+"---which take up more visual screen space---are available as LV2 plugins "
+"(see image on the right): [meters.lv2](https://github.com/x42/meters.lv2/)."
+msgstr ""

@@ -1,0 +1,75 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+"X-Translation-Status: AI-assisted draft; human review required\n"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-is-it-called-ardour.md:1
+msgid "Why is it called Ardour?"
+msgstr "为什么叫 Ardour？"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-is-it-called-ardour.md:2
+#, python-brace-format
+msgid ""
+"The name [\\\"Ardour\\\"]{.dfn} came from considerations of how to pronounce"
+" the acronym [HDR]{.abbr title=\"Hard Disk Recorder\"}. The most obvious "
+"attempt sounds like a vowel-less \\\"harder\\\" and it was then a short step"
+" to an unrelated but slightly homophonic word:"
+msgstr ""
+"名称 [\\\"Ardour\\\"]{.dfn} 的由来，与 [HDR]{.abbr title=\"Hard Disk Recorder\"} "
+"这个缩写的读音有关。最直接的读法听起来像去掉元音的 \\\"harder\\\"，于是很自然地联想到另一个含义无关、但读音略相近的单词："
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-is-it-called-ardour.md:7
+#, python-brace-format
+msgid ""
+"[ardour]{.dfn} *n* 1: a feeling of strong eagerness (usually in favor of a "
+"person or cause); \\\"they were imbued with a revolutionary ardor\\\"; "
+"\\\"he felt a kind of religious zeal\\\" \\[syn: ardor, elan, zeal\\] 2: "
+"intense feeling of love \\[syn: ardor\\] 3: feelings of great warmth and "
+"intensity; \\\"he spoke with great ardor\\\" \\[syn: ardor, fervor, fervour,"
+" fervency, fire, fervidness\\]"
+msgstr ""
+"[ardour]{.dfn} *名词* "
+"1：强烈的热情（通常是对某人或某项事业的热忱）；\\\"他们满怀革命热情\\\"；\\\"他感受到一种宗教热忱\\\" \\[同义词：ardor, "
+"elan, zeal\\] 2：强烈的爱意 \\[同义词：ardor\\] "
+"3：热烈而强烈的情感；\\\"他说话时充满热情\\\"；\\[同义词：ardor, fervor, fervour, fervency, fire, "
+"fervidness\\]"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-is-it-called-ardour.md:15
+msgid ""
+"Given the work required to develop Ardour, and the personality of its "
+"primary author, the name seemed appropriate even without the vague "
+"relationship to HDR."
+msgstr "考虑到开发 Ardour 所需的投入，以及其主要作者的个性，即使不考虑它与 HDR 那种模糊的关联，这个名字也很贴切。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/why-is-it-called-ardour.md:19
+msgid ""
+"Years later, another interpretation of \\\"Ardour\\\" appeared, this time "
+"based on listening to non-native English speakers attempt to pronounce the "
+"word. Rather than \\\"Ardour\\\", it became \\\"Our DAW\\\", which seemed "
+"poetically fitting for a Digital Audio Workstation whose source code and "
+"design belongs to a group of collaborators."
+msgstr ""
+"多年后，人们又给“Ardour”赋予了另一种解释：听非英语母语者尝试读这个词时，它听起来像“我们的 DAW”（Our "
+"DAW）。对于一款源代码和设计都属于协作团队的数字音频工作站来说，这个说法颇有诗意，也相当贴切。"

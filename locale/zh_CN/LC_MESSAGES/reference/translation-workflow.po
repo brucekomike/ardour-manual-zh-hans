@@ -1,0 +1,111 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/reference/translation-workflow.md:1
+msgid "Translation Workflow / 翻译工作流"
+msgstr ""
+
+#: ../../../docs/source/reference/translation-workflow.md:3
+msgid "Content and catalogs"
+msgstr ""
+
+#: ../../../docs/source/reference/translation-workflow.md:5
+msgid ""
+"The English manual is imported from the corresponding branch of "
+"[`Ardour/manual`](https://github.com/Ardour/manual) and converted to "
+"Markdown with the checked-out `ardour-manual-converter` submodule. The build"
+" produces English and Simplified Chinese sites for each configured manual "
+"branch."
+msgstr ""
+
+#: ../../../docs/source/reference/translation-workflow.md:10
+msgid ""
+"Chinese translations use Sphinx gettext catalogs under "
+"`locale/zh_CN/LC_MESSAGES/`. Regenerate the templates when the source manual"
+" changes:"
+msgstr ""
+
+#: ../../../docs/source/reference/translation-workflow.md:18
+msgid ""
+"Edit the resulting `.po` files with a gettext-aware editor. Keep messages "
+"untranslated when context is unclear, and leave the source `msgid` "
+"untouched. The rendered Chinese version falls back to English for "
+"untranslated messages."
+msgstr ""
+
+#: ../../../docs/source/reference/translation-workflow.md:22
+msgid "Translation tips"
+msgstr ""
+
+#: ../../../docs/source/reference/translation-workflow.md:24
+msgid ""
+"Use the glossary before introducing a new term; record the context for any "
+"new pro-audio vocabulary."
+msgstr ""
+
+#: ../../../docs/source/reference/translation-workflow.md:26
+msgid ""
+"Preserve product names, protocol names, file names, command names, keyboard "
+"shortcuts, markup, and placeholders exactly."
+msgstr ""
+
+#: ../../../docs/source/reference/translation-workflow.md:28
+msgid ""
+"Prefer short, natural Simplified Chinese for controls and headings. Use full"
+" sentences for explanatory prose."
+msgstr ""
+
+#: ../../../docs/source/reference/translation-workflow.md:30
+msgid ""
+"Check the surrounding procedure and screenshots before translating a label; "
+"many audio terms have different meanings in signal flow, editing, and music "
+"theory."
+msgstr ""
+
+#: ../../../docs/source/reference/translation-workflow.md:33
+msgid ""
+"Run the translation catalog checks and build both language variants before "
+"proposing changes."
+msgstr ""
+
+#: ../../../docs/source/reference/translation-workflow.md:36
+msgid ""
+"The detailed Ardour UI terminology and placeholder rules are in [`ui-"
+"translation-glossary.md`](ui-translation-glossary.md). Manual-specific terms"
+" belong in [`glossary.md`](glossary.md). To locate a UI message in Ardour "
+"source and jump from the source reference into the user manual, use the [UI "
+"string reference](ui-string-reference.md) and its catalog search tool."
+msgstr ""
+
+#: ../../../docs/source/reference/translation-workflow.md:42
+msgid "For example, from this repository root:"
+msgstr ""
+
+#: ../../../docs/source/reference/translation-workflow.md:48
+msgid ""
+"The finder reads the current overlay catalogs from the sibling Ardour "
+"checkout at `../ardour-custom-build-ci/ardour` by default. Override it with "
+"`ARDOUR_SOURCE_DIR` or `--source` when using another checkout. If a phrase "
+"does not occur in a PO catalog, search `gtk2_ardour/` and `libs/` with `rg` "
+"to determine whether it is an untranslated UI literal or is not actually "
+"user-facing."
+msgstr ""

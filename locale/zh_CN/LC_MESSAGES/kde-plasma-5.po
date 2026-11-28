@@ -1,0 +1,139 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/kde-plasma-5.md:1
+msgid "KDE Plasma 5"
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:2
+#, python-brace-format
+msgid ""
+"Under [KDE Plasma 5]{.dfn}, plugin and various other windows will not stay "
+"on top of any main window; therefore a workaround is required."
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:5
+msgid "Workaround for ancillary windows not staying on top in KDE Plasma 5"
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:6
+#, python-brace-format
+msgid "{#workaround}"
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:8
+msgid ""
+"In order to force ancillary windows in Ardour to stay on top, the following "
+"steps are necessary:"
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:11
+#, python-brace-format
+msgid "Launch the [System Settings]{.kbd .menu} application."
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:12
+#, python-brace-format
+msgid "Open [Workspace \\> Window Management]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:13
+#, python-brace-format
+msgid ""
+"Select [Window Rules]{.kbd .menu} in the left-hand sidebar. It should "
+"default to the [Window matching]{.kbd .menu} tab."
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:15
+#, python-brace-format
+msgid "Click on the [New...]{.kbd .menu} button."
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:16
+#, python-brace-format
+msgid ""
+"On the line that says [Window class (application)]{.kbd .menu}, set the "
+"combo box to [Substring Match]{.kbd .menu} and type [ardour]{.kbd .user} in "
+"the text entry field."
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:19
+#, python-brace-format
+msgid ""
+"In the list box that is labeled [Window types:]{.kbd .menu}, click on the "
+"option [Dialog Window]{.kbd .menu}, then press and hold [Ctrl]{.kbd} while "
+"clicking on the second option [Utility Window]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:23
+#, python-brace-format
+msgid "Select the [Arrangement & Access]{.kbd .menu} tab."
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:24
+#, python-brace-format
+msgid ""
+"Check the box next to the [Keep above]{.kbd .menu} option. On the same line,"
+" select [Force]{.kbd .menu} from the combo box, then click on the [Yes]{.kbd"
+" .menu} radio button for that line."
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:27
+#, python-brace-format
+msgid "Click on the [OK]{.kbd .menu} button to dismiss the dialog."
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:29
+#, python-brace-format
+msgid ""
+"At this point the [System Settings]{.kbd .menu} application can be closed."
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:32
+msgid "Background Info"
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:33
+#, python-brace-format
+msgid "{#bg-info}"
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:35
+#, python-brace-format
+msgid ""
+"[According to one of the lead KDE "
+"developers](https://bugs.kde.org/show_bug.cgi?id=172615#c26), they are not "
+"willing to follow the [ICCCM]{.abbr title=\"Inter-Client Communication "
+"Conventions Manual\"} standard for utility windows. Apparently they are "
+"alone in this understanding, as plugin windows on Ardour under Linux work "
+"out of the box on every other [WM]{.abbr title=\"Window Manager\"} out "
+"there."
+msgstr ""
+
+#: ../../../docs/source/kde-plasma-5.md:43
+#, python-brace-format
+msgid ""
+"Under KDE 4, there was a workaround in Ardour ([Preferences \\> Theme \\> "
+"All floating windows are dialogs]{.kbd .menu}) that would \\\"trick\\\" KDE "
+"into forcing certain window types to be on top of their parent windows, but "
+"this no longer works under KDE Plasma 5."
+msgstr ""

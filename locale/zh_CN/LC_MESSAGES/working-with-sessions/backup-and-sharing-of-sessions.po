@@ -1,0 +1,196 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:1
+msgid "Backup and Sharing of Sessions"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:2
+#, python-brace-format
+msgid ""
+"An Ardour session is stored in a single folder on the computer\\'s "
+"filesystem. This makes [backup]{.dfn} very easy: any tool capable of backing"
+" up a folder can be used to backup a session. The location of a session is "
+"picked when it is created ---by default it will be in the default session "
+"location, which can be altered via [Edit \\> Preferences \\> General \\> "
+"Session]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:9
+msgid ""
+"The single folder approach also makes sharing a project easy. Simply copy "
+"the session folder (onto a storage device, or across a network) and another "
+"Ardour user (on any platform) will be able to use it."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:13
+#, python-brace-format
+msgid ""
+"There is one complication in both cases: a session may reference media files"
+" that are stored outside of the session folder, if the user has opted not to"
+" select [Session \\> Import \\> Copy to Session]{.kbd .optoff} during "
+"import. Backing up a session with embedded files will not create a copy of "
+"the session containing those files. To bring those external files to the "
+"session folder, the [[Session \\> Clean-up \\> Bring all media into session "
+"folder]{.kbd .menu} menu](@@cleaning-up-sessions) can be used."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:22
+msgid "Using the dedicated Zip/Archive Current Session tool"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:24
+msgid ""
+"![The Zip/Archive Current Session "
+"window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/archive-"
+"session.png)"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:24
+msgid "The Zip/Archive Current Session window"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:26
+#, python-brace-format
+msgid ""
+"The [Zip/Archive Current Session]{.kbd .menu} tool is located in the [ File "
+"\\> Archive...]{.kbd .menu} menu."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:29
+#, python-brace-format
+msgid ""
+"It allows to create a single file containing everything useful in the "
+"session, to share it or back it up, conveniently compressed to a session-"
+"archive which is a zip-file (tar.xz to be specific) containing all the "
+"audio, MIDI, plugin-settings,\\... and the currently active session. Ardour "
+"can also extract those bundles ([Session \\> Open...]{.kbd .menu})."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:36
+msgid "As opposed to zipping the entire session-folder manually,"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:38
+msgid ""
+"the session-archive only contains the current session-snapshot and only "
+"files which are used"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:40
+msgid "externally referenced files are included in the archive."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:42
+msgid "The window shows the following options:"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
+#, python-brace-format
+msgid "[Archive Name]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
+msgid ""
+"The name of the archive file, defaulting to the name of the session followed"
+" by the date and time"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
+msgid "a dropdown extension selector"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
+msgid ""
+"allowing to choose between different kind or compressed archive file types"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
+#, python-brace-format
+msgid "[Target directory/folder]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
+msgid "defining where in the filesystem the archive file will be generated"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
+#, python-brace-format
+msgid "[Audio Compression]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
+msgid ""
+"a dropdown menu allowing to compress the audio files themselves by using an "
+"audio-tailored compression format, more on that below"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
+#, python-brace-format
+msgid "[Exclude unused audio sources]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
+msgid ""
+"a checkbox to drop every audio that is in the session, but not actually used"
+" in the editor"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:52
+#, python-brace-format
+msgid "The [Audio Compression]{.kbd .menu} selection accepts any of:"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:54
+msgid "None"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:55
+msgid "FLAC 16bit"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:56
+msgid "FLAC 24bit"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:58
+#, python-brace-format
+msgid ""
+"Encoding the audio sources to [FLAC]{.abbr title=\"Free Lossless Audio "
+"Codec\"} allows for a good size reduction of the session. It should be noted"
+" though that FLAC is a fixed-point format, meaning that if the audio in the "
+"session is in a floating-point format, this conversion will lose some "
+"information on the samples values that are rounded, though usually, this "
+"lost information cannot be perceived. Choosing \\\"*None*\\\" for Audio "
+"Compression does not compress the audio to FLAC, hence preserving the "
+"floating-point data at the cost of a bigger file size. Notice also that "
+"converting to FLAC automatically normalizes the audio."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:69
+#, python-brace-format
+msgid ""
+"Using the [Exclude unused audio sources]{.kbd .option} option allows to only"
+" keep the files actually used in the session, which can be useful to leave "
+"any unused take or reference material out of the backup, reducing the "
+"archive\\'s global file size."
+msgstr ""

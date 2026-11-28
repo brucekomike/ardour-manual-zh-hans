@@ -1,0 +1,103 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/the-master-bus-strip.md:1
+msgid "Master Bus Strip"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-master-bus-strip.md:9
+#, python-brace-format
+msgid ""
+"The [Master strip]{.dfn} in Ardour is very similar to the other [busses "
+"mixer strips](@@audiomidi-busses-mixer-strips). There are nevertheless a few"
+" differences due to the nature of the Master strip, that is being the last "
+"point of treatment before the output or rendering:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-master-bus-strip.md:14
+msgid "There is no color affected to the master strip"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-master-bus-strip.md:15
+msgid ""
+"There is exactly one and only one Master Bus Strip for a session, so it "
+"cannot be saved as a template, duplicated or removed in the context menu, "
+"although it can be renamed."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-master-bus-strip.md:18
+#, python-brace-format
+msgid ""
+"The master strip cannot be hidden or disabled, so there is not [X]{.kbd} in "
+"the top right, nor an [Active]{.kbd .option} checkbox in the context menu."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-master-bus-strip.md:21
+#, python-brace-format
+msgid ""
+"It is by definition always solo, so there is no [Solo]{.kbd} button, and "
+"[Iso]{.kbd} and [Lock]{.kbd} are disabled."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-master-bus-strip.md:23
+msgid ""
+"If the [Master bus output gain control](@@loudness-analyzer) is enabled, two"
+" controls are visible:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-master-bus-strip.md:25
+#, python-brace-format
+msgid "a [LAN]{.kbd} button, to start the Loudness Analyzer & Normalizer,"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-master-bus-strip.md:26
+msgid ""
+"a volume slider to that can be controlled manually or set by the Normalizer."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-master-bus-strip.md:28
+msgid ""
+"If the session has a [Monitoring section](@@session-properties#properties-"
+"monitoring), two buttons are visible:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-master-bus-strip.md:31
+#, python-brace-format
+msgid ""
+"[Mute]{.kbd} to mute the Master bus while the monitoring is still active,"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-master-bus-strip.md:33
+#, python-brace-format
+msgid "[Mon]{.kbd} to show/hide the monitoring section in the Mixer view."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-master-bus-strip.md:34
+#, python-brace-format
+msgid "It cannot belong to a mix group, so the [Grp]{.kbd} button is missing."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-master-bus-strip.md:36
+msgid ""
+"The Master bus strip is *always* fixed, at the right end of the mixer, "
+"regardless of the scrolling position."
+msgstr ""

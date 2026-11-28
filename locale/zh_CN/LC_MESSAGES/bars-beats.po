@@ -1,0 +1,110 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/bars-beats.md:1
+msgid "Bars:Beats"
+msgstr ""
+
+#: ../../../docs/source/bars-beats.md:2
+#, python-brace-format
+msgid ""
+"[BBT markers]{.dfn} allow resetting the timeline to a particular bar and "
+"beat. Most of the time a BBT marker will reset it to 1\\|1\\|0 (the very "
+"first beat of the very first bar) so that for each song in a multi-song "
+"session there would be a musical time origin. However it\\'s entirely "
+"possible to reset to an arbitrary value such as 7\\|3\\|0."
+msgstr ""
+
+#: ../../../docs/source/bars-beats.md:8
+#, python-brace-format
+msgid ""
+"To create a new BBT marker, []{.kbd .mod1n}-click on the Bars:Beats ruler. "
+"This will open a dialog titled [New Music Time]{.kbd .window} where you can "
+"name the marker and define what bar (left field) and beat (right field) this"
+" marker should reset the time to."
+msgstr ""
+
+#: ../../../docs/source/bars-beats.md:13
+#, python-brace-format
+msgid ""
+"![New Music Time "
+"dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/new-"
+"music-time.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/bars-beats.md:13
+msgid "New Music Time dialog"
+msgstr ""
+
+#: ../../../docs/source/bars-beats.md:15
+msgid "The timeline grid and the ruler will be updated accordingly:"
+msgstr ""
+
+#: ../../../docs/source/bars-beats.md:17
+#, python-brace-format
+msgid ""
+"![The BBT marker resets the musical "
+"time](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bbt-"
+"marker-resets-musical-time.png){.hdimage}"
+msgstr ""
+
+#: ../../../docs/source/bars-beats.md:17
+msgid "The BBT marker resets the musicaltime"
+msgstr ""
+
+#: ../../../docs/source/bars-beats.md:20
+msgid ""
+"Dragging a BBT marker right or left will reset the musical time at a "
+"different position on the timeline."
+msgstr ""
+
+#: ../../../docs/source/bars-beats.md:23
+#, python-brace-format
+msgid ""
+"Right-clicking on a BBT marker opens a menu with two options: [Edit...]{.kbd"
+" .menu} and [Remove]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/bars-beats.md:26
+#, python-brace-format
+msgid ""
+"Choosing [Edit...]{.kbd .menu} opens the [Edit Musical Time]{.kbd .menu} "
+"dialog where it\\'s possible to rename the marker and set a different bar "
+"and/or beat to reset the musical time to:"
+msgstr ""
+
+#: ../../../docs/source/bars-beats.md:30
+#, python-brace-format
+msgid ""
+"![The Edit Musical Time "
+"dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/edit-"
+"bbt-marker.png){.hdimage alt=\"Edit Musical Time\"}"
+msgstr ""
+
+#: ../../../docs/source/bars-beats.md:30
+msgid "The Edit Musical Time dialog"
+msgstr ""
+
+#: ../../../docs/source/bars-beats.md:33
+#, python-brace-format
+msgid "Choosing [Remove]{.kbd .menu} deletes the marker."
+msgstr ""

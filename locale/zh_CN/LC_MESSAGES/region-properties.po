@@ -1,0 +1,208 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/region-properties.md:1
+msgid "Region Properties"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:2
+msgid "Region properties"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:4
+msgid ""
+"![The Region Properties "
+"window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/region-"
+"properties.png)"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:4
+msgid "The Region Properties window"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:6
+#, python-brace-format
+msgid ""
+"The [Region properties]{.dfn} window brings information about the selected "
+"regions, and allows to fine tune its sequencing. It is accessed through the "
+"[Region \\> Properties...]{.kbd .menu} menu, or by [right]{.kbd .mouse} "
+"clicking the region, [*Name_of_the_Region* \\> Properties...]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:12
+msgid "This window also allows to manually set the different values."
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:14
+msgid "Field"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:14
+msgid "Meaning"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:14
+msgid "Editable"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:14
+msgid "Name:"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:14
+msgid "The [name of the region](@@region-naming) in the editor"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:16
+#: ../../../docs/source/region-properties.md:17
+#: ../../../docs/source/region-properties.md:22
+#: ../../../docs/source/region-properties.md:25
+msgid "X"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:16
+#, python-brace-format
+msgid "[Audition]{.kbd .menu}"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:16
+msgid ""
+"This button allows to listen to the region and only the region, dry (with no"
+" effects, regardless of the processors applied to the track). For MIDI, the "
+"default MIDI synth, set in the [Preferences](@@preferences#preferences-"
+"midi), is used to audition the region."
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:17
+msgid "Position:"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:17
+msgid "Position in time of the left-hand side of the region"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:17
+msgid "End:"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:17
+msgid "Position in time of the right-hand side of the region"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:17
+msgid "Length:"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:17
+msgid "Duration of the region (=End−Position)"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:17
+msgid "Sync point (relative to region):"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:17
+msgid ""
+"Position in time of the [Sync Point](@@grid-controls), relative to the "
+"beginning of the region. No manual sync point means the sync point is the "
+"beginning of the region (=Position), so will show as \\\"0\\\" in time and "
+"`001"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:21
+msgid "01"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:21
+msgid "Sync point (absolute):"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:21
+msgid ""
+"Position in time of the [Sync Point](@@grid-controls), relative to the "
+"beginning of the session. No manual sync point means the sync point is the "
+"beginning of the region, and will be equal to the Position."
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:22
+msgid "File start:"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:22
+msgid ""
+"Position in time of the beginning of the region relative to the source file "
+"start. If the region has not been trimmed on the left, then the regions "
+"start is the file start and this value is 0."
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:22
+msgid "Source:"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:22
+msgid ""
+"Name of the source audio/MIDI file the region is extracted from. A region "
+"can be a part of or a whole audio/MIDI file, and multiple regions can be "
+"based on the same source file."
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:22
+msgid "Region gain:"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:22
+msgid ""
+"*(Audio files only)* Manual gain, in dB, applied constantly to the whole "
+"region, regardless of the global track\\'s gain, automation, etc..."
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:25
+msgid "Peak amplitude:"
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:25
+msgid ""
+"*(Audio files only)* Maximum level the signal reaches inside the region. "
+"Expressed in dBFS (Full Scale), where 0 is the numeric maximum a signal can "
+"reach."
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:28
+msgid ""
+"All the fields marked as \\\"editable\\\" in the table above allow the user "
+"to manually enter a value in the field, to manually set this value."
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:31
+#, python-brace-format
+msgid ""
+"[Right]{.kbd .mouse}-clicking on a field allow to switch between the "
+"different [clock modes](@@editing-clocks)."
+msgstr ""
+
+#: ../../../docs/source/region-properties.md:34
+msgid ""
+"The context menu that pops up also allows the relevant fields (Position, "
+"End, and both Sync points) to be set from the playhead location, which can "
+"be used to e.g. trim a region to the playhead or place a sync point exactly "
+"on a beat."
+msgstr ""

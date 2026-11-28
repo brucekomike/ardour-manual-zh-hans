@@ -1,0 +1,126 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:1
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:18
+msgid "Jog Modes"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:2
+msgid ""
+"The `/jog` command will have a different affect depending on which jog mode "
+"is selected. The jog system has two commands and gives feedback of the mode "
+"chosen."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:6
+#, python-brace-format
+msgid "[/jog *delta*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:8
+msgid "Where *delta* is a float indicating the amount and direction."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:8
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:15
+#, python-brace-format
+msgid "[/jog/mode *mode*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:9
+msgid "Where *mode* is an int from 0 to 7 indicating the mode"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:11
+msgid "Feedback is as below"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:13
+#, python-brace-format
+msgid "[/jog/mode/name *name*]{.kbd .osc}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:15
+msgid "Where *name* is a string indicating the name of the current jog mode."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:16
+msgid "Where *mode* is an int from 0 to 7 indicating the current jog mode."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:20
+msgid "0 Jog, each tick moves the Playhead forward or backward .2 seconds."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:21
+msgid ""
+"1 Nudge, Moves the Playhead forward or backward by the amount of the nudge "
+"clock."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:23
+msgid "2 Scrub, see [Scrub mode](#scrub)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:24
+msgid "3 Shuttle, each tick raises or lowers the transport speed by 12.5%."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:25
+msgid "4 Marker, Moves the Playhead to the previous or next Marker."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:26
+msgid "5 Scroll, each tick scrolls the edit window by one, forward or back."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:27
+msgid "6 Track, moves the current bank left or right by one strip."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:28
+msgid "7 Bank, Moves the current bank left or right by one bank."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:30
+msgid ""
+"The jog mode may be set using a slider with 0 to 7 limits, a group of "
+"switches or radio buttons. What works in any situation will depend on the "
+"controller."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:34
+msgid "Scrub"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:36
+#, python-format
+msgid ""
+"Scrub deserves special mention. In an ideal world, scrub would be jog with "
+"sound. However, Ardour does not have that functionality yet. So scrub starts"
+" the transport rolling at either 50% or 100% depending on how fast the jog "
+"wheel is turned. The position of the last tick is always saved and if no "
+"more ticks are received, the transport is located there when stopped at time"
+" out. If the jog wheel gives a value of 0 when released the transport stops "
+"at the location the value 0 is sent."
+msgstr ""

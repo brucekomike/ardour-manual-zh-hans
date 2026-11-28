@@ -1,0 +1,272 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/stretching.md:1
+msgid "Stretching"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:2
+#, python-brace-format
+msgid ""
+"The Stretch Mode tool can be switched to by selecting it in the "
+"[Toolbox](@@toolbox), or simply by hitting the [T]{.kbd .menu} key."
+msgstr ""
+
+#: ../../../docs/source/stretching.md:5
+msgid ""
+"It allows to extend or reduce the duration of a region, optionally "
+"maintaining its pitch. This is one of the few operations in Ardour that "
+"affect the underlying audio data from a region, even if the original audio "
+"is kept safely---no data is lost in the process."
+msgstr ""
+
+#: ../../../docs/source/stretching.md:10
+msgid ""
+"This operation is usually used to fit an audio sequence with a different "
+"rhythm into a session, but can be used in a wide area of cases, due to its "
+"ability to maintain or alter the pitch."
+msgstr ""
+
+#: ../../../docs/source/stretching.md:25
+#, python-brace-format
+msgid ""
+"The Stretch Mode tool is very similar in use to doing a trim in grab mode: "
+"the boundary (start or end) is [left]{.kbd .mouse}-clicked and dragged to "
+"its wanted position. Notice a timer appearing, showing the new duration of "
+"the region using the same [clock mode](@@editing-clocks) as in the [primary "
+"transport clock](@@transport-clocks)."
+msgstr ""
+
+#: ../../../docs/source/stretching.md:31
+#, python-brace-format
+msgid ""
+"Stretching is a complex operation (phase vocoding), involving resampling, "
+"frequency analysis and synthesis. The parameters used to transform the audio"
+" data are user tweakable, and exposed to the user as the [ left]{.kbd "
+".mouse} mouse button is released:"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:36
+msgid ""
+"![The Time Stretch Audio "
+"window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/time-"
+"stretch-audio.png)"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:36
+msgid "The Time Stretch Audio window"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:38
+msgid "The Time Stretch Audio window is made of:"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:40
+#, python-brace-format
+msgid "[Duration]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:40
+msgid ""
+"The target duration of the region, expressed using the primary transport "
+"clock\\'s mode"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:40
+#, python-brace-format
+msgid "[Percent]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:40
+msgid ""
+"The target duration of the region, expressed as a percentage of the "
+"region\\'s original length. Can be either higher than 100% (to expand the "
+"region) or lower (to shrink it)"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:40
+#, python-brace-format
+msgid "[Source BPM]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:40
+msgid ""
+"The tempo at which the material in the region was recorded. Together with "
+"the target BPM, this is an alternative way to specify the stretch"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:40
+#, python-brace-format
+msgid "[Target BPM]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:40
+msgid ""
+"The tempo at which the material should be played after the stretch. A target"
+" lower than the source stretches the region (making it longer), a higher "
+"target shrinks it. Both fields start with the session tempo at the "
+"region\\'s position"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:40
+#, python-brace-format
+msgid "[Contents]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:40
+msgid ""
+"The type of audio the region is made of. Ardour will fine-tune its algorithm"
+" based on this content, see below"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:40
+#, python-brace-format
+msgid "[Minimize time distortion]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:40
+msgid ""
+"Tries to reduce the smearing of the audio created by the phase vocoding "
+"process"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:40
+#, python-brace-format
+msgid "a [Progress]{.dfn} bar"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:40
+msgid "showing the operation in progress."
+msgstr ""
+
+#: ../../../docs/source/stretching.md:50
+msgid ""
+"The *Contents* should be selected to best fit the actual content of the "
+"region. The \\\"Any\\\" option is a general purpose option that uses the "
+"StaffPad algorithm. The other options use the Rubber Band algorithm in the "
+"following configurations:"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:57
+msgid "Content"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:57
+msgid "Disable phase resynchronisation at transients"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:57
+msgid "Band-limit phase resync to extreme frequencies"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:57
+msgid "Disable phase locking to peak frequencies"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:57
+msgid "Use longer processing window (actual size may vary)"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:57
+msgid "Use shorter processing window"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:64
+#, python-brace-format
+msgid "[Mushy]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:64 ../../../docs/source/stretching.md:66
+#: ../../../docs/source/stretching.md:68 ../../../docs/source/stretching.md:72
+#: ../../../docs/source/stretching.md:80
+msgid "X"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:66
+#, python-brace-format
+msgid "[Smooth]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:68
+#, python-brace-format
+msgid "[Balanced multitimbral mixture]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:72
+#, python-brace-format
+msgid "[Unpitched percussion with stable notes]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:76
+#, python-brace-format
+msgid "[Crisp monophonic instrumental]{.dfn} (*default*)"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:80
+#, python-brace-format
+msgid "[Unpitched solo percussion]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:83
+#, python-brace-format
+msgid "[Resample without preserving pitch]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:83
+msgid "*see below*"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:89
+msgid ""
+"While the table above details *how* the different kinds of audio material "
+"alter the fine-tuning of the DSP, from an user point of view, the operation "
+"often consists in trying different settings and listening to the result."
+msgstr ""
+
+#: ../../../docs/source/stretching.md:94
+msgid ""
+"The best way to start experimenting is to consider the material itself:"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:96
+msgid ""
+"If the material doesn\\'t need its pitch to be preserved, the best choice is"
+" *Resample without preserving pitch*"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:98
+msgid ""
+"For drum-type material, the best choice is (depending on the transients "
+"crispness, stretching factor\\...) one of the two *percussion* types"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:101
+msgid ""
+"For melodic mono-tonal material (bass, winds,...), the best (and default) "
+"choice is *Crisp monophonic instrumental*"
+msgstr ""
+
+#: ../../../docs/source/stretching.md:103
+msgid ""
+"For multi-tonal material (chords,...), either one of the three first choice,"
+" or the default *Crisp*."
+msgstr ""

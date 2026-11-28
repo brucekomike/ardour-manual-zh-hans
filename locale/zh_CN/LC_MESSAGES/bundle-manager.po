@@ -1,0 +1,135 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/bundle-manager.md:1
+msgid "Bundle Manager"
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:2
+#, python-brace-format
+msgid ""
+"The [Bundle Manager]{.dfn} simplifies connecting I/O channels in cases where"
+" similarly purposed instruments/mics are scattered across a multi-channel "
+"audio interface. A common scenario is recording a drumkit with 6 mics. If "
+"you need to re-route the mics in the session, instead of connecting each and"
+" every one of them separately, you can create a bundle and connect just the "
+"bundle."
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:9
+msgid ""
+"Bundles can be created for both sources (e.g. mic inputs) and destinations "
+"(e.g. studio monitors). You can create as many bundles as you like."
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:13
+msgid ""
+"![Bundle Manager main "
+"window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bundle-"
+"manager-main-window.png)"
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:13
+msgid "Bundle Manager main window"
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:15
+msgid "Creating a bundle"
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:17
+#, python-brace-format
+msgid ""
+"Click [New]{.kbd .menu} button to create a new bundle. In the newly opened "
+"dialog, give it a name, choose whether you want this to be a bundle of "
+"source or destination channels, then connect the ports that you want to "
+"collect to the bundle port."
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:22
+msgid ""
+"![Bundle Manager connection "
+"setup](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bundle-"
+"manager-connection-setup.png)"
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:22
+msgid "Bundle Manager connectionsetup"
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:25
+msgid "Close the dialog to apply changes."
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:27
+msgid "Connecting a bundle"
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:29
+msgid ""
+"When connecting a bundle to a port, it works as a convenience proxy for the "
+"physical ports. Clicking to connect a bundle (here, \\\"Guitar tracks "
+"in\\\") to an input automatically connects all the actuel ports in the "
+"bundle at once."
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:34
+msgid ""
+"![Bundle routing in the Audio Connection "
+"Manager](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bundle-"
+"manager-use.png)"
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:34
+msgid "Bundle routing in the Audio ConnectionManager"
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:37
+msgid "Editing and deleting bundles"
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:39
+#, python-brace-format
+msgid ""
+"At any time you can re-open the Bundle Manager window, select a bundle, "
+"click [Edit]{.kbd .menu} and change connection of physical ports to the "
+"bundle. Close the window to apply changes."
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:43
+#, python-brace-format
+msgid ""
+"You can easily delete an existing bundle. Open the Bundle Manager window, "
+"select a bundle, click [Delete]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:46
+msgid "Reusing bundles"
+msgstr ""
+
+#: ../../../docs/source/bundle-manager.md:48
+msgid ""
+"As bundles are part of a session rather than a global setting, you can save "
+"them as part of a template for further reuse. Simply create a new session, "
+"create and connect tracks, busses, and bundles, then save your session as a "
+"template. Choose this template when creating a new session."
+msgstr ""

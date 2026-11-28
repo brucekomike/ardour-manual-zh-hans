@@ -1,0 +1,58 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/editing-and-arranging/separation/separate-under.md:1
+#: ../../../docs/source/editing-and-arranging/separation/separate-under.md:2
+msgid "Separate Under"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/separation/separate-under.md:4
+#, python-brace-format
+msgid ""
+"When one region is over another, and the lower region has to be cut so that "
+"it directly adjoins both ends of the overlapping one, with no overlaps, the "
+"[ Separate Under]{.dfn} tool can be a very efficient time-saver. With the "
+"upper region selected, the [Edit \\> Separate \\> Separate Under]{.kbd "
+".menu} menu will split the lower region so that it no longer overlaps the "
+"upper region at all."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/separation/separate-under.md:20
+msgid ""
+"If the upper region covers only one end of the lower region, then this "
+"operation is equivalent to [Trim to Next or Trim to Previous](@@trimming-"
+"regions), depending on which end is covered."
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/separation/separate-under.md:24
+msgid "Separate Using Range"
+msgstr ""
+
+#: ../../../docs/source/editing-and-arranging/separation/separate-under.md:26
+#, python-brace-format
+msgid ""
+"A loop or punch range can also be used to slice a region. By using the [Edit"
+" \\> Separate \\> Separate Using Loop/Punch Range]{.kbd .menu}, any selected"
+" regions that are covered by the range at both ends of the range, or just "
+"one if the range only covers part of the region. This makes it easy to "
+"generate regions that correspond precisely to a range."
+msgstr ""

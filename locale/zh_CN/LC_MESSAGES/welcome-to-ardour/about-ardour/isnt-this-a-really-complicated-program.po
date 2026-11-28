@@ -1,0 +1,63 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+"X-Translation-Status: AI-assisted draft; human review required\n"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/isnt-this-a-really-complicated-program.md:1
+msgid "Isn't This a Really Complicated Program?"
+msgstr "这不是一个非常复杂的程序吗？"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/isnt-this-a-really-complicated-program.md:2
+msgid ""
+"There is no point in pretending that Ardour is a simple, easy to use "
+"program. The development group has worked hard to try to make simple things "
+"reasonably easy, common tasks quick, and hard and/or uncommon things "
+"possible. There is no doubt that there is more to do in this area, as well "
+"as polishing the user interface to improve its intuitiveness and work flow "
+"characteristics."
+msgstr ""
+"没有必要假装 Ardour "
+"是一个简单易用的程序。开发团队一直努力让简单操作足够容易、常见任务足够快捷，并让困难和/或不常见的操作也能实现。显然，这方面仍有改进空间，用户界面的直观性和工作流程也还可以继续打磨。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/isnt-this-a-really-complicated-program.md:9
+msgid ""
+"At the same time, multi-track, multi-channel, non-linear, non-destructive "
+"audio editing is a far from simple process. Doing it right requires not only"
+" a good ear, but a solid appreciation of basic audio concepts and a robust "
+"mental model/metaphor of what one is doing. Ardour is not a simple \\\"audio"
+" recorder\\\"---it can certainly be used to record stereo (or even mono) "
+"material in a single track, but the program has been designed around much "
+"richer capabilities than this."
+msgstr ""
+"与此同时，多轨、多声道、非线性、非破坏性音频编辑本身并不简单。要做好这类工作，不仅需要敏锐的听觉，还需要扎实理解音频基础概念，并对操作对象建立可靠的思维模型。Ardour"
+" 并不只是一个简单的“录音机”——它当然可以用单条音轨录制立体声（甚至单声道）素材，但它的设计目标远不止于此。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/about-ardour/isnt-this-a-really-complicated-program.md:17
+msgid ""
+"Some people complain that Ardour is not \\\"intuitive\\\" to use---its lead "
+"developer has [some thoughts on "
+"that](https://community.ardour.org/node/3322)."
+msgstr ""
+"有人抱怨 Ardour "
+"用起来不够“直观”——项目主开发者对此有[一些看法](https://community.ardour.org/node/3322)。"

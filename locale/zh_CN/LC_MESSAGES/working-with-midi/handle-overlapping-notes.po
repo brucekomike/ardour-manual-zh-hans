@@ -1,0 +1,115 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:1
+msgid "Handling Overlapping Notes"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:2
+msgid ""
+"Every MIDI note consists of two messages, a NoteOn and a NoteOff. Each one "
+"has a note number and a channel (also a velocity, but that isn\\'t relevant "
+"here). The MIDI standard stresses that it is invalid to send a second NoteOn"
+" for the same note number on the same channel before a NoteOff for the first"
+" NoteOn. It is more or less impossible to do this with a physical MIDI "
+"controller such as a keyboard, but remarkably easy to trigger when editing "
+"in a DAW---simply overlapping two instances of the same note will do it."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:11
+#, python-brace-format
+msgid ""
+"Ardour offers many options for how to deal with instances where two "
+"instances of the same note overlap. Which one to use is a per-session "
+"property and can be modified from [Session \\> Properties \\> Misc \\> MIDI "
+"Options]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
+msgid "never allow them"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
+msgid "Edits that would create note overlaps are not allowed"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
+msgid "don\\'t do anything in particular"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
+msgid ""
+"Ardour leaves overlapping notes alone---the behaviour of a MIDI receiver "
+"(plugin or hardware) is undefined"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
+msgid "replace any overlapped existing note"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
+msgid ""
+"When one note is moved to overlap another, remove the one that wasn\\'t "
+"being moved"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
+msgid "shorten the overlapped existing note"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
+msgid ""
+"When one note is moved to overlap another, shorten the one that wasn\\'t "
+"moved so that there is no overlap"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
+msgid "shorten the overlapping new note"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
+msgid ""
+"When one note is moved to overlap another, shorten the one that was moved so"
+" that there is no overlap"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
+msgid "replace both overlapping notes with a single note"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
+msgid ""
+"When one note is moved to overlap another, merge them both to form one "
+"(longer) note"
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:25
+msgid ""
+"Changing the option in use will not retroactively make changes---it will "
+"only affect new note overlaps created while the option remains chosen."
+msgstr ""
+
+#: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:28
+msgid ""
+"Ardour does not check for note overlaps across tracks or even across "
+"regions. Dealing with the consequences is up to the user."
+msgstr ""

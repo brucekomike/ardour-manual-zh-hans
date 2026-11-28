@@ -1,0 +1,70 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/channel-configuration.md:1
+msgid "Channel Configuration"
+msgstr ""
+
+#: ../../../docs/source/channel-configuration.md:2
+msgid ""
+"Ardour tracks can have any number of inputs and any number of outputs, and "
+"the number of either can be changed at any time (subject to restrictions "
+"caused by any plugins in a track). However it is useful to not have to "
+"configure this sort of thing for the most common cases, and so the [Add "
+"Tracks](@@adding-tracks-busses-and-vcas) dialog allows to select "
+"\\\"Mono\\\", \\\"Stereo\\\" and few other typical multichannel presets"
+msgstr ""
+
+#: ../../../docs/source/channel-configuration.md:9
+#, python-brace-format
+msgid ""
+"The name of the preset describes the number of [input channels]{.dfn} of the"
+" track or bus."
+msgstr ""
+
+#: ../../../docs/source/channel-configuration.md:12
+#, python-brace-format
+msgid ""
+"If Ardour is configured to automatically connect new tracks and busses, the "
+"number of outputs will be determined by the number of inputs of the [master "
+"[bus](@@understanding-basic-concepts-and-terminology#busses)]{.dfn}, to "
+"which the track outputs will be connected."
+msgstr ""
+
+#: ../../../docs/source/channel-configuration.md:18
+msgid ""
+"For example, with a two-channel master bus, a Mono track has one input and "
+"two outputs; a Stereo track has two inputs and two outputs."
+msgstr ""
+
+#: ../../../docs/source/channel-configuration.md:21
+#, python-brace-format
+msgid ""
+"If [Edit \\> Preferences \\> Signal Flow \\> Track and Bus Connections]{.kbd"
+" .menu} is set to [manual]{.kbd .menu}, then tracks will be left "
+"disconnected by default and there will be as many outputs as there are "
+"inputs. It is up to the user to connect them as desired. This is not a "
+"particularly useful way to work unless something fairly unusual is done with"
+" signal routing and processing. It is almost always preferable to leave "
+"Ardour make connections automatically, even if some changes are manually "
+"done later."
+msgstr ""

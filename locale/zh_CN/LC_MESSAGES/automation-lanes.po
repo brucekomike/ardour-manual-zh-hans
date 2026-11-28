@@ -1,0 +1,79 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/automation-lanes.md:1
+msgid "Automation Lanes"
+msgstr ""
+
+#: ../../../docs/source/automation-lanes.md:2
+#, python-brace-format
+msgid ""
+"An [automation lane]{.dfn} is similar to a track in that it holds data that "
+"can be played back. However, unlike a track, it is not an independent entity"
+"---it is always attached to the track that it controls. Automation lanes "
+"also contain zero to one [automation curves]{.dfn}. Each lane controls one "
+"and only one parameter of the track it is attached to."
+msgstr ""
+
+#: ../../../docs/source/automation-lanes.md:9
+msgid ""
+"Every track will have at least five automation lanes associated with it: "
+"trim, fader, mute, and pan (which consists of two lanes: L/R and Width); it "
+"can possibly have many more if there are any processors associated with it. "
+"All these lanes are automatically attached to the track but hidden, and "
+"initially they are all empty (have no automation curves in them)."
+msgstr ""
+
+#: ../../../docs/source/automation-lanes.md:22
+msgid "Automation lanes typically have the following controls:"
+msgstr ""
+
+#: ../../../docs/source/automation-lanes.md:24
+msgid "A hide button (square button with an \\\"X\\\" inside)"
+msgstr ""
+
+#: ../../../docs/source/automation-lanes.md:25
+msgid "A horizontal fader"
+msgstr ""
+
+#: ../../../docs/source/automation-lanes.md:26
+#, python-brace-format
+msgid "An [automation mode]{.dfn} selector"
+msgstr ""
+
+#: ../../../docs/source/automation-lanes.md:28
+#, python-brace-format
+msgid ""
+"The hide button, as the name implies, hides the automation lane. The "
+"horizontal fader controls the level of the parameter that the lane controls;"
+" manipulating this while in [Write]{.kbd .menu} or [Touch]{.kbd .menu} mode "
+"during playback will make changes to the lane\\'s automation curve. The "
+"automation mode selector selects which mode the lane is in ([Manual]{.kbd "
+".menu}, [Play]{.kbd .menu}, [Write]{.kbd .menu}, or [Touch]{.kbd .menu})."
+msgstr ""
+
+#: ../../../docs/source/automation-lanes.md:36
+msgid ""
+"The hide button will only hide the lane; it does not remove it from the "
+"track. The automation lane never really goes away---the closest one can get "
+"to that is to clear the automation curve and hide the lane."
+msgstr ""

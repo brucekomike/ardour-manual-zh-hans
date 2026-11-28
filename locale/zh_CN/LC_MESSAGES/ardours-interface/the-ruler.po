@@ -1,0 +1,176 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:1
+msgid "Rulers"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:2
+#, python-brace-format
+msgid ""
+"![Ardour\\'s "
+"Ruler](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/ruler.png){style=\"width:100%;\"}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:2
+msgid "Ardour's Ruler"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:4
+#, python-brace-format
+msgid ""
+"The [ruler]{.dfn} scales the session along time, allows navigating, and can "
+"be marked for different uses."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:7
+#, python-brace-format
+msgid ""
+"One of its main uses is to move the playhead: clicking anywhere on the "
+"timeline will bring the playhead at this location in time. Also, using the "
+"mouse\\'s scrollwheel while hovering the ruler will zoom in or out ([⇑]{.kbd"
+" .mouse}/[⇓]{.kbd .mouse} )."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:12
+#, python-brace-format
+msgid ""
+"The ruler is made of a succession of rows, each having a special role "
+"related to time. Adding or removing rows can be done by [right]{.kbd .mouse}"
+" clicking anywhere in the ruler\\'s header on the left, and ticking any of:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+#, python-brace-format
+msgid "[Mins:Secs]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+msgid "scaling the session with the Mins:Secs:mSec notation"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+#, python-brace-format
+msgid "[Timecode]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+msgid "scaling the session with the Hours:Mins:Secs:Frames notation"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+#, python-brace-format
+msgid "[Samples]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+msgid "scaling the session with the sample number notation"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+#, python-brace-format
+msgid "[Bars:Beats]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+msgid "slicing the time according to the time signature"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+#, python-brace-format
+msgid "[Time Signature]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+#, python-brace-format
+msgid ""
+"shows the time signature. It can be changed along the timeline, by [Right-"
+"click]{.kbd .mouse} \\> [New Time Signature]{.kbd .menu}. The Bars:Beats "
+"ruler will reflect the change."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+#, python-brace-format
+msgid "[Tempo]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+#, python-brace-format
+msgid ""
+"shows the BPM. It can be changed along the timeline, by [Right-click]{.kbd "
+".mouse} \\> [New Tempo]{.kbd .menu}. The Bars:Beats ruler will reflect the "
+"change."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+#, python-brace-format
+msgid "[Range Markers]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+msgid "allow to create and modify ranges directly on the Ruler."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+#, python-brace-format
+msgid "[Location Markers]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+msgid ""
+"is meant to receive any kind of marker, user generated or from Ardour "
+"itself."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+#, python-brace-format
+msgid "[Arrangement]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+msgid "allows creating range sections like a verse, a chorus, a bridge etc."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+#, python-brace-format
+msgid "[Video Timeline]{.dfn}"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:17
+msgid ""
+"shows thumbnails of the [video](@@video-timeline-and-monitoring) in the "
+"timeline"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:30
+msgid ""
+"Most rulers allow placing markers to serve a specific purpose: mark a point "
+"in time, define a loop range, or something else entirely."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-ruler.md:33
+msgid ""
+"Most of the operations on the markers are described in [Working with "
+"Markers](@@working-with-markers), additional information on Time Signature, "
+"Tempo, Bars:Beats, and Timecode is available in the [Tempo and Time "
+"Signature](@@tempo-and-meter) chapter."
+msgstr ""

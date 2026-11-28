@@ -1,0 +1,96 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/ardours-interface/the-strips-list.md:1
+msgid "Strips list"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-strips-list.md:2
+#, python-brace-format
+msgid ""
+"The [Strips List]{.dfn} is a quick way to manage big sessions, with lots of "
+"tracks, where the mixer would otherwise be too crowded."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-strips-list.md:5
+#, python-brace-format
+msgid ""
+"It is a list of all the tracks, busses and VCA in the session, with a tick "
+"to allow for hiding or showing them. This visibility status also affects the"
+" Editor view, and is exactly the same as toggling the [V]{.kbd .option} "
+"checkbox in the [Tracks and Busses](@@the-tracks-and-busses-list) panel of "
+"the Editor List."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-strips-list.md:11
+msgid ""
+"Dragging and dropping tracks inside the Strips List allows to reorganise the"
+" tracks in the session, both in the Mixer and the Editor. Clicking a track "
+"scrolls the Mixer to show this track."
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-strips-list.md:15
+#, python-brace-format
+msgid ""
+"It is possible, by [right]{.kbd .mouse} clicking, to act on multiple tracks "
+"at once:"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-strips-list.md:18
+msgid "Show All"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-strips-list.md:19
+msgid "Hide All"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-strips-list.md:20
+msgid "Show All Audio Tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-strips-list.md:21
+msgid "Hide All Audio Tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-strips-list.md:22
+msgid "Show All Audio Busses"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-strips-list.md:23
+msgid "Hide All Audio Busses"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-strips-list.md:24
+msgid "Show All MIDI Tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-strips-list.md:25
+msgid "Hide All MIDI Tracks"
+msgstr ""
+
+#: ../../../docs/source/ardours-interface/the-strips-list.md:27
+#, python-brace-format
+msgid ""
+"The [+]{.kbd .menu} button under the list is a shortcut to create a new "
+"track, bus or VCA, as in clicking [Track \\> Add Track, Bus or VCA...]{.kbd "
+".menu}."
+msgstr ""

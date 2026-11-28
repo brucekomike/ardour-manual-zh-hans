@@ -1,0 +1,72 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+"X-Translation-Status: AI-assisted draft; human review required\n"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/additional-resources.md:1
+msgid "Additional Resources"
+msgstr "其他资源"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/additional-resources.md:2
+#, python-brace-format
+msgid ""
+"In addition to this documentation, there are a variety of other "
+"[resources]{.dfn}:"
+msgstr "除了本手册，还有许多其他[资源]{.dfn}："
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/additional-resources.md:5
+msgid "the [Ardour release notes](https://ardour.org/whatsnew.html)"
+msgstr "[Ardour 发布说明](https://ardour.org/whatsnew.html)"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/additional-resources.md:6
+msgid "the [Ardour Forums](https://discourse.ardour.org/)"
+msgstr "[Ardour 论坛](https://discourse.ardour.org/)"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/additional-resources.md:7
+msgid ""
+"information about [Ardour Support](https://community.ardour.org/community) "
+"via mailing lists and IRC (chat)"
+msgstr ""
+"通过邮件列表和 IRC（聊天）获取 [Ardour 支持](https://community.ardour.org/community)的信息"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/additional-resources.md:11
+#, python-brace-format
+msgid ""
+"The [IRC channels]{.dfn} in particular are where most of the day-to-day "
+"development and debugging is done, and there are plenty of experienced users"
+" to help if problems are encountered when using Ardour."
+msgstr ""
+"尤其是 [IRC 频道]{.dfn}，大多数日常开发和调试工作都在那里进行；使用 Ardour 遇到问题时，也有许多经验丰富的用户可以提供帮助。"
+
+# AI-assisted draft; human review required.
+#: ../../../docs/source/welcome-to-ardour/additional-resources.md:15
+msgid ""
+"Please be prepared to hang around for a few hours, the chat is usually "
+"busiest from 19:00 UTC to 04:00 UTC. It is best to keep one\\'s IRC client "
+"window open if possible, so that a belated answer can be seen."
+msgstr ""
+"请做好停留几小时的准备；聊天室通常在 UTC 时间 19:00 至次日 04:00 最活跃。如果方便，最好保持 IRC "
+"客户端窗口打开，以便看到稍后收到的回复。"

@@ -1,0 +1,382 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:1
+msgid "Export Format Profiles"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:9
+msgid ""
+"An Export Format Profile specifies the file format in which Ardour will "
+"export audio files, and also other audio file export options."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:12
+#, python-brace-format
+msgid ""
+"Export Format Profiles are edited via the [Edit Export Format Profile]{.kbd "
+".menu} dialog."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:15
+msgid "Label"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:17
+#, python-brace-format
+msgid ""
+"The [Label]{.kbd .menu} field allows to choose the name which will be shown "
+"for this format in the drop-down list of export formats in the \\'File "
+"Formats\\' tab of the [Export dialog](@@export-dialog)."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:21
+msgid "Pre-Process"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:23
+msgid ""
+"If enabled, levels of exported files will be normalized to the level chosen "
+"here. The normalization can be either:"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:26
+msgid ""
+"Peak, which adjusts the gain to bring the highest signal peak to the chosen "
+"level (in dBFS),"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:28
+msgid ""
+"Loudness, which adjusts the gain to bring the average amplitude to the "
+"chosen level (in LUFS), without exceeding the chosen true-peak value (in "
+"dBTP). EBU R128 is only available for mono or stereo sounds while true-peak "
+"works for any channel layout."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:33
+msgid "Trim silence at start/end"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:34
+#, python-brace-format
+msgid "{#trim-silence-at-start-end}"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:36
+msgid ""
+"These checkboxes allow to remove any part Ardour considers silent (\\< "
+"−90dB), at the beginning or/and end of each exported track."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:39
+msgid "Add silence at start/end"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:40
+#, python-brace-format
+msgid "{#add-silence-at-start-end}"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:42
+msgid ""
+"These checkboxes allow to add silence at the beginning or/and end of each "
+"exported track. The duration of the added silence can be manually fixed in "
+"the adjacent \\'timer\\' input fields."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:46
+msgid "Watermark"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:48
+msgid ""
+"This section adds watermarks to the exported audio (e.g. for limited/demo "
+"distribution), by overwriting part of the audio with white noise in the "
+"exported file."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:52
+#, python-brace-format
+msgid ""
+"Both the [Mode]{.dfn} (how often and how long) and [Noise Level]{.dfn} (how "
+"loud) can be set."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:55
+msgid "Format"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:57
+msgid "Compatibility"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:59
+msgid ""
+"Selecting an item in the \\'Compatibility\\' emphasizes the settings in the "
+"other columns that are compatible with the selected standard, by turning "
+"incompatible options red. When an incompatible quality/format/sample rate is"
+" selected, the compatibility column checkbox disappears."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:65
+msgid "Quality"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:67
+msgid ""
+"The appropriate item in the \\'Quality\\' column will be highlighted when a "
+"file format is chosen. At the moment, selecting a Quality setting does not "
+"show the compatible File formats."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:71
+msgid "File format"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:73
+msgid ""
+"This column contains a list of Ardour\\'s supported export file types. "
+"Selecting one updates the options underneath it."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:76
+msgid ""
+"Note: For MP3 export Ardour relies on libsndfile v1.1.0 and newer to encode "
+"the file. For Opus support, Ardour requires a build of libsndfile from git "
+"(or future 1.2.0 release). This comes bundled with official Ardour binaries."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:81
+msgid "Sample rate"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:83
+msgid ""
+"A specific sample rate can be chosen for the exported files, or the current "
+"session\\'s sample rate (by choosing \\'Session rate\\'), without sample "
+"rate conversion."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:87
+msgid "Encoding"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:89
+msgid ""
+"Options relevant to the chosen file format will appear just to the right of "
+"the Compatibility/Quality/File format/Sample rate table."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:92
+msgid "Sample rate conversion quality"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:94
+msgid ""
+"In case the chosen sample rate does not match the current session\\'s sample"
+" rate, the sample rate conversion quality can be chosen here. Better quality"
+" options are slower."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:98
+msgid "Metadata"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:100
+msgid "These options are presented whatever the chosen format is:"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:102
+msgid "Tag file with session\\'s metadata"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:104
+msgid ""
+"If the exported file format supports metadata (e.g. FLAC, Ogg Vorbis), use "
+"data entered in the [Session Metadata](@@metadata) window to tag the "
+"exported files."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:108
+msgid "Create CUE/TOC/chapter mark file"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:109
+#, python-brace-format
+msgid "{#create-toc-cue-chapter-mark-file}"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:111
+msgid ""
+"As well as exporting an audio file, Ardour can create a file (in CUE, TOC or"
+" MP4ch format respectively) containing CD track information, as defined in "
+"the [Ranges & Marks List](@@the-ranges-and-marks-lists). Those files can "
+"then be used to either burn a CD or DVD, or to create \\\"chapters\\\" "
+"inside a compatible mp4 video container."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:117
+msgid "Post Export"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:119
+msgid ""
+"If this is not blank, it is considered as a command to be run after the "
+"export of each file. Either the command must exist in \\$PATH, or an "
+"absolute path to an executable file can be specified here."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:123
+msgid ""
+"Certain sequences are allowed here to stand for the exported file name and "
+"various parameters. Currently these are:"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:126
+#, python-brace-format
+msgid "[%a]{.dfn}: Artist name"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:127
+#, python-brace-format
+msgid "[%b]{.dfn}: File\\'s base-name"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:128
+#, python-brace-format, python-format
+msgid "[%c]{.dfn}: Copyright"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:129
+#, python-brace-format, python-format
+msgid "[%d]{.dfn}: File\\'s directory"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:130
+#, python-brace-format, python-format
+msgid "[%f]{.dfn}: File\\'s full absolute path"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:131
+#, python-brace-format
+msgid "[%l]{.dfn}: Lyricist"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:132
+#, python-brace-format
+msgid "[%n]{.dfn}: Session name"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:133
+#, python-brace-format, python-format
+msgid "[%o]{.dfn}: Conductor"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:134
+#, python-brace-format
+msgid "[%t]{.dfn}: Title"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:135
+#, python-brace-format
+msgid "[%z]{.dfn}: Organization"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:136
+#, python-brace-format
+msgid "[%A]{.dfn}: Album"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:137
+#, python-brace-format
+msgid "[%C]{.dfn}: Comment"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:138
+#, python-brace-format, python-format
+msgid "[%E]{.dfn}: Engineer"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:139
+#, python-brace-format, python-format
+msgid "[%G]{.dfn}: Genre"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:140
+#, python-brace-format
+msgid "[%L]{.dfn}: Total track count"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:141
+#, python-brace-format
+msgid "[%M]{.dfn}: Mixer"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:142
+#, python-brace-format
+msgid "[%N]{.dfn}: Timespan name"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:143
+#, python-brace-format
+msgid "[%O]{.dfn}: Composer"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:144
+#, python-brace-format
+msgid "[%P]{.dfn}: Producer"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:145
+#, python-brace-format
+msgid "[%S]{.dfn}: Disc subtitle"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:146
+#, python-brace-format
+msgid "[%T]{.dfn}: Track number"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:147
+#, python-brace-format
+msgid "[%Y]{.dfn}: Year"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:148
+#, python-brace-format
+msgid "[%Z]{.dfn}: Country"
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:150
+msgid ""
+"Any part of the command-line enclosed in double-quotes (\\\") will be used "
+"as-is."
+msgstr ""
+
+#: ../../../docs/source/exporting/edit-export-format-profile.md:153
+#, python-format
+msgid ""
+"For example, exporting an mp3 file can be done by inserting `lame -b320 %f` "
+"which will convert the exported audio file (\\'%f\\') to a 320 kbs mp3 using"
+" the lame encoder (provided lame is installed first on the system)."
+msgstr ""

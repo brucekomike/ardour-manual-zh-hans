@@ -1,0 +1,110 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:1
+msgid "Generic MIDI and Encoders"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:2
+msgid ""
+"Encoders are showing up more frequently on controllers. However, they use "
+"the same MIDI events as Continuous Controllers and they have no standard way"
+" of sending that information as MIDI events."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:6
+msgid ""
+"Encoders that send the same continuous values as a pot would are not "
+"discussed here as they are already supported by `ctl`."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:9
+msgid ""
+"Encoders as this page talks about them send direction and offset that the "
+"DAW will add to or subtract from the current value."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:12
+msgid "The 4 kinds of 7 bit encoders supported are:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:14
+msgid ""
+"enc-r: Relative Signed Bit. If the most sign bit is set, Then the offset is "
+"positive. The lower 6 significant bits are the offset. `<Binding "
+"channel=\"1\" enc-r=\"13\" …` The offset value is formed as `0svvvvvv`. "
+"Where s is the sign or direction and vvvvvv is the number of ticks turned."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:19
+msgid ""
+"enc-l: Relative Signed Bit 2\\\". If the most sign bit is unset, Then the "
+"offset is positive. The lower 6 significant bits are the offset. This is the"
+" same as enc-r but with the direction of turn reversed. This is the method "
+"the Mackie Control Protocol uses. `<Binding channel=\"1\" enc-l=\"13\" …` "
+"The offset value is formed as `0svvvvvv`. Where s is the sign or direction "
+"and vvvvvv is the number of ticks turned."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:26
+msgid ""
+"enc-2: Relative 2s Complement. Positive offsets are sent as normal from 1 to"
+" 64 and negative offsets are sent as 2s complement negative numbers. This is"
+" a signed 7 bit int. `<Binding channel=\"1\" enc-2=\"13\" …`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:30
+msgid ""
+"enc-b: Relative Binary Offset. Positive offsets are sent as offset plus 64 "
+"and negative offsets are sent as 64 minus offset. 64 is zero, 65 is +1, 63 "
+"is -1. `<Binding channel=\"1\" enc-b=\"13\" …`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:34
+msgid ""
+"If the wrong one is chosen, either the positive or negative side will act "
+"incorrectly. It is not really possible to auto detect which one the "
+"controller is using. Trial and error is the only way if the specification of"
+" the controller is not known."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:39
+msgid ""
+"Many controllers have more than one choice as well, check the manual for the"
+" surface."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:42
+msgid "14 bit encoders are also supported with:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:44
+msgid ""
+"rpn-delta - The value is expected to be a signed 14bit value that is added "
+"to the current value. For use with encoders"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:46
+msgid ""
+"nrpn-delta - The value is expected to be a signed 14bit value that is added "
+"to the current value. For use with encoders"
+msgstr ""

@@ -1,0 +1,146 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/plugins-instruments.md:1
+msgid "Instruments"
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:2
+#: ../../../docs/source/plugins-instruments.md:8
+msgid "ACE Fluid Synth"
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:4
+msgid ""
+"This is a simple FluidSynth-based synthesizer that uses SF2 samples and "
+"comes with two built-in effects that are part of FluidSynth: reverb and "
+"chorus."
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:8
+#, python-brace-format
+msgid ""
+"![ACE Fluid "
+"Synth](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-fluidsynth.png){style=\"width:75%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:10
+msgid "Available settings are:"
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:12
+msgid "**Reverb enable**. Toggles the reverb effect."
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:13
+msgid "**Chorus enable**. Toggles the chorus effect."
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:14
+msgid "**Output level**. Adjusts the output gain."
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:15
+msgid "**Reverb Room Size**. Controls the room size of the reverb effect."
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:16
+msgid ""
+"**Reverb Damping**. Controls the absorption of high frequencies in the "
+"reverb."
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:18
+msgid "**Reverb Width**. Adjusts the stereo spread of the reverb signal."
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:19
+msgid ""
+"**Reverb Dry/Wet**. Changes the mix in favor of either \\\"dry\\\" "
+"unprocessed signal that is being fed into the effect or the \\\"wet\\\" "
+"signal processed by the effect."
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:22
+msgid "**Chorus Voice Count**. The voice count of the chorus."
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:23
+msgid "**Chorus Speed**. The modulation speed in Hz."
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:24
+msgid "**Chorus Depth**. The modulation depth of the chorus."
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:25
+msgid "**Chorus Level**. The output level of the chorus signal."
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:26
+msgid "**Chorus Type**. The type of the modulation wave, sine or triangle."
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:28
+msgid ""
+"This instrument plugin doesn\\'t work without 3rd party SF2 files, otherwise"
+" it will be silent. [This thread](https://discourse.ardour.org/t/where-to-"
+"find-nice-soundfonts/107686) on the Ardour forum has a number of links to "
+"royalty-free samples in the SF2 file format."
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:34
+msgid "General MIDI Synth"
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:36
+msgid ""
+"This is a convenience plugin for playing standard MIDI files. It uses the "
+"FluidSynth engine and the GeneralUser GS soundfont by S. Christian Collins. "
+"The plugin comes with a MIDI map for simple patch selection in the user "
+"interface. General MIDI Synth was developed outside Ardour and comes bundled"
+" with it as 3rd party software in the official builds available from "
+"Ardour\\'s website."
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:43
+#, python-brace-format
+msgid ""
+"![General MIDI "
+"Synth](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/general-"
+"midi-synth.png){style=\"width:75%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:43
+msgid "General MIDISynth"
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:46
+msgid "ACE Reasonable Synth"
+msgstr ""
+
+#: ../../../docs/source/plugins-instruments.md:48
+msgid ""
+"This is a very minimal synth with a piano-like sound, developed primarily "
+"for auditioning MIDI files. It comes with no controls, however it can be "
+"used creatively with a number of effects running on top of it."
+msgstr ""

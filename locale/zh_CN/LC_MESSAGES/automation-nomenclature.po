@@ -1,0 +1,41 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/automation-nomenclature.md:1
+msgid "Automation Nomenclature"
+msgstr ""
+
+#: ../../../docs/source/automation-nomenclature.md:9
+#, python-brace-format
+msgid ""
+"Track automation occurs in one or more [lanes]{.dfn}. Each lane has a "
+"control that allows setting the amount or position of a certain "
+"[parameter]{.dfn} associated with the lane. Parameters are things that can "
+"be controlled on a track\\'s automation lane, such as volume, panning, "
+"muting, trim, etc. [Automation curves]{.dfn} typically consist of lines "
+"connected by [control points]{.dfn}, that live within the confines of a "
+"lane; these tell Ardour how to change a given parameter over time. "
+"[Automation modes]{.dfn} define how Ardour creates the values in between the"
+" control points of a given automation curve, either by connecting them with "
+"continuous lines or not. [Automation states]{.dfn} govern how a given "
+"automation lane will behave during playback."
+msgstr ""

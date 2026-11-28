@@ -1,0 +1,119 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:1
+msgid "Using the Tascam US-2400"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:2
+#, python-brace-format
+msgid ""
+"TASCAM US-2400 is a control surface that features 3 by 8 channels strips, "
+"each with a continuous rotary encoder, a motorized fader, [MUTE]{.kbd "
+".button}, [SOLO]{.kbd .button} and [SEL]{.kbd .button}. It also has a master"
+" section with a motorized fader for the master bus, transport controls, a "
+"joystick, a jog dial, and several function keys."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:8
+#, python-brace-format
+msgid ""
+"![TASCAM "
+"US-2400](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/tascam-"
+"us-2400-device.svg){.invert-in-dark style=\"width:75%;\"}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:8
+msgid "TASCAM US-2400"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:11
+msgid "Connecting the US-2400"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:13
+msgid ""
+"Plug the USB cable from the US-2400 into a USB2 or USB3 port on your "
+"computer. The device will be automatically recognized by your operating "
+"system and will appear in any of the lists of possible MIDI ports in Ardour."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:18
+#, python-brace-format
+msgid ""
+"To connect the US-2400 to Ardour, open the [Preferences]{.kbd .window} "
+"dialog, and then click [Control Surfaces]{.kbd}. Tick the [Enable]{.kbd "
+".option} checkbox opposite to \\\"Tascam US-2400\\\" to activate Ardour\\'s "
+"US-2400 support."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:23
+#, python-brace-format
+msgid ""
+"Once the device is activated, click [Show Protocol Settings]{.kbd} and in "
+"the newly opened window configure the device."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:26
+msgid "US-2400 Configuration"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:28
+msgid ""
+"The configuration dialog allows setting up send and receive ports, as well "
+"as map functions keys to various actions in Ardour. To make it work, you "
+"need to select mode 4 on the US-2400 unit."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:32
+msgid ""
+"It\\'s possible to define MIDI send/receive ports for the three groups of "
+"faders (1..8, 9..16, 17..24) and the joystick."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:35
+#, python-brace-format
+msgid ""
+"![TASCAM US-2400 port "
+"settings](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/tascam-"
+"us2400-port-settings.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:35
+msgid "TASCAM US-2400 portsettings"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:38
+msgid "It\\'s also possible to map device keys to various actions in Ardour:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:40
+#, python-brace-format
+msgid ""
+"![TASCAM US-2400 function keys "
+"mapping](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/tascam-"
+"us2400-functions-mapping.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:40
+msgid "TASCAM US-2400 function keysmapping"
+msgstr ""

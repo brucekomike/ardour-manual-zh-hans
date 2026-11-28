@@ -1,0 +1,244 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/mixing/mixer-scenes.md:1
+msgid "Mixer Scenes"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:2
+#, python-brace-format
+msgid ""
+"[Mixer Scenes]{.dfn} are a convenient way to keep multiple variations of a "
+"mix with the same set of tracks, busses, and plugins. In a recording studio "
+"environment, you can use it to quickly navigate between versions of a mix. "
+"In a broadcasting situation, it\\'s a convenient way to quickly \\\"add\\\" "
+"a new mic when another guest joins a conversation."
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:8
+#, python-brace-format
+msgid ""
+"The user interface is located in the bottom left part of the [Mixer]{.dfn} "
+"window. Scenes are numbered as 1 through 8 and have title to the right of "
+"the numbers."
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:19
+msgid ""
+"You can store a new mixer scene, recall it, overwrite it, rename it, or "
+"clear it. All interactions involve right-clicking, middle-clicking, or left-"
+"clicking a button with a number that represents a scene."
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:23
+msgid "What mixer scenes can and cannot do"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:25
+msgid ""
+"As part of a mixer scene, you can store and recall only the controls that "
+"you can automate:"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:28
+msgid "Fader position in tracks, all types of busses, and VCA masters"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:29
+msgid "Panner position in tracks and all types of busses"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:30
+msgid "Foldback bus output levels"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:31
+msgid "State of record arm"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:32
+msgid "State of monitor input and monitor playback"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:33
+msgid "State of solo and mute"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:34
+msgid "Settings of plugins"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:36
+msgid "Mixer scenes do not cover:"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:38
+msgid ""
+"The general signal chain in the processor box, i.e. which plugins are loaded"
+" in whatever order"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:40
+msgid "Plugin bypass states"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:41
+msgid "Comments for mixer channels"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:42
+#, python-brace-format
+msgid ""
+"Any monitor section controls [†](#footnote-1){.footnote} (since "
+"8.6-318-gb50477e608)"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:45
+msgid "Storing a mixer scene"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:47
+#, python-brace-format
+msgid ""
+"All mixer scenes are enumerated in the user interface. Hover the mouse "
+"pointer over an unused scene slot, right-click, then select [Store]{.kbd "
+".menu}."
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:57
+msgid ""
+"When you create a new mixer scene, the name defaults to the timestamp of the"
+" moment you are creating this scene. Instead, you can give scenes meaningful"
+" names. That way you can reopen a session months later and be able to tell "
+"which scene corresponds to which variation of the mix."
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:62
+msgid "Recalling a mixer scene"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:64
+msgid ""
+"To switch to an existing mixer scene (i.e. to recall it), simply left-click "
+"on the button with the scene number."
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:67
+#, python-brace-format
+msgid ""
+"It\\'s possible to recall a mixer scene only for a selection of "
+"tracks/busses. Select tracks or busses of interest by pressing []{.kbd "
+".mod3n} and then clicking inside respective processor boxes, then right-"
+"click the mixer-scenes recall button for a context menu and choose the "
+"[Restore for selected tracks]{.kbd .menu} menu item."
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:73
+msgid ""
+"When restoring a mixer scene, any control that is in automation Write or "
+"Touch mode will not be restored."
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:76
+msgid ""
+"If you want to quickly compare the current scene against a different one, "
+"hover the numbered button of the other scene, middle-click it and hold. "
+"Release the mouse button when you\\'re done comparing."
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:80
+msgid "Renaming a mixer scene"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:82
+#, python-brace-format
+msgid ""
+"You can rename a scene at any time later. Right-click over the button with "
+"scene\\'s number, choose [Rename]{.kbd .menu}, the enter a new name in the "
+"newly opened dialog."
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:92
+msgid "Clearing a mixer scene"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:94
+#, python-brace-format
+msgid ""
+"If you don\\'t need a scene anymore or if you want to reserve it for "
+"something else in the future, you can clear it. Right-click over the button "
+"with scene\\'s number, and choose [Clear]{.kbd .menu}. This will empty the "
+"scene slot."
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:99
+msgid ""
+"If the scene you\\'ve just cleared was the one currently loaded, all "
+"positions of faders, panners etc. will remain intact. You can continue "
+"making further adjustments."
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:103
+msgid "Overwriting a stored scene"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:105
+#, python-brace-format
+msgid ""
+"If you made some adjustments and want them to be saved into an existing "
+"scene, simply choose [Store]{.kbd .menu} in the right-click menu for that "
+"scene. Ardour will ask your confirmation for overwriting it and will suggest"
+" renaming the scene (clicking the [Store]{.kbd .button} button without "
+"changing the name will effectively keep the old name)."
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:111
+msgid "Accessing more mixer scenes"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:113
+msgid ""
+"Ardour only exposes 8 mixer scenes in the user interface for simplicity\\'s "
+"sake. However the actual number of scenes is larger. There are two ways to "
+"work around that and store, recall, and clear more mixer scenes:"
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:118
+#, python-brace-format
+msgid ""
+"Keyboard shortcuts: Ardour already defaults to Ctrl+F1..F12 for storing "
+"mixer scenes and to F1..F12 for recalling them, which gives you 4 more "
+"scenes that are, however, not visible in the list. You can also manually "
+"assign any keyboard shortcuts ([Window \\> Keyboard Shortcuts]{.kbd .menu}) "
+"to mixer scene actions."
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:123
+msgid ""
+"Scripting: you can use [Lua scripts](@@lua-scripting) to access the full "
+"range of available mixer scenes, which is 2^64^."
+msgstr ""
+
+#: ../../../docs/source/mixing/mixer-scenes.md:126
+msgid ""
+"† Until Ardour 8.6.318 monitor output level was saved with mixer scenes."
+msgstr ""

@@ -1,0 +1,92 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:1
+msgid "Track Layering"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:8
+#, python-brace-format
+msgid ""
+"Ardour allows arbitrary [layering]{.dfn} of regions---there can any number "
+"of regions at a given position. By default, the regions are [overlaid]{.dfn}"
+" in the editor window, to save vertical space."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:12
+msgid ""
+"However, this display mode can be confusing for tracks with many overdubs, "
+"because its not obvious in which order the overdubs are layered. Although "
+"there are other methods of moving particular regions to the top of an "
+"overlapping set, and although Ardour also has playlists to manage "
+"[takes](@@playlist-usecases) a bit more efficiently than just continually "
+"layering, there are times when being able to clearly see all regions in a "
+"track without any overlaps is reassuring and useful."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:20
+#, python-brace-format
+msgid ""
+"The example below shows a track with a rather drastic overdub situation, "
+"viewed in normal [overlaid mode]{.dfn}:"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:23
+msgid ""
+"![Overlapping regions in *overlaid* "
+"mode](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/overlaps_layered.png)"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:23
+msgid "Overlapping regions in overlaid mode"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:25
+#, python-brace-format
+msgid ""
+"This display can be changed by [right]{.kbd .mouse} clicking on the track "
+"header, showing the menu displayed above. There are two choices for layers, "
+"and [overlaid]{.kbd .menu} is currently selected. Clicking on [stacked]{.kbd"
+" .menu}, the track display changes to:"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:30
+msgid ""
+"![Overlapping regions in *stacked* "
+"mode](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/layers_stacked.png)"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:30
+msgid "Overlapping regions in stacked mode"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:32
+#, python-brace-format
+msgid ""
+"Regions can still be moved around as usual, and can be dragged so that they "
+"overlay each other again, but when the mouse button is released, things will"
+" flip back to them all being stacked cleanly. The number of [lanes]{.dfn} "
+"for the track is determined by the maximum number of regions existing in any"
+" one spot throughout the track, so if a track has 10 overdubs stacked up in "
+"one spot, it will end up with 10 lanes. Obviously, using a large track "
+"height works much better for this than a small one."
+msgstr ""

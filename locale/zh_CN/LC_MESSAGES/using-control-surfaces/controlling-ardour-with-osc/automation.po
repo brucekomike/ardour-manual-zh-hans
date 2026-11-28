@@ -1,0 +1,117 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:1
+msgid "Automation"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:2
+msgid ""
+"Ardour has automation modes for many of its controls. As of version 5.9, OSC"
+" can control what automation mode a fader uses. ([See "
+"Automation.](@@automation))"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:6
+msgid "The form of the automation mode command is:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:8
+msgid "`/strip/[control]/automation ii ssid mode`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:10
+msgid ""
+"/strip may also be /select in which case the only parameter is the mode."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:12
+msgid "\\[control\\] as of Ardour version 5.9 control can be:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:13
+msgid "gain"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:14
+msgid "fader"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:16
+msgid "This list will expand."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:17
+msgid ""
+"ssid can be a parameter as shown or inline (automation/\\[ssid\\]). /select "
+"has no ssid."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:19
+msgid "mode can be one of:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:20
+msgid "`0` Manual mode"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:21
+msgid "`1` Play mode"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:22
+msgid "`2` Write mode"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:23
+msgid "`3` Touch mode"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:25
+msgid ""
+"The mode value may be sent as a float allowing a \\\"pot\\\" or "
+"\\\"slider\\\" with a range of 0 to 3 to be used to control mode."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:28
+msgid ""
+"The next version of Ardour will add `/strip/[control]/automation_name is "
+"ssid mode_name` as feedback. A surface may choose to use only the first "
+"character of the string (M, P, W or T) instead of the whole string (this is "
+"in git now)."
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:33
+msgid ""
+"The touch mode needs more input so there is a Touch command as well (added "
+"post 5.9). It is almost identical to the automation command:"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:36
+msgid "`/strip/[control]/touch ii ssid touch`"
+msgstr ""
+
+#: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:38
+msgid ""
+"The only difference is the last parameter is 1 for touched and 0 for touch "
+"released. All of the rest of the explanation above applies."
+msgstr ""

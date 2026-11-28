@@ -1,0 +1,170 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:1
+msgid "Interchange with other DAWs"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:2
+#, python-brace-format
+msgid ""
+"It has never been particularly easy to move sessions or projects from one "
+"[DAW]{.abbr title=\"Digital Audio Workstation\"} to another. There are two "
+"[interchange standards]{.dfn} that have reasonably widespread support:"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:7
+msgid ""
+"OMF (Open Media Framework), also known as OMFI. Developed and controlled by "
+"Avid, never standardized"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:9
+msgid ""
+"AAF (Advanced Authoring Format). Developed by a consortium of media-related "
+"corporations."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:12
+msgid ""
+"In practice both of these standards have such complex and/or incomplete "
+"specifications that different DAWs support them only partially, differently,"
+" or not at all."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:16
+msgid "Transferring an Ardour session from / to another DAW"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:18
+msgid ""
+"To move a session from another DAW to Ardour, or from Ardour to another DAW,"
+" there are two basic choices:"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:21
+msgid "[Stem exports](@@stem-exports)"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:22
+msgid "[Using AATranslator](#using-aatranslator)"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:24
+msgid "Importing AAF files"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:26
+msgid ""
+"Ardour supports importing AAF session files, including fades, volume "
+"automation, pan and multichannel tracks/regions."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:29
+msgid ""
+"To import an AAF file, you have to open the session file selection dialog :"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:32
+#, python-brace-format
+msgid ""
+"By clicking the [Other Sessions]{.kbd .menu} button on the [Session Setup "
+"Dialog](@@newopen-session-dialog),"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:34
+#, python-brace-format
+msgid "Or by going to [Session \\> Open\\...]{.kbd .menu} menu."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:42
+#, python-brace-format
+msgid ""
+"Select [Advanced Authoring Format (AAF)]{.kbd .menu} in the file type "
+"filter, then select an AAF file and click [Open]{.kbd .menu}."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:45
+msgid "Importing ProTools® files"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:47
+#, python-brace-format
+msgid ""
+"Ardour provides a basic import tool for ProTools® sessions, in the [Session "
+"\\> Import PT Session]{.kbd .menu} menu."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:50
+msgid ""
+"Though incomplete, this import is intended for ptf and ptx files. Protools® "
+"5, 8, 9, 10, 11 have been tested with varying degrees of success. (versions "
+"6 and 7 are not supported)."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:54
+msgid "The elements of the files that are imported are:"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:56
+msgid "Audio regions data & position"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:57
+msgid "MIDI notes (fused to a unique region)."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:59
+msgid "Using AATranslator"
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:61
+#, python-brace-format
+msgid ""
+"[AATranslator]{.dfn} is a Windows application that can convert "
+"sessions/projects from many different DAWs into other formats. At the "
+"present time (December 2016), it can read and write Ardour 2.X sessions, and"
+" can read Ardour 3 sessions."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:66
+msgid ""
+"The program runs very well on Linux using [Wine](http://www.winehq.org/) (a "
+"Windows environment for Linux). There are equivalent solutions for running "
+"Windows applications on OS X, but we have no experience with them at this "
+"time. Ardour users have reported great results using AATranslator on Ardour "
+"2.X sessions."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:72
+msgid ""
+"The [AATranslator website](http://www.aatranslator.com.au/) has full details"
+" on supported formats and DAWs. The list includes ProTools, Live, Reaper, "
+"OMF, AAF and many more."
+msgstr ""
+
+#: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:76
+msgid ""
+"AATranslator is closed-source, non-free software (as of this writing, June "
+"2017, the cost is 59 USD for the \\\"Standard\\\" version, and 199 USD for "
+"the \\\"Enhanced\\\" version)."
+msgstr ""

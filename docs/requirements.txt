@@ -11,3 +11,4 @@ furo
 sphinx-intl
 html5lib
 polib>=1.2
+-e ./tools/sphinx-ardour-keyboard

@@ -1,0 +1,88 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:1
+msgid "Track Height"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:2
+#, python-brace-format
+msgid ""
+"At some stage of the production, a quick overview over as many tracks as "
+"possible may be required, or a detailed view into just a few, or a "
+"combination of the two. To facilitate this, the [height]{.dfn} can be "
+"configured individually for each track in the editor window, or globally."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:8
+msgid "Resizing one or a few tracks"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:10
+#, python-brace-format
+msgid ""
+"A [right]{.kbd .mouse} click on a track header will display the "
+"[Height]{.kbd .menu} menu, and allow to choose from a list of standard "
+"sizes. All selected tracks will be redrawn using that height."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:14
+#, python-brace-format
+msgid ""
+"Alternatively, moving the pointer to the bottom edge of a track header will "
+"change the cursor to a two-way vertical arrow shape. [Left]{.kbd "
+".mouse}-dragging dynamically resizes all selected tracks."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:18
+msgid "Resizing all the tracks"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:20
+msgid ""
+"The three rightmost items of the [Zoom Controls](@@zoom-controls), in the "
+"toolbar, allow to quickly resize multiple tracks\\' heights at once, or to "
+"display a selected number of tracks in the editor, or all the selected ones,"
+" etc."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:25
+msgid "Fitting to the Editor Window"
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:27
+#, python-brace-format
+msgid ""
+"Fitting one or many tracks to the Editor window can be done by selecting the"
+" tracks to display and choosing [Track \\> Height \\> Fit Selection "
+"(Vertical)]{.kbd .menu} or using the keyboard shortcut, [f]{.kbd}. Ardour "
+"adjusts the track heights and view so that the selected tracks completely "
+"fill the vertical space available, unless the tracks cannot be fitted even "
+"at the smallest possible size."
+msgstr ""
+
+#: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:34
+#, python-brace-format
+msgid ""
+"The [Visual Undo]{.dfn} (default shortcut: [Z]{.kbd .mod3}) can be used to "
+"revert this operation."
+msgstr ""

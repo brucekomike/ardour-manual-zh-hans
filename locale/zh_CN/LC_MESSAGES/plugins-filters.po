@@ -1,0 +1,476 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Ardour contributors
+# This file is distributed under the same license as the Ardour Manual
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ardour Manual\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:23+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../../docs/source/plugins-filters.md:1
+msgid "Filters and Effects"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:2
+#: ../../../docs/source/plugins-filters.md:10
+msgid "ACE Compressor"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:4
+msgid ""
+"The job of this filter is to make an audio recording perceivably louder by "
+"reducing the dynamic range, that is, the difference between the loudest and "
+"the quietest parts. ACE compressor lowers the volume of loud sounds above a "
+"user-defined threshold measured in dB, then the gain of all the sound gets "
+"increased to make up for lost loudness."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:10
+#, python-brace-format
+msgid ""
+"![ACE "
+"Compressor](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-compressor.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:12
+#: ../../../docs/source/plugins-filters.md:45
+#: ../../../docs/source/plugins-filters.md:80
+msgid "Available settings are:"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:14
+msgid ""
+"**Threshold**. This setting defines the loudness at which the compressor "
+"will start working."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:16
+msgid ""
+"**Knee**. Whether the transition from uncompressed to compressed is soft or "
+"hard. The effect is more noticeable with larger ratios."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:18
+msgid ""
+"**Ratio**. How much the gain is reduced above a certain threshold. If the "
+"ratio is e.g. 5:1, 5dB will become 1dB."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:20
+msgid "**Attack**. How long (in ms) it takes to apply maximum compression."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:21
+msgid "**Release**. How long it takes to return to zero compression."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:22
+msgid ""
+"**Makeup Gain**. How much the overall level should be increased after "
+"reducing loud sections."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:24
+msgid ""
+"**Sidechain**. Whether the effect should be activate by the loadness of "
+"audio signal in another track passing a certain threshold."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:27
+msgid ""
+"The plugin also provides an opt-out inline display that shows input signal, "
+"threshold, and resulting gain reduction:"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:30
+#, python-brace-format
+msgid ""
+"![Inline "
+"display](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-compressor-"
+"inline.png){alt=\"Inline ACE Compressor display\" style=\"width:75%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:30
+#: ../../../docs/source/plugins-filters.md:66
+#: ../../../docs/source/plugins-filters.md:143
+msgid "Inlinedisplay"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:34
+#: ../../../docs/source/plugins-filters.md:43
+msgid "ACE Expander"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:36
+msgid ""
+"Contrary to compressors, expanders increase the dynamic range either by "
+"making quite sounds quieter (downward expanders) or by making loud sounds "
+"louder (upward expanders). *ACE Expander* is a downward expander. It reduces"
+" the level of a signal below a user-defined threshold by user-defined ratio,"
+" then optionally increases the overall gain to make up for lost loudness."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:43
+#, python-brace-format
+msgid ""
+"![ACE "
+"Expander](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-expander.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:47
+msgid ""
+"**Attack**. How long (in ms) it takes to apply maximum reduction of the "
+"quiet sections."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:49
+msgid ""
+"**Release**. How long it takes to stop reducing the quiet signal at all."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:51
+msgid ""
+"**Knee**. Whether the transition from non-reduced to reduced signal level is"
+" soft or hard. The effect is more noticeable with larger ratios."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:54
+msgid ""
+"**Ratio**. How much the gain is reduced below a certain threshold. If the "
+"ratio is e.g. 3:1, -10dB will become -30dB."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:56
+msgid "**Threshold**. The loudness at which the expander will start working."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:57
+msgid ""
+"**Makeup Gain**. How much the overall level should be increased after "
+"reducing quiet sections."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:59
+msgid ""
+"**Sidechain**. Whether the effect should be activated by the loudness of "
+"audio signal in another track passing a certain threshold."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:62
+msgid ""
+"*ACE Expander* also comes with an inline widget for mixer channels that "
+"displays the input signal level, the threshold, and the amount of reduced "
+"signal."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:66
+#, python-brace-format
+msgid ""
+"![Inline "
+"display](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-expander-"
+"inline.png){alt=\"Inline ACE Expander display\" style=\"width:75%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:70
+#: ../../../docs/source/plugins-filters.md:78
+msgid "ACE Delay"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:72
+msgid ""
+"Delay effects repeat original signal after a user-defined interval. In *ACE "
+"Delay*, the interval is calculated from the tempo and the divisor --- a "
+"musical time unit like a 1/4th note or a dotted 1/16th note. When using a "
+"delay in music production, it\\'s usually best to sync to project\\'s tempo,"
+" especially if there are tempo ramps in a song."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:78
+#, python-brace-format
+msgid ""
+"![ACE "
+"Delay](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-delay.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:82
+msgid "**Tempo**. Amount of beats per minute."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:83
+msgid "**Sync**. This toggles the syncing to project\\'s tempo."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:84
+msgid ""
+"**Divisor**. The interval between the original sound and its delayed copy, "
+"expressed in whole or fractional notes (1/4th, 1/8th etc.)"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:86
+msgid ""
+"**Dotted**. When enabled, adds half the divisor unit to the delay interval, "
+"e.g. a 1/8th note becomes a dotted 1/8th note."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:88
+msgid "**Time**. The final delay time expressed in milliseconds."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:89
+msgid ""
+"**Feedback**. How much of the processed signal goes back into the delay "
+"effect\\'s input."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:91
+msgid ""
+"**Low-Pass Filter (LPF)**. This helps simulating analog delay effects where "
+"the repeated signal gets dull."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:93
+msgid "**Invert**. This option inverts the polarity of the output signal."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:94
+msgid "**Output Gain**. Reduces or increases the level of the output signal."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:96
+msgid "ACE Reverb"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:98
+msgid ""
+"A reverb effect emulates sound waves reflecting off the walls in a closed "
+"space which could be a a small room or a cathedral. The effect is usually "
+"applied to a \\\"dry\\\" audio recording, that is, one typically made in a "
+"very small room with acoustic absorption treatment so that there are little-"
+"to-no reflections. That way, a reverb effect makes the most sense as it "
+"gives you a clean slate and more freedom to shape your sound."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:106
+msgid ""
+"The *ACE Reverb* effect is a very simple one, based on early research to "
+"artificial reverberation by Manfred Schroeder and Ben Logan ([see "
+"here](https://ccrma.stanford.edu/~jos/pasp/Schroeder_Reverberators.html) for"
+" technical details). There are just two controls:"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:111
+msgid ""
+"**Blend**. This control changes the mix in favour of either \\\"dry\\\" "
+"unprocessed signal that is being fed into the effect or the \\\"wet\\\" "
+"processed by the effect. 0 means you only hear the unprocessed signal, 1 "
+"mean you only hear the processed signal."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:115
+msgid ""
+"**Room Size**. This control changes the size of the virtual room and "
+"therefore the amount of decay."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:118
+msgid "ACE High/Low Pass Filter"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:119
+#, python-brace-format
+msgid "{#ace-high-low-pass-filter}"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:121
+msgid ""
+"High-pass and low-pass filters reduce the signal below and above a certain "
+"frequency respectively. The *ACE High/Low Pass* filter combines the two "
+"filters in one."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:125
+#, python-brace-format
+msgid ""
+"![ACE High/Low Pass "
+"Filter](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-lpf-"
+"hpf.png){alt=\"Inline ACE High/Low Pass Filter display\" "
+"style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:125
+msgid "ACE High/Low PassFilter"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:129
+msgid "Each of the two bandpass filters has three controls:"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:131
+msgid ""
+"**Steepness**. How much the filter reduces the signal per each step "
+"(12dB/oct to 48dB/oct). Setting steepness to *Off* disables the filter "
+"entirely."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:134
+msgid ""
+"**Cutoff frequency**. The base frequency where the filter begins cutting off"
+" the data."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:136
+msgid ""
+"**Resonance**. How much the signal around the cutoff frequency is suppressed"
+" (lower values) or emphasized (higher values). The plugins defaults to 0.707"
+" which roughly translates to \\\"do nothing\\\"."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:140
+msgid ""
+"The plugin also comes with an inline display visualizing the effect that the"
+" filters have."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:143
+#, python-brace-format
+msgid ""
+"![Inline "
+"display](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-lpf-"
+"hpf-inline.png){alt=\"Inline ACE High/Low Pass Filter display\" "
+"style=\"width:75%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:147
+msgid "ACE EQ"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:149
+msgid ""
+"Equalizers are commonly used to shape the sound, change timbre of an "
+"instrument and generally help it sit better in a mix."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:152
+msgid ""
+"ACE EQ is a simple 4-band equalizer with a low and a high shelves. All bands"
+" and shelves are optional and can be disabled by clicking on the outer "
+"border of respective parameters boxes."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:156
+msgid ""
+"For each band it\\'s possible to set the base frequency, the gain level, and"
+" the bandwidth. The latter defines how much frequencies around the base "
+"frequency are affected by the gain adjustment. In an example below, the "
+"first band has the narrowest bandwidth of 0.1, and the third band has the "
+"default banwidth of 1.0. While both bands have a gain of +10dB, the first "
+"one is very narrow, but the third one is wide enough so that changes begin "
+"affecting frequencies that belong to neighboring frequency bands."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:165
+#, python-brace-format
+msgid ""
+"![ACE EQ "
+"bandwidths](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-eq-"
+"bandwidths.png){style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:165
+msgid "ACE EQ bandwidths"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:167
+msgid "There are three ways to adjust both frequency, gain, and bandwidth:"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:169
+msgid ""
+"**Directly on the diagram**. Dragging the band mark (1 through 4) left and "
+"right changes the frequency, dragging it up and down changes the gain. "
+"Scrolling the mouse wheel over the band mark changes the bandwidth."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:174
+msgid ""
+"**In the bottom parameters boxes**. Scrolling the mouse wheel over a setting"
+" changes its value. This is also where and how the master output can be "
+"adjusted."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:178
+msgid ""
+"**Numerically via the generic plugin UI**. This user interface can be "
+"displayed by right-clicking on the plugin in the mixer channel and choosing "
+"the *Edit with generic controls...* option."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:182
+msgid "ACE EQ also provides an inline display for mixer channels:"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:184
+#, python-brace-format
+msgid ""
+"![Inline "
+"display](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-eq-"
+"inline.png){alt=\"Inline ACE EQ display\" style=\"width:75%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:184
+msgid "Inline display"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:187
+#: ../../../docs/source/plugins-filters.md:194
+msgid "ACE Notch Bank"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:189
+msgid ""
+"This is a very basic harmonic filter that suppresses a user-defined number "
+"of harmonics (stages) starting at a user-defined base frequency. The filter "
+"is mostly useful as a demonstration for Ardour\\'s built-in biquadratic "
+"filter that can be used in Lua scripts."
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:194
+#, python-brace-format
+msgid ""
+"![ACE Notch "
+"Bank](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/ace-"
+"notch-bank.png){alt=\"ACE Notch bank\" style=\"width:50%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:197
+msgid ""
+"An example below is a sine wave at 120Hz with added harmonics, each at a "
+"lower magnitude than the previous one. Applying the ACE Notch Bank filter "
+"starting at 120Hz with 8 stages completeles silences the signal (the purple "
+"line for processed signal is not even visible):"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:202
+#, python-brace-format
+msgid ""
+"![Results of applying ACE Notch "
+"Bank](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/ace-"
+"notch-bank-before-after.png){style=\"width:75%;\"}"
+msgstr ""
+
+#: ../../../docs/source/plugins-filters.md:202
+msgid "Results of applying ACE NotchBank"
+msgstr ""
