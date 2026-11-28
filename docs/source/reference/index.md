@@ -11,4 +11,6 @@ glossary.md
 translation-workflow.md
 ui-translation-glossary.md
 ui-string-reference.md
+project-glossary.md
+ui-string-locator.md
 ```
