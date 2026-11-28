@@ -63,9 +63,12 @@ git submodule update --init --recursive
 ../../.venv/bin/python scripts/build-multiversion.py --output build/site
 ```
 
-The version/language selector is in the left sidebar. Its links are relative,
-so they work both when served from a web server and when opening
-`build/site/<version>/<language>/index.html` directly with `file://`.
+The version/language selector is at the bottom of the left sidebar, after the
+manual navigation, like ROS 2's version selector. Its links are relative, so
+they work both when served from a web server and when opening
+`build/site/<version>/<language>/index.html` directly with `file://`. The site
+root `build/site/index.html` is a version/language landing page and does not
+redirect automatically to Latest.
 
 The GitHub Actions workflow runs the same build and uploads the static site as
 an artifact. It does not deploy Pages yet.

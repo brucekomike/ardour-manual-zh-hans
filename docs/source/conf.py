@@ -120,10 +120,9 @@ html_sidebars = {
         "sidebar/brand.html",
         "sidebar/search.html",
         "sidebar/scroll-start.html",
-        "sidebar/manual-switcher.html",
         "sidebar/navigation.html",
         "sidebar/ethical-ads.html",
         "sidebar/scroll-end.html",
-        "sidebar/variant-selector.html",
+        "sidebar/manual-switcher.html",
     ]
 }

@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import os
 import subprocess
@@ -116,11 +117,42 @@ def main() -> int:
 
     if not args.gettext_only:
         output.mkdir(parents=True, exist_ok=True)
-        redirect = output / "index.html"
-        redirect.write_text(
-            '<!doctype html><meta http-equiv="refresh" content="0; url=latest/en/">\n',
-            encoding="utf-8",
-        )
+        version_rows = []
+        for version in versions:
+            slug = html.escape(version["slug"], quote=True)
+            title = html.escape(version["title"])
+            language_links = " ".join(
+                f'<a href="{slug}/{locale}/index.html">{label}</a>'
+                for locale, label in (("en", "English"), ("zh_CN", "简体中文"))
+            )
+            version_rows.append(
+                f"<tr><th scope=\"row\">{title}</th><td>{language_links}</td></tr>"
+            )
+
+        landing_page = f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ardour Manual — choose a version</title>
+  <style>
+    body {{ font: 16px/1.5 system-ui, sans-serif; margin: 3rem auto; max-width: 52rem; padding: 0 1.25rem; }}
+    table {{ border-collapse: collapse; width: 100%; }}
+    th, td {{ border-bottom: 1px solid #bbb; padding: .8rem; text-align: left; }}
+    td a {{ margin-right: 1.25rem; }}
+  </style>
+</head>
+<body>
+  <h1>Ardour Manual</h1>
+  <p>Select the manual version and language to open. This page lists the versions included in this build.</p>
+  <table>
+    <thead><tr><th scope="col">Version</th><th scope="col">Language</th></tr></thead>
+    <tbody>{''.join(version_rows)}</tbody>
+  </table>
+</body>
+</html>
+"""
+        (output / "index.html").write_text(landing_page, encoding="utf-8")
     return 0
 
 
