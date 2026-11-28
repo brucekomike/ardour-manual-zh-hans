@@ -10,4 +10,5 @@ notes that help translators resolve context-dependent wording consistently.
 glossary.md
 translation-workflow.md
 ui-translation-glossary.md
+ui-string-reference.md
 ```

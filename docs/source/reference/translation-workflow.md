@@ -35,4 +35,19 @@ The rendered Chinese version falls back to English for untranslated messages.
 
 The detailed Ardour UI terminology and placeholder rules are in
 [`ui-translation-glossary.md`](ui-translation-glossary.md). Manual-specific
-terms belong in [`glossary.md`](glossary.md).
+terms belong in [`glossary.md`](glossary.md). To locate a UI message in Ardour
+source and jump from the source reference into the user manual, use the
+[UI string reference](ui-string-reference.md) and its catalog search tool.
+
+For example, from this repository root:
+
+```sh
+../../.venv/bin/python scripts/find-ui-string.py --exact "Audio/MIDI Setup"
+```
+
+The finder reads the current overlay catalogs from the sibling Ardour checkout
+at `../ardour-custom-build-ci/ardour` by default. Override it with
+`ARDOUR_SOURCE_DIR` or `--source` when using another checkout.
+If a phrase does not occur in a PO catalog, search `gtk2_ardour/` and `libs/`
+with `rg` to determine whether it is an untranslated UI literal or is not
+actually user-facing.

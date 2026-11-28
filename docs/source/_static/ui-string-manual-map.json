@@ -1,0 +1,12 @@
+{
+  "Audio/MIDI Setup": ["audio-midi-setup.md"],
+  "Audio Connections": ["audio-midi-setup.md"],
+  "Preferences": ["preferences-and-session-properties/preferences-dialog.md"],
+  "Mixer": ["ardours-interface/audio-midi-mixer-strips.md"],
+  "Editor": ["ardours-interface/index.md"],
+  "Track": ["working-with-tracks/index.md"],
+  "Region": ["ardours-interface/editor-lists/region-list.md"],
+  "Playlist": ["working-with-playlists/index.md"],
+  "Source": ["ardours-interface/editor-lists/sources-list.md"],
+  "Tempo": ["tempo.md"]
+}
