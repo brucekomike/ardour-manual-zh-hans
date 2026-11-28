@@ -1,0 +1,57 @@
+.manual-switcher {
+  margin: 0.75rem 0.5rem 1rem;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--color-sidebar-background-border);
+  border-radius: 0.4rem;
+  color: var(--color-foreground-primary);
+  font-size: var(--sidebar-item-font-size);
+}
+
+.manual-switcher-group + .manual-switcher-group {
+  margin-top: 0.3rem;
+}
+
+.manual-switcher summary {
+  cursor: pointer;
+  font-weight: 600;
+  list-style-position: inside;
+  padding: 0.35rem 0;
+}
+
+.manual-switcher ul {
+  list-style: none;
+  margin: 0.1rem 0 0.3rem;
+  padding: 0 0 0 1.25rem;
+}
+
+.manual-switcher li {
+  margin: 0.2rem 0;
+}
+
+.manual-switcher a,
+.manual-switcher [aria-current="page"] {
+  display: block;
+  border-radius: 0.25rem;
+  padding: 0.25rem 0.4rem;
+}
+
+.manual-switcher a {
+  color: var(--color-foreground-primary);
+  text-decoration: none;
+}
+
+.manual-switcher a:hover,
+.manual-switcher a:focus-visible {
+  background: var(--color-sidebar-item-background--hover);
+  color: var(--color-foreground-primary);
+}
+
+.manual-switcher [aria-current="page"] {
+  background: var(--color-sidebar-item-background--current);
+  color: var(--color-sidebar-link-text--top-level);
+  font-weight: 600;
+}
+
+.manual-switcher-source {
+  margin-top: 0.4rem;
+}

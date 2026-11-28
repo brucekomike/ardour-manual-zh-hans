@@ -2,8 +2,8 @@
 
 Private work-in-progress for the Simplified Chinese Ardour manual, a
 pro-audio terminology reference, and translation guidance. The site uses the
-Furo Sphinx theme (based on `brucekomike/furo-embeded`) with custom footer
-language and version navigation links.
+Furo Sphinx theme (based on `brucekomike/furo-embeded`) with a language/version
+selector widget in the left sidebar.
 
 ## Language and version navigation
 
@@ -43,14 +43,29 @@ is kept there separately from manual-specific terminology.
 ## Build locally
 
 Prerequisites: Python 3, Pandoc, Git, and the Python packages in
-`docs/requirements.txt`. Initialize the converter submodule, then build all
-configured versions in both languages:
+`docs/requirements.txt`. The Ardour documentation projects share
+`~/Workspace/.venv`; create it and install both projects' dependencies once
+from `~/Workspace/ardour`:
+
+```sh
+cd ~/Workspace/ardour
+test -x ../.venv/bin/python || python3.12 -m venv ../.venv
+../.venv/bin/python -m pip install \
+  -r pro-audio-reference/requirements.txt \
+  -r ardour-manual-zh-hans/docs/requirements.txt
+```
+
+Then from this repository's root, initialize the converter submodule and build
+all configured versions in both languages with the shared environment:
 
 ```sh
 git submodule update --init --recursive
-python3 -m pip install -r docs/requirements.txt
-python3 scripts/build-multiversion.py --output build/site
+../../.venv/bin/python scripts/build-multiversion.py --output build/site
 ```
+
+The version/language selector is in the left sidebar. Its links are relative,
+so they work both when served from a web server and when opening
+`build/site/<version>/<language>/index.html` directly with `file://`.
 
 The GitHub Actions workflow runs the same build and uploads the static site as
 an artifact. It does not deploy Pages yet.

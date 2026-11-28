@@ -14,7 +14,6 @@ author = "Ardour contributors"
 DOCS_ROOT = Path(__file__).resolve().parents[2]
 DOCS_VERSION = os.environ.get("ARDOUR_DOCS_VERSION", "latest")
 DOCS_LANGUAGE = os.environ.get("ARDOUR_DOCS_LANGUAGE", "en")
-DOCS_BASE_PATH = os.environ.get("ARDOUR_DOCS_BASE_PATH", "").rstrip("/")
 DOCS_SITE_URL = os.environ.get(
     "ARDOUR_DOCS_SITE_URL", "https://brucekomike.github.io/ardour-manual-zh-hans/"
 )
@@ -30,9 +29,6 @@ release = _current_version["title"]
 language = DOCS_LANGUAGE
 _language_title = "简体中文" if DOCS_LANGUAGE == "zh_CN" else "English"
 
-
-def _site_path(version_slug: str, locale: str) -> str:
-    return f"{DOCS_BASE_PATH}/{version_slug}/{locale}/"
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
@@ -82,7 +78,7 @@ exclude_patterns = [
 
 html_theme = "furo"
 html_static_path = ["_static"]
-html_css_files = ["footer.css"]
+html_css_files = ["sidebar-switcher.css"]
 html_title = f"Ardour Manual — {_current_version['title']} — {_language_title}"
 html_last_updated_fmt = ""
 highlight_language = "text"
@@ -91,23 +87,23 @@ ogp_site_name = "Ardour Manual — 简体中文"
 ogp_use_first_image = True
 
 html_context = {
-    "docs_base_path": DOCS_BASE_PATH,
+    "docs_language_code": DOCS_LANGUAGE,
     "docs_language_links": [
         {
             "name": "English",
-            "href_prefix": _site_path(DOCS_VERSION, "en"),
+            "code": "en",
             "current": DOCS_LANGUAGE == "en",
         },
         {
             "name": "简体中文",
-            "href_prefix": _site_path(DOCS_VERSION, "zh_CN"),
+            "code": "zh_CN",
             "current": DOCS_LANGUAGE == "zh_CN",
         },
     ],
     "docs_version_links": [
         {
+            "slug": item["slug"],
             "name": item["title"],
-            "href": _site_path(item["slug"], DOCS_LANGUAGE) + "index.html",
             "current": item["slug"] == DOCS_VERSION,
         }
         for item in DOCS_VERSIONS
@@ -117,4 +113,17 @@ html_context = {
 
 html_theme_options = {
     "navigation_with_keys": True,
+}
+
+html_sidebars = {
+    "**": [
+        "sidebar/brand.html",
+        "sidebar/search.html",
+        "sidebar/scroll-start.html",
+        "sidebar/manual-switcher.html",
+        "sidebar/navigation.html",
+        "sidebar/ethical-ads.html",
+        "sidebar/scroll-end.html",
+        "sidebar/variant-selector.html",
+    ]
 }

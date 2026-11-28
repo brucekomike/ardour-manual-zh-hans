@@ -1,0 +1,35 @@
+<nav class="manual-switcher" aria-label="Manual language and version">
+  <details class="manual-switcher-group" open>
+    <summary>Language: {% for item in docs_language_links if item.current %}{{ item.name }}{% endfor %}</summary>
+    <ul>
+      {% for item in docs_language_links %}
+      <li>
+        {% if item.current %}
+        <span aria-current="page">{{ item.name }}</span>
+        {% else %}
+        <a href="{{ '../' * (pagename.count('/') + 1) }}{{ item.code }}/{{ pagename }}.html">{{ item.name }}</a>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </details>
+
+  <details class="manual-switcher-group">
+    <summary>Version: {% for item in docs_version_links if item.current %}{{ item.name }}{% endfor %}</summary>
+    <ul>
+      {% for item in docs_version_links %}
+      <li>
+        {% if item.current %}
+        <span aria-current="page">{{ item.name }}</span>
+        {% else %}
+        <a href="{{ '../' * (pagename.count('/') + 2) }}{{ item.slug }}/{{ docs_language_code }}/index.html">{{ item.name }}</a>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </details>
+
+  {% if docs_source_url %}
+  <a class="manual-switcher-source" href="{{ docs_source_url }}">Upstream source</a>
+  {% endif %}
+</nav>
