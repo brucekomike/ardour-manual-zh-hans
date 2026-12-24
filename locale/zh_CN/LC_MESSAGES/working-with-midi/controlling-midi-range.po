@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,29 +21,29 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:1
 msgid "Controlling Visible Note Range"
-msgstr ""
+msgstr "控制可见音符范围"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:2
 msgid ""
 "The visible note range in a MIDI track can be controlled in two principle "
 "ways: the note scroomer, or the scroll wheel of your mouse."
-msgstr ""
+msgstr "可以通过两种主要方式控制 MIDI 音轨中的可见音符范围：音符 scroomer 控件，或鼠标滚轮。"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:5
 msgid "Setting the defaults"
-msgstr ""
+msgstr "设置默认值"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:6
 #, python-brace-format
 msgid "{#controlling-note-range-defaults}"
-msgstr ""
+msgstr "{#controlling-note-range-defaults}"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:8
 #, python-brace-format
 msgid ""
 "The default note range shown in new MIDI tracks is controllable in [Edit \\>"
 " Preferences \\> MIDI]{.kbd .menu}"
-msgstr ""
+msgstr "新 MIDI 音轨中默认显示的音符范围可在 [Edit \\> Preferences \\> MIDI]{.kbd .menu} 中控制。"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:11
 #, python-brace-format
@@ -53,71 +52,72 @@ msgid ""
 "Preferences](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/midi-"
 "note-range-prefs.png){alt=\"MIDI note range prefs\" style=\"width:75%\"}"
 msgstr ""
+"![首选项中的 MIDI 音符范围默认值](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/midi-note-range-prefs.png){alt=\"MIDI note range prefs\" style=\"width:75%\"}"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:11
 msgid "MIDI note range defaults inPreferences"
-msgstr ""
+msgstr "首选项中的 MIDI 音符范围默认值"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:15
 msgid "Using the scroomer"
-msgstr ""
+msgstr "使用 scroomer 控件"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:16
 #, python-brace-format
 msgid "{#controlling-note-range-using-the-mouse}"
-msgstr ""
+msgstr "{#controlling-note-range-using-the-mouse}"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:18
 msgid "The scroomer offers two kinds of control."
-msgstr ""
+msgstr "scroomer 提供两种控制方式。"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:20
 msgid "Shift the note range"
-msgstr ""
+msgstr "平移音符范围"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:22
 msgid ""
 "\\\"Grab\\\" the scroomer in the middle and move it up or down---this "
 "adjusts the absolute note range displayed up or down."
-msgstr ""
+msgstr "“抓取” scroomer 中部并上下拖动——这会将显示的绝对音符范围整体上移或下移。"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:25
 msgid "Expand or shrink the note range"
-msgstr ""
+msgstr "扩展或收缩音符范围"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:27
 msgid ""
 "\\\"Grab\\\" the top or bottom handle of the scroomer, and move that up or "
 "down---this adjusts the extent of the note range displayed."
-msgstr ""
+msgstr "“抓取” scroomer 顶部或底部的手柄并上下拖动——这会调整所显示音符范围的大小。"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:30
 msgid "Using your scroll wheel"
-msgstr ""
+msgstr "使用鼠标滚轮"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:31
 #, python-brace-format
 msgid "{#controlling-note-range-using-scroll}"
-msgstr ""
+msgstr "{#controlling-note-range-using-scroll}"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:33
 msgid ""
 "While in internal edit mode (used for editing MIDI), several scroll "
 "operations can be used to control the visible note range:"
-msgstr ""
+msgstr "在内部编辑模式（用于编辑 MIDI）下，可以使用多种滚轮操作控制可见音符范围："
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:36
 msgid ""
 "With *no notes selected*, unmodified scrolling will move the visible range "
 "up and down."
-msgstr ""
+msgstr "在*未选中任何音符*时，直接滚动滚轮会上下移动可见范围。"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:38
 #, python-brace-format
 msgid ""
 "[scroll]{.kbd .mod1} will increase and decrease the visible range (zoom out "
 "and in)."
-msgstr ""
+msgstr "[scroll]{.kbd .mod1} 会增大或减小可见范围（缩小或放大）。"
 
 #: ../../../docs/source/working-with-midi/controlling-midi-range.md:40
 #, python-brace-format
@@ -125,4 +125,4 @@ msgid ""
 "[scroll]{.kbd .mod13} will expand either the top or bottom of the visible "
 "note range (depending on scroll direction). Think of this as \\\"show me "
 "higher pitches\\\" or \\\"show me lower pitches\\\"."
-msgstr ""
+msgstr "[scroll]{.kbd .mod13} 会扩展可见音符范围的顶部或底部（取决于滚动方向），可以理解为“显示更高音高”或“显示更低音高”。"

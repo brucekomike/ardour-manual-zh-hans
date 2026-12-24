@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,11 +21,11 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/editor-lists/clips-list.md:1
 msgid "The Clips List"
-msgstr ""
+msgstr "剪辑列表"
 
 #: ../../../docs/source/ardours-interface/editor-lists/clips-list.md:2
 msgid ""
 "The Clips list displays all reusable audio and MIDI files available in the "
 "custom clips folder. This is explained in more detail in the [dedicated "
 "part](@clips-overview) of the user manual."
-msgstr ""
+msgstr "剪辑列表显示自定义剪辑文件夹中所有可复用的音频和 MIDI 文件。用户手册的[专门章节](@clips-overview)对此有更详细的说明。"

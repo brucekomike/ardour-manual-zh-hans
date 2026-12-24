@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,14 +21,14 @@ msgstr ""
 
 #: ../../../docs/source/synchronization/on-clock-and-time.md:1
 msgid "On Clock and Time"
-msgstr ""
+msgstr "关于时钟与时间"
 
 #: ../../../docs/source/synchronization/on-clock-and-time.md:2
 #, python-brace-format
 msgid ""
 "[Synchronization]{.dfn} in multimedia involves two concepts which are often "
 "confused: [clock]{.dfn} (or speed) and [time]{.dfn} (location in time)."
-msgstr ""
+msgstr "多媒体中的[同步]{.dfn}涉及两个经常被混淆的概念：[时钟]{.dfn}（或速度）和[时间]{.dfn}（时间位置）。"
 
 #: ../../../docs/source/synchronization/on-clock-and-time.md:6
 #, python-brace-format
@@ -45,6 +44,7 @@ msgid ""
 "and Burst, Tri-Level and DARS. Sample rates can be derived from these clocks"
 " as well."
 msgstr ""
+"[时钟]{.dfn}决定一个或多个系统的运行速度。在音频领域中，它通常被称为 [Word Clock](https://en.wikipedia.org/wiki/Word_clock \"https://en.wikipedia.org/wiki/Word_clock\")（字时钟）。它不携带任何绝对时间点信息，只用于保持系统采样率稳定且准确。字时钟的频率通常等于采样率——在 48 kHz 下，其周期约为 20 μs。字时钟是最常见的基于采样率的时钟，但也存在 Black and Burst、Tri-Level 和 DARS 等其他时钟，同样可以从中导出采样率。"
 
 #: ../../../docs/source/synchronization/on-clock-and-time.md:16
 #, python-brace-format
@@ -57,10 +57,11 @@ msgid ""
 "title=\"frames   per second\"} with a period of 40 ms. In the case of 48 kHz"
 " and 25 fps, there are 1920 audio samples per video frame."
 msgstr ""
+"时间或[时间码]{.dfn}指定时间线上的绝对位置，例如 `01:02:03:04`（表示为 时:分:秒:帧）。它是实际的*数据*，本身并非时钟*信号*。时间码的粒度是[视频帧]{.dfn}，比以[采样]{.dfn}计数的字时钟低一个数量级。典型的帧率是 25 [fps]{.abbr title=\"frames   per second\"}，周期为 40 ms。在 48 kHz 和 25 fps 下，每个视频帧对应 1920 个音频采样。"
 
 #: ../../../docs/source/synchronization/on-clock-and-time.md:25
 msgid "The concepts of clock and timecode are reflected in JACK and Ardour:"
-msgstr ""
+msgstr "时钟和时间码这两个概念在 JACK 和 Ardour 中的体现如下："
 
 #: ../../../docs/source/synchronization/on-clock-and-time.md:27
 msgid ""
@@ -75,13 +76,14 @@ msgid ""
 "expensive in terms of CPU usage and may decrease fidelity if done "
 "incorrectly."
 msgstr ""
+"JACK（使用 ALSA 后端时由 Ardour 内部完成）提供时钟同步，而不关心时间码（并非完全如此，后文会介绍 jack-transport）。在软件侧，jackd 为所有 JACK 应用程序提供采样级精度的同步。在硬件侧，JACK 和 Ardour 使用音频接口的时钟。同步多个音频接口需要硬件支持来同步时钟；如果两个接口运行在不同时钟上，对齐信号的唯一方法就是重采样（SRC，采样率转换），这会消耗较多 CPU，且若处理不当可能会降低保真度。"
 
 #: ../../../docs/source/synchronization/on-clock-and-time.md:38
 msgid ""
 "Timecode is used to align systems already synchronized by a clock to a "
 "common point in time, this is application specific and various standards and"
 " methods exist to do this."
-msgstr ""
+msgstr "时间码用于将已经完成时钟同步的系统对齐到同一个时间点，这取决于具体应用，并存在多种标准和方法。"
 
 #: ../../../docs/source/synchronization/on-clock-and-time.md:42
 #, python-brace-format
@@ -89,11 +91,11 @@ msgid ""
 "To make things confusing, there are possibilities to synchronize clocks "
 "using timecode. e.g. using mechanism called [jam-sync]{.dfn} and a [phase-"
 "locked loop]{.dfn}."
-msgstr ""
+msgstr "容易让人混淆的是，也可以借助时间码来同步时钟，例如使用称为 [jam-sync]{.dfn} 的机制和[锁相环]{.dfn}。"
 
 #: ../../../docs/source/synchronization/on-clock-and-time.md:46
 msgid ""
 "An interesting point to note is that LTC (Linear Time Code) is a Manchester "
 "encoded, frequency modulated signal that carries both clock and time. It is "
 "possible to extract absolute position data and speed from it."
-msgstr ""
+msgstr "值得注意的是，LTC（线性时间码）是一种经曼彻斯特编码、频率调制的信号，同时携带时钟和时间信息，可以从中提取绝对位置数据和速度。"

@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:1
 msgid "Audio/MIDI Busses Mixer Strips"
-msgstr ""
+msgstr "音频/MIDI 总线混音器声道条"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:7
 msgid ""
@@ -33,7 +32,7 @@ msgid ""
 "all the drum tracks\\' outputs to a bus allows, once the different levels "
 "amongst the drums have been set, to adjust the global level of the drum kit "
 "in the mix."
-msgstr ""
+msgstr "Ardour 中的总线可以看作一条虚拟音轨，即没有播放列表（因此不包含任何区域）的音轨。它的用途是将若干音频信号“成组”进行统一处理。一个简单的用例是将包含鼓组各个鼓件的所有音频音轨编组。将所有鼓音轨的输出路由到一条总线后，一旦调整好了各鼓件之间的相对电平，就可以直接调节整个鼓组在混音中的总体电平。"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:15
 msgid ""
@@ -44,35 +43,35 @@ msgid ""
 "delay plugins on ten different tracks, busses are often used as receivers of"
 " [sends](@@aux-sends), and only one delay plugin is used on this bus, "
 "reducing the processing power needed."
-msgstr ""
+msgstr "不过总线的用途远不止这个简单的例子：与音轨一样，总线可以加载插件进行统一音频处理，并且自身也可以按需路由。无论是出于音乐创作还是计算资源考量，这都是非常实用的工具：例如，与其在十条不同音轨上分别加载十个延迟插件，不如常用总线接收[发送](@@aux-sends)信号，仅在该总线上使用一个延迟插件，从而降低所需的处理开销。"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:23
 msgid "Audio Busses vs MIDI Busses"
-msgstr ""
+msgstr "音频总线与 MIDI 总线"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:25
 msgid ""
 "Ardour supports two types of busses: Audio and MIDI. A MIDI bus differs from"
 " an audio bus just by:"
-msgstr ""
+msgstr "Ardour 支持两种类型的总线：音频和 MIDI。MIDI 总线与音频总线的区别仅在于："
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:28
 msgid ""
 "its input (which is midi, as shown by the red signal lines in the processor "
 "box) instead of *n* audio"
-msgstr ""
+msgstr "其输入为 MIDI（处理器栏中的红色信号线所示），而非 *n* 个音频声道"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:30
 msgid ""
 "the fact that an instrument can be placed on it at creation time, whereas it"
 " can\\'t easily be done for an audio bus"
-msgstr ""
+msgstr "创建时即可在其上放置乐器插件，而音频总线无法直接这样操作"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:32
 msgid ""
 "as for tracks, the MIDI bus doesn\\'t have a trim knob or invert phase "
 "button(s)."
-msgstr ""
+msgstr "与音轨一样，MIDI 总线没有增益微调旋钮或反相按钮。"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:35
 msgid ""
@@ -80,32 +79,32 @@ msgid ""
 "where the arrangement uses different MIDI tracks. Moreover, busses with both"
 " Audio and MIDI inputs are well suited for vocoders and similar plugins, "
 "where a MIDI signal controls an audio one."
-msgstr ""
+msgstr "当编曲使用多条不同的 MIDI 音轨时，MIDI 总线为虚拟鼓组提供了尤为高效的工作流程。此外，同时具有音频和 MIDI 输入的总线非常适合声码器及类似插件——即用 MIDI 信号控制音频信号。"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:40
 msgid "Adding any audio input to a MIDI bus transforms it into an audio bus."
-msgstr ""
+msgstr "为 MIDI 总线添加任意音频输入会将其转换为音频总线。"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:42
 msgid "Description"
-msgstr ""
+msgstr "说明"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:44
 msgid ""
 "Busses look and behave exactly like tracks, so they share nearly [all of "
 "their controls](@@audiomidi-mixer-strips). The differences are:"
-msgstr ""
+msgstr "总线的外观和行为与音轨完全一致，因此它们共享几乎[所有控件](@@audiomidi-mixer-strips)。区别在于："
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:47
 msgid ""
 "as the busses don\\'t have a playlist (and cannot host any media), they "
 "can\\'t be recorded on. The recording controls are not present"
-msgstr ""
+msgstr "由于总线没有播放列表（且不能承载任何媒体），因此无法在其上进行录音，也不存在录音控制按钮"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:49
 #, python-brace-format
 msgid "an [Aux]{.kbd .menu} button replaces these controls."
-msgstr ""
+msgstr "一个 [Aux]{.kbd .menu} 按钮取代了这些控件。"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:51
 #, python-brace-format
@@ -113,103 +112,103 @@ msgid ""
 "Clicking the [Aux]{.kbd .menu} button makes every track that sends a signal "
 "to this bus through [Aux sends](@@aux-sends) blink in turquoise. Right "
 "clicking this button brings up a menu:"
-msgstr ""
+msgstr "单击 [Aux]{.kbd .menu} 按钮会使所有通过 [Aux 发送](@@aux-sends)向该总线发送信号的音轨呈青绿色闪烁。右键单击此按钮会弹出菜单："
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid "Assign all tracks (prefader)"
-msgstr ""
+msgstr "Assign all tracks (prefader)"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid ""
 "Creates an Aux Send in every track, to this bus. The send is placed just "
 "before the fader"
-msgstr ""
+msgstr "在每条音轨中创建指向此总线的 Aux 发送，位于推子前"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid "Assign all tracks and busses (prefader)"
-msgstr ""
+msgstr "Assign all tracks and busses (prefader)"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid ""
 "Creates an Aux Send in every track and every bus, to this bus. The send is "
 "placed just before the fader"
-msgstr ""
+msgstr "在每条音轨和每条总线中创建指向此总线的 Aux 发送，位于推子前"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid "Assign all tracks (postfader)"
-msgstr ""
+msgstr "Assign all tracks (postfader)"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid "Same as above, but the send is placed just after the fader"
-msgstr ""
+msgstr "同上，但发送位于推子后"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid "Assign all tracks and busses (postfader)"
-msgstr ""
+msgstr "Assign all tracks and busses (postfader)"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid "Same as above, with tracks and busses"
-msgstr ""
+msgstr "同上，适用于音轨和总线"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid "Assign selected tracks (prefader)"
-msgstr ""
+msgstr "Assign selected tracks (prefader)"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid "Same as for all tracks, but only applies to the selected tracks"
-msgstr ""
+msgstr "与全部音轨相同，但仅应用于所选音轨"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid "Assign selected tracks and busses (prefader)"
-msgstr ""
+msgstr "Assign selected tracks and busses (prefader)"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid ""
 "Same as for all tracks and busses, but only applies to the selected tracks "
 "and busses"
-msgstr ""
+msgstr "与全部音轨和总线相同，但仅应用于所选音轨和总线"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid "Assign selected tracks (postfader)"
-msgstr ""
+msgstr "Assign selected tracks (postfader)"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid "Assign selected tracks and busses (postfader)"
-msgstr ""
+msgstr "Assign selected tracks and busses (postfader)"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid "Set sends gain to -inf"
-msgstr ""
+msgstr "Set sends gain to -inf"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid ""
 "For all the sends to this bus, put the send fader to −∞ so no signal is sent"
-msgstr ""
+msgstr "将指向此总线的所有发送推子设为 −∞，即不发送任何信号"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
 msgid "Set sends gain to 0dB"
-msgstr ""
+msgstr "Set sends gain to 0dB"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:55
-#, python-format
+#, no-python-format
 msgid ""
 "For all the sends to this bus, put the send fader at the default position, "
 "0dB (100% of th signal is sent)"
-msgstr ""
+msgstr "将指向此总线的所有发送推子设为默认位置 0dB（发送 100% 的信号）"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:68
 msgid "Connecting a track to a bus"
-msgstr ""
+msgstr "将音轨连接到总线"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:70
 msgid ""
 "Depending on the user\\'s workflow and the way busses are used, two "
 "possibilities exists:"
-msgstr ""
+msgstr "根据用户的工作流程和总线的使用方式，有两种连接方式："
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:73
 msgid "Connecting a track to a bus via its outputs"
-msgstr ""
+msgstr "通过输出将音轨连接到总线"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:82
 msgid ""
@@ -219,7 +218,7 @@ msgid ""
 "the input of a bus. Note that only the bus able to receive this output will "
 "show up, e.g. a mono bus won\\'t be able to be connected to the output of a "
 "stereo track)."
-msgstr ""
+msgstr "将音轨的输出连接到总线的输入，会把*所有*音频/MIDI 信号发送到该总线。在混音器声道条底部选择 OUTPUT 按钮（默认通常为“Master”），然后在列表中选择某条总线的输入。注意，仅会显示能够接收该输出的总线，例如单声道总线无法连接到立体声音轨的输出。"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:89
 #, python-brace-format
@@ -231,11 +230,11 @@ msgid ""
 "outputs at once, be it busses, tracks, Master... The button will then "
 "reflect these multiple connections by showing a *\\*number\\**, number being"
 " the number of connections made in the routing grid."
-msgstr ""
+msgstr "显然，这样做默认会断开与主总线输入的连接，即所有音频/MIDI 都将路由到该总线。如需更复杂的路由，可通过 OUTPUT 按钮打开 [Routing Grid]{.kbd .menu} 将音轨输出同时连接到多个目标，无论是总线、音轨还是 Master……此时按钮会显示 *\\*number\\**，其中 number 为路由网格中建立的连接数。"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:97
 msgid "Connecting a track to a bus via Sends"
-msgstr ""
+msgstr "通过发送将音轨连接到总线"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:106
 #, python-brace-format
@@ -245,7 +244,7 @@ msgid ""
 "\\\"tapped\\\" at the point of insertion of the send, to be sent to the bus,"
 " by [right]{.kbd .mouse} clicking where in the signal flow the signal should"
 " be tapped, and selecting New Aux Send... \\> name_of_the_bus."
-msgstr ""
+msgstr "这种方式不会中断信号原有的自然流向，即音轨仍会输出到其原本连接的目标（如 Master）。在信号流程中需要引出信号的位置[right]{.kbd .mouse}击，选择 New Aux Send... \\> name_of_the_bus，即可在该插入点“分接”信号并发送到总线。"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:113
 #, python-brace-format
@@ -253,7 +252,7 @@ msgid ""
 "By [left-clicking]{.kbd .mouse} the send meter, it is possible to adjust the"
 " amount of signal sent to the bus. This is often the way tracks are "
 "connected to an effect bus, like a Delay bus."
-msgstr ""
+msgstr "通过[left-clicking]{.kbd .mouse}发送电平表，可以调整发送到总线的信号量。音轨通常就是通过这种方式连接到延迟总线等效果总线的。"
 
 #: ../../../docs/source/ardours-interface/busses-mixer-strips.md:117
 msgid ""
@@ -261,4 +260,4 @@ msgid ""
 "example workflows discussed previously, i.e. busses for grouping tracks and "
 "busses for effects, can both coexist, as e.g. a \\\"grouping\\\" drum bus "
 "can have a send to a reverb bus, and be connected to a compressor bus."
-msgstr ""
+msgstr "总线可以通过输出或发送连接到其他总线。前述两种示例工作流程（用于编组音轨的总线与用于效果处理的总线）可以共存，例如一条用于“编组”的鼓总线既可以有指向混响总线的发送，也可以连接到压缩器总线。"

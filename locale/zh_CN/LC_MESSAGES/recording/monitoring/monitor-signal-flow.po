@@ -22,15 +22,15 @@ msgstr ""
 
 #: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:1
 msgid "Monitor Signal Flow"
-msgstr ""
+msgstr "监听信号流"
 
 #: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:2
 msgid "There are three basic ways to approach monitoring:"
-msgstr ""
+msgstr "监听主要有三种基本方式："
 
 #: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:4
 msgid "External Monitoring"
-msgstr ""
+msgstr "外部监听"
 
 #: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:12
 #, python-brace-format
@@ -42,15 +42,16 @@ msgid ""
 "latency. On the other hand it requires external hardware, and the monitoring"
 " settings are less flexible and not saved with the session."
 msgstr ""
+"使用[外部监听]{.dfn}时，Ardour 完全不参与监听。你可能在录音配置中使用了外部混音台来构建监听混音，或者所用声卡本身带有“监听输入”功能。这种方式延迟为零或接近零，但需要外部硬件，而且监听设置不够灵活，也不会随会话保存。"
 
 #: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:20
 msgid "Audio driver Hardware Monitoring"
-msgstr ""
+msgstr "音频驱动硬件监听"
 
 #: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:21
 #, python-brace-format
 msgid "{#audio-driver-hardware-monitoring .clear}"
-msgstr ""
+msgstr "{#audio-driver-hardware-monitoring .clear}"
 
 #: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:29
 #, python-brace-format
@@ -62,15 +63,16 @@ msgid ""
 " it, as it combines the convenience of having the monitoring controlled by "
 "Ardour with the low latency operation of doing it externally."
 msgstr ""
+"部分声卡能够以极低甚至零延迟将输入信号混合到输出端，这种功能称为[硬件监听]{.dfn}。此外，在某些声卡上该功能还可以由 Ardour 控制。如果声卡支持，这是一种非常理想的方案，因为它兼具由 Ardour 控制监听的便利性与外部监听的低延迟优势。"
 
 #: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:37
 msgid "Software Monitoring"
-msgstr ""
+msgstr "软件监听"
 
 #: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:38
 #, python-brace-format
 msgid "{#software-monitoring .clear}"
-msgstr ""
+msgstr "{#software-monitoring .clear}"
 
 #: ../../../docs/source/recording/monitoring/monitor-signal-flow.md:46
 #, python-brace-format
@@ -82,3 +84,4 @@ msgid ""
 "be some latency between the input and the output, which depends for the most"
 " part on the buffer size that is being used."
 msgstr ""
+"采用[软件监听]{.dfn}方式时，所有监听均由 Ardour 执行——它根据各种控制状态将音轨输入送到音轨输出。这种方式在路由灵活性上几乎总是优于基于 JACK 的监听。缺点是输入和输出之间会存在一定延迟，具体大小主要取决于所使用的缓冲区大小。"

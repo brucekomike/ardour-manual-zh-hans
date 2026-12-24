@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,73 +21,73 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:1
 msgid "Pianoroll Window"
-msgstr ""
+msgstr "钢琴卷帘窗口"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:2
 msgid ""
 "Pianoroll windows are a conventional user interface for editing MIDI data. "
 "It\\'s possible to open several regions for editing in dedicated pianoroll "
 "windows at a time:"
-msgstr ""
+msgstr "钢琴卷帘窗口是用于编辑 MIDI 数据的常规用户界面。您可以同时在独立的钢琴卷帘窗口中打开多个区域进行编辑："
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:6
 msgid "Select one or multiple MIDI regions on the timeline."
-msgstr ""
+msgstr "在时间线上选择一个或多个 MIDI 区域。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:7
 #, python-brace-format
 msgid ""
 "Right-click, then select [{region name} \\> Edit in a separate "
 "window...]{.kbd .menu}"
-msgstr ""
+msgstr "右键单击，然后选择 [{region name} \\> Edit in a separate window...]{.kbd .menu}"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:10
 msgid ""
 "The user interface largely resembles that of in-place editing in the main "
 "window on the timeline."
-msgstr ""
+msgstr "其用户界面与主窗口时间线上的就地编辑界面基本相似。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:19
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:24
 msgid "MIDI Inspector pane"
-msgstr ""
+msgstr "MIDI 检查器窗格"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:20
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:81
 msgid "Editor toolbar"
-msgstr ""
+msgstr "编辑器工具栏"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:21
 msgid "Note editing area"
-msgstr ""
+msgstr "音符编辑区"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:22
 msgid "Automation editing area"
-msgstr ""
+msgstr "自动化编辑区"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:26
 msgid "The MIDI Inspector pane contains three section:"
-msgstr ""
+msgstr "MIDI 检查器窗格包含三个部分："
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:28
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:39
 msgid "Chord Editing"
-msgstr ""
+msgstr "和弦编辑"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:29
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:47
 msgid "Quantize"
-msgstr ""
+msgstr "量化"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:30
 msgid "Region Properties"
-msgstr ""
+msgstr "区域属性"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:32
 msgid ""
 "The pane is hidden by default. To enable it, click on this button in the "
 "toolbar:"
-msgstr ""
+msgstr "该窗格默认隐藏。要启用它，请单击工具栏中的此按钮："
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:35
 #, python-brace-format
@@ -98,28 +97,31 @@ msgid ""
 "chords-open-sidebar.png){alt=\"Opening pianoroll sidebar\" "
 "style=\"width:75%\"}"
 msgstr ""
+"![打开钢琴卷帘侧边栏](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/midi-"
+"chords-open-sidebar.png){alt=\"Opening pianoroll sidebar\" "
+"style=\"width:75%\"}"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:35
 msgid "Opening the pianorollsidebar"
-msgstr ""
+msgstr "打开钢琴卷帘侧边栏"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:41
 msgid ""
 "The Chord Editing part of the pianoroll sidebar helps insert new chords to "
 "MIDI regions and edit existing chords."
-msgstr ""
+msgstr "钢琴卷帘侧边栏中的和弦编辑部分可帮助向 MIDI 区域插入新和弦并编辑现有和弦。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:44
 msgid ""
 "For a guide on adding and editing chords, see [Adding and Editing "
 "Chords](@@midi-chords)."
-msgstr ""
+msgstr "有关添加和编辑和弦的指南，请参阅[添加和编辑和弦](@@midi-chords)。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:49
 msgid ""
 "The Quantize section of the pane help quickly quantize notes to a specific "
 "grid unit for captured live MIDI performance."
-msgstr ""
+msgstr "该窗格中的量化部分可帮助将录制的现场 MIDI 演奏音符快速量化到指定的网格单位。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:52
 #, python-brace-format
@@ -128,10 +130,12 @@ msgid ""
 "interfaces](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/pianoroll-"
 "window-quantize.png){style=\"width:75%\"}"
 msgstr ""
+"![钢琴卷帘界面中的量化](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/pianoroll-"
+"window-quantize.png){style=\"width:75%\"}"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:52
 msgid "Quantize in pianorollinterfaces"
-msgstr ""
+msgstr "钢琴卷帘界面中的量化"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:55
 #, python-brace-format
@@ -141,155 +145,157 @@ msgid ""
 "window. To apply quantization in the pianoroll window, select notes, set "
 "quantization parameters, then hover over the notes, and press [Q]{.kbd}."
 msgstr ""
+"其用户界面与主编辑器窗口内联 MIDI 编辑器中所使用的独立[量化对话框](@@quantize-midi)相同。要在钢琴卷帘窗口中应用量化，请选中音符，设置量化参数，然后将鼠标悬停在音符上并按 "
+"[Q]{.kbd}。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:61
 msgid "Region properties"
-msgstr ""
+msgstr "区域属性"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:69
 msgid "Displays essential information about the MIDI region:"
-msgstr ""
+msgstr "显示有关该 MIDI 区域的基本信息："
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:71
 msgid "Name: the name of the region"
-msgstr ""
+msgstr "Name：区域名称"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:72
 msgid "Source: the MIDI file where the notes are stored"
-msgstr ""
+msgstr "Source：存储音符的 MIDI 文件"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:73
 msgid "Position: where on the timeline the region starts"
-msgstr ""
+msgstr "Position：区域在时间线上的起始位置"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:74
 msgid "End: where on the timeline the region ends"
-msgstr ""
+msgstr "End：区域在时间线上的结束位置"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:75
 msgid "Length: the duration of the region"
-msgstr ""
+msgstr "Length：区域的持续时长"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:76
 msgid ""
 "File start: where the visible part of the region begins, counting from the "
 "region\\'s start"
-msgstr ""
+msgstr "File start：区域的可见部分从区域起点算起的开始位置"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:78
 msgid "Sync point (relative to the region)"
-msgstr ""
+msgstr "同步点（相对于区域）"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:79
 msgid "Sync point (absolute)"
-msgstr ""
+msgstr "同步点（绝对位置）"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:83
 msgid "The editor toolbar provides playback, editing, and zoom controls."
-msgstr ""
+msgstr "编辑器工具栏提供播放、编辑和缩放控件。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:90
 msgid "Playback controls:"
-msgstr ""
+msgstr "播放控件："
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:92
 msgid "Play once starting at the beginning of the region"
-msgstr ""
+msgstr "从区域开头播放一次"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:93
 msgid "Loop-playback the region until stopped"
-msgstr ""
+msgstr "循环播放该区域直至停止"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:94
 msgid "Solo toggle for the track where the region is located"
-msgstr ""
+msgstr "切换该区域所在音轨的独奏状态"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:96
 msgid "Note display controls:"
-msgstr ""
+msgstr "音符显示控件："
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:98
 msgid ""
 "Select visible MIDI channel: notes on this channel will be editable, notes "
 "on other channels will be displayed as ghost notes that cannot be edited"
-msgstr ""
+msgstr "选择可见 MIDI 声道：该声道上的音符可编辑，其他声道上的音符将显示为不可编辑的幽灵音符"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:101
 msgid ""
 "Note mode selector: whether to display notes in regular or drum (diamond-"
 "shaped) mode"
-msgstr ""
+msgstr "音符模式选择器：选择以常规模式还是鼓（菱形）模式显示音符"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:103
 msgid ""
 "Follow playhead: whether the pianoroll window should automatically scroll "
 "horizontally to follow the playhead"
-msgstr ""
+msgstr "跟随播放头：控制钢琴卷帘窗口是否自动水平滚动以跟随播放头"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:106
 msgid "Note editing controls:"
-msgstr ""
+msgstr "音符编辑控件："
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:108
 msgid "Draw vs Edit mode selection"
-msgstr ""
+msgstr "绘制与编辑模式选择"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:109
 msgid "Snapping toggle: enables or disables snapping to selected grid units"
-msgstr ""
+msgstr "吸附开关：启用或禁用向所选网格单位的吸附"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:110
 msgid "Grid mode: allows selecting a specific grid unit or no grid at all"
-msgstr ""
+msgstr "网格模式：允许选择特定的网格单位或不使用网格"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:111
 msgid ""
 "Length: default note length for notes created by single-clicking on the "
 "timeline"
-msgstr ""
+msgstr "Length：在时间线上单击创建音符时的默认音符长度"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:113
 msgid ""
 "Velocity: default note velocity. The \\'Auto\\' option inherits the velocity"
 " from the nearest note"
-msgstr ""
+msgstr "Velocity：默认音符力度。\\'Auto\\' 选项会继承最近音符的力度"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:116
 msgid "Zoom controls:"
-msgstr ""
+msgstr "缩放控件："
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:118
 msgid "Zoom in"
-msgstr ""
+msgstr "放大"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:119
 msgid "Zoom out"
-msgstr ""
+msgstr "缩小"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:120
 msgid "Zoom to show the entire region"
-msgstr ""
+msgstr "缩放以显示整个区域"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:121
 msgid "Zoom focus mode"
-msgstr ""
+msgstr "缩放焦点模式"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:123
 msgid "Note area"
-msgstr ""
+msgstr "音符区"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:125
 msgid ""
 "This areas displays all editable notes and provides control for panning "
 "between staves and tweaking the beginning and the end of the region."
-msgstr ""
+msgstr "此区域显示所有可编辑的音符，并提供在音域间平移以及调整区域开头和结尾的控件。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:133
 msgid ""
 "The area on the left controls the visible note range. [See "
 "here](@@controlling-midi-range) for the detailed explanation how to use the "
 "widget."
-msgstr ""
+msgstr "左侧区域控制可见的音符范围。有关如何使用该控件的详细说明，请[参阅此处](@@controlling-midi-range)。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:137
 msgid ""
@@ -297,12 +303,12 @@ msgid ""
 "end of the region\\'s visible part. For example, dragging the orange start "
 "marker (on the left) to the right is equivalent to using the Grab tool to "
 "pick the left side of the region and trim the beginning of the region."
-msgstr ""
+msgstr "左右两侧的橙色手柄控制区域可见部分的起点和终点。例如，将左侧的橙色起点标记向右拖动，等同于使用抓取工具选中区域左侧并裁剪区域开头。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:143
 msgid ""
 "Drawing and editing MIDI notes works the same way as in the main window:"
-msgstr ""
+msgstr "绘制和编辑 MIDI 音符的方式与主窗口相同："
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:145
 #, python-brace-format
@@ -311,46 +317,47 @@ msgid ""
 "press and hold [Shift]{.kbd} and click and drag to brush notes at the "
 "interval defined by global quantization."
 msgstr ""
+"选择绘制模式，然后单击并拖动以添加音符。或者按住 [Shift]{.kbd} 并单击拖动，以全局量化定义的间隔刷入音符。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:148
 msgid ""
 "Select the Edit mode, click on a note or rubberband-select multiple note, "
 "then click and drag notes by their middle to move them, or click and drag on"
 " the left or the right side of one note to trim or extend."
-msgstr ""
+msgstr "选择编辑模式，单击单个音符或框选多个音符，然后拖动音符中部来移动它们，或拖动音符左侧或右侧来裁剪或延长。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:152
 msgid "Automation area"
-msgstr ""
+msgstr "自动化区"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:154
 msgid ""
 "This area displays note velocity and controllers and is disabled by default."
 " The area can display data from multiple controllers, stacked above each "
 "other."
-msgstr ""
+msgstr "此区域显示音符力度和控制器，默认禁用。该区域可以堆叠显示多个控制器的数据。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:163
 #, python-brace-format
 msgid ""
 "To enable or disable an automation lane, click the [A]{.kbd} button at the "
 "right end of the pianoroll toolbar and select a controller."
-msgstr ""
+msgstr "要启用或禁用自动化通道，请单击钢琴卷帘工具栏右端的 [A]{.kbd} 按钮并选择一个控制器。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:172
 msgid ""
 "You can toggle multiple lanes by hovering over them one by one and pressing "
 "spacebar on your keyboard."
-msgstr ""
+msgstr "您可以依次将鼠标悬停在多个通道上并按空格键来切换它们。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:175
 msgid ""
 "To draw new automation or edit existing one, use the Draw and Internal Edit "
 "modes just like when you do [edit automation in the main Editor "
 "window](@@automation)."
-msgstr ""
+msgstr "要绘制新的自动化或编辑现有自动化，请使用绘制模式和内部编辑模式，操作方式与[在主编辑器窗口中编辑自动化](@@automation)相同。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window.md:179
 msgid ""
 "To clear all automation in a lane, click on the respective Clear button."
-msgstr ""
+msgstr "要清除某个通道中的所有自动化，请单击相应的 Clear 按钮。"

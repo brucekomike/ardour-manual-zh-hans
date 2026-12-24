@@ -22,14 +22,14 @@ msgstr ""
 
 #: ../../../docs/source/stretching.md:1
 msgid "Stretching"
-msgstr ""
+msgstr "时间拉伸"
 
 #: ../../../docs/source/stretching.md:2
 #, python-brace-format
 msgid ""
 "The Stretch Mode tool can be switched to by selecting it in the "
 "[Toolbox](@@toolbox), or simply by hitting the [T]{.kbd .menu} key."
-msgstr ""
+msgstr "在[工具箱](@@toolbox)中选择拉伸模式工具，或直接按 [T]{.kbd .menu} 键即可切换至拉伸模式。"
 
 #: ../../../docs/source/stretching.md:5
 msgid ""
@@ -38,13 +38,14 @@ msgid ""
 "affect the underlying audio data from a region, even if the original audio "
 "is kept safely---no data is lost in the process."
 msgstr ""
+"它允许延长或缩短区域的时长，并可选择是否保持音高。这是 Ardour 中少数会影响区域底层音频数据的操作之一，不过原始音频仍会被安全保留——过程中不会丢失任何数据。"
 
 #: ../../../docs/source/stretching.md:10
 msgid ""
 "This operation is usually used to fit an audio sequence with a different "
 "rhythm into a session, but can be used in a wide area of cases, due to its "
 "ability to maintain or alter the pitch."
-msgstr ""
+msgstr "此操作通常用于将节奏不同的音频序列适配到会话中，但由于支持保持或改变音高，也可用于多种其他场合。"
 
 #: ../../../docs/source/stretching.md:25
 #, python-brace-format
@@ -55,6 +56,7 @@ msgid ""
 "the region using the same [clock mode](@@editing-clocks) as in the [primary "
 "transport clock](@@transport-clocks)."
 msgstr ""
+"拉伸模式工具的用法与抓取模式下的裁剪非常相似：[左键]{.kbd .mouse}单击区域边界（起点或终点）并拖动至所需位置。此时会出现计时器，使用与[主走带时钟](@@transport-clocks)相同的[时钟模式](@@editing-clocks)显示区域的新时长。"
 
 #: ../../../docs/source/stretching.md:31
 #, python-brace-format
@@ -63,7 +65,7 @@ msgid ""
 "frequency analysis and synthesis. The parameters used to transform the audio"
 " data are user tweakable, and exposed to the user as the [ left]{.kbd "
 ".mouse} mouse button is released:"
-msgstr ""
+msgstr "时间拉伸是一种复杂操作（相位声码器），涉及重采样、频率分析与合成。用于变换音频数据的参数允许用户微调，会在松开鼠标[左键]{.kbd .mouse}时弹出："
 
 #: ../../../docs/source/stretching.md:36
 msgid ""
@@ -71,53 +73,54 @@ msgid ""
 "window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/time-"
 "stretch-audio.png)"
 msgstr ""
+"![Time Stretch Audio 窗口](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/time-stretch-audio.png)"
 
 #: ../../../docs/source/stretching.md:36
 msgid "The Time Stretch Audio window"
-msgstr ""
+msgstr "Time Stretch Audio 窗口"
 
 #: ../../../docs/source/stretching.md:38
 msgid "The Time Stretch Audio window is made of:"
-msgstr ""
+msgstr "Time Stretch Audio 窗口包含以下部分："
 
 #: ../../../docs/source/stretching.md:40
 #, python-brace-format
 msgid "[Duration]{.dfn}"
-msgstr ""
+msgstr "[Duration]{.dfn}"
 
 #: ../../../docs/source/stretching.md:40
 msgid ""
 "The target duration of the region, expressed using the primary transport "
 "clock\\'s mode"
-msgstr ""
+msgstr "区域的目标时长，使用主走带时钟的模式表示"
 
 #: ../../../docs/source/stretching.md:40
 #, python-brace-format
 msgid "[Percent]{.dfn}"
-msgstr ""
+msgstr "[Percent]{.dfn}"
 
 #: ../../../docs/source/stretching.md:40
 msgid ""
 "The target duration of the region, expressed as a percentage of the "
 "region\\'s original length. Can be either higher than 100% (to expand the "
 "region) or lower (to shrink it)"
-msgstr ""
+msgstr "区域的目标时长，表示为原始长度的百分比。既可高于 100%（拉长区域），也可低于 100%（缩短区域）"
 
 #: ../../../docs/source/stretching.md:40
 #, python-brace-format
 msgid "[Source BPM]{.dfn}"
-msgstr ""
+msgstr "[Source BPM]{.dfn}"
 
 #: ../../../docs/source/stretching.md:40
 msgid ""
 "The tempo at which the material in the region was recorded. Together with "
 "the target BPM, this is an alternative way to specify the stretch"
-msgstr ""
+msgstr "区域内素材录制时的速度。与目标 BPM 配合，提供另一种指定拉伸的方式"
 
 #: ../../../docs/source/stretching.md:40
 #, python-brace-format
 msgid "[Target BPM]{.dfn}"
-msgstr ""
+msgstr "[Target BPM]{.dfn}"
 
 #: ../../../docs/source/stretching.md:40
 msgid ""
@@ -125,38 +128,38 @@ msgid ""
 " lower than the source stretches the region (making it longer), a higher "
 "target shrinks it. Both fields start with the session tempo at the "
 "region\\'s position"
-msgstr ""
+msgstr "拉伸后素材的播放速度。目标值低于源值会拉长区域，高于源值会缩短区域。两个字段初始均设为该区域位置处的会话速度"
 
 #: ../../../docs/source/stretching.md:40
 #, python-brace-format
 msgid "[Contents]{.dfn}"
-msgstr ""
+msgstr "[Contents]{.dfn}"
 
 #: ../../../docs/source/stretching.md:40
 msgid ""
 "The type of audio the region is made of. Ardour will fine-tune its algorithm"
 " based on this content, see below"
-msgstr ""
+msgstr "区域所含音频的类型。Ardour 会据此微调算法，详见下文"
 
 #: ../../../docs/source/stretching.md:40
 #, python-brace-format
 msgid "[Minimize time distortion]{.dfn}"
-msgstr ""
+msgstr "[Minimize time distortion]{.dfn}"
 
 #: ../../../docs/source/stretching.md:40
 msgid ""
 "Tries to reduce the smearing of the audio created by the phase vocoding "
 "process"
-msgstr ""
+msgstr "尝试减少相位声码器处理带来的音频涂抹感"
 
 #: ../../../docs/source/stretching.md:40
 #, python-brace-format
 msgid "a [Progress]{.dfn} bar"
-msgstr ""
+msgstr "[Progress]{.dfn} 进度条"
 
 #: ../../../docs/source/stretching.md:40
 msgid "showing the operation in progress."
-msgstr ""
+msgstr "显示当前操作的进度。"
 
 #: ../../../docs/source/stretching.md:50
 msgid ""
@@ -165,108 +168,109 @@ msgid ""
 "StaffPad algorithm. The other options use the Rubber Band algorithm in the "
 "following configurations:"
 msgstr ""
+"应根据区域的实际内容选择最合适的 *Contents* 选项。“Any”是通用选项，使用 StaffPad 算法。其余选项使用 Rubber Band 算法，具体配置如下："
 
 #: ../../../docs/source/stretching.md:57
 msgid "Content"
-msgstr ""
+msgstr "内容类型"
 
 #: ../../../docs/source/stretching.md:57
 msgid "Disable phase resynchronisation at transients"
-msgstr ""
+msgstr "在瞬态处禁用相位重同步"
 
 #: ../../../docs/source/stretching.md:57
 msgid "Band-limit phase resync to extreme frequencies"
-msgstr ""
+msgstr "将相位重同步频带限制在极端频率"
 
 #: ../../../docs/source/stretching.md:57
 msgid "Disable phase locking to peak frequencies"
-msgstr ""
+msgstr "禁用对峰值频率的相位锁定"
 
 #: ../../../docs/source/stretching.md:57
 msgid "Use longer processing window (actual size may vary)"
-msgstr ""
+msgstr "使用较长处理窗口（实际大小可能变化）"
 
 #: ../../../docs/source/stretching.md:57
 msgid "Use shorter processing window"
-msgstr ""
+msgstr "使用较短处理窗口"
 
 #: ../../../docs/source/stretching.md:64
 #, python-brace-format
 msgid "[Mushy]{.dfn}"
-msgstr ""
+msgstr "[Mushy]{.dfn}"
 
 #: ../../../docs/source/stretching.md:64 ../../../docs/source/stretching.md:66
 #: ../../../docs/source/stretching.md:68 ../../../docs/source/stretching.md:72
 #: ../../../docs/source/stretching.md:80
 msgid "X"
-msgstr ""
+msgstr "X"
 
 #: ../../../docs/source/stretching.md:66
 #, python-brace-format
 msgid "[Smooth]{.dfn}"
-msgstr ""
+msgstr "[Smooth]{.dfn}"
 
 #: ../../../docs/source/stretching.md:68
 #, python-brace-format
 msgid "[Balanced multitimbral mixture]{.dfn}"
-msgstr ""
+msgstr "[Balanced multitimbral mixture]{.dfn}"
 
 #: ../../../docs/source/stretching.md:72
 #, python-brace-format
 msgid "[Unpitched percussion with stable notes]{.dfn}"
-msgstr ""
+msgstr "[Unpitched percussion with stable notes]{.dfn}"
 
 #: ../../../docs/source/stretching.md:76
 #, python-brace-format
 msgid "[Crisp monophonic instrumental]{.dfn} (*default*)"
-msgstr ""
+msgstr "[Crisp monophonic instrumental]{.dfn}（*默认*）"
 
 #: ../../../docs/source/stretching.md:80
 #, python-brace-format
 msgid "[Unpitched solo percussion]{.dfn}"
-msgstr ""
+msgstr "[Unpitched solo percussion]{.dfn}"
 
 #: ../../../docs/source/stretching.md:83
 #, python-brace-format
 msgid "[Resample without preserving pitch]{.dfn}"
-msgstr ""
+msgstr "[Resample without preserving pitch]{.dfn}"
 
 #: ../../../docs/source/stretching.md:83
 msgid "*see below*"
-msgstr ""
+msgstr "*见下文*"
 
 #: ../../../docs/source/stretching.md:89
 msgid ""
 "While the table above details *how* the different kinds of audio material "
 "alter the fine-tuning of the DSP, from an user point of view, the operation "
 "often consists in trying different settings and listening to the result."
-msgstr ""
+msgstr "尽管上表详细说明了不同音频素材如何调整 DSP 参数，但从用户角度看，实际操作往往是尝试不同设置并试听结果。"
 
 #: ../../../docs/source/stretching.md:94
 msgid ""
 "The best way to start experimenting is to consider the material itself:"
-msgstr ""
+msgstr "开始尝试的最佳起点是根据素材本身进行选择："
 
 #: ../../../docs/source/stretching.md:96
 msgid ""
 "If the material doesn\\'t need its pitch to be preserved, the best choice is"
 " *Resample without preserving pitch*"
-msgstr ""
+msgstr "如果素材不需要保持音高，最佳选择是 *Resample without preserving pitch*"
 
 #: ../../../docs/source/stretching.md:98
 msgid ""
 "For drum-type material, the best choice is (depending on the transients "
 "crispness, stretching factor\\...) one of the two *percussion* types"
-msgstr ""
+msgstr "对于鼓类素材，根据瞬态清晰度、拉伸比例等，最佳选择是两种 *percussion* 类型之一"
 
 #: ../../../docs/source/stretching.md:101
 msgid ""
 "For melodic mono-tonal material (bass, winds,...), the best (and default) "
 "choice is *Crisp monophonic instrumental*"
-msgstr ""
+msgstr "对于旋律性单音乐器（贝斯、管乐等），最佳（也是默认）选择是 *Crisp monophonic instrumental*"
 
 #: ../../../docs/source/stretching.md:103
 msgid ""
 "For multi-tonal material (chords,...), either one of the three first choice,"
 " or the default *Crisp*."
-msgstr ""
+msgstr "对于多音素材（和弦等），可选择前三种之一或默认的 *Crisp*。"

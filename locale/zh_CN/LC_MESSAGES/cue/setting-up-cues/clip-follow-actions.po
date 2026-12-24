@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,11 +21,11 @@ msgstr ""
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:1
 msgid "Setting Up Follow Actions"
-msgstr ""
+msgstr "设置后续动作"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:2
 msgid "Follow Actions"
-msgstr ""
+msgstr "后续动作"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:4
 msgid ""
@@ -35,93 +34,102 @@ msgid ""
 "different trigger slot. This is defined by follow actions. A commonly used "
 "follow action is playing a clip in the next trigger slot down the grid."
 msgstr ""
+"当某个触发槽位的内容播放了用户指定的次数后，Ardour 可以执行以下两种操作之一：停止播放或切换到另一个触发槽位。这由后续动作（Follow Action）定义。常用的后续动作之一是播放网格中下一个触发槽位里的剪辑。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:10
 msgid ""
 "Here are the currently available follow actions. Please note that to help "
 "distinguishing between them, Ardour will display an icon next to the name of"
 " a clip in a slot:"
-msgstr ""
+msgstr "以下是当前可用的后续动作。请注意，为了便于区分，Ardour 会在槽位中的剪辑名称旁边显示一个图标："
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:14
 #, python-brace-format
 msgid "[None]{.kbd .menu}"
-msgstr ""
+msgstr "[无]{.kbd .menu}"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:14
 msgid "No icon"
-msgstr ""
+msgstr "无图标"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:14
 msgid "Play the contents of the slot once and stop"
-msgstr ""
+msgstr "播放槽位中的内容一次后停止"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:14
 #, python-brace-format
 msgid "[Stop]{.kbd .menu}"
-msgstr ""
+msgstr "[停止]{.kbd .menu}"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:14
 msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/follow-"
 "action-icons-stop.png)"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/follow-"
+"action-icons-stop.png)"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:17
 msgid ""
 "Stop after playing back the amount of times set with Follow Count or via "
 "Follow Length (see below)"
-msgstr ""
+msgstr "按照“后续计数”（Follow Count）或“后续长度”（Follow Length，见下文）设定的次数播放后停止"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:17
 #, python-brace-format
 msgid "[Again]{.kbd .menu}"
-msgstr ""
+msgstr "[再次播放]{.kbd .menu}"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:17
 msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/follow-"
 "action-icons-again.png)"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/follow-"
+"action-icons-again.png)"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:18
 msgid "Repeat the contents of the trigger slot over and over again"
-msgstr ""
+msgstr "反复循环播放触发槽位中的内容"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:18
 #, python-brace-format
 msgid "[Reverse]{.kbd .menu}"
-msgstr ""
+msgstr "[反向]{.kbd .menu}"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:18
 msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/follow-"
 "action-icons-reverse.png)"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/follow-"
+"action-icons-reverse.png)"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:19
 msgid "Play back and go to the previous trigger slot"
-msgstr ""
+msgstr "播放完毕后转到上一个触发槽位"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:19
 #, python-brace-format
 msgid "[Forward]{.kbd .menu}"
-msgstr ""
+msgstr "[前进]{.kbd .menu}"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:19
 msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/follow-"
 "action-icons-forward.png)"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/follow-"
+"action-icons-forward.png)"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:20
 msgid "Play back and go to the next trigger slot"
-msgstr ""
+msgstr "播放完毕后转到下一个触发槽位"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:20
 #, python-brace-format
 msgid "[Jump]{.kbd .menu}"
-msgstr ""
+msgstr "[跳转]{.kbd .menu}"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:20
 msgid ""
@@ -130,23 +138,27 @@ msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/follow-"
 "action-icons-jump-multi.png)"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/follow-"
+"action-icons-jump-cue-e.png)  "
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/follow-"
+"action-icons-jump-multi.png)"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:21
 msgid ""
 "Play back and jump to a particular scene. Selecting multi-jump and multiple "
 "trigger slots will result in randomly playing one of the selected slots."
-msgstr ""
+msgstr "播放完毕后跳转到指定场景。选择多重跳转（multi-jump）和多个触发槽位时，会随机播放所选槽位中的一个。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:23
 msgid ""
 "Note that the follow action can be set right in the grid. It is achieved by "
 "clicking the icon that corresponds to the currently selected follow action "
 "for a slot and choosing a different one in the newly opened menu."
-msgstr ""
+msgstr "请注意，后续动作也可以直接在网格中设置。只需单击槽位当前所选后续动作对应的图标，然后在新打开的菜单中选择另一个动作即可。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:27
 msgid "Follow Actions Probability"
-msgstr ""
+msgstr "后续动作概率"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:29
 msgid ""
@@ -154,43 +166,43 @@ msgid ""
 "possible follow actions can be set to randomly alternate between, then the "
 "percentage of probability of the left or the right follow action to be "
 "triggered can be adjusted:"
-msgstr ""
+msgstr "Ardour 可以引入随机性来帮助探索创意。你可以设置两个可能的后续动作进行随机交替，然后调整触发左侧或右侧后续动作的概率百分比："
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:34
 msgid "0% means the left follow action is always chosen"
-msgstr ""
+msgstr "0% 表示始终选择左侧后续动作"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:35
 msgid "100% means the right follow action is always chosen"
-msgstr ""
+msgstr "100% 表示始终选择右侧后续动作"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:36
 msgid ""
 "Anything between 0% and 50% will skew the probability towards the left "
 "follow action"
-msgstr ""
+msgstr "0% 到 50% 之间的值会使概率偏向左侧后续动作"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:38
 msgid ""
 "Anything between 50% and 100% will do the same for the right follow action"
-msgstr ""
+msgstr "50% 到 100% 之间的值会使概率偏向右侧后续动作"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:41
 msgid "Playback Duration"
-msgstr ""
+msgstr "播放时长"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:43
 msgid ""
 "There are two options here that affect the playback duration one way or "
 "another."
-msgstr ""
+msgstr "这里有两个选项会以不同方式影响播放时长。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:46
 #, python-brace-format
 msgid ""
 "[Follow Count]{.dfn} defines how many times a clip will be played back "
 "before triggering the follow action."
-msgstr ""
+msgstr "[Follow Count]{.dfn}（后续计数）定义剪辑在触发后续动作之前播放的次数。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-follow-actions.md:49
 #, python-brace-format
@@ -200,3 +212,4 @@ msgid ""
 "lower will cut the clip short, making it longer will add some silence at the"
 " end of the clip."
 msgstr ""
+"[Follow Length]{.dfn}（后续长度）会覆盖剪辑长度，并以拍为单位定义新的长度。默认情况下，它与剪辑本身的长度相同。减小此值会截短剪辑，增大此值会在剪辑末尾添加静音。"

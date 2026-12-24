@@ -22,96 +22,97 @@ msgstr ""
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:1
 msgid "Session Templates"
-msgstr ""
+msgstr "会话模板"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:2
 #, python-brace-format
 msgid ""
 "[Session templates]{.dfn} are a way to store the setup of a session for "
 "future use. They do not store any *audio* data but can store:"
-msgstr ""
+msgstr "[会话模板]{.dfn}用于保存会话的配置方案以备将来复用。模板不会保存任何*音频*数据，但可以保存："
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:5
 msgid "The number of tracks and busses, along with their names"
-msgstr ""
+msgstr "音轨与总线的数量及其名称"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:6
 msgid "The plugins present on each track or bus (if any)"
-msgstr ""
+msgstr "每条音轨或总线上的插件（如有）"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:7
 msgid "All I/O connections"
-msgstr ""
+msgstr "所有 I/O 连接"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:9
 msgid "Creating a Session Template"
-msgstr ""
+msgstr "创建会话模板"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:11
 #, python-brace-format
 msgid ""
 "The [Session \\> Save Template]{.kbd .menu} shows a dialog asking for the "
 "name of the new template, and a description."
-msgstr ""
+msgstr "[Session \\> Save Template]{.kbd .menu} 会弹出对话框，要求输入新模板的名称和说明。"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:14
 msgid "Using a Session Template"
-msgstr ""
+msgstr "使用会话模板"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:16
 msgid ""
 "In the [New Session dialog](@@newopen-session-dialog), a panel lists the "
 "different template (factory and user-created)."
-msgstr ""
+msgstr "在[新建会话对话框](@@newopen-session-dialog)中，有一个面板会列出所有可用模板（出厂预设模板和用户创建的模板）。"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:19
 msgid "Managing Templates"
-msgstr ""
+msgstr "管理模板"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:21
 msgid ""
 "To manage templates, choose **Window** \\> **Templates**. To access this "
 "menu item, you have to have a session open."
-msgstr ""
+msgstr "要管理模板，请选择 **Window** \\> **Templates**。访问此菜单项时必须已打开一个会话。"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:24
 msgid ""
 "![The Manage Templates "
 "window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/manage_templates.png)"
 msgstr ""
+"![管理模板窗口](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/manage_templates.png)"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:24
 msgid "The Manage Templates window"
-msgstr ""
+msgstr "管理模板窗口"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:26
 msgid ""
 "Both Session templates and Track Templates can be managed through the Manage"
 " Templates window, which can perform the following actions:"
-msgstr ""
+msgstr "会话模板和音轨模板都可以通过“Manage Templates”窗口进行管理，支持以下操作："
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:29
 msgid "Renaming a template"
-msgstr ""
+msgstr "重命名模板"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:30
 msgid "Removing one"
-msgstr ""
+msgstr "删除模板"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:31
 msgid "Adding/modifying its description"
-msgstr ""
+msgstr "添加/修改模板说明"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:32
 msgid "Exporting the templates (e.g. to be used in another Ardour instance)"
-msgstr ""
+msgstr "导出模板（例如供另一个 Ardour 实例使用）"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:33
 msgid "Importing templates (from e.g. another Ardour instance)."
-msgstr ""
+msgstr "导入模板（例如从另一个 Ardour 实例导入）。"
 
 #: ../../../docs/source/working-with-sessions/session-templates.md:35
 msgid ""
 "See also [Adding Tracks and Busses](@@adding-tracks-busses-and-vcas) for "
 "information on templates for individual tracks or busses."
-msgstr ""
+msgstr "有关单个音轨或总线模板的信息，另请参阅[添加音轨和总线](@@adding-tracks-busses-and-vcas)。"

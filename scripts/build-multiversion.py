@@ -52,6 +52,7 @@ def render_source(
         env["ARDOUR_DOCS_VERSION"] = slug
         env["ARDOUR_DOCS_LANGUAGE"] = language
         env["ARDOUR_DOCS_BASE_PATH"] = base_path
+        env["ARDOUR_DOCS_VERSIONS"] = env.get("ARDOUR_DOCS_VERSIONS", slug)
         command = [
             sys.executable, "-m", "sphinx", "-E", "-a", "-b", builder, "-c", str(CONF_DIRECTORY),
             "-D", f"language={language}", str(source), str(destination),
@@ -140,7 +141,16 @@ def write_landing_page(output: Path, versions: list[dict[str, str]]) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "build" / "site")
-    parser.add_argument("--version", action="append", help="version slug; may be repeated")
+    parser.add_argument(
+        "--version",
+        action="append",
+        help="version slug; may be repeated (defaults to latest only)",
+    )
+    parser.add_argument(
+        "--all-versions",
+        action="store_true",
+        help="build all version branches listed in versions.json instead of only latest",
+    )
     parser.add_argument("--gettext-only", action="store_true", help="emit POT catalogs for selected version(s)")
     parser.add_argument(
         "--base-path", default=os.environ.get("ARDOUR_DOCS_BASE_PATH", ""),
@@ -152,13 +162,21 @@ def main() -> int:
         parser.error("manual converter submodule missing; run git submodule update --init --recursive")
 
     versions = load_versions()
+    if args.version and args.all_versions:
+        parser.error("--version and --all-versions cannot be combined")
     if args.version:
         requested = set(args.version)
         versions = [item for item in versions if item["slug"] in requested]
         missing = requested - {item["slug"] for item in versions}
         if missing:
             parser.error(f"unknown version slug(s): {', '.join(sorted(missing))}")
+    elif not args.all_versions:
+        default_version = next(
+            (item for item in versions if item["slug"] == "latest"), versions[0]
+        )
+        versions = [default_version]
 
+    os.environ["ARDOUR_DOCS_VERSIONS"] = ",".join(item["slug"] for item in versions)
     output = args.output.resolve()
     for version in versions:
         build_version(

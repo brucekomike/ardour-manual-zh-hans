@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,22 +21,22 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:1
 msgid "Zoom Controls"
-msgstr ""
+msgstr "缩放控制"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:7
 msgid ""
 "The zoom controls allow to navigate the session along both the time and "
 "track axes. The controls are described from right to left :"
-msgstr ""
+msgstr "缩放控制用于沿时间轴和音轨轴浏览会话。以下按从右到左的顺序介绍各个控件："
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:10
 msgid "Along the time axis"
-msgstr ""
+msgstr "沿时间轴"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:11
 #, python-brace-format
 msgid "{#zoom-along-time-axis}"
-msgstr ""
+msgstr "{#zoom-along-time-axis}"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:13
 #, python-brace-format
@@ -45,45 +44,45 @@ msgid ""
 "The drop down *Zoom Focus* ([Playhead]{.kbd .menu} by default) menu allows "
 "to select a focus point for the zoom, i.e. the center of the zoom, to choose"
 " amongst:"
-msgstr ""
+msgstr "*Zoom Focus* 下拉菜单（默认为 [Playhead]{.kbd .menu}）用于选择缩放焦点（即缩放中心），可选："
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:17
 #, python-brace-format
 msgid "[Left]{.dfn} of the screen"
-msgstr ""
+msgstr "屏幕[左侧]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:18
 #, python-brace-format
 msgid "[Right]{.dfn} of the screen"
-msgstr ""
+msgstr "屏幕[右侧]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:19
 #, python-brace-format
 msgid "[Center]{.dfn} of the screen"
-msgstr ""
+msgstr "屏幕[中央]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:20
 #, python-brace-format
 msgid "[Playhead]{.dfn}"
-msgstr ""
+msgstr "[播放头]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:21
 #, python-brace-format
 msgid "[Mouse]{.dfn}"
-msgstr ""
+msgstr "[鼠标]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:22
 #, python-brace-format
 msgid ""
 "[Edit Point]{.dfn} as set in the [Edit point](@@edit-point-control) control."
-msgstr ""
+msgstr "[编辑点]{.dfn}，由[编辑点](@@edit-point-control)控件设置。"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:25
 #, python-brace-format
 msgid ""
 "The two zoom buttons ([−]{.kbd .menu} and [+]{.kbd .menu}) use this zoom "
 "focus to zoom out and in respectively."
-msgstr ""
+msgstr "两个缩放按钮（[−]{.kbd .menu} 和 [+]{.kbd .menu}）分别使用此缩放焦点进行缩小和放大。"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:28
 #, python-brace-format
@@ -91,16 +90,16 @@ msgid ""
 "The [\\[ \\]]{.kbd .menu} *Zoom to session* button is a handy shortcut to "
 "zoom out or in until all the session (as defined by its [start/end "
 "markers](@@working-with-markers)) fits horizontally."
-msgstr ""
+msgstr "[\\[ \\]]{.kbd .menu} *Zoom to session* 按钮是一个实用快捷方式，可缩放视图直到整个会话（由其[起止标记](@@working-with-markers)界定）在水平方向上完整显示。"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:32
 msgid "Along the tracks axis"
-msgstr ""
+msgstr "沿音轨轴"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:33
 #, python-brace-format
 msgid "{#zoom-along-track-axis}"
-msgstr ""
+msgstr "{#zoom-along-track-axis}"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:35
 #, python-brace-format
@@ -109,26 +108,26 @@ msgid ""
 "reduce or expand the vertical size of the selected tracks. If no track is "
 "selected, all the tracks will be shrunk or expanded each time the button is "
 "pushed."
-msgstr ""
+msgstr "[Shrink tracks]{.kbd .menu} 和 [Expand tracks]{.kbd .menu} 两个按钮分别缩小或放大所选音轨的垂直高度。如果未选择任何音轨，则每次按下按钮都会缩小或放大所有音轨。"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:40
 #, python-brace-format
 msgid ""
 "Last, the dropdown menu ([\\*]{.kbd .menu} by default) allows changing the "
 "number of visible tracks to fit vertically on screen."
-msgstr ""
+msgstr "最后，下拉菜单（默认为 [\\*]{.kbd .menu}）可用于更改屏幕上垂直方向完整显示的音轨数量。"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:43
 msgid ""
 "There *is* a minimal track height to keep it visible, so according to the "
 "vertical screen size, some high number can have no effect."
-msgstr ""
+msgstr "为保持可见，音轨*存在*最小高度限制，因此根据屏幕垂直尺寸的不同，较大的数值可能不会产生明显效果。"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:46
 msgid ""
 "Besides numbers that correspond to the number of tracks to show, there are "
 "two special choices:"
-msgstr ""
+msgstr "除了代表显示音轨数量的数字外，还有两个特殊选项："
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:49
 #, python-brace-format
@@ -136,11 +135,11 @@ msgid ""
 "[Selection]{.dfn} that focus on the selected tracks. If the selected tracks "
 "are not contiguous, the unselected tracks inbetween will be hidden, see the "
 "[Track and Bus list](@@the-tracks-and-busses-list)."
-msgstr ""
+msgstr "[Selection]{.dfn}：聚焦于所选音轨。如果所选音轨不连续，中间未选中的音轨将被隐藏，请参阅[音轨与总线列表](@@the-tracks-and-busses-list)。"
 
 #: ../../../docs/source/ardours-interface/the-zoom-controls.md:52
 #, python-brace-format
 msgid ""
 "[All]{.dfn} that fits all the tracks of the sessions vertically (provided "
 "there\\'s enough screen estate)."
-msgstr ""
+msgstr "[All]{.dfn}：在垂直方向上适配会话中的所有音轨（前提是屏幕空间足够）。"

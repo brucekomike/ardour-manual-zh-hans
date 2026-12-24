@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,30 +21,30 @@ msgstr ""
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:1
 msgid "Working with Ardour-built Plugin Editors"
-msgstr ""
+msgstr "使用 Ardour 内置插件编辑器"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:2
 msgid ""
 "Ardour displays its generic user interface for arbitrary plugins in two "
 "places:"
-msgstr ""
+msgstr "Ardour 在两个地方为任意插件显示其通用用户界面："
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:5
 msgid ""
 "The generic plugin editor window when no custom UI is available (typically "
 "with LADSPA plugins or some VSTs), or the generic plugin UI was specifically"
 " selected."
-msgstr ""
+msgstr "当没有自定义界面可用时（通常见于 LADSPA 插件或部分 VST 插件），或用户明确选择使用通用插件界面时显示的通用插件编辑器窗口。"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:8
 msgid ""
 "The bottom pane in the Editor window when a track rather than a region is "
 "selected on the timeline."
-msgstr ""
+msgstr "当时间线上选中的是音轨而非区域时，编辑器窗口中的底部窗格。"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:11
 msgid "Generic Plugin Editor"
-msgstr ""
+msgstr "通用插件编辑器"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:25
 #, python-brace-format
@@ -56,6 +55,7 @@ msgid ""
 "\\> GUI \\> Use Plugins\\' own interface instead of Ardour\\'s]{.kbd .menu} "
 "is disabled."
 msgstr ""
+"如果插件没有自带 GUI，Ardour 会使用一组通用控件构建[通用插件编辑器]{.dfn}。即使插件自带界面，只要禁用了 [Edit \\> Preferences \\> GUI \\> Use Plugins\\' own interface instead of Ardour\\'s]{.kbd .menu}，Ardour 也会这样做。"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:31
 #, python-brace-format
@@ -65,27 +65,28 @@ msgid ""
 "controls]{.kbd .menu}. This is necessary in order to access the [plugin "
 "automation controls](@@automation)."
 msgstr ""
+"[右键]{.kbd .mouse}单击处理器并选择 [Edit with generic controls]{.kbd .menu} 可临时切换到通用界面。访问[插件自动化控制](@@automation)时需要这样做。"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:36
 #, python-brace-format
 msgid ""
 "In the generic UI, any controller can be reset to its default state by "
 "[]{.kbd .mod3n}[Left]{.kbd .mouse}-clicking on it."
-msgstr ""
+msgstr "在通用界面中，按住 []{.kbd .mod3n} 并[左键]{.kbd .mouse}单击任意控件即可将其重置为默认状态。"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:39
 msgid "Description"
-msgstr ""
+msgstr "描述"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:41
 msgid ""
 "This is a rarely used section that displays the contents of the description "
 "metadata of a plugin."
-msgstr ""
+msgstr "这是一个较少使用的区域，用于显示插件的描述元数据内容。"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:44
 msgid "CPU Profile"
-msgstr ""
+msgstr "CPU 占用分析"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:46
 msgid ""
@@ -93,42 +94,43 @@ msgid ""
 " For more information, please see the documentation on the [Plugin DSP Load "
 "window](/troubleshooting/plugin-dsp-load/)."
 msgstr ""
+"此区域显示当前打开插件的 CPU 时间测量结果。详情请参阅[插件 DSP 负载窗口](/troubleshooting/plugin-dsp-load/)文档。"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:50
 msgid "Analysis Graph"
-msgstr ""
+msgstr "分析图"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:52
 #, python-brace-format
 msgid ""
 "At the bottom of the generic plugin editor, clicking the arrow displays the "
 "[Analysis Graph]{.dfn}."
-msgstr ""
+msgstr "在通用插件编辑器底部，单击箭头即可展开[分析图]{.dfn}。"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:55
 msgid "This graph displays:"
-msgstr ""
+msgstr "该图表显示："
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:57
 #, python-brace-format
 msgid ""
 "the [transfer function]{style=\"background-color:black; color:white;\"} in "
 "white,"
-msgstr ""
+msgstr "白色表示[传递函数]{style=\"background-color:black; color:white;\"}，"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:59
 #, python-brace-format
 msgid ""
 "the [phase response]{style=\"background-color:black; color:red;\"} in red "
 "(optional),"
-msgstr ""
+msgstr "红色表示[相位响应]{style=\"background-color:black; color:red;\"}（可选），"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:61
 #, python-brace-format
 msgid ""
 "the [post effect spectrum]{style=\"background-color:black; color:green;\"} "
 "in green."
-msgstr ""
+msgstr "绿色表示[效果后频谱]{style=\"background-color:black; color:green;\"}。"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:64
 #, python-brace-format
@@ -136,7 +138,7 @@ msgid ""
 "The [transfer function]{.dfn} plots the output amplitude of the plugin "
 "(considered as a \\\"black box\\\") against its input amplitude, along the "
 "audio spectrum."
-msgstr ""
+msgstr "[传递函数]{.dfn}沿音频频谱绘制插件（视为“黑盒”）的输出幅度相对于输入幅度的曲线。"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:68
 #, python-brace-format
@@ -146,24 +148,25 @@ msgid ""
 " its input phase, along the audio spectrum. The scale is shown in "
 "[yellow]{style=\"background-color:black; color:yellow;\"} on the right."
 msgstr ""
+"[相位响应]{.dfn}可通过 [Show phase]{.kbd .option} 复选框开启或关闭，它沿音频频谱绘制插件输出相位相对于输入相位的曲线，刻度以[黄色]{style=\"background-color:black; color:yellow;\"}显示在右侧。"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:74
 #, python-brace-format
 msgid ""
 "The green spectrum plots the [output signal spectrum]{.dfn}, after the "
 "plugin (for tracks that have a signal on)."
-msgstr ""
+msgstr "绿色频谱绘制经过插件处理后的[输出信号频谱]{.dfn}（仅针对有信号的音轨）。"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:77
 #, python-brace-format
 msgid ""
 "The [dB scale]{.kbd .menu} selector in the bottom left allows to change the "
 "vertical scale of the graphs."
-msgstr ""
+msgstr "左下角的 [dB scale]{.kbd .menu} 选择器允许更改图表的垂直刻度。"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:80
 msgid "MIDI instruments specificities"
-msgstr ""
+msgstr "MIDI 乐器特有控件"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:82
 msgid ""
@@ -171,57 +174,58 @@ msgid ""
 "plugins](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/instrument_plugins-"
 "keyboard.png)"
 msgstr ""
+"![乐器插件中的 MIDI 键盘](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/instrument_plugins-keyboard.png)"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:82
 msgid "The MIDI keyboard in instrumentsplugins"
-msgstr ""
+msgstr "乐器插件中的 MIDI 键盘"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:85
 msgid ""
 "The generic UI provides, for all MIDI instruments plugins, a keyboard, that "
 "can be used either with the mouse, or by using a QWERTY keyboard as a piano."
 " Both the channel and the velocity can be set above the keyboard."
-msgstr ""
+msgstr "通用界面为所有 MIDI 乐器插件提供了一个键盘，可用鼠标操作，也可将 QWERTY 键盘当作钢琴使用。键盘上方可同时设置声道和力度。"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:90
 msgid "Bottom pane in the Editor window"
-msgstr ""
+msgstr "编辑器窗口中的底部窗格"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:91
 #, python-brace-format
 msgid "{#bottom-pane-editor}"
-msgstr ""
+msgstr "{#bottom-pane-editor}"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:99
 msgid ""
 "Enabling the bottom pane in the editor makes it possible to see all "
 "parameters of all plugins used in a selected track or buss with generic user"
 " interface."
-msgstr ""
+msgstr "在编辑器中启用底部窗格后，可以用通用界面查看所选音轨或总线中所有插件的全部参数。"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:103
 msgid "For every plugin, Ardour will rendering the following:"
-msgstr ""
+msgstr "对于每个插件，Ardour 会显示以下内容："
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:105
 msgid "The name of the plugin"
-msgstr ""
+msgstr "插件名称"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:106
 msgid "A host-side bypass button"
-msgstr ""
+msgstr "宿主端旁通按钮"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:107
 msgid ""
 "A button that toggles collapse/expansion of the plugin\\'s user interface"
-msgstr ""
+msgstr "用于切换插件界面折叠/展开的按钮"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:109
 msgid "Switches, such as plugin-side bypass"
-msgstr ""
+msgstr "开关，例如插件端旁通"
 
 #: ../../../docs/source/working-with-plugins/working-with-ardour-built-plugin-editors.md:110
 msgid ""
 "Controls, or parameters, with a rotary knob for control and a drop-down list"
 " to choose automation style for each parameter"
-msgstr ""
+msgstr "控件或参数，每个参数配有旋钮及用于选择自动化方式的下拉列表"

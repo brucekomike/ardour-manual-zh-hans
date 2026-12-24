@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/reference/project-glossary.md:1
 msgid "Ardour Project Translation Glossary"
-msgstr ""
+msgstr "Ardour 项目翻译术语表"
 
 #: ../../../docs/source/reference/project-glossary.md:3
 msgid ""
@@ -32,108 +31,109 @@ msgid ""
 "values. Keep the status and context explicit; catalog wording is evidence, "
 "not automatically an approved project-wide term."
 msgstr ""
+"本结构化术语表维护于独立的 Furo 手册仓库中，同时也为 AI 批量翻译工作流提供术语上下文。英文标题必须与 gettext `msgid` 中的术语一致。请明确标注状态和语境；目录中的现有译法仅作参考证据，并非自动获批的全项目统一术语。"
 
 #: ../../../docs/source/reference/project-glossary.md:9
 msgid "`track`"
-msgstr ""
+msgstr "`track`"
 
 #: ../../../docs/source/reference/project-glossary.md:11
 msgid "**Translation:** 音轨"
-msgstr ""
+msgstr "**译文：**音轨"
 
 #: ../../../docs/source/reference/project-glossary.md:12
 msgid ""
 "**Meaning:** A timeline lane and corresponding signal route for audio or "
 "MIDI."
-msgstr ""
+msgstr "**含义：**用于音频或 MIDI 的时间线通道及其对应的信号路由。"
 
 #: ../../../docs/source/reference/project-glossary.md:13
 msgid "**Context:** Distinguish from a physical or magnetic track."
-msgstr ""
+msgstr "**语境：**与物理或磁带轨道区分。"
 
 #: ../../../docs/source/reference/project-glossary.md:14
 #: ../../../docs/source/reference/project-glossary.md:21
 msgid "**Status:** observed-in-catalog"
-msgstr ""
+msgstr "**状态：**目录中已观察到（observed-in-catalog）"
 
 #: ../../../docs/source/reference/project-glossary.md:16
 msgid "`region`"
-msgstr ""
+msgstr "`region`"
 
 #: ../../../docs/source/reference/project-glossary.md:18
 msgid "**Translation:** 区域"
-msgstr ""
+msgstr "**译文：**区域"
 
 #: ../../../docs/source/reference/project-glossary.md:19
 msgid ""
 "**Meaning:** An editable timeline object referencing a portion of a source."
-msgstr ""
+msgstr "**含义：**引用来源中某一部分的可编辑时间线对象。"
 
 #: ../../../docs/source/reference/project-glossary.md:20
 msgid "**Context:** Not a media file and not a playlist."
-msgstr ""
+msgstr "**语境：**不是媒体文件，也不是播放列表。"
 
 #: ../../../docs/source/reference/project-glossary.md:23
 msgid "`source`"
-msgstr ""
+msgstr "`source`"
 
 #: ../../../docs/source/reference/project-glossary.md:25
 msgid "**Translation:** 来源"
-msgstr ""
+msgstr "**译文：**来源"
 
 #: ../../../docs/source/reference/project-glossary.md:26
 msgid "**Meaning:** Underlying audio or MIDI media referenced by a region."
-msgstr ""
+msgstr "**含义：**区域所引用的底层音频或 MIDI 媒体。"
 
 #: ../../../docs/source/reference/project-glossary.md:27
 msgid ""
 "**Context:** The UI catalog uses “来源”; consider “源” or “源文件” only when the "
 "specific sentence warrants it."
-msgstr ""
+msgstr "**语境：**界面目录使用“来源”；仅在具体句式确有需要时考虑“源”或“源文件”。"
 
 #: ../../../docs/source/reference/project-glossary.md:28
 msgid "**Status:** observed; context-review-needed"
-msgstr ""
+msgstr "**状态：**已观察到；需语境复核"
 
 #: ../../../docs/source/reference/project-glossary.md:30
 msgid "`route`"
-msgstr ""
+msgstr "`route`"
 
 #: ../../../docs/source/reference/project-glossary.md:32
 msgid "**Translation:** 路由"
-msgstr ""
+msgstr "**译文：**路由"
 
 #: ../../../docs/source/reference/project-glossary.md:33
 msgid "**Meaning:** A signal path represented by a track or bus."
-msgstr ""
+msgstr "**含义：**由音轨或总线表示的信号路径。"
 
 #: ../../../docs/source/reference/project-glossary.md:34
 msgid ""
 "**Context:** Keep distinct from an audio port or physical cable connection."
-msgstr ""
+msgstr "**语境：**与音频端口或物理线缆连接区分。"
 
 #: ../../../docs/source/reference/project-glossary.md:35
 msgid "**Status:** proposed; confirm against current UI usage"
-msgstr ""
+msgstr "**状态：**建议译法；请对照当前界面用法确认"
 
 #: ../../../docs/source/reference/project-glossary.md:37
 msgid "`tempo`"
-msgstr ""
+msgstr "`tempo`"
 
 #: ../../../docs/source/reference/project-glossary.md:39
 msgid "**Translation:** 速度"
-msgstr ""
+msgstr "**译文：**速度"
 
 #: ../../../docs/source/reference/project-glossary.md:40
 msgid "**Meaning:** Musical beat rate, usually measured in BPM."
-msgstr ""
+msgstr "**含义：**音乐拍速，通常以 BPM 衡量。"
 
 #: ../../../docs/source/reference/project-glossary.md:41
 msgid ""
 "**Context:** The current catalog has “节奏” for one standalone Tempo label; "
 "review this discrepancy before normalizing."
-msgstr ""
+msgstr "**语境：**当前目录中有一处独立的 Tempo 标签译为“节奏”；统一前请复核该差异。"
 
 #: ../../../docs/source/reference/project-glossary.md:42
 msgid "**Status:** terminology-review-needed"
-msgstr ""
+msgstr "**状态：**需术语复核"

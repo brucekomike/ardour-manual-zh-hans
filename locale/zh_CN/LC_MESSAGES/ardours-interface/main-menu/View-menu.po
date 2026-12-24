@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,618 +21,618 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:1
 msgid "The View Menu"
-msgstr ""
+msgstr "View 菜单"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:2
 #, python-brace-format
 msgid ""
 "The [View]{.dfn} menu sets how the session is seen, and what\\'s visible or "
 "not."
-msgstr ""
+msgstr "[View]{.dfn} 菜单控制会话的显示方式以及各元素是否可见。"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:7
 msgid "□ Maximise Editor Space"
-msgstr ""
+msgstr "□ Maximise Editor Space"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:7
 msgid "Puts the Editor window in full screen mode"
-msgstr ""
+msgstr "将编辑器窗口置于全屏模式"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:9
 msgid "□ Maximize Mixer Space"
-msgstr ""
+msgstr "□ Maximize Mixer Space"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:9
 msgid "Puts the Mixer window in full screen mode"
-msgstr ""
+msgstr "将混音器窗口置于全屏模式"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:11
 msgid "Region Layers"
-msgstr ""
+msgstr "Region Layers"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:13
 msgid "Stacked Layer Display"
-msgstr ""
+msgstr "Stacked Layer Display"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:13
 msgid ""
 "When multiple takes are available, this will display them on top of one "
 "another"
-msgstr ""
+msgstr "存在多个录音条时，将它们上下叠层显示"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:16
 msgid "Overlaid Layer Display"
-msgstr ""
+msgstr "Overlaid Layer Display"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:16
 msgid ""
 "When multiple takes are available, the most recent one will be displayed on "
 "top of older ones"
-msgstr ""
+msgstr "存在多个录音条时，最新录制的录音条会覆盖显示在旧录音条上方"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:19
 msgid "Automation"
-msgstr ""
+msgstr "Automation"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:21
 msgid "Toggle All Existing Automation"
-msgstr ""
+msgstr "Toggle All Existing Automation"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:21
 msgid ""
 "Show or hides all the [automation lanes](@@automation) that have been edited"
 " by the user"
-msgstr ""
+msgstr "显示或隐藏用户已编辑的所有[自动化通道](@@automation)"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:25
 msgid "Primary Clock"
-msgstr ""
+msgstr "Primary Clock"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:27
 msgid "Focus On Clock"
-msgstr ""
+msgstr "Focus On Clock"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:27
 msgid ""
 "Sets the focus on the [main clock](@@transport-clocks), allowing to type in "
 "numbers directly to change the playhead position"
-msgstr ""
+msgstr "将焦点移至[主时钟](@@transport-clocks)，可直接输入数字来更改播放头位置"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:31
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:46
 msgid "Timecode"
-msgstr ""
+msgstr "Timecode"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:31
 msgid ""
 "Sets the main clock in timecode mode, so it displays time in the "
 "Hours:Minutes:Seconds:Frames format"
-msgstr ""
+msgstr "将主时钟设为时间码模式，以 时:分:秒:帧 格式显示时间"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:34
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:48
 msgid "Bars & Beats"
-msgstr ""
+msgstr "Bars & Beats"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:34
 msgid ""
 "Sets the main clock in musical time mode, so it displays time in the "
 "Bars:Beats:Ticks format"
-msgstr ""
+msgstr "将主时钟设为音乐时间模式，以 小节:拍:tick 格式显示时间"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:37
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:50
 msgid "Minutes & Seconds"
-msgstr ""
+msgstr "Minutes & Seconds"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:37
 msgid ""
 "Sets the main clock in absolute time mode, so it displays time in the "
 "Hours:Minutes:Seconds.Milliseconds format"
-msgstr ""
+msgstr "将主时钟设为绝对时间模式，以 时:分:秒.毫秒 格式显示时间"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:41
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:52
 msgid "Samples"
-msgstr ""
+msgstr "Samples"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:41
 msgid ""
 "Sets the main clock in samples time mode, so the time is displayed in "
 "samples from the absolute start"
-msgstr ""
+msgstr "将主时钟设为采样时间模式，显示距绝对起点的采样数"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:44
 msgid "Secondary Clock"
-msgstr ""
+msgstr "Secondary Clock"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:46
 msgid "Same as for the main clock (see above)"
-msgstr ""
+msgstr "与主时钟相同（见上文）"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:48
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:50
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:52
 msgid "Same as for the main clock"
-msgstr ""
+msgstr "与主时钟相同"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:54
 msgid "Rulers"
-msgstr ""
+msgstr "Rulers"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:56
 msgid "□ Min:Sec"
-msgstr ""
+msgstr "□ Min:Sec"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:56
 msgid ""
 "Shows (when checked) or hides a line in [the Ruler](@@ruler) with the time "
 "formatted as Hours:Minutes:Seconds.Milliseconds"
-msgstr ""
+msgstr "勾选时在[标尺](@@ruler)中显示以 时:分:秒.毫秒 格式化时间的行，否则隐藏"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:60
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:175
 msgid "□ Timecode"
-msgstr ""
+msgstr "□ Timecode"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:60
 msgid "Same as above, with the time formatted as Hours:Minutes:Seconds:Frames"
-msgstr ""
+msgstr "同上，以 时:分:秒:帧 格式显示时间"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:63
 msgid "□ Samples"
-msgstr ""
+msgstr "□ Samples"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:63
 msgid ""
 "Same as the above, with the time displayed in samples from the absolute "
 "start"
-msgstr ""
+msgstr "同上，显示距绝对起点的采样数"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:66
 msgid "□ Bars & Beats"
-msgstr ""
+msgstr "□ Bars & Beats"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:66
 msgid "Same as the above, with the time formatted as Bars:Beats:Ticks"
-msgstr ""
+msgstr "同上，以 小节:拍:tick 格式显示时间"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:69
 msgid "□ Time Signature"
-msgstr ""
+msgstr "□ Time Signature"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:69
 msgid ""
 "Shows / hides the time signature line in the ruler, where the signature can "
 "be adjusted along the playline"
-msgstr ""
+msgstr "显示/隐藏标尺中的拍号行，可在时间线上调整拍号"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:73
 msgid "□ Tempo"
-msgstr ""
+msgstr "□ Tempo"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:73
 msgid ""
 "Shows / hides the Tempo line, where the BPM can be changed with markers"
-msgstr ""
+msgstr "显示/隐藏速度行，可通过标记更改 BPM"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:76
 msgid "□ Range Markers"
-msgstr ""
+msgstr "□ Range Markers"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:76
 msgid "Shows / hides the Range line, where ranges can be defined"
-msgstr ""
+msgstr "显示/隐藏范围行，可在其中定义范围"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:79
 msgid "□ Loop/Punch Ranges"
-msgstr ""
+msgstr "□ Loop/Punch Ranges"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:79
 msgid ""
 "Shows / hides the Loop/Punch line, where loops and Punches can be defined"
-msgstr ""
+msgstr "显示/隐藏循环/插录行，可在其中定义循环和插录范围"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:82
 msgid "□ CD Markers"
-msgstr ""
+msgstr "□ CD Markers"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:82
 msgid "Shows / hides the Range line, where CD Markers can be defined"
-msgstr ""
+msgstr "显示/隐藏用于定义 CD 标记的范围行"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:85
 msgid "□ Location Markers"
-msgstr ""
+msgstr "□ Location Markers"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:85
 msgid "Shows / hides the Markers line, where custom markers can be defined"
-msgstr ""
+msgstr "显示/隐藏标记行，可在其中定义自定义标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:88
 msgid "□ Cue markers"
-msgstr ""
+msgstr "□ Cue markers"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:88
 msgid ""
 "Shows / hides the Cue line, where Cue markers can be set to trigger entire "
 "cues"
-msgstr ""
+msgstr "显示/隐藏乐段标记行，可在其中设置用于触发整行乐段的乐段标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:91
 msgid "□ Video Timeline"
-msgstr ""
+msgstr "□ Video Timeline"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:91
 msgid ""
 "Shows / hides the Video timeline, where frames of the video are shown for "
 "syncing purposes"
-msgstr ""
+msgstr "显示/隐藏视频时间线，显示视频帧缩略图以便同步"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:94
 msgid "Zoom"
-msgstr ""
+msgstr "Zoom"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:96
 msgid "Zoom In"
-msgstr ""
+msgstr "Zoom In"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:96
 msgid "Zooms in, focusing the *Zoom Focus* (see below)"
-msgstr ""
+msgstr "放大视图，以*缩放焦点*（见下文）为中心"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:98
 msgid "Zoom Out"
-msgstr ""
+msgstr "Zoom Out"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:98
 msgid "Zooms out"
-msgstr ""
+msgstr "缩小视图"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:100
 msgid "Zoom to Session"
-msgstr ""
+msgstr "Zoom to Session"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:100
 msgid ""
 "Adjust the zoom value so that all the session (as defined by its start and "
 "end markers) fit in the window"
-msgstr ""
+msgstr "调整缩放比例，使整个会话（由起止标记界定）完整适配窗口"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:104
 msgid "Zoom to Extents"
-msgstr ""
+msgstr "Zoom to Extents"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:104
 msgid ""
 "Adjust the zoom value so that all objects (markers, regions, etc...) fit in "
 "the window"
-msgstr ""
+msgstr "调整缩放比例，使所有对象（标记、区域等）完整适配窗口"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:107
 msgid "Zoom to Selection"
-msgstr ""
+msgstr "Zoom to Selection"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:107
 msgid ""
 "Adjust the zoom value so that all the selected regions fit in the window"
-msgstr ""
+msgstr "调整缩放比例，使所有已选区域完整适配窗口"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:110
 msgid "Zoom to Selection (Horizontal)"
-msgstr ""
+msgstr "Zoom to Selection (Horizontal)"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:110
 msgid ""
 "Adjust the horizontal zoom value so that all the selected regions fit in the"
 " window, without changing the vertical zoom"
-msgstr ""
+msgstr "仅调整水平缩放比例，使所有已选区域完整适配窗口，不改变垂直缩放"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:114
 msgid "Fit Selection (Vertical)"
-msgstr ""
+msgstr "Fit Selection (Vertical)"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:114
 msgid ""
 "Fits the selected track(s) in the window. If too many tracks are selected, "
 "they\\'ll be reduced to their minimum height."
-msgstr ""
+msgstr "调整垂直高度，使所选音轨适配窗口。如果选中的音轨过多，它们会被缩至最小高度。"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:118
 msgid "Toggle Zoom State"
-msgstr ""
+msgstr "Toggle Zoom State"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:118
 msgid ""
 "Reverts to last zoom state (kind of \\\"undo\\\" for zoom, even if edits "
 "have been made in-between)"
-msgstr ""
+msgstr "恢复到上一个缩放状态（相当于缩放的“撤销”，即使期间进行过编辑操作也有效）"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:121
 msgid "Expand Track Height"
-msgstr ""
+msgstr "Expand Track Height"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:121
 msgid ""
 "Increases the height of the selected tracks. If no track is selected, then "
 "all the tracks are expanded"
-msgstr ""
+msgstr "增加所选音轨的高度。若未选择任何音轨，则扩大所有音轨"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:124
 msgid "Shrink Track Height"
-msgstr ""
+msgstr "Shrink Track Height"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:124
 msgid "Same as above, but reduces the height of the tracks"
-msgstr ""
+msgstr "同上，但减小音轨高度"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:126
 msgid "Zoom Focus"
-msgstr ""
+msgstr "Zoom Focus"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:128
 msgid "○ Zoom Focus Left"
-msgstr ""
+msgstr "○ Zoom Focus Left"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:128
 msgid ""
 "Sets the screen\\'s left side as the zoom target, i.e. when zooming in, the "
 "left side of the screen will stay at the same place in the timeline"
-msgstr ""
+msgstr "将屏幕左侧设为缩放焦点，即缩放时屏幕左侧对应的时间线位置保持不变"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:132
 msgid "○ Zoom Focus Right"
-msgstr ""
+msgstr "○ Zoom Focus Right"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:132
 msgid "Same, with the right of the screen"
-msgstr ""
+msgstr "同上，以屏幕右侧为焦点"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:134
 msgid "○ Zoom Focus Center"
-msgstr ""
+msgstr "○ Zoom Focus Center"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:134
 msgid "Same, with the center of the screen"
-msgstr ""
+msgstr "同上，以屏幕中央为焦点"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:136
 msgid "○ Zoom Focus Playhead"
-msgstr ""
+msgstr "○ Zoom Focus Playhead"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:136
 msgid ""
 "Sets the playhead as the focus point of the zoom, i.e. the point in time "
 "that will stay fixed"
-msgstr ""
+msgstr "将播放头设为缩放焦点，即播放头所在时间点保持固定"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:139
 msgid "○ Zoom Focus Mouse"
-msgstr ""
+msgstr "○ Zoom Focus Mouse"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:139
 msgid "Same as above, with the mouse pointer"
-msgstr ""
+msgstr "同上，以鼠标指针位置为焦点"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:141
 msgid "○ Zoom Focus Edit Point"
-msgstr ""
+msgstr "○ Zoom Focus Edit Point"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:141
 msgid "Same as above, with the Edit Point"
-msgstr ""
+msgstr "同上，以编辑点位置为焦点"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:143
 msgid "Next Zoom Focus"
-msgstr ""
+msgstr "Next Zoom Focus"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:143
 msgid "Circles between the previous modes"
-msgstr ""
+msgstr "在上述缩放焦点模式间循环切换"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:145
 msgid "Scroll"
-msgstr ""
+msgstr "Scroll"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:147
 msgid "Scroll Tracks Down"
-msgstr ""
+msgstr "Scroll Tracks Down"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:147
 msgid ""
 "Scrolls the view toward the bottom of the session from one screen "
 "(vertically, so along tracks)"
-msgstr ""
+msgstr "将视图向会话底部垂直滚动一屏（沿音轨方向）"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:150
 msgid "Scroll Tracks Up"
-msgstr ""
+msgstr "Scroll Tracks Up"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:150
 msgid "Same as above, towards the top"
-msgstr ""
+msgstr "同上，向顶部滚动"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:152
 msgid "Scroll Forward"
-msgstr ""
+msgstr "Scroll Forward"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:152
 msgid ""
 "Scrolls the view toward the right of the session from one screen "
 "(horizontally, so along time)"
-msgstr ""
+msgstr "将视图向会话右侧水平滚动一屏（沿时间方向）"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:155
 msgid "Scroll Backward"
-msgstr ""
+msgstr "Scroll Backward"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:155
 msgid "Same as above, to the left"
-msgstr ""
+msgstr "同上，向左侧滚动"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:157
 msgid "Video Monitor"
-msgstr ""
+msgstr "Video Monitor"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:159
 msgid "Original Size"
-msgstr ""
+msgstr "Original Size"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:159
 msgid ""
 "When the [Video Monitor](@@video-timeline-and-monitoring) is active, resets "
 "its size to the original size, i.e. 1 pixel in the video is 1 pixel on "
 "screen"
-msgstr ""
+msgstr "启用[视频监视器](@@video-timeline-and-monitoring)时，将其重置为原始尺寸，即视频中 1 像素对应屏幕 1 像素"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:164
 msgid "□ Letterbox"
-msgstr ""
+msgstr "□ Letterbox"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:164
 msgid ""
 "When checked, forces the ratio (width/height) to be the one of the original "
 "video. If unchecked, the video will be stretched to fit the window"
-msgstr ""
+msgstr "勾选后强制保持原始视频的宽高比；未勾选时视频会被拉伸以填满窗口"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:168
 msgid "□ Always on Top"
-msgstr ""
+msgstr "□ Always on Top"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:168
 msgid ""
 "Stays above all other windows, enabling to work in Ardour without the video "
 "windows to be hidden in the background"
-msgstr ""
+msgstr "置顶显示在其他所有窗口之上，便于在 Ardour 中工作时不被后台遮挡视频窗口"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:172
 msgid "□ Fullscreen"
-msgstr ""
+msgstr "□ Fullscreen"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:172
 msgid ""
 "Sets the Xjadeo window to be fullscreen. Can be useful in a dual monitor "
 "setup"
-msgstr ""
+msgstr "将 Xjadeo 窗口设为全屏，在双显示器环境中非常实用"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:175
 msgid ""
 "When checked, displays a Timecode over the video, in the "
 "Hours:Minutes:Seconds:Frames format"
-msgstr ""
+msgstr "勾选后在视频上方叠加显示时间码，格式为 时:分:秒:帧"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:178
 msgid "□ Frame number"
-msgstr ""
+msgstr "□ Frame number"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:178
 msgid ""
 "When checked, shows the absolute frame number inside the video, i.e. this "
 "image is the *n*th of the video"
-msgstr ""
+msgstr "勾选后显示视频中的绝对帧号，即当前画面是视频的第 *n* 帧"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:181
 msgid "□ Timecode Background"
-msgstr ""
+msgstr "□ Timecode Background"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:181
 msgid "Adds a black background to the timecode for readability"
-msgstr ""
+msgstr "为时间码添加黑色背景以提高可读性"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:184
 msgid "Editor Views"
-msgstr ""
+msgstr "Editor Views"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:186
 msgid "Save View *n*"
-msgstr ""
+msgstr "Save View *n*"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:186
 msgid ""
 "Saves the position on the timeline in the memory, horizontally and "
 "vertically (along time and tracks)"
-msgstr ""
+msgstr "将当前时间线上的水平与垂直位置（时间与音轨位置）保存到内存中"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:189
 msgid "Go to View *n*"
-msgstr ""
+msgstr "Go to View *n*"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:189
 msgid "Loads and displays a saved position (see above)"
-msgstr ""
+msgstr "载入并显示之前保存的位置（见上文）"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:191
 msgid "□ Show Editor Mixer"
-msgstr ""
+msgstr "□ Show Editor Mixer"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:191
 msgid ""
 "When checked, the selected tracks\\' mixer strip is displayed on the left of"
 " the editor window, allowing for a quick access to e.g. effects and routing"
-msgstr ""
+msgstr "勾选后在编辑器窗口左侧显示所选音轨的混音器声道条，方便快速访问效果器和路由等设置"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:195
 msgid "□ Show Editor List"
-msgstr ""
+msgstr "□ Show Editor List"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:195
 msgid ""
 "In the Editor window, shows the [Editor List](@@editor-lists), giving access"
 " to a number of handy lists (regions, tracks, ...)"
-msgstr ""
+msgstr "在编辑器窗口中显示[编辑器列表](@@editor-lists)，提供多个实用列表（区域、音轨等）"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:199
 msgid "□ Show Summary"
-msgstr ""
+msgstr "□ Show Summary"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:199
 msgid ""
 "If checked, in the Editor, shows the [Summary](@@summary), allowing a faster"
 " navigation in the session"
-msgstr ""
+msgstr "勾选后在编辑器中显示[概览](@@summary)，便于更快速地浏览会话"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:203
 msgid "□ Show Group Tabs"
-msgstr ""
+msgstr "□ Show Group Tabs"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:203
 msgid ""
 "If checked, makes the groups visible as tabs on the left in the Editor, and "
 "on the top in the mixer"
-msgstr ""
+msgstr "勾选后在编辑器左侧和混音器顶部将编组显示为标签页"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:206
 msgid "□ Show Marker Lines"
-msgstr ""
+msgstr "□ Show Marker Lines"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:206
 msgid ""
 "If checked, each marker is extended across all the tracks in the editor with"
 " a line of the same color"
-msgstr ""
+msgstr "勾选后每个标记都会以同色竖线延伸贯穿编辑器中的所有音轨"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:209
 msgid "□ Mixer: Show Mixer List"
-msgstr ""
+msgstr "□ Mixer: Show Mixer List"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:209
 msgid ""
 "In the Mixer view, shows the Mixer list, giving access to some handy lists "
 "([Favorite plugins](@@favorite-plugins-window), [The Strip list](@@strips-"
 "list),...)"
-msgstr ""
+msgstr "在混音器视图中显示混音器列表，方便访问[常用插件](@@favorite-plugins-window)、[声道条列表](@@strips-list)等实用列表"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:214
 msgid "□ Mixer: Show VCAs"
-msgstr ""
+msgstr "□ Mixer: Show VCAs"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:214
 msgid "In the Mixer view, shows the VCA Strips if there are any"
-msgstr ""
+msgstr "如果会话中存在 VCA，则在混音器视图中显示 VCA 声道条"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:217
 msgid "□ Mixer: Show Monitor Section"
-msgstr ""
+msgstr "□ Mixer: Show Monitor Section"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:217
 #, python-brace-format
@@ -641,12 +640,12 @@ msgid ""
 "If the [Use monitoring section on this session]{.kbd .option} has been "
 "checked in the [Session Properties window](@@session-properties#properties-"
 "monitoring), shows or hides the Monitor Section in the Mixer"
-msgstr ""
+msgstr "如果在[会话属性窗口](@@session-properties#properties-monitoring)中勾选了 [Use monitoring section on this session]{.kbd .option}，则在混音器中显示或隐藏监听区"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:222
 msgid "□ Mixer: Show Foldback Strip"
-msgstr ""
+msgstr "□ Mixer: Show Foldback Strip"
 
 #: ../../../docs/source/ardours-interface/main-menu/View-menu.md:222
 msgid "In the Mixer view, shows the Foldback Strip if there are any"
-msgstr ""
+msgstr "如果会话中存在监听总线，则在混音器视图中显示监听声道条"

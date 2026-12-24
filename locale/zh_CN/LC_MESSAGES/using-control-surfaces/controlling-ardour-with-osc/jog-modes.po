@@ -23,98 +23,97 @@ msgstr ""
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:1
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:18
 msgid "Jog Modes"
-msgstr ""
+msgstr "微调模式"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:2
 msgid ""
 "The `/jog` command will have a different affect depending on which jog mode "
 "is selected. The jog system has two commands and gives feedback of the mode "
 "chosen."
-msgstr ""
+msgstr "`/jog` 命令的作用取决于当前选中的微调模式。微调系统包含两个命令，并会反馈所选模式。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:6
 #, python-brace-format
 msgid "[/jog *delta*]{.kbd .osc}"
-msgstr ""
+msgstr "[/jog *delta*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:8
 msgid "Where *delta* is a float indicating the amount and direction."
-msgstr ""
+msgstr "其中 *delta* 是表示移动量与方向的浮点数。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:8
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:15
 #, python-brace-format
 msgid "[/jog/mode *mode*]{.kbd .osc}"
-msgstr ""
+msgstr "[/jog/mode *mode*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:9
 msgid "Where *mode* is an int from 0 to 7 indicating the mode"
-msgstr ""
+msgstr "其中 *mode* 是 0 到 7 的整数，用于指定模式"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:11
 msgid "Feedback is as below"
-msgstr ""
+msgstr "反馈如下："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:13
 #, python-brace-format
 msgid "[/jog/mode/name *name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/jog/mode/name *name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:15
 msgid "Where *name* is a string indicating the name of the current jog mode."
-msgstr ""
+msgstr "其中 *name* 是表示当前微调模式名称的字符串。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:16
 msgid "Where *mode* is an int from 0 to 7 indicating the current jog mode."
-msgstr ""
+msgstr "其中 *mode* 是表示当前微调模式的 0 到 7 整数。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:20
 msgid "0 Jog, each tick moves the Playhead forward or backward .2 seconds."
-msgstr ""
+msgstr "0 Jog：每格将播放头向前或向后移动 0.2 秒。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:21
 msgid ""
 "1 Nudge, Moves the Playhead forward or backward by the amount of the nudge "
 "clock."
-msgstr ""
+msgstr "1 Nudge：每格按微调时钟（nudge clock）的步长向前或向后移动播放头。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:23
 msgid "2 Scrub, see [Scrub mode](#scrub)."
-msgstr ""
+msgstr "2 Scrub：参见 [Scrub 模式](#scrub)。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:24
 msgid "3 Shuttle, each tick raises or lowers the transport speed by 12.5%."
-msgstr ""
+msgstr "3 Shuttle：每格将走带速度提高或降低 12.5%。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:25
 msgid "4 Marker, Moves the Playhead to the previous or next Marker."
-msgstr ""
+msgstr "4 Marker：将播放头移动到上一个或下一个标记。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:26
 msgid "5 Scroll, each tick scrolls the edit window by one, forward or back."
-msgstr ""
+msgstr "5 Scroll：每格将编辑窗口向前或向后滚动一格。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:27
 msgid "6 Track, moves the current bank left or right by one strip."
-msgstr ""
+msgstr "6 Track：将当前库（bank）向左或向右移动一条声道条。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:28
 msgid "7 Bank, Moves the current bank left or right by one bank."
-msgstr ""
+msgstr "7 Bank：将当前库向左或向右移动一组（bank）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:30
 msgid ""
 "The jog mode may be set using a slider with 0 to 7 limits, a group of "
 "switches or radio buttons. What works in any situation will depend on the "
 "controller."
-msgstr ""
+msgstr "微调模式可通过范围限制为 0 到 7 的滑块、一组开关或单选按钮设置。具体哪种方式合适取决于控制器。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:34
 msgid "Scrub"
-msgstr ""
+msgstr "Scrub"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/jog-modes.md:36
-#, python-format
 msgid ""
 "Scrub deserves special mention. In an ideal world, scrub would be jog with "
 "sound. However, Ardour does not have that functionality yet. So scrub starts"
@@ -124,3 +123,6 @@ msgid ""
 " out. If the jog wheel gives a value of 0 when released the transport stops "
 "at the location the value 0 is sent."
 msgstr ""
+"Scrub 值得特别说明。理想情况下，Scrub 应是带声音的微调，但 Ardour 目前尚无此功能。因此 Scrub 会根据微调轮转动速度，以 50%"
+" 或 100% 速度启动走带播放。最后一格的位置始终会被保存，如果超时仍未收到新的刻度，走带停止时会定位到该位置。如果微调轮在松开时发送值 0，走带会在"
+"收到 0 的位置停止。"

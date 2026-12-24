@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/signal-routing/external-sends.md:1
 msgid "External Sends"
-msgstr ""
+msgstr "外部发送"
 
 #: ../../../docs/source/signal-routing/external-sends.md:2
 #, python-brace-format
@@ -34,17 +33,18 @@ msgid ""
 "it is a one-way signal routing that leaves all existing signal processing "
 "just as it was."
 msgstr ""
+"与普通辅助发送类似，[外部发送]{.dfn}在声道条的特定位置提取信号，但将其发送到外部应用程序或硬件设备，而不是 Ardour 总线。外部发送本身对 Ardour 内部的音频信号没有任何影响——它是单向信号路由，所有现有信号处理保持不变。"
 
 #: ../../../docs/source/signal-routing/external-sends.md:9
 msgid ""
 "Most people will not have much use for this, but it can be useful to "
 "experiment with external applications or hardware signal processing "
 "applications."
-msgstr ""
+msgstr "大多数人可能不常使用此功能，但在配合外部应用程序或硬件信号处理器进行实验时非常有用。"
 
 #: ../../../docs/source/signal-routing/external-sends.md:13
 msgid "Adding an External Send"
-msgstr ""
+msgstr "添加外部发送"
 
 #: ../../../docs/source/signal-routing/external-sends.md:15
 #, python-brace-format
@@ -55,14 +55,15 @@ msgid ""
 "[[patchbay]{.dfn}](@@patchbay) to allow to connect the send to the desired "
 "destination."
 msgstr ""
+"在声道条的[处理器框](@@processor-box)中（所需位置，推子前或推子后）右键单击并选择 [Add new External Send]{.kbd .menu}，会打开一个包含标准 Ardour [[跳线盘]{.dfn}](@@patchbay)的对话框，用于将该发送连接到目标位置。"
 
 #: ../../../docs/source/signal-routing/external-sends.md:21
 msgid "Removing an External Send"
-msgstr ""
+msgstr "移除外部发送"
 
 #: ../../../docs/source/signal-routing/external-sends.md:23
 msgid "An external send can be removed in several ways:"
-msgstr ""
+msgstr "可以通过以下几种方式移除外部发送："
 
 #: ../../../docs/source/signal-routing/external-sends.md:25
 #, python-brace-format
@@ -70,17 +71,18 @@ msgid ""
 "[Right]{.kbd .mouse .mod3}-clicking the send in the processor box and "
 "choosing either [Cut]{.kbd .menu} or [Delete]{.kbd .menu}."
 msgstr ""
+"在处理器框中对发送执行 [Right]{.kbd .mouse .mod3} 单击，然后选择 [Cut]{.kbd .menu} 或 [Delete]{.kbd .menu}。"
 
 #: ../../../docs/source/signal-routing/external-sends.md:27
 #, python-brace-format
 msgid ""
 "Selecting the send (with a single [left]{.kbd .mouse} click) and pressing "
 "the [Del]{.kbd} key."
-msgstr ""
+msgstr "选中发送（[左键]{.kbd .mouse}单击）并按 [Del]{.kbd} 键。"
 
 #: ../../../docs/source/signal-routing/external-sends.md:30
 msgid "Altering Send Levels"
-msgstr ""
+msgstr "调整发送电平"
 
 #: ../../../docs/source/signal-routing/external-sends.md:32
 msgid ""
@@ -89,21 +91,22 @@ msgid ""
 "delivered by the send. Dragging it alters the level, Shift-click restores to"
 " unity (0dB) gain."
 msgstr ""
+"处理器框中发送的下方有一个小型推子，可像 Ardour 中的其他推子一样用于控制输出到发送的信号增益。拖动可改变电平，Shift-单击可恢复为单位增益（0dB）。"
 
 #: ../../../docs/source/signal-routing/external-sends.md:37
 msgid "Disabling Sends"
-msgstr ""
+msgstr "禁用发送"
 
 #: ../../../docs/source/signal-routing/external-sends.md:39
 msgid ""
 "Clicking the small LED in the send display within the processor box turns it"
 " on and off. When turned off, silence will be delivered to the send. When "
 "turned on, the signal within the channel strip will be delivered."
-msgstr ""
+msgstr "单击处理器框中发送显示区域的小型 LED 即可启用或禁用。关闭时向发送输出静音；打开时将声道条内的信号输出到发送。"
 
 #: ../../../docs/source/signal-routing/external-sends.md:44
 msgid "Editing Send Routing"
-msgstr ""
+msgstr "编辑发送路由"
 
 #: ../../../docs/source/signal-routing/external-sends.md:46
 msgid ""
@@ -111,4 +114,4 @@ msgid ""
 "patchbay dialog that gives full control over the routing of the send, as "
 "well as additional controls: gain fader, panner, signal meter, and phase "
 "inverter."
-msgstr ""
+msgstr "双击处理器框中的发送会重新打开跳线盘对话框，提供对该发送路由的完全控制，以及额外控件：增益推子、声像器、信号电平表和反相开关。"

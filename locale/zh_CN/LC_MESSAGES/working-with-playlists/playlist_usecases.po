@@ -22,11 +22,11 @@ msgstr ""
 
 #: ../../../docs/source/working-with-playlists/playlist_usecases.md:1
 msgid "Playlist Usecases"
-msgstr ""
+msgstr "播放列表用例"
 
 #: ../../../docs/source/working-with-playlists/playlist_usecases.md:2
 msgid "Using Playlists for Parallel Processing"
-msgstr ""
+msgstr "使用播放列表进行并行处理"
 
 #: ../../../docs/source/working-with-playlists/playlist_usecases.md:4
 msgid ""
@@ -37,24 +37,25 @@ msgid ""
 "a new track, applying the original track\\'s playlist, and then applying "
 "effects to both tracks independently."
 msgstr ""
+"播放列表的用途之一是对同一音频流应用多种效果。例如，要对同一音源应用失真或压缩等两种不同的非线性效果（线性效果只需在同一条音轨上依次串联即可），可以新建一条音轨，将原音轨的播放列表应用给它，然后在两条音轨上分别独立添加效果。"
 
 #: ../../../docs/source/working-with-playlists/playlist_usecases.md:11
 msgid ""
 "The same result could be achieved by feeding the track to multiple busses "
 "which then contain the processing, but this increases the overall latency, "
 "complicates routing and uses more space in the Mixer window."
-msgstr ""
+msgstr "也可以通过将该音轨发送给多条分别挂载处理效果的总线来实现相同结果，但这会增加整体延迟、使路由更复杂，并占用混音器窗口中更多空间。"
 
 #: ../../../docs/source/working-with-playlists/playlist_usecases.md:15
 msgid "Using Playlists for \\\"Takes\\\""
-msgstr ""
+msgstr "使用播放列表管理“录音条”"
 
 #: ../../../docs/source/working-with-playlists/playlist_usecases.md:17
 #, python-brace-format
 msgid ""
 "Using Playlists for [takes]{.dfn} is a good solution when one needs the "
 "ability to edit individual takes, and select between them."
-msgstr ""
+msgstr "当需要分别编辑各条录音条并在它们之间进行选择时，使用播放列表来管理[录音条]{.dfn}是一个很好的方案。"
 
 #: ../../../docs/source/working-with-playlists/playlist_usecases.md:20
 #, python-brace-format
@@ -62,28 +63,28 @@ msgid ""
 "Each time a new take is started, a new playlist should be created with [p "
 "\\> New]{.kbd .menu}. Thus, later, any previous or later takes can be "
 "selected as desired."
-msgstr ""
+msgstr "每次开始新的录音条时，都应通过 [p \\> New]{.kbd .menu} 创建一个新播放列表。这样之后就可以按需选择之前或之后的任意录音条。"
 
 #: ../../../docs/source/working-with-playlists/playlist_usecases.md:24
 msgid "Creating a composite edit from multiple takes, can be achieved either:"
-msgstr ""
+msgstr "要从多条录音条中拼合出最终版本，可以采取以下任一方式："
 
 #: ../../../docs/source/working-with-playlists/playlist_usecases.md:26
 msgid ""
 "by creating a new track to assemble the final version, and \\\"cherry "
 "picking\\\" from the playlists in the original track by copying regions over"
 " as required"
-msgstr ""
+msgstr "新建一条音轨用于拼装最终版本，然后按需从原音轨的各播放列表中将选中的区域复制过来"
 
 #: ../../../docs/source/working-with-playlists/playlist_usecases.md:29
 msgid ""
 "by recording each successive take on top of the others in \\\"layers\\\" and"
 " then editing them using the layer tools."
-msgstr ""
+msgstr "以“分层”方式将每次后续录音条叠加录在一起，然后使用分层工具进行编辑。"
 
 #: ../../../docs/source/working-with-playlists/playlist_usecases.md:32
 msgid "Using Playlists for Multi-Language Productions"
-msgstr ""
+msgstr "使用播放列表进行多语言制作"
 
 #: ../../../docs/source/working-with-playlists/playlist_usecases.md:34
 msgid ""
@@ -92,3 +93,4 @@ msgid ""
 "having all versions on the same track allows to apply the same processing, "
 "making it easy to switch language before exporting the session."
 msgstr ""
+"管理录音条的方法同样适用于录制或编辑多版本内容，例如多语言电影对白配音：将所有版本放在同一条音轨上，既可以统一应用相同的处理，也便于在导出会话前轻松切换语言。"

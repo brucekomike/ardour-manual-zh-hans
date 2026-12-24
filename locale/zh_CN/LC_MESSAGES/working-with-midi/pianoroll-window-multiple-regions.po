@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,37 +21,37 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/pianoroll-window-multiple-regions.md:1
 msgid "Editing Multiple MIDI Regions"
-msgstr ""
+msgstr "编辑多个 MIDI 区域"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window-multiple-regions.md:2
 msgid ""
 "Ardour allows to open and edit multiple regions in the same pianoroll "
 "interface. To do that, follow these steps"
-msgstr ""
+msgstr "Ardour 允许在同一钢琴卷帘界面中打开并编辑多个区域，步骤如下："
 
 #: ../../../docs/source/working-with-midi/pianoroll-window-multiple-regions.md:5
 msgid ""
 "Select multiple MIDI regions that start at the same time on the timeline."
-msgstr ""
+msgstr "在时间线上选择多个起始时间相同的 MIDI 区域。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window-multiple-regions.md:7
 #, python-brace-format
 msgid ""
 "Right-click, then select [Selected Regions \\> Edit in a separate "
 "window...]{.kbd .menu}"
-msgstr ""
+msgstr "右键单击，然后选择 [Selected Regions \\> Edit in a separate window...]{.kbd .menu}"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window-multiple-regions.md:10
 msgid ""
 "This will open one MIDI region as the currently active one and display the "
 "contents of other regions in faded colors for reference."
-msgstr ""
+msgstr "这会将其中一个 MIDI 区域作为当前活动区域打开，并以淡色显示其他区域的内容作为参考。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window-multiple-regions.md:21
 msgid ""
 "The name of the currently active MIDI region is displayed at the top in a "
 "drop-down list:"
-msgstr ""
+msgstr "当前活动 MIDI 区域的名称显示在顶部的下拉列表中："
 
 #: ../../../docs/source/working-with-midi/pianoroll-window-multiple-regions.md:31
 msgid ""
@@ -60,7 +59,7 @@ msgid ""
 "had selected when you opened the pianoroll interface. Choosing a different "
 "region will make it the active one, inactive regions\\' contents will be "
 "rendered in faded colors."
-msgstr ""
+msgstr "单击该下拉列表会显示打开钢琴卷帘界面时所选的全部 MIDI 区域列表。选择另一个区域会将其设为活动区域，非活动区域的内容将以淡色显示。"
 
 #: ../../../docs/source/working-with-midi/pianoroll-window-multiple-regions.md:36
 #, python-brace-format
@@ -70,3 +69,4 @@ msgid ""
 " that, click on [Active Region]{.kbd .menu} in the toolbar and select [All "
 "Regions]{.kbd .menu} instead:"
 msgstr ""
+"如果各区域的音符按八度整齐分布，可以启用同时查看和编辑所有区域：单击工具栏中的 [Active Region]{.kbd .menu}，改选 [All Regions]{.kbd .menu}："

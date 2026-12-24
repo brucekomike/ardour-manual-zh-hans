@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,108 +21,110 @@ msgstr ""
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:1
 msgid "Getting More Plugins"
-msgstr ""
+msgstr "获取更多插件"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:2
 #, python-brace-format
 msgid ""
 "The following list shows a few [plugin packages]{.dfn}. In some cases, a "
 "package contains just one or two plugins; in other cases, dozens."
-msgstr ""
+msgstr "以下列表展示了一些[插件包]{.dfn}。有些包仅包含一两个插件，有些则包含数十个。"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:5
 msgid "This list does not aim at being exhaustive."
-msgstr ""
+msgstr "本列表不求详尽无遗。"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:7
 msgid "Plugins by Standard:"
-msgstr ""
+msgstr "按标准分类的插件："
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:9
 msgid "LV2"
-msgstr ""
+msgstr "LV2"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:10
 #, python-brace-format
 msgid "{#LV2}"
-msgstr ""
+msgstr "{#LV2}"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:12
 msgid "SWH <http://plugin.org.uk/lv2/> \\[GNU GPLv3\\]"
-msgstr ""
+msgstr "SWH <http://plugin.org.uk/lv2/> \\[GNU GPLv3\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:13
 msgid "ll-plugins <http://ll-plugins.nongnu.org/> \\[GNU GPLv3\\]"
-msgstr ""
+msgstr "ll-plugins <http://ll-plugins.nongnu.org/> \\[GNU GPLv3\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:14
 msgid "ZynAddSubFX <http://zynaddsubfx.sourceforge.net/> \\[GNU GPLv2+\\]"
-msgstr ""
+msgstr "ZynAddSubFX <http://zynaddsubfx.sourceforge.net/> \\[GNU GPLv2+\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:15
 msgid "OvertoneDSP <https://www.overtonedsp.co.uk/> \\[Proprietary\\]"
-msgstr ""
+msgstr "OvertoneDSP <https://www.overtonedsp.co.uk/> \\[专有软件\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:16
 msgid "Invada Studio <https://launchpad.net/invada-studio/> \\[GNU GPLv2\\]"
-msgstr ""
+msgstr "Invada Studio <https://launchpad.net/invada-studio/> \\[GNU GPLv2\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:17
 msgid "Pianoteq <https://www.pianoteq.com/> \\[Proprietary\\]"
-msgstr ""
+msgstr "Pianoteq <https://www.pianoteq.com/> \\[专有软件\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:19
 msgid "LADSPA"
-msgstr ""
+msgstr "LADSPA"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:20
 #, python-brace-format
 msgid "{#LADSPA}"
-msgstr ""
+msgstr "{#LADSPA}"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:22
 msgid ""
 "Kokkini Zita <http://kokkinizita.linuxaudio.org/linuxaudio/> \\[GNU GPL/GNU "
 "GPLv3\\]"
 msgstr ""
+"Kokkini Zita <http://kokkinizita.linuxaudio.org/linuxaudio/> \\[GNU GPL/GNU GPLv3\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:24
 msgid ""
 "Blepvco [http://www.smbolton.com/linux.html](http://smbolton.com/linux.html)"
 " \\[GNU GPLv2+\\]"
 msgstr ""
+"Blepvco [http://www.smbolton.com/linux.html](http://smbolton.com/linux.html) \\[GNU GPLv2+\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:27
 msgid "Blop <http://blop.sourceforge.net/> \\[GNU GPLv2\\]"
-msgstr ""
+msgstr "Blop <http://blop.sourceforge.net/> \\[GNU GPLv2\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:28
 msgid "CAPS <http://quitte.de/dsp/caps.html> \\[GNU GPLv3\\]"
-msgstr ""
+msgstr "CAPS <http://quitte.de/dsp/caps.html> \\[GNU GPLv3\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:29
 msgid "CMT <http://www.ladspa.org/cmt/overview.html> \\[GNU GPLv2\\]"
-msgstr ""
+msgstr "CMT <http://www.ladspa.org/cmt/overview.html> \\[GNU GPLv2\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:30
 msgid "FOO <https://github.com/sampov2/foo-plugins> \\[GNU GPLv2\\]"
-msgstr ""
+msgstr "FOO <https://github.com/sampov2/foo-plugins> \\[GNU GPLv2\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:31
 msgid "NJL <https://github.com/tialaramex/njl-plugins> \\[GNU GPLv2\\]"
-msgstr ""
+msgstr "NJL <https://github.com/tialaramex/njl-plugins> \\[GNU GPLv2\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:32
 msgid "Omins <http://www.nongnu.org/om-synth/omins.html> \\[GNU GPLv3\\]"
-msgstr ""
+msgstr "Omins <http://www.nongnu.org/om-synth/omins.html> \\[GNU GPLv3\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:33
 msgid "SWH <http://plugin.org.uk/> \\[GNU GPLv3\\]"
-msgstr ""
+msgstr "SWH <http://plugin.org.uk/> \\[GNU GPLv3\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:34
 msgid "TAP <http://tap-plugins.sourceforge.net/> \\[GNU GPLv2\\]"
-msgstr ""
+msgstr "TAP <http://tap-plugins.sourceforge.net/> \\[GNU GPLv2\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:35
 msgid ""
@@ -131,6 +132,7 @@ msgid ""
 "[http://www.suse.de/\\~mana/ladspa.html](http://users.suse.com/~mana/ladspa.html)"
 " \\[GNU LGPL\\]"
 msgstr ""
+"VCF [http://www.suse.de/\\~mana/ladspa.html](http://users.suse.com/~mana/ladspa.html) \\[GNU LGPL\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:38
 msgid ""
@@ -138,15 +140,16 @@ msgid ""
 "[http://vlevel.sourceforge.net/](http://vlevel.sourceforge.net/about/) "
 "\\[GNU GPLv2\\]"
 msgstr ""
+"VLevel [http://vlevel.sourceforge.net/](http://vlevel.sourceforge.net/about/) \\[GNU GPLv2\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:41
 msgid ""
 "Vocoder <http://www.sirlab.de/linux/download_vocoder.html> \\[GNU GPLv2+\\]"
-msgstr ""
+msgstr "Vocoder <http://www.sirlab.de/linux/download_vocoder.html> \\[GNU GPLv2+\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:43
 msgid "WASP <http://linux01.gwdg.de/~nlissne/wasp/index.html> \\[GNU GPLv3\\]"
-msgstr ""
+msgstr "WASP <http://linux01.gwdg.de/~nlissne/wasp/index.html> \\[GNU GPLv3\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:44
 msgid ""
@@ -154,44 +157,45 @@ msgid ""
 "<http://chuck.stanford.edu/planetccrma/mirror/fedora/linux/planetccrma/10/i386/repoview/ladspa-"
 "nova-plugins.html> \\[GNU GPLv2+\\]"
 msgstr ""
+"Nova <http://chuck.stanford.edu/planetccrma/mirror/fedora/linux/planetccrma/10/i386/repoview/ladspa-nova-plugins.html> \\[GNU GPLv2+\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:47
 msgid ""
 "Socal's LEET Plugins <http://code.google.com/p/leetplugins/> \\[GNU GPLv2\\]"
-msgstr ""
+msgstr "Socal's LEET Plugins <http://code.google.com/p/leetplugins/> \\[GNU GPLv2\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:50
 msgid "Linux VST (LXVST)"
-msgstr ""
+msgstr "Linux VST (LXVST)"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:51
 #, python-brace-format
 msgid "{#LinuxVST}"
-msgstr ""
+msgstr "{#LinuxVST}"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:53
 msgid "Loomer <http://www.loomer.co.uk/> \\[Proprietary\\]"
-msgstr ""
+msgstr "Loomer <http://www.loomer.co.uk/> \\[专有软件\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:54
 msgid "Distrho <http://distrho.sourceforge.net/ports.php> \\[GNU GPLv3\\]"
-msgstr ""
+msgstr "Distrho <http://distrho.sourceforge.net/ports.php> \\[GNU GPLv3\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:55
 msgid "Argotlunar <http://mourednik.github.io/argotlunar/> \\[GNU GPLv2\\]"
-msgstr ""
+msgstr "Argotlunar <http://mourednik.github.io/argotlunar/> \\[GNU GPLv2\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:56
 msgid "U-he <https://u-he.com/> \\[Proprietary\\]"
-msgstr ""
+msgstr "U-he <https://u-he.com/> \\[专有软件\\]"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:58
 msgid "How to install plugins?"
-msgstr ""
+msgstr "如何安装插件？"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:60
 msgid "Linux"
-msgstr ""
+msgstr "Linux"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:62
 #, python-brace-format
@@ -203,6 +207,7 @@ msgid ""
 "audio work will have most of the LADSPA and LV2 plugins mentioned above "
 "available in ready-to-use form."
 msgstr ""
+"[安装]{.dfn}方式会因插件获取渠道而略有不同。如果系统软件源中包含某个插件包，直接使用系统的常规包管理工具安装即可。大多数适合音频工作的 Linux 发行版都已预打包了上述大部分 LADSPA 和 LV2 插件，开箱即用。"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:69
 msgid ""
@@ -213,12 +218,13 @@ msgid ""
 "fixed rules about what different Linux distributions call their packages for"
 " a given set of plugins."
 msgstr ""
+"查找插件通常需要在发行版软件源中*搜索*包名，具体工具因发行版而异。可以先从插件包名开始搜索（例如 \\\"caps\\\" 或 \\\"cmt\\\"）。不同 Linux 发行版对同一组插件的包命名并没有统一规则。"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:76
 msgid ""
 "If the package isn\\'t available, then the plugins can be built from source "
 "(plugins are generally fairly easy to compile and well-documented)."
-msgstr ""
+msgstr "如果软件源中没有相应软件包，可以从源码编译插件（插件通常比较容易编译，且文档齐全）。"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:80
 msgid ""
@@ -226,6 +232,7 @@ msgid ""
 " /usr/lib/ladspa, /usr/local/lib/ladspa or in a directory mentioned in the "
 "local LADSPA_PATH environment variable."
 msgstr ""
+"LADSPA 插件是共享库文件，需要安装在 `/usr/lib/ladspa`、`/usr/local/lib/ladspa` 或本地 `LADSPA_PATH` 环境变量指定的目录中。"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:84
 msgid ""
@@ -233,6 +240,7 @@ msgid ""
 "/usr/lib/lv2, /usr/local/lib/lv2 or a directory mentioned in the local "
 "LV2_PATH environment variable."
 msgstr ""
+"LV2 插件是以文件夹/目录形式分发的，需要安装在 `/usr/lib/lv2`、`/usr/local/lib/lv2` 或本地 `LV2_PATH` 环境变量指定的目录中。"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:88
 msgid ""
@@ -240,20 +248,21 @@ msgid ""
 "typically installed in /usr/lib/lxvst, /usr/local/lib/lxvst or a directory "
 "mentioned in the local LXVST_PATH environment variable."
 msgstr ""
+"Linux VST (LXVST) 插件以共享库文件形式分发，通常安装在 `/usr/lib/lxvst`、`/usr/local/lib/lxvst` 或本地 `LXVST_PATH` 环境变量指定的目录中。"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:92
 msgid "OS X"
-msgstr ""
+msgstr "OS X"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:94
 msgid ""
 "Except for the particularly technical computer user, building and installing"
 " plugins in the LV2 (or LADSPA) format is probably not something worth "
 "planning on."
-msgstr ""
+msgstr "除非是非常熟悉技术的用户，否则在 OS X 上通常不建议自行编译和安装 LV2（或 LADSPA）插件。"
 
 #: ../../../docs/source/working-with-plugins/getting-plugins.md:98
 msgid ""
 "Most of the plugins likely to be used on OS X will be in Apple\\'s AudioUnit"
 " format. These have their own installation process that tends to just work."
-msgstr ""
+msgstr "在 OS X 上常用的插件大多采用 Apple 的 AudioUnit 格式，它们自带安装程序，通常开箱即用。"

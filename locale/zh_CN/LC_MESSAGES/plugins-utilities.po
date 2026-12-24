@@ -22,40 +22,40 @@ msgstr ""
 
 #: ../../../docs/source/plugins-utilities.md:1
 msgid "Utilities"
-msgstr ""
+msgstr "实用工具"
 
 #: ../../../docs/source/plugins-utilities.md:2
 msgid "ACE Amplifier"
-msgstr ""
+msgstr "ACE Amplifier"
 
 #: ../../../docs/source/plugins-utilities.md:4
 msgid ""
 "This plugin can adjust gain by +/- 20dB anywhere in the processor box. "
 "It\\'s typically useful in scenarios where a plugin\\'s output needs to be "
 "adjusted, but the plugin does not provide its output level control."
-msgstr ""
+msgstr "此插件可在处理器框中的任意位置将增益调整 ±20dB。当需要调整某插件的输出电平而该插件本身没有输出电平控件时，它尤为有用。"
 
 #: ../../../docs/source/plugins-utilities.md:8
 msgid ""
 "*Gain* is the only available setting. It can be set in the generic plugin "
 "editor dialog or adjusted on the respective automation lane."
-msgstr ""
+msgstr "*Gain* 是唯一可用设置，可在通用插件编辑对话框中设置，也可在对应的自动化通道上调整。"
 
 #: ../../../docs/source/plugins-utilities.md:11
 msgid "ACE A/B Switch and ACE Cross Fade"
-msgstr ""
+msgstr "ACE A/B Switch 与 ACE Cross Fade"
 
 #: ../../../docs/source/plugins-utilities.md:12
 #, python-brace-format
 msgid "{#ace-a-b-switch-cross-fade}"
-msgstr ""
+msgstr "{#ace-a-b-switch-cross-fade}"
 
 #: ../../../docs/source/plugins-utilities.md:14
 msgid ""
 "These two plugins are very similar and allow switching between two plugins "
 "earlier in the processing chain using an automation lane and custom pin "
 "connections."
-msgstr ""
+msgstr "这两个插件非常相似，允许使用自动化通道和自定义引脚连接，在处理链中更靠前的两个插件之间进行切换。"
 
 #: ../../../docs/source/plugins-utilities.md:18
 msgid ""
@@ -66,6 +66,7 @@ msgid ""
 "outputs then flow into the ACE A/B Switch plugin. Input 1 is considered the "
 "A version, input 2 is the B version."
 msgstr ""
+"在下例中，单声道音轨的处理器框包含两个以不同方式处理输入的 *ACE Delay* 插件。每个插件都手动添加了一个输出，使原始信号分别流入其中一个实例而旁通另一个。两个输出再共同流入 ACE A/B Switch 插件：输入 1 为 A 版本，输入 2 为 B 版本。"
 
 #: ../../../docs/source/plugins-utilities.md:25
 #, python-brace-format
@@ -74,11 +75,12 @@ msgid ""
 "Switch](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-b-"
 "switch-pin-connections.png){style=\"width:50%;\"}"
 msgstr ""
+"![ACE A/B Switch 的引脚连接](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-b-switch-pin-connections.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-utilities.md:25
 #: ../../../docs/source/plugins-utilities.md:34
 msgid "Pin Connections for ACE A/BSwitch"
-msgstr ""
+msgstr "ACE A/B Switch 的引脚连接"
 
 #: ../../../docs/source/plugins-utilities.md:28
 msgid ""
@@ -86,10 +88,11 @@ msgid ""
 "an automation lane, it\\'s switch to the B version and back. This is where "
 "the difference between the two plugins comes into play."
 msgstr ""
+"ACE A/B Switch 和 ACE Cross Fade 默认均使用 A 版本，通过自动化通道可在 A、B 两个版本之间切换，二者的区别正在于切换方式。"
 
 #: ../../../docs/source/plugins-utilities.md:32
 msgid "With ACE A/B Switch, the switch is instant, it\\'s either A or B:"
-msgstr ""
+msgstr "使用 ACE A/B Switch 时，切换是瞬时的，非 A 即 B："
 
 #: ../../../docs/source/plugins-utilities.md:34
 #, python-brace-format
@@ -98,12 +101,13 @@ msgid ""
 "Switch](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-b-"
 "switch-lane.png){style=\"width:75%;\"}"
 msgstr ""
+"![ACE A/B Switch 自动化通道](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-b-switch-lane.png){style=\"width:75%;\"}"
 
 #: ../../../docs/source/plugins-utilities.md:37
 msgid ""
 "With ACE Cross Fade, however, it\\'s possible to gradually transition to the"
 " B version and then back, mixing A and B signal in different ratios."
-msgstr ""
+msgstr "而使用 ACE Cross Fade 时，可以按不同比例混合 A 与 B 信号，平滑过渡到 B 版本再过渡回来。"
 
 #: ../../../docs/source/plugins-utilities.md:40
 #, python-brace-format
@@ -113,32 +117,33 @@ msgid ""
 "crossfade-lane.png){alt=\"Pin Connections for ACE Cross Fade \" "
 "style=\"width:75%;\"}"
 msgstr ""
+"![ACE Cross Fade 的引脚连接](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-b-crossfade-lane.png){alt=\"Pin Connections for ACE Cross Fade \" style=\"width:75%;\"}"
 
 #: ../../../docs/source/plugins-utilities.md:40
 msgid "Pin Connections for ACE CrossFade"
-msgstr ""
+msgstr "ACE Cross Fade 的引脚连接"
 
 #: ../../../docs/source/plugins-utilities.md:44
 msgid "The plugins support 1-, 2-, and 4-channel configurations:"
-msgstr ""
+msgstr "这两个插件支持 1、2 和 4 声道配置："
 
 #: ../../../docs/source/plugins-utilities.md:46
 msgid "Mono out: In 1/2 -\\> Out 1"
-msgstr ""
+msgstr "单声道输出：In 1/2 -\\> Out 1"
 
 #: ../../../docs/source/plugins-utilities.md:47
 msgid "Stereo out: In 1/3 -\\> Out 1, In 2/4 -\\> Out 2"
-msgstr ""
+msgstr "立体声输出：In 1/3 -\\> Out 1，In 2/4 -\\> Out 2"
 
 #: ../../../docs/source/plugins-utilities.md:48
 msgid ""
 "Quad out: In 1/5 -\\> Out 1, In 2/6 -\\> Out 2, In 3/7 -\\> Out 3, In 4/8 "
 "-\\> Out 4"
-msgstr ""
+msgstr "四声道输出：In 1/5 -\\> Out 1，In 2/6 -\\> Out 2，In 3/7 -\\> Out 3，In 4/8 -\\> Out 4"
 
 #: ../../../docs/source/plugins-utilities.md:51
 msgid "ACE Mute"
-msgstr ""
+msgstr "ACE Mute"
 
 #: ../../../docs/source/plugins-utilities.md:53
 msgid ""
@@ -148,12 +153,13 @@ msgid ""
 "in the muted state no signal is processed by plugins further in the "
 "processing chain."
 msgstr ""
+"此插件可在处理链的任意位置将信号静音，不同于仅作用于处理后音频的音轨静音自动化。将 *ACE Mute* 放在信号链最前端时，静音状态下后续插件不会处理任何信号。"
 
 #: ../../../docs/source/plugins-utilities.md:59
 msgid ""
 "*ACE Mute* has no settings. All user interaction happens in the dedicated "
 "automation lane:"
-msgstr ""
+msgstr "*ACE Mute* 没有任何设置，所有操作均在专用自动化通道中完成："
 
 #: ../../../docs/source/plugins-utilities.md:62
 #, python-brace-format
@@ -162,25 +168,26 @@ msgid ""
 "Mute](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-mute-"
 "example.png){style=\"width:75%;\"}"
 msgstr ""
+"![使用 ACE Mute](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-mute-example.png){style=\"width:75%;\"}"
 
 #: ../../../docs/source/plugins-utilities.md:62
 msgid "Using ACE Mute"
-msgstr ""
+msgstr "使用 ACE Mute"
 
 #: ../../../docs/source/plugins-utilities.md:64
 msgid ""
 "Ardour also ships with a variation of *ACE Mute* called *ACE Slow Mute* that"
 " applies a 1 second long fade out/in before/after the muting."
-msgstr ""
+msgstr "Ardour 还附带了一个 *ACE Mute* 的变体 *ACE Slow Mute*，在静音前/后施加 1 秒钟的淡出/淡入。"
 
 #: ../../../docs/source/plugins-utilities.md:67
 msgid "Voice/Level Activate"
-msgstr ""
+msgstr "Voice/Level Activate"
 
 #: ../../../docs/source/plugins-utilities.md:68
 #, python-brace-format
 msgid "{#voice-level-activate}"
-msgstr ""
+msgstr "{#voice-level-activate}"
 
 #: ../../../docs/source/plugins-utilities.md:70
 msgid ""
@@ -191,6 +198,7 @@ msgid ""
 " mode, then clapping in front of a mic or plucking a string will roll the "
 "transport and start recording to a track of choice."
 msgstr ""
+"当插件输入电平超过用户设定阈值时，此插件会启动走带。常见场景是在家庭工作室中独自录音，乐器或人声麦克风远离计算机时：预备录音并开启录音模式后，在麦克风前拍手或拨弦即可自动启动走带并开始录制到目标音轨。"
 
 #: ../../../docs/source/plugins-utilities.md:77
 #, python-brace-format
@@ -199,19 +207,20 @@ msgid ""
 "Activate](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/voice-"
 "level-activate.png){style=\"width:50%;\"}"
 msgstr ""
+"![Voice/Level Activate](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/voice-level-activate.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-utilities.md:77
 msgid "Voice/LevelActivate"
-msgstr ""
+msgstr "Voice/Level Activate"
 
 #: ../../../docs/source/plugins-utilities.md:80
 msgid "The only configurable setting is the input level threshold."
-msgstr ""
+msgstr "唯一可配置的设置是输入电平阈值。"
 
 #: ../../../docs/source/plugins-utilities.md:82
 #: ../../../docs/source/plugins-utilities.md:88
 msgid "MIDI Note Mapper"
-msgstr ""
+msgstr "MIDI Note Mapper"
 
 #: ../../../docs/source/plugins-utilities.md:84
 msgid ""
@@ -219,6 +228,7 @@ msgid ""
 "events, as well as polyphonic key pressure. A single note can be mapped "
 "twice, but only the last mapping is used."
 msgstr ""
+"将任意 MIDI 音符映射到其他音符。此映射同时影响 note-on、note-off 以及复音触后（polyphonic key pressure）事件。单个音符若被映射两次，仅最后一个映射生效。"
 
 #: ../../../docs/source/plugins-utilities.md:88
 #, python-brace-format
@@ -227,10 +237,11 @@ msgid ""
 "Mapper](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/midi-"
 "note-mapper.png){style=\"width:50%;\"}"
 msgstr ""
+"![MIDI Note Mapper](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/midi-note-mapper.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-utilities.md:90
 msgid "Arpeggiators"
-msgstr ""
+msgstr "琶音器"
 
 #: ../../../docs/source/plugins-utilities.md:92
 msgid ""
@@ -238,7 +249,7 @@ msgid ""
 "pattern: up (from the lowest note to the highest note), down (from the "
 "highest note to the lowest one), up and down, down and up, or in a random "
 "fashion."
-msgstr ""
+msgstr "琶音器通常将和弦拆分为单音并按一定形态逐音演奏：上行（从最低音到最高音）、下行（从最高音到最低音）、上行再下行、下行再上行或随机。"
 
 #: ../../../docs/source/plugins-utilities.md:97
 msgid ""
@@ -246,7 +257,7 @@ msgid ""
 "the rate at which an arpeggiator will repeat the pattern. Or the number of "
 "octaves the arpeggiator will jump between while transposing a repeating "
 "note."
-msgstr ""
+msgstr "它们还包含若干附加设置，例如决定重复速率的时值分割（division），以及重复音符时移调跨越的八度数。"
 
 #: ../../../docs/source/plugins-utilities.md:102
 msgid ""
@@ -254,12 +265,13 @@ msgid ""
 "arpeggiator, and Raptor arpeggiator --- share these basic settings. However,"
 " some of their design specifics vary."
 msgstr ""
+"Ardour 附带的三款琶音器——simple arpeggiator、Barlow arpeggiator 和 Raptor arpeggiator——共享这些基础设置，但各有设计侧重。"
 
 #: ../../../docs/source/plugins-utilities.md:106
 msgid ""
 "The simple arpeggiator allows setting different velocities for notes at the "
 "bar line, beat line, and subdivisions. It also has a swing setting."
-msgstr ""
+msgstr "simple arpeggiator 允许为小节线、拍线和细分位置上的音符设置不同力度，并带有摇摆（swing）设置。"
 
 #: ../../../docs/source/plugins-utilities.md:109
 #, python-brace-format
@@ -268,17 +280,18 @@ msgid ""
 "arpeggiator](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/plugins-"
 "arpeggiator-simple.png){style=\"width:50%;\"}"
 msgstr ""
+"![Simple arpeggiator](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/plugins-arpeggiator-simple.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-utilities.md:109
 msgid "Simplearpeggiator"
-msgstr ""
+msgstr "Simple arpeggiator"
 
 #: ../../../docs/source/plugins-utilities.md:112
 msgid ""
 "The Barlow arpeggiator has sample-accurate triggering and automatically "
 "adjusts to the current time signature. It also allows setting min and max "
 "velocity."
-msgstr ""
+msgstr "Barlow arpeggiator 具备采样精度触发并自动适配当前拍号，还支持设置最小和最大力度。"
 
 #: ../../../docs/source/plugins-utilities.md:116
 #, python-brace-format
@@ -287,16 +300,17 @@ msgid ""
 "arpeggiator](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/plugins-"
 "arpeggiator-barlow.png){style=\"width:50%;\"}"
 msgstr ""
+"![Barlow arpeggiator](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/plugins-arpeggiator-barlow.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-utilities.md:116
 msgid "Barlowarpeggiator"
-msgstr ""
+msgstr "Barlow arpeggiator"
 
 #: ../../../docs/source/plugins-utilities.md:119
 msgid ""
 "The Raptor arpeggiator has harmonic controls, input pitch and velocity "
 "tracking, and a few other features."
-msgstr ""
+msgstr "Raptor arpeggiator 提供和声控制、输入音高与力度追踪等更多功能。"
 
 #: ../../../docs/source/plugins-utilities.md:122
 #, python-brace-format
@@ -305,7 +319,8 @@ msgid ""
 "arpeggiator](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/plugins-"
 "arpeggiator-raptor.png){style=\"width:50%;\"}"
 msgstr ""
+"![Raptor arpeggiator](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/plugins-arpeggiator-raptor.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-utilities.md:122
 msgid "Raptorarpeggiator"
-msgstr ""
+msgstr "Raptor arpeggiator"

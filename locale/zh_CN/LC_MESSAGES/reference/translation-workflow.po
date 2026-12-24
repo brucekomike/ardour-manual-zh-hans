@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,11 +21,11 @@ msgstr ""
 
 #: ../../../docs/source/reference/translation-workflow.md:1
 msgid "Translation Workflow / 翻译工作流"
-msgstr ""
+msgstr "翻译工作流 / Translation Workflow"
 
 #: ../../../docs/source/reference/translation-workflow.md:3
 msgid "Content and catalogs"
-msgstr ""
+msgstr "内容与翻译目录"
 
 #: ../../../docs/source/reference/translation-workflow.md:5
 msgid ""
@@ -36,13 +35,14 @@ msgid ""
 " produces English and Simplified Chinese sites for each configured manual "
 "branch."
 msgstr ""
+"英文手册导入自 [`Ardour/manual`](https://github.com/Ardour/manual) 的对应分支，并通过检出的 `ardour-manual-converter` 子模块转换为 Markdown。构建会为每个已配置的手册分支生成英文与简体中文站点。"
 
 #: ../../../docs/source/reference/translation-workflow.md:10
 msgid ""
 "Chinese translations use Sphinx gettext catalogs under "
 "`locale/zh_CN/LC_MESSAGES/`. Regenerate the templates when the source manual"
 " changes:"
-msgstr ""
+msgstr "中文翻译使用 `locale/zh_CN/LC_MESSAGES/` 下的 Sphinx gettext 目录。源手册变更时请重新生成模板："
 
 #: ../../../docs/source/reference/translation-workflow.md:18
 msgid ""
@@ -51,41 +51,42 @@ msgid ""
 "untouched. The rendered Chinese version falls back to English for "
 "untranslated messages."
 msgstr ""
+"使用支持 gettext 的编辑器修改生成的 `.po` 文件。语境不明确时可暂留未翻译，切勿修改源 `msgid`。渲染后的中文版本会对未翻译条目回退为英文。"
 
 #: ../../../docs/source/reference/translation-workflow.md:22
 msgid "Translation tips"
-msgstr ""
+msgstr "翻译建议"
 
 #: ../../../docs/source/reference/translation-workflow.md:24
 msgid ""
 "Use the glossary before introducing a new term; record the context for any "
 "new pro-audio vocabulary."
-msgstr ""
+msgstr "引入新术语前请先查阅术语表，并为新增的专业音频词汇记录语境。"
 
 #: ../../../docs/source/reference/translation-workflow.md:26
 msgid ""
 "Preserve product names, protocol names, file names, command names, keyboard "
 "shortcuts, markup, and placeholders exactly."
-msgstr ""
+msgstr "精确保留产品名、协议名、文件名、命令名、键盘快捷键、标记语法和占位符。"
 
 #: ../../../docs/source/reference/translation-workflow.md:28
 msgid ""
 "Prefer short, natural Simplified Chinese for controls and headings. Use full"
 " sentences for explanatory prose."
-msgstr ""
+msgstr "控件和标题优先使用简短自然的简体中文；解释性正文使用完整句子。"
 
 #: ../../../docs/source/reference/translation-workflow.md:30
 msgid ""
 "Check the surrounding procedure and screenshots before translating a label; "
 "many audio terms have different meanings in signal flow, editing, and music "
 "theory."
-msgstr ""
+msgstr "翻译标签前请检查上下文步骤和截图；许多音频术语在信号流、编辑和乐理中的含义各不相同。"
 
 #: ../../../docs/source/reference/translation-workflow.md:33
 msgid ""
 "Run the translation catalog checks and build both language variants before "
 "proposing changes."
-msgstr ""
+msgstr "提交变更前，请运行翻译目录检查并构建两种语言版本。"
 
 #: ../../../docs/source/reference/translation-workflow.md:36
 msgid ""
@@ -95,10 +96,11 @@ msgid ""
 "source and jump from the source reference into the user manual, use the [UI "
 "string reference](ui-string-reference.md) and its catalog search tool."
 msgstr ""
+"详细的 Ardour 界面术语与占位符规则见 [`ui-translation-glossary.md`](ui-translation-glossary.md)；手册专用术语见 [`glossary.md`](glossary.md)。若要在 Ardour 源码中定位界面消息并跳转到对应用户手册，请使用[界面字符串索引](ui-string-reference.md)及其目录搜索工具。"
 
 #: ../../../docs/source/reference/translation-workflow.md:42
 msgid "For example, from this repository root:"
-msgstr ""
+msgstr "例如，在本仓库根目录下执行："
 
 #: ../../../docs/source/reference/translation-workflow.md:48
 msgid ""
@@ -109,3 +111,4 @@ msgid ""
 "to determine whether it is an untranslated UI literal or is not actually "
 "user-facing."
 msgstr ""
+"搜索工具默认从同级目录 `../ardour-custom-build-ci/ardour` 读取当前翻译覆盖目录。使用其他检出路径时，可通过 `ARDOUR_SOURCE_DIR` 或 `--source` 覆盖。如果某短语未出现在 PO 目录中，可用 `rg` 搜索 `gtk2_ardour/` 和 `libs/`，以判断它是未标记翻译的界面文本还是非面向用户的字符串。"

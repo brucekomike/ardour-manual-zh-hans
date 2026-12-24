@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:1
 msgid "Feedback"
-msgstr ""
+msgstr "反馈"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:2
 msgid ""
@@ -34,6 +34,8 @@ msgid ""
 "correctly. Transport controls should let you know if they are active too. "
 "This is what feedback is all about."
 msgstr ""
+"Ardour 向控制面发送的反馈对许多功能至关重要：电动推子需要知道所挂载音轨的当前位置，否则 DAW 推子会突然跳到控制器推子的位置；每条声道条上的按"
+"钮需要知道状态以正确点亮 LED；走带控制也应显示是否处于激活状态。这就是反馈的作用。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:10
 msgid ""
@@ -45,43 +47,45 @@ msgid ""
 "release. This is because many OSC controllers will only use exactly the same"
 " path for feedback as for control. For example:"
 msgstr ""
+"Ardour 通过发回与控制功能相同的路径来提供反馈。因此，带反馈的控件都会附带一个表示控件值或开关状态的参数。对于主 OSC 页面中列为无参数的 OS"
+"C 路径，如果它们支持反馈，也接受用 1 表示按下、0 表示松开。这是因为许多 OSC 控制器要求控制与反馈使用完全相同的路径。例如："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:19
 #, python-brace-format
 msgid "[/transport_stop]{.kbd .osc}"
-msgstr ""
+msgstr "[/transport_stop]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:23
 msgid "can be used also in the form:"
-msgstr ""
+msgstr "也可以写作以下形式："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:25
 #, python-brace-format
 msgid "[/transport_stop *press*]{.kbd .osc}"
-msgstr ""
+msgstr "[/transport_stop *press*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:27
 msgid ""
 "where *press* is an int/bool indicating if the button is pressed or not."
-msgstr ""
+msgstr "其中 *press* 是整数/布尔值，指示按钮是否按下。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:29
 msgid ""
 "The feedback does not have the same meaning as the control message. Where "
 "the button release sent to Ardour will be ignored and has no meaning. Both "
 "states have meaning in feedback to the controller. The feedback will be:"
-msgstr ""
+msgstr "反馈消息的含义与控制消息不同：发给 Ardour 的按钮松开会被忽略，但在发回控制器的反馈中两种状态都有意义："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:34
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:88
 #, python-brace-format
 msgid "[/transport_stop *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/transport_stop *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:36
 msgid ""
 "where *state* is an int/bool indicating if the transport is stopped or not."
-msgstr ""
+msgstr "其中 *state* 是整数/布尔值，指示走带是否处于停止状态。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:38
 msgid ""
@@ -92,6 +96,8 @@ msgid ""
 "operation may be limited by pan width in some cases. That is with pan width "
 "at 100% (or -100%) there is no pan position movement available."
 msgstr ""
+"开启反馈后，试图修改不存在控件的 OSC 控制命令会收到将其重置为关闭的反馈。例如，向总线发送 /strip/recenable 无效，Ardour 会"
+"尝试熄灭控制器上的对应 LED。另请注意，声像操作有时会受声像宽度限制：宽度为 100%（或 -100%）时无法移动声像位置。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:46
 msgid ""
@@ -106,14 +112,17 @@ msgid ""
 "feedback as is actually needed is sent. This is also a consideration if the "
 "surface is connected via wifi."
 msgstr ""
+"或许令人意外的是，反馈产生的网络流量往往大于控制本身。播放头位置和电平表尤为明显，甚至连按下播放这样的简单操作，不仅会点亮播放 LED，还会熄灭停止、快"
+"退、快进和循环 LED。更不用说控制面刚连接时或每次切库时触发的整面刷新。因此，反馈按模块分段启用，以便仅发送真正需要的内容（通过 Wi-Fi 连接时尤"
+"需注意）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:57
 msgid "List of OSC feedback messages"
-msgstr ""
+msgstr "OSC 反馈消息列表"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:59
 msgid "Feedback only"
-msgstr ""
+msgstr "仅反馈"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:61
 msgid ""
@@ -122,170 +131,173 @@ msgid ""
 "[Calculating Feedback and Strip-types Values.](@@osc58-feedback-and-strip-"
 "types-values#feedback)"
 msgstr ""
+"以下消息仅为反馈，由 Ardour 作为状态发送，部分可与其他反馈分开启用。参见：[计算反馈与 strip-types 数值。](@@osc58-fee"
+"dback-and-strip-types-values#feedback)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:66
 msgid ""
 "See strip section below for info about ssid and wrapping it into the path. "
 "Also /master and /monitor support what the /strip does."
 msgstr ""
+"有关 ssid 及其内联到路径的方式，请参阅下文 strip 一节。/master 和 /monitor 也支持与 /strip 相同的机制。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:69
 msgid ""
 "In the case where Gainmode is set to position, the track name will show the "
 "dB value while values are changing."
-msgstr ""
+msgstr "当 Gainmode 设为 position 时，数值变化期间音轨名称位置会临时显示 dB 值。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:72
 #, python-brace-format
 msgid "[/strip/name *ssid* *track_name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/name *ssid* *track_name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:74
 msgid "where *track_name* is a string representing the name of the track"
-msgstr ""
+msgstr "其中 *track_name* 是表示音轨名称的字符串"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:74
 #, python-brace-format
 msgid "[/strip/\\*/automation_name *ssid* *name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/\\*/automation_name *ssid* *name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:75
 msgid ""
 "where *name* is a string representing the current automation mode for the "
 "control. [See OSC Automation.](@@osc58-automation)"
-msgstr ""
+msgstr "其中 *name* 是表示该控件当前自动化模式的字符串。[参见 OSC 自动化。](@@osc58-automation)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:75
 #, python-brace-format
 msgid "[/session_name *session_name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/session_name *session_name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:76
 msgid "where *session_name* is a string representing the name of the session"
-msgstr ""
+msgstr "其中 *session_name* 是表示会话名称的字符串"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:76
 #, python-brace-format
 msgid "[/strip/meter *ssid* *meter*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/meter *ssid* *meter*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:77
 msgid ""
 "where *meter* is a value representing the current audio level. (the exact "
 "math used is determined by the feedback bits set)"
-msgstr ""
+msgstr "其中 *meter* 是表示当前音频电平的值（具体计算方式由所设置的反馈位决定）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:77
 #, python-brace-format
 msgid "[/strip/signal *ssid* *signal*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/signal *ssid* *signal*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:78
 msgid ""
 "where *signal* is a float indicating the instantaneous audio level is -40dB "
 "or higher."
-msgstr ""
+msgstr "其中 *signal* 是浮点数，指示瞬时音频电平是否达到 -40dB 或更高。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:78
 #, python-brace-format
 msgid "[/position/smpte *time*]{.kbd .osc}"
-msgstr ""
+msgstr "[/position/smpte *time*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:79
 msgid ""
 "where *time* is a string with the current play head time. Seconds as per "
 "smpte."
-msgstr ""
+msgstr "其中 *time* 是包含当前播放头时间的字符串（SMPTE 秒数格式）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:79
 #, python-brace-format
 msgid "[/position/bbt *beat*]{.kbd .osc}"
-msgstr ""
+msgstr "[/position/bbt *beat*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:80
 msgid "where *beat* is a string with the current play head bar/beat."
-msgstr ""
+msgstr "其中 *beat* 是包含当前播放头小节/拍的字符串。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:80
 #, python-brace-format
 msgid "[/position/time *time*]{.kbd .osc}"
-msgstr ""
+msgstr "[/position/time *time*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:81
 msgid ""
 "where *time* is a string with the current play head time. Seconds are in "
 "milliseconds"
-msgstr ""
+msgstr "其中 *time* 是包含当前播放头时间的字符串（秒数精确到毫秒）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:81
 #, python-brace-format
 msgid "[/position/samples *samples*]{.kbd .osc}"
-msgstr ""
+msgstr "[/position/samples *samples*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:82
 msgid ""
 "where *samples* is a string with the current play head position in samples."
-msgstr ""
+msgstr "其中 *samples* 是包含当前播放头采样位置的字符串。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:82
 #, python-brace-format
 msgid "[/heartbeat *LED*]{.kbd .osc}"
-msgstr ""
+msgstr "[/heartbeat *LED*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:83
 msgid "where *LED* is a float that cycles 1/0 at 1 second intervals."
-msgstr ""
+msgstr "其中 *LED* 是以 1 秒为周期在 1/0 间切换的浮点数。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:83
 #, python-brace-format
 msgid "[/record_tally *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/record_tally *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:84
 msgid ""
 "Some record enable is true or \\\"ready to record\\\". For a "
 "\\\"Recording\\\" sign at studio door."
-msgstr ""
+msgstr "有音轨预备录音或处于\\\"准备录音\\\"状态。可用于控制录音棚门外的\\\"录音中\\\"指示灯。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:86
 msgid "Transport Control"
-msgstr ""
+msgstr "走带控制"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:90
 msgid "*state* is true when transport is stopped"
-msgstr ""
+msgstr "走带停止时 *state* 为 true"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:90
 #, python-brace-format
 msgid "[/transport_play *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/transport_play *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:91
 msgid "*state* is true when transport speed is 1.0"
-msgstr ""
+msgstr "走带速度为 1.0 时 *state* 为 true"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:91
 #, python-brace-format
 msgid "[/ffwd *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/ffwd *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:92
 msgid "*state* is true when transport is moving forward but not at speed 1.0"
-msgstr ""
+msgstr "走带向前移动但速度不等于 1.0 时 *state* 为 true"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:92
 #, python-brace-format
 msgid "[/rewind *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/rewind *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:93
 msgid "*state* is true when transport speed is less than 0.0"
-msgstr ""
+msgstr "走带速度小于 0.0 时 *state* 为 true"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:93
 #, python-brace-format
 msgid "[/marker *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/marker *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:94
 #, python-brace-format
@@ -293,171 +305,173 @@ msgid ""
 "*position* is a string in the form [previous \\<-\\> next]{.kbd .osc} or "
 "[current]{.kbd .osc} (new Ardour 6.0)"
 msgstr ""
+"*position* 是形如 [previous \\<-\\> next]{.kbd .osc} 或 [current]{.kbd .osc} 的字符串（"
+"Ardour 6.0 新增）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:94
 #, python-brace-format
 msgid "[/loop_toggle *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/loop_toggle *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:95
 msgid "*state* is true when loop mode is true"
-msgstr ""
+msgstr "循环模式开启时 *state* 为 true"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:95
 #, python-brace-format
 msgid "[/cancel_all_solos *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/cancel_all_solos *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:96
 msgid ""
 "Where *state* true indicates there are active solos that can be canceled."
-msgstr ""
+msgstr "*state* 为 true 表示当前有可取消的活动独奏。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:96
 #, python-brace-format
 msgid "[/jog/mode/name *name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/jog/mode/name *name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:97
 msgid "Where *name* is a string indicating the name of the current jog mode."
-msgstr ""
+msgstr "其中 *name* 是表示当前微调模式名称的字符串。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:99
 msgid "Recording control"
-msgstr ""
+msgstr "录音控制"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:101
 #, python-brace-format
 msgid "[/rec_enable_toggle *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/rec_enable_toggle *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:103
 msgid "Master record enabled."
-msgstr ""
+msgstr "全局预备录音已启用。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:105
 msgid "Master and monitor strips"
-msgstr ""
+msgstr "主总线与监听声道条"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:107
 msgid ""
 "Master and monitor strips are similar to track strips but do not use the "
 "SSID. Rather they use their name as part of the path:"
-msgstr ""
+msgstr "主总线和监听声道条与普通音轨声道条类似，但不使用 SSID，而是直接将名称放在路径中："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:110
 #, python-brace-format
 msgid "[/master/gain *dB*]{.kbd .osc}"
-msgstr ""
+msgstr "[/master/gain *dB*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:112
 msgid ""
 "where *dB* is a float ranging from -193 to +6 representing the actual gain "
 "of master in dB"
-msgstr ""
+msgstr "其中 *dB* 是 -193 到 +6 的浮点数，表示主总线实际增益（dB）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:112
 #, python-brace-format
 msgid "[/master/fader *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/master/fader *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:113
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:118
 msgid ""
 "where *position* is an int ranging from 0 to 1023 representing the fader "
 "control position"
-msgstr ""
+msgstr "其中 *position* 是 0 到 1023 的整数，表示推子控制位置"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:113
 #, python-brace-format
 msgid "[/master/trimdB *dB*]{.kbd .osc}"
-msgstr ""
+msgstr "[/master/trimdB *dB*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:114
 msgid ""
 "where *dB* is a float ranging from -20 to +20 representing the actual trim "
 "for master in dB"
-msgstr ""
+msgstr "其中 *dB* 是 -20 到 +20 的浮点数，表示主总线实际输入微调（dB）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:114
 #, python-brace-format
 msgid "[/master/pan_stereo_position *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/master/pan_stereo_position *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:115
 msgid ""
 "where *position* is a float ranging from 0 to 1 representing the actual pan "
 "position for master"
-msgstr ""
+msgstr "其中 *position* 是 0 到 1 的浮点数，表示主总线实际声像位置"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:115
 #, python-brace-format
 msgid "[/master/mute *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/master/mute *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:116
 msgid ""
 "where *state* is a bool/int representing the actual mute state of the Master"
 " strip"
-msgstr ""
+msgstr "其中 *state* 是布尔/整数值，表示主总线声道条的实际静音状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:116
 #, python-brace-format
 msgid "[/monitor/gain *dB*]{.kbd .osc}"
-msgstr ""
+msgstr "[/monitor/gain *dB*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:117
 msgid ""
 "where *dB* is a float ranging from -193 to 6 representing the actual gain of"
 " monitor in dB"
-msgstr ""
+msgstr "其中 *dB* 是 -193 到 6 的浮点数，表示监听区实际增益（dB）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:117
 #, python-brace-format
 msgid "[/monitor/fader *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/monitor/fader *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:118
 #, python-brace-format
 msgid "[/monitor/mute *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/monitor/mute *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:119
 msgid ""
 "where *state* is a bool/int representing the actual mute state of the "
 "Monitor strip"
-msgstr ""
+msgstr "其中 *state* 是布尔/整数值，表示监听声道条的实际静音状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:119
 #, python-brace-format
 msgid "[/monitor/dim *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/monitor/dim *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:120
 msgid ""
 "where *state* is a bool/int representing the actual dim state of the Monitor"
 " strip"
-msgstr ""
+msgstr "其中 *state* 是布尔/整数值，表示监听声道条的实际衰减（dim）状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:120
 #, python-brace-format
 msgid "[/monitor/mono *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/monitor/mono *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:121
 msgid ""
 "where *state* is a bool/int representing the actual mono state of the "
 "Monitor strip"
-msgstr ""
+msgstr "其中 *state* 是布尔/整数值，表示监听声道条的实际单声道（mono）状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:123
 msgid "Track specific operations"
-msgstr ""
+msgstr "音轨专用操作"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:125
 msgid ""
 "For each of the following, *ssid* is the surface strip ID for the track"
-msgstr ""
+msgstr "对于以下命令，*ssid* 是音轨的控制面声道条 ID"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:127
 msgid ""
@@ -467,85 +481,88 @@ msgid ""
 " the /set_surface/feedback *state* command. See [Calculating Feedback and "
 "Strip-types Values.](@@osc58-feedback-and-strip-types-values#feedback)"
 msgstr ""
+"某些控制面（如许多 Android 应用）无法在一条命令中处理多个参数。上述双参数命令也可以写作 /strip/command/ssid param。可"
+"通过 /set_surface/feedback *state* 命令将反馈设置为匹配该格式。参见：[计算反馈与 strip-types 数值。](@@"
+"osc58-feedback-and-strip-types-values#feedback)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:134
 #, python-brace-format
 msgid "[/bank_up *LED*]{.kbd .osc}"
-msgstr ""
+msgstr "[/bank_up *LED*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:136
 msgid ""
 "where *LED* is a bool that indicates another bank_up operation is possible."
-msgstr ""
+msgstr "其中 *LED* 是布尔值，指示是否还能继续向后切库（bank_up）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:136
 #, python-brace-format
 msgid "[/bank_down *LED*]{.kbd .osc}"
-msgstr ""
+msgstr "[/bank_down *LED*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:137
 msgid ""
 "where *LED* is a bool that indicates another bank_down operation is "
 "possible."
-msgstr ""
+msgstr "其中 *LED* 是布尔值，指示是否还能继续向前切库（bank_down）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:137
 #, python-brace-format
 msgid "[/strip/name *ssid* *strip_name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/name *ssid* *strip_name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:138
 msgid "where *strip_name* is a string representing the name of the strip"
-msgstr ""
+msgstr "其中 *strip_name* 是表示声道条名称的字符串"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:138
 #, python-brace-format
 msgid "[/strip/group *ssid* *group_name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/group *ssid* *group_name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:139
 msgid ""
 "where *group_name* is a string representing the name of the group the track "
 "belongs to"
-msgstr ""
+msgstr "其中 *group_name* 是表示音轨所属编组名称的字符串"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:139
 #, python-brace-format
 msgid "[/strip/mute *ssid* *mute_st*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/mute *ssid* *mute_st*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:140
 msgid ""
 "where *mute_st* is a bool/int representing the actual mute state of the "
 "track"
-msgstr ""
+msgstr "其中 *mute_st* 是布尔/整数值，表示音轨的实际静音状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:140
 #, python-brace-format
 msgid "[/strip/solo *ssid* *solo_st*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/solo *ssid* *solo_st*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:141
 msgid ""
 "where *solo_st* is a bool/int representing the actual solo state of the "
 "track"
-msgstr ""
+msgstr "其中 *solo_st* 是布尔/整数值，表示音轨的实际独奏状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:141
 #, python-brace-format
 msgid "[/strip/monitor_input *ssid* *monitor_st*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/monitor_input *ssid* *monitor_st*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:142
 msgid ""
 "where *monitor_st* is a bool/int. True/1 meaning the track is force to "
 "monitor input"
-msgstr ""
+msgstr "其中 *monitor_st* 是布尔/整数值。True/1 表示强制监听输入"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:142
 #, python-brace-format
 msgid "[/strip/monitor_disk *ssid* *monitor_st*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/monitor_disk *ssid* *monitor_st*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:143
 msgid ""
@@ -553,86 +570,87 @@ msgid ""
 "monitor disk, where both disk and input are false/0, auto monitoring is "
 "used."
 msgstr ""
+"其中 *monitor_st* 是布尔/整数值。True/1 表示强制监听磁盘；disk 和 input 均为 false/0 时使用自动监听。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:143
 #, python-brace-format
 msgid "[/strip/recenable *ssid* *rec_st*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/recenable *ssid* *rec_st*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:144
 msgid ""
 "where *rec_st* is a bool/int representing the actual rec state of the track"
-msgstr ""
+msgstr "其中 *rec_st* 是布尔/整数值，表示音轨的实际预备录音状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:144
 #, python-brace-format
 msgid "[/strip/record_safe *ssid* *rec_st*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/record_safe *ssid* *rec_st*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:145
 msgid ""
 "where *rec_st* is a bool/int representing the actual record safe state of "
 "the track"
-msgstr ""
+msgstr "其中 *rec_st* 是布尔/整数值，表示音轨的实际录音保护状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:145
 #, python-brace-format
 msgid "[/strip/gain *ssid* *gain*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/gain *ssid* *gain*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:146
 msgid ""
 "where *gain* is a float ranging from -193 to 6 representing the actual gain "
 "of the track in dB."
-msgstr ""
+msgstr "其中 *gain* 是 -193 到 6 的浮点数，表示音轨实际增益（dB）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:146
 #, python-brace-format
 msgid "[/strip/fader *ssid* *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/fader *ssid* *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:147
 msgid ""
 "where *position* is an float ranging from 0 to 1 representing the actual "
 "fader position of the track."
-msgstr ""
+msgstr "其中 *position* 是 0 到 1 的浮点数，表示音轨实际推子位置。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:147
 #, python-brace-format
 msgid "[/strip/\\*/automation *ssid* *mode*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/\\*/automation *ssid* *mode*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:148
 msgid ""
 "where *mode* is an int ranging from 0 to 3 representing the actual "
 "automation mode for the control. [See OSC Automation.](@@osc58-automation)"
-msgstr ""
+msgstr "其中 *mode* 是 0 到 3 的整数，表示该控件的实际自动化模式。[参见 OSC 自动化。](@@osc58-automation)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:148
 #, python-brace-format
 msgid "[/strip/trimdB *ssid* *trim_db*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/trimdB *ssid* *trim_db*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:149
 msgid ""
 "where *trim_db* is a float ranging from -20 to 20 representing the actual "
 "trim of the track in dB."
-msgstr ""
+msgstr "其中 *trim_db* 是 -20 到 20 的浮点数，表示音轨实际输入微调（dB）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:149
 #, python-brace-format
 msgid "[/strip/pan_stereo_position *ssid* *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/pan_stereo_position *ssid* *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:150
 msgid ""
 "where *position* is a float ranging from 0 to 1 representing the actual pan "
 "position of the track"
-msgstr ""
+msgstr "其中 *position* 是 0 到 1 的浮点数，表示音轨实际声像位置"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:152
 msgid "Selected Operations"
-msgstr ""
+msgstr "所选声道条操作"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:154
 msgid ""
@@ -640,173 +658,174 @@ msgid ""
 "*/strip* to */select* and there is no *ssid*. there are some extra feedback "
 "and commands that will be listed here."
 msgstr ""
+"所选声道条的反馈与普通声道条相同，只是路径从 */strip* 变为 */select* 且不带 *ssid*。以下列出一些额外的反馈和命令。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:158
 #, python-brace-format
 msgid "[/select/n_inputs *number*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/n_inputs *number*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:160
 msgid "where *number* number of inputs for this strip"
-msgstr ""
+msgstr "其中 *number* 是该声道条的输入数量"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:160
 #, python-brace-format
 msgid "[/select/n_outputs *number*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/n_outputs *number*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:161
 msgid "where *number* number of outputs for this strip"
-msgstr ""
+msgstr "其中 *number* 是该声道条的输出数量"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:161
 #, python-brace-format
 msgid "[/select/comment *text*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/comment *text*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:162
 msgid "where *text* is the strip comment"
-msgstr ""
+msgstr "其中 *text* 是声道条备注"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:162
 #, python-brace-format
 msgid "[/select/solo_iso *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/solo_iso *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:163
 msgid ""
 "where *state* is a bool/int representing the Actual solo isolate state of "
 "the track"
-msgstr ""
+msgstr "其中 *state* 是布尔/整数值，表示音轨的实际独奏隔离状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:163
 #, python-brace-format
 msgid "[/select/solo_safe *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/solo_safe *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:164
 msgid ""
 "where *state* is a bool/int representing the actual solo safe/lock state of "
 "the track"
-msgstr ""
+msgstr "其中 *state* 是布尔/整数值，表示音轨的实际独奏保护/锁定状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:164
 #, python-brace-format
 msgid "[/select/polarity *invert*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/polarity *invert*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:165
 msgid ""
 "where *invert* is a bool/int representing the actual polarity of the track"
-msgstr ""
+msgstr "其中 *invert* 是布尔/整数值，表示音轨的实际极性状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:165
 #, python-brace-format
 msgid "[/select/pan_stereo_width *width*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/pan_stereo_width *width*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:166
 msgid ""
 "where *width* is a float ranging from 0 to 1 representing the actual pan "
 "width of the track"
-msgstr ""
+msgstr "其中 *width* 是 0 到 1 的浮点数，表示音轨的实际声像宽度"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:166
 #, python-brace-format
 msgid "[/select/send_gain *sendid* *send_gain*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/send_gain *sendid* *send_gain*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:167
 msgid ""
 "where *sendid* = nth_send, *send_gain*is a float ranging from -193 to +6 "
 "representing the actual gain in dB for the send"
-msgstr ""
+msgstr "其中 *sendid* = 第 n 个发送，*send_gain* 是 -193 到 +6 的浮点数，表示该发送的实际增益（dB）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:167
 #, python-brace-format
 msgid "[/select/send_fader *sendid* *send_gain*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/send_fader *sendid* *send_gain*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:168
 msgid ""
 "where *sendid* = nth_send, *send_gain*is a float ranging from 0 to 1 "
 "representing the actual position for the send as a fader"
-msgstr ""
+msgstr "其中 *sendid* = 第 n 个发送，*send_gain* 是 0 到 1 的浮点数，表示该发送的实际推子位置"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:168
 #, python-brace-format
 msgid "[/select/send_name *sendid* *send_name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/send_name *sendid* *send_name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:169
 msgid ""
 "where *send_name* is a string representing the name of the buss this send "
 "goes to."
-msgstr ""
+msgstr "其中 *send_name* 是表示该发送目标总线名称的字符串。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:169
 #, python-brace-format
 msgid "[/select/group/enable *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/enable *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:170
 msgid ""
 "where *state* is an int representing the current enable state of the group "
 "the selected strip is a part of"
-msgstr ""
+msgstr "其中 *state* 是整数，表示所选声道条所属编组的当前启用状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:170
 #, python-brace-format
 msgid "[/select/group/gain *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/gain *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:171
 msgid ""
 "where *state* is an int which shows the gain sharing of the group the strip "
 "belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
 "details"
-msgstr ""
+msgstr "其中 *state* 是整数，显示声道条所属编组的增益共享状态。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:171
 #, python-brace-format
 msgid "[/select/group/relative *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/relative *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:172
 msgid ""
 "where *state* is an int which shows relative state of thew group the strip "
 "belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
 "details"
-msgstr ""
+msgstr "其中 *state* 是整数，显示声道条所属编组的相对模式状态。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:172
 #, python-brace-format
 msgid "[/select/group/mute *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/mute *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:173
 msgid ""
 "where *state* is an int which shows the mute sharing of the group the strip "
 "belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
 "details"
-msgstr ""
+msgstr "其中 *state* 是整数，显示声道条所属编组的静音共享状态。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:173
 #, python-brace-format
 msgid "[/select/group/solo *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/solo *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:174
 msgid ""
 "where *state* is an int which shows the solo sharing of the group the strip "
 "belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
 "details"
-msgstr ""
+msgstr "其中 *state* 是整数，显示声道条所属编组的独奏共享状态。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:174
 #, python-brace-format
 msgid "[/select/group/recenable *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/recenable *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:175
 msgid ""
@@ -814,23 +833,24 @@ msgid ""
 "strip belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for "
 "more details"
 msgstr ""
+"其中 *state* 是整数，显示声道条所属编组的预备录音共享状态。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:175
 #, python-brace-format
 msgid "[/select/group/select *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/select *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:176
 msgid ""
 "where *state* is an int which shows the select sharing of the group the "
 "strip belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for "
 "more details"
-msgstr ""
+msgstr "其中 *state* 是整数，显示声道条所属编组的选择共享状态。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:176
 #, python-brace-format
 msgid "[/select/group/active *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/active *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:177
 msgid ""
@@ -838,35 +858,36 @@ msgid ""
 "the strip belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for"
 " more details"
 msgstr ""
+"其中 *state* 是整数，显示声道条所属编组的路由激活共享状态。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:177
 #, python-brace-format
 msgid "[/select/group/color *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/color *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:178
 msgid ""
 "where *state* is an int which shows the color sharing of the group the strip"
 " belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
 "details"
-msgstr ""
+msgstr "其中 *state* 是整数，显示声道条所属编组的颜色共享状态。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:178
 #, python-brace-format
 msgid "[/select/group/monitoring *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/monitoring *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:179
 msgid ""
 "where *state* is an int which shows the monitoring sharing of the group the "
 "strip belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for "
 "more details"
-msgstr ""
+msgstr "其中 *state* 是整数，显示声道条所属编组的监听共享状态。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:179
 #, python-brace-format
 msgid "[/select/vcas *name* *state* \\...]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/vcas *name* *state* \\...]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:180
 msgid ""
@@ -874,10 +895,12 @@ msgid ""
 "that determines if the named VCA will control this strip. Note that this "
 "lists all VCAs in a session. (Ardour 6.0)"
 msgstr ""
+"其中 *name* 是 VCA 名称字符串，*state* 是指示该 VCA 是否控制当前声道条的整数。注意这会列出会话中的所有 VCA。（Ardour"
+" 6.0）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:182
 msgid "Selected Plugin"
-msgstr ""
+msgstr "所选插件"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:184
 #, python-brace-format
@@ -889,43 +912,46 @@ msgid ""
 "name and activation of the plugin and name and value of a number of its "
 "parameters (determined by the plugin page size) is sent as feedback."
 msgstr ""
+"插件参数反馈仅针对单个所选插件发送（其他插件和声道条的参数仍可通过 [/select/plugin/parameter]{.kbd .osc} 和 [/"
+"strip/plugin/parameter]{.kbd .osc} 修改，但无反馈）。每当插件（或声道条）变更时，会反馈该插件的名称、激活状态以及部分"
+"参数（数量由插件分页大小决定）的名称与数值。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:192
 #, python-brace-format
 msgid "[/select/plugin/name *name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/plugin/name *name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:194
 msgid "where *name* is a string with the name of the selected plugin"
-msgstr ""
+msgstr "其中 *name* 是所选插件的名称字符串"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:194
 #, python-brace-format
 msgid "[/select/plugin/parameter/name *paid* *name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/plugin/parameter/name *paid* *name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:195
 msgid "where *name* is a string with the name of the specified parameter."
-msgstr ""
+msgstr "其中 *name* 是指定参数的名称字符串。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:195
 #, python-brace-format
 msgid "[/select/plugin/parameter *paid* *value*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/plugin/parameter *paid* *value*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:196
 msgid ""
 "where *value* is a float ranging from 0 to 1 representing the current "
 "parameter value."
-msgstr ""
+msgstr "其中 *value* 是 0 到 1 的浮点数，表示当前参数值。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:198
 msgid "Menu actions"
-msgstr ""
+msgstr "菜单动作"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:200
 msgid "There is no feedback for Menu actions."
-msgstr ""
+msgstr "菜单动作没有反馈。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/feedback-in-osc.md:202
 msgid ""
@@ -936,3 +962,5 @@ msgid ""
 " does track will show on those OSC controls. Examples of this might be track"
 " record enable for tracks 1 to 32, play or stop."
 msgstr ""
+"Ardour GUI 中的每一个菜单项都可通过 OSC 访问，但无法返回通过此方式设置的任何状态。这通常不是问题，因为大多数菜单项本身没有开关状态，或状"
+"态在界面上已一目了然。会影响 OSC 所跟踪参数的绑定（例如音轨 1 到 32 的预备录音、播放或停止）仍会在相应的 OSC 控件上反映出来。"

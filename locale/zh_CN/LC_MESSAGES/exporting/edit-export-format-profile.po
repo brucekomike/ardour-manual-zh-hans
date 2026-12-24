@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,24 +21,24 @@ msgstr ""
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:1
 msgid "Export Format Profiles"
-msgstr ""
+msgstr "导出格式配置"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:9
 msgid ""
 "An Export Format Profile specifies the file format in which Ardour will "
 "export audio files, and also other audio file export options."
-msgstr ""
+msgstr "导出格式配置（Export Format Profile）指定 Ardour 导出音频文件所用的文件格式及其他音频导出选项。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:12
 #, python-brace-format
 msgid ""
 "Export Format Profiles are edited via the [Edit Export Format Profile]{.kbd "
 ".menu} dialog."
-msgstr ""
+msgstr "导出格式配置通过 [Edit Export Format Profile]{.kbd .menu} 对话框进行编辑。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:15
 msgid "Label"
-msgstr ""
+msgstr "标签"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:17
 #, python-brace-format
@@ -48,22 +47,23 @@ msgid ""
 "for this format in the drop-down list of export formats in the \\'File "
 "Formats\\' tab of the [Export dialog](@@export-dialog)."
 msgstr ""
+"[Label]{.kbd .menu} 字段用于设置该格式在[导出对话框](@@export-dialog)的 \\'File Formats\\' 标签页下拉列表中显示的名称。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:21
 msgid "Pre-Process"
-msgstr ""
+msgstr "预处理"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:23
 msgid ""
 "If enabled, levels of exported files will be normalized to the level chosen "
 "here. The normalization can be either:"
-msgstr ""
+msgstr "启用后，导出文件的电平将归一化到此处选定的电平。归一化方式可为："
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:26
 msgid ""
 "Peak, which adjusts the gain to bring the highest signal peak to the chosen "
 "level (in dBFS),"
-msgstr ""
+msgstr "峰值（Peak）：调整增益，使最高信号峰值达到所选电平（dBFS），"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:28
 msgid ""
@@ -72,63 +72,64 @@ msgid ""
 "dBTP). EBU R128 is only available for mono or stereo sounds while true-peak "
 "works for any channel layout."
 msgstr ""
+"响度（Loudness）：调整增益，使平均响度达到所选电平（LUFS），且不超过所选真峰值（dBTP）。EBU R128 仅适用于单声道或立体声音频，而真峰值适用于任意声道布局。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:33
 msgid "Trim silence at start/end"
-msgstr ""
+msgstr "裁剪开头/结尾静音"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:34
 #, python-brace-format
 msgid "{#trim-silence-at-start-end}"
-msgstr ""
+msgstr "{#trim-silence-at-start-end}"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:36
 msgid ""
 "These checkboxes allow to remove any part Ardour considers silent (\\< "
 "−90dB), at the beginning or/and end of each exported track."
-msgstr ""
+msgstr "这些复选框允许移除每条导出音轨开头和/或结尾处被 Ardour 视为静音（\\< −90dB）的部分。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:39
 msgid "Add silence at start/end"
-msgstr ""
+msgstr "在开头/结尾添加静音"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:40
 #, python-brace-format
 msgid "{#add-silence-at-start-end}"
-msgstr ""
+msgstr "{#add-silence-at-start-end}"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:42
 msgid ""
 "These checkboxes allow to add silence at the beginning or/and end of each "
 "exported track. The duration of the added silence can be manually fixed in "
 "the adjacent \\'timer\\' input fields."
-msgstr ""
+msgstr "这些复选框允许在每条导出音轨的开头和/或结尾添加静音。添加的静音时长可在旁边的计时输入框中手动设定。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:46
 msgid "Watermark"
-msgstr ""
+msgstr "水印"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:48
 msgid ""
 "This section adds watermarks to the exported audio (e.g. for limited/demo "
 "distribution), by overwriting part of the audio with white noise in the "
 "exported file."
-msgstr ""
+msgstr "此区域通过在导出文件中用白噪声覆盖部分音频来添加水印（例如用于受限/演示分发）。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:52
 #, python-brace-format
 msgid ""
 "Both the [Mode]{.dfn} (how often and how long) and [Noise Level]{.dfn} (how "
 "loud) can be set."
-msgstr ""
+msgstr "可以同时设置 [Mode]{.dfn}（频率和时长）和 [Noise Level]{.dfn}（音量）。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:55
 msgid "Format"
-msgstr ""
+msgstr "格式"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:57
 msgid "Compatibility"
-msgstr ""
+msgstr "兼容性"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:59
 msgid ""
@@ -137,27 +138,28 @@ msgid ""
 "incompatible options red. When an incompatible quality/format/sample rate is"
 " selected, the compatibility column checkbox disappears."
 msgstr ""
+"在 \\'Compatibility\\' 列中选择某一项会标出其他列中与所选标准兼容的设置（不兼容选项将变为红色）。如果选择了不兼容的品质/格式/采样率，兼容性列的复选框会消失。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:65
 msgid "Quality"
-msgstr ""
+msgstr "品质"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:67
 msgid ""
 "The appropriate item in the \\'Quality\\' column will be highlighted when a "
 "file format is chosen. At the moment, selecting a Quality setting does not "
 "show the compatible File formats."
-msgstr ""
+msgstr "选择文件格式后，\\'Quality\\' 列中的相应选项会被高亮显示。目前，选择品质设置并不会反向标出兼容的文件格式。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:71
 msgid "File format"
-msgstr ""
+msgstr "文件格式"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:73
 msgid ""
 "This column contains a list of Ardour\\'s supported export file types. "
 "Selecting one updates the options underneath it."
-msgstr ""
+msgstr "此列包含 Ardour 支持的导出文件类型列表。选择其中一项会更新其下方的选项。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:76
 msgid ""
@@ -165,66 +167,67 @@ msgid ""
 "the file. For Opus support, Ardour requires a build of libsndfile from git "
 "(or future 1.2.0 release). This comes bundled with official Ardour binaries."
 msgstr ""
+"注意：对于 MP3 导出，Ardour 依赖 libsndfile v1.1.0 及更新版本进行编码；对于 Opus 支持，Ardour 需要来自 git（或未来 1.2.0 版本）的 libsndfile。官方 Ardour 二进制包已自带此库。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:81
 msgid "Sample rate"
-msgstr ""
+msgstr "采样率"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:83
 msgid ""
 "A specific sample rate can be chosen for the exported files, or the current "
 "session\\'s sample rate (by choosing \\'Session rate\\'), without sample "
 "rate conversion."
-msgstr ""
+msgstr "可以为导出文件指定采样率，或选择 \\'Session rate\\' 沿用当前会话采样率（不进行采样率转换）。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:87
 msgid "Encoding"
-msgstr ""
+msgstr "编码"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:89
 msgid ""
 "Options relevant to the chosen file format will appear just to the right of "
 "the Compatibility/Quality/File format/Sample rate table."
-msgstr ""
+msgstr "与所选文件格式相关的选项会出现在 Compatibility/Quality/File format/Sample rate 表格右侧。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:92
 msgid "Sample rate conversion quality"
-msgstr ""
+msgstr "采样率转换品质"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:94
 msgid ""
 "In case the chosen sample rate does not match the current session\\'s sample"
 " rate, the sample rate conversion quality can be chosen here. Better quality"
 " options are slower."
-msgstr ""
+msgstr "如果所选采样率与当前会话采样率不同，可在此选择采样率转换品质。品质越高速度越慢。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:98
 msgid "Metadata"
-msgstr ""
+msgstr "元数据"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:100
 msgid "These options are presented whatever the chosen format is:"
-msgstr ""
+msgstr "无论选择哪种格式，都会显示以下选项："
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:102
 msgid "Tag file with session\\'s metadata"
-msgstr ""
+msgstr "使用会话元数据标记文件"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:104
 msgid ""
 "If the exported file format supports metadata (e.g. FLAC, Ogg Vorbis), use "
 "data entered in the [Session Metadata](@@metadata) window to tag the "
 "exported files."
-msgstr ""
+msgstr "如果导出的文件格式支持元数据（如 FLAC、Ogg Vorbis），则使用[会话元数据](@@metadata)窗口中输入的数据标记导出文件。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:108
 msgid "Create CUE/TOC/chapter mark file"
-msgstr ""
+msgstr "创建 CUE/TOC/章节标记文件"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:109
 #, python-brace-format
 msgid "{#create-toc-cue-chapter-mark-file}"
-msgstr ""
+msgstr "{#create-toc-cue-chapter-mark-file}"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:111
 msgid ""
@@ -234,144 +237,145 @@ msgid ""
 "then be used to either burn a CD or DVD, or to create \\\"chapters\\\" "
 "inside a compatible mp4 video container."
 msgstr ""
+"除导出音频文件外，Ardour 还可以根据[范围与标记列表](@@the-ranges-and-marks-lists)中的定义生成包含 CD 音轨信息的文件（分别为 CUE、TOC 或 MP4ch 格式）。这些文件可用于刻录 CD/DVD，或在兼容的 mp4 视频容器中创建“章节”。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:117
 msgid "Post Export"
-msgstr ""
+msgstr "导出后命令"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:119
 msgid ""
 "If this is not blank, it is considered as a command to be run after the "
 "export of each file. Either the command must exist in \\$PATH, or an "
 "absolute path to an executable file can be specified here."
-msgstr ""
+msgstr "如果此项不为空，则会被视为每个文件导出完成后执行的命令。命令必须位于 \\$PATH 中，或在此指定可执行文件的绝对路径。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:123
 msgid ""
 "Certain sequences are allowed here to stand for the exported file name and "
 "various parameters. Currently these are:"
-msgstr ""
+msgstr "此处允许使用特定占位序列来表示导出文件名和各种参数，目前支持："
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:126
 #, python-brace-format
 msgid "[%a]{.dfn}: Artist name"
-msgstr ""
+msgstr "[%a]{.dfn}：艺术家名称"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:127
 #, python-brace-format
 msgid "[%b]{.dfn}: File\\'s base-name"
-msgstr ""
+msgstr "[%b]{.dfn}：文件基本名（不含扩展名）"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:128
 #, python-brace-format, python-format
 msgid "[%c]{.dfn}: Copyright"
-msgstr ""
+msgstr "[%c]{.dfn}：版权信息"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:129
 #, python-brace-format, python-format
 msgid "[%d]{.dfn}: File\\'s directory"
-msgstr ""
+msgstr "[%d]{.dfn}：文件所在目录"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:130
 #, python-brace-format, python-format
 msgid "[%f]{.dfn}: File\\'s full absolute path"
-msgstr ""
+msgstr "[%f]{.dfn}：文件完整绝对路径"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:131
 #, python-brace-format
 msgid "[%l]{.dfn}: Lyricist"
-msgstr ""
+msgstr "[%l]{.dfn}：作词者"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:132
 #, python-brace-format
 msgid "[%n]{.dfn}: Session name"
-msgstr ""
+msgstr "[%n]{.dfn}：会话名称"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:133
 #, python-brace-format, python-format
 msgid "[%o]{.dfn}: Conductor"
-msgstr ""
+msgstr "[%o]{.dfn}：指挥"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:134
 #, python-brace-format
 msgid "[%t]{.dfn}: Title"
-msgstr ""
+msgstr "[%t]{.dfn}：标题"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:135
 #, python-brace-format
 msgid "[%z]{.dfn}: Organization"
-msgstr ""
+msgstr "[%z]{.dfn}：组织"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:136
 #, python-brace-format
 msgid "[%A]{.dfn}: Album"
-msgstr ""
+msgstr "[%A]{.dfn}：专辑"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:137
 #, python-brace-format
 msgid "[%C]{.dfn}: Comment"
-msgstr ""
+msgstr "[%C]{.dfn}：注释"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:138
 #, python-brace-format, python-format
 msgid "[%E]{.dfn}: Engineer"
-msgstr ""
+msgstr "[%E]{.dfn}：录音师"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:139
 #, python-brace-format, python-format
 msgid "[%G]{.dfn}: Genre"
-msgstr ""
+msgstr "[%G]{.dfn}：流派"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:140
 #, python-brace-format
 msgid "[%L]{.dfn}: Total track count"
-msgstr ""
+msgstr "[%L]{.dfn}：总音轨数"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:141
 #, python-brace-format
 msgid "[%M]{.dfn}: Mixer"
-msgstr ""
+msgstr "[%M]{.dfn}：混音师"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:142
 #, python-brace-format
 msgid "[%N]{.dfn}: Timespan name"
-msgstr ""
+msgstr "[%N]{.dfn}：时间段名称"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:143
 #, python-brace-format
 msgid "[%O]{.dfn}: Composer"
-msgstr ""
+msgstr "[%O]{.dfn}：作曲者"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:144
 #, python-brace-format
 msgid "[%P]{.dfn}: Producer"
-msgstr ""
+msgstr "[%P]{.dfn}：制作人"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:145
 #, python-brace-format
 msgid "[%S]{.dfn}: Disc subtitle"
-msgstr ""
+msgstr "[%S]{.dfn}：光盘副标题"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:146
 #, python-brace-format
 msgid "[%T]{.dfn}: Track number"
-msgstr ""
+msgstr "[%T]{.dfn}：音轨编号"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:147
 #, python-brace-format
 msgid "[%Y]{.dfn}: Year"
-msgstr ""
+msgstr "[%Y]{.dfn}：年份"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:148
 #, python-brace-format
 msgid "[%Z]{.dfn}: Country"
-msgstr ""
+msgstr "[%Z]{.dfn}：国家/地区"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:150
 msgid ""
 "Any part of the command-line enclosed in double-quotes (\\\") will be used "
 "as-is."
-msgstr ""
+msgstr "命令行中用双引号（\\\"）括起来的任何部分都会按原样使用。"
 
 #: ../../../docs/source/exporting/edit-export-format-profile.md:153
 #, python-format
@@ -380,3 +384,4 @@ msgid ""
 "which will convert the exported audio file (\\'%f\\') to a 320 kbs mp3 using"
 " the lame encoder (provided lame is installed first on the system)."
 msgstr ""
+"例如，填入 `lame -b320 %f` 会使用 lame 编码器将导出的音频文件（\\'%f\\'）转换为 320 kbps 的 mp3（前提是系统已安装 lame）。"

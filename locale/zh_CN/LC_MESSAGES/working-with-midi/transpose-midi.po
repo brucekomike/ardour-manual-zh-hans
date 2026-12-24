@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/transpose-midi.md:1
 msgid "Transposing MIDI"
-msgstr ""
+msgstr "MIDI 移调"
 
 #: ../../../docs/source/working-with-midi/transpose-midi.md:2
 #, python-brace-format
@@ -30,10 +29,11 @@ msgid ""
 "![The Transpose "
 "dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/transpose_midi.png){width=\"50%\"}"
 msgstr ""
+"![移调对话框](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/transpose_midi.png){width=\"50%\"}"
 
 #: ../../../docs/source/working-with-midi/transpose-midi.md:2
 msgid "The Transpose dialog"
-msgstr ""
+msgstr "移调对话框"
 
 #: ../../../docs/source/working-with-midi/transpose-midi.md:4
 #, python-brace-format
@@ -43,10 +43,11 @@ msgid ""
 " a region [\\> *name_of_the_midi_region* \\> MIDI \\> Transpose... ]{.kbd "
 ".menu}."
 msgstr ""
+"借助 Transpose MIDI 对话框，可以一次性对整个或多个区域进行移调。通过[右键]{.kbd .mouse}单击区域 [\\> *name_of_the_midi_region* \\> MIDI \\> Transpose... ]{.kbd .menu} 即可打开。"
 
 #: ../../../docs/source/working-with-midi/transpose-midi.md:9
 msgid ""
 "This very simple dialog allows to choose either a number of semitones to add"
 " or subtract to all the notes inside the region(s), and/or for more "
 "significant changes, octaves (12 semitones)."
-msgstr ""
+msgstr "这个简洁的对话框允许选择要对区域内所有音符增加或减少的半音数，对于更大的移调幅度，也可以按八度（12 个半音）调整。"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/clips-overview.md:1
 msgid "Clips Overview"
-msgstr ""
+msgstr "剪辑概览"
 
 #: ../../../docs/source/clips-overview.md:2
 #, python-brace-format
@@ -32,56 +32,57 @@ msgid ""
 "in the [Editor window](@@clips-in-the-editor) or use them in trigger slots "
 "in the [Cue window](@@clips-in-the-cue-window)."
 msgstr ""
+"[剪辑]{.dfn}浏览器让你可以在不同会话间轻松复用音乐素材片段。你也可以将音频和 MIDI 剪辑拖放到[编辑器窗口](@@clips-in-the-editor)的时间线上，或用于[乐段窗口](@@clips-in-the-cue-window)中的触发槽。"
 
 #: ../../../docs/source/clips-overview.md:7
 msgid "Clips Browser Interface"
-msgstr ""
+msgstr "剪辑浏览器界面"
 
 #: ../../../docs/source/clips-overview.md:9
 msgid ""
 "In the Editor window, the Clips browser is part of the Editor sidebar and "
 "thus can be hidden from the main window. In the Cue window, the Clips "
 "browser is an essential part of the workflow and is always visible."
-msgstr ""
+msgstr "在编辑器窗口中，剪辑浏览器位于编辑器侧边栏内，因此可以从主窗口隐藏。在乐段窗口中，剪辑浏览器是工作流程的核心部分，始终可见。"
 
 #: ../../../docs/source/clips-overview.md:20
 msgid "The Clips browser has three main parts:"
-msgstr ""
+msgstr "剪辑浏览器包含三个主要部分："
 
 #: ../../../docs/source/clips-overview.md:22
 msgid "Selector of clip library locations"
-msgstr ""
+msgstr "剪辑库位置选择器"
 
 #: ../../../docs/source/clips-overview.md:23
 msgid "List of clips, with a treeview where necessary"
-msgstr ""
+msgstr "剪辑列表（必要时以树形视图显示）"
 
 #: ../../../docs/source/clips-overview.md:24
 msgid "Preview options"
-msgstr ""
+msgstr "预览选项"
 
 #: ../../../docs/source/clips-overview.md:26
 msgid "Library Locations"
-msgstr ""
+msgstr "剪辑库位置"
 
 #: ../../../docs/source/clips-overview.md:28
 #, python-brace-format
 msgid ""
 "The [Clips]{.dfn} browser is capable of handling multiple locations of clips"
 " and loops. There are several types of locations supported by the browser:"
-msgstr ""
+msgstr "[剪辑]{.dfn}浏览器支持管理多个剪辑和循环素材库位置，支持以下几种位置类型："
 
 #: ../../../docs/source/clips-overview.md:32
 #, python-brace-format
 msgid ""
 "[Ardour Bundled Content]{.dfn}: these are all the audio and MIDI files "
 "shipped along with an official Ardour build."
-msgstr ""
+msgstr "[Ardour 附带内容]{.dfn}：随 Ardour 官方构建一同分发的全部音频和 MIDI 文件。"
 
 #: ../../../docs/source/clips-overview.md:34
 #, python-brace-format
 msgid "[FreeSound]{.dfn}: all clips previously downloaded from FreeSound.org."
-msgstr ""
+msgstr "[FreeSound]{.dfn}：此前从 FreeSound.org 下载的所有剪辑。"
 
 #: ../../../docs/source/clips-overview.md:36
 #, python-brace-format
@@ -91,6 +92,7 @@ msgid ""
 "[Triggering]{.kbd .menu} page of the [Preferences]{.kbd .menu} dialog and is"
 " preserved across sessions."
 msgstr ""
+"[自定义文件夹]{.dfn}：本地或远程磁盘上可写入的单一用户定义位置。该文件夹在 [Preferences]{.kbd .menu} 对话框的 [Triggering]{.kbd .menu} 页面中设置，并跨会话保留。"
 
 #: ../../../docs/source/clips-overview.md:40
 #, python-brace-format
@@ -101,24 +103,25 @@ msgid ""
 "clip-libraries) chapter for more info. These locations are also preserved "
 "across sessions."
 msgstr ""
+"[其他位置]{.dfn}：通常用于存放从其他渠道获取的现有剪辑/循环素材库。数量不限，详情请参阅[添加第三方剪辑库](@@adding-3rd-party-clip-libraries)章节。这些位置同样跨会话保留。"
 
 #: ../../../docs/source/clips-overview.md:45
 #, python-brace-format
 msgid ""
 "[Other locations]{.dfn}: this is a one-off access to a location where clips "
 "and loops are stored. This location is not preserved across sessions."
-msgstr ""
+msgstr "[临时位置]{.dfn}：对存放剪辑和循环素材位置的单次访问。此位置不会跨会话保留。"
 
 #: ../../../docs/source/clips-overview.md:49
 msgid "List of Clips"
-msgstr ""
+msgstr "剪辑列表"
 
 #: ../../../docs/source/clips-overview.md:51
 msgid ""
 "The Clips browser will provide access to all supported media file types "
 "available in a selected location. Typically those would be, WAV, FLAC, and "
 "MID files."
-msgstr ""
+msgstr "剪辑浏览器会列出所选位置中所有受支持的媒体文件类型，通常包括 WAV、FLAC 和 MID 文件。"
 
 #: ../../../docs/source/clips-overview.md:55
 msgid ""
@@ -128,10 +131,11 @@ msgid ""
 " library location, it will only display top-level folders and load their "
 "content when you start expanding subfolders you are interested in."
 msgstr ""
+"如果剪辑库文件夹中包含子文件夹，剪辑浏览器会以树形视图显示它们。浏览器还会延迟载入子文件夹：它不会一次性载入库位置中的全部受支持文件，而是仅显示顶层文件夹，在你展开感兴趣的子文件夹时再载入其中的内容。"
 
 #: ../../../docs/source/clips-overview.md:61
 msgid "Preview Options"
-msgstr ""
+msgstr "预览选项"
 
 #: ../../../docs/source/clips-overview.md:63
 msgid ""
@@ -140,6 +144,7 @@ msgid ""
 "list. For MIDI clips, you can also select a virtual instrument (Ardour "
 "defaults to ACE Reasonable Synth)."
 msgstr ""
+"预览区提供简单的播放控制、音量控制，以及在列表中单击剪辑时自动播放的选项。对于 MIDI 剪辑，你还可以选择虚拟乐器（Ardour 默认使用 ACE Reasonable Synth）。"
 
 #: ../../../docs/source/clips-overview.md:68
 #, python-brace-format
@@ -150,3 +155,4 @@ msgid ""
 "the monitor level control in the [Monitor](@@monitor-section) section of the"
 " [Mixer]{.dfn}."
 msgstr ""
+"播放剪辑时，Ardour 会自动暂停走带，并在剪辑播放结束后恢复播放。Ardour 还会通过试听声道进行播放，因此可以使用[混音器]{.dfn}中[监听区](@@monitor-section)的监听电平控件来调整预览音量。"

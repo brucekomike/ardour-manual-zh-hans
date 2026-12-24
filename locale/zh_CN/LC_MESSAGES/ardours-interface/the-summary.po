@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,66 +21,66 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/the-summary.md:1
 msgid "Summary"
-msgstr ""
+msgstr "概览"
 
 #: ../../../docs/source/ardours-interface/the-summary.md:2
 #, python-brace-format
 msgid ""
 "![Ardour\\'s "
 "Summary](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/summary.png){width=\"100%\"}"
-msgstr ""
+msgstr "![Ardour 概览](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/summary.png){width=\"100%\"}"
 
 #: ../../../docs/source/ardours-interface/the-summary.md:2
 msgid "Ardour's Summary"
-msgstr ""
+msgstr "Ardour 概览"
 
 #: ../../../docs/source/ardours-interface/the-summary.md:4
 #, python-brace-format
 msgid ""
 "The [Summary]{.dfn} is a global overview of the session, allowing for a good"
 " \\\"bird\\'s eye\\\" view of where in time and tracks the work happens."
-msgstr ""
+msgstr "[概览]{.dfn}是会话的全局缩略视图，提供直观的“鸟瞰”视角，便于查看工作分布在哪些时间和音轨上。"
 
 #: ../../../docs/source/ardours-interface/the-summary.md:7
 msgid ""
 "Each horizontal line represents a track in the session, with the colored "
 "bars being the audio and MIDI regions, colored as per their track\\'s color "
 "setting."
-msgstr ""
+msgstr "每条水平线代表会话中的一条音轨，彩色条块是音频和 MIDI 区域，颜色与其所在音轨的颜色设置一致。"
 
 #: ../../../docs/source/ardours-interface/the-summary.md:11
 msgid ""
 "Two vertical lines show the position of the *Start* and *End* markers, "
 "defining the session\\'s length. Their color changes depending on the color "
 "theme selected. The red line shows the playhead\\'s position."
-msgstr ""
+msgstr "两条竖线表示 *Start* 和 *End* 标记的位置，用于界定会话长度。其颜色会随所选配色主题变化。红线表示播放头的位置。"
 
 #: ../../../docs/source/ardours-interface/the-summary.md:15
 msgid ""
 "The transparent white rectangle represents what\\'s actually displayed in "
 "the Editor window, i.e. what part of the session is being looked at on "
 "screen."
-msgstr ""
+msgstr "透明白色矩形表示编辑器窗口中当前实际显示的内容，即屏幕上正在查看的会话部分。"
 
 #: ../../../docs/source/ardours-interface/the-summary.md:19
 msgid "The Summary also doubles as a navigator:"
-msgstr ""
+msgstr "概览同时还可用作导航器："
 
 #: ../../../docs/source/ardours-interface/the-summary.md:21
 msgid ""
 "The white rectangle can be dragged anywhere on the session, moving the view "
 "accordingly."
-msgstr ""
+msgstr "可将白色矩形拖动到会话中的任意位置，视图会随之移动。"
 
 #: ../../../docs/source/ardours-interface/the-summary.md:23
 msgid ""
 "The right and left borders of the white square can be resized, zooming in "
 "and out accordingly."
-msgstr ""
+msgstr "可调整白色矩形的左右边界大小，视图会随之放大或缩小。"
 
 #: ../../../docs/source/ardours-interface/the-summary.md:25
 msgid ""
 "The toolbar on the right of the Summary pane has several controls: scrolling"
 " left and right, zooming out, zooming in, and zooming to fit the entire "
 "session (Start to End markers) on the screen."
-msgstr ""
+msgstr "概览窗格右侧的工具栏提供多个控制按钮：向左/向右滚动、缩小、放大，以及缩放到在屏幕上完整显示整个会话（从 Start 到 End 标记）。"

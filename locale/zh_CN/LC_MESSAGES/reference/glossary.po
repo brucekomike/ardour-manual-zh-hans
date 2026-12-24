@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/reference/glossary.md:1
 msgid "Pro Audio Glossary / 专业音频术语表"
-msgstr ""
+msgstr "专业音频术语表"
 
 #: ../../../docs/source/reference/glossary.md:3
 msgid ""
@@ -30,239 +30,239 @@ msgid ""
 "audio terms. Prefer the established UI translation in the linked [`zh.po` "
 "glossary](ui-translation-glossary.md) when a term appears in both the manual"
 " and application."
-msgstr ""
+msgstr "本术语表用于记录 Ardour 专用术语及专业音频术语的准确含义。当某个术语同时出现在手册与应用程序中时，请优先采用所链接的[`zh.po` 术语表](ui-translation-glossary.md)中的既定界面译法。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "English term"
-msgstr ""
+msgstr "英文术语"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "简体中文译法"
-msgstr ""
+msgstr "简体中文译法"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "Domain meaning / context"
-msgstr ""
+msgstr "领域含义 / 上下文"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "Notes / status"
-msgstr ""
+msgstr "说明 / 状态"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "track"
-msgstr ""
+msgstr "track"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "音轨"
-msgstr ""
+msgstr "音轨"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "A timeline lane and mixer route for audio or MIDI."
-msgstr ""
+msgstr "用于音频或 MIDI 的时间线通道及混音器路由。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "UI term; keep consistent."
-msgstr ""
+msgstr "界面术语；请保持一致。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "region"
-msgstr ""
+msgstr "region"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "区域"
-msgstr ""
+msgstr "区域"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "A timeline object referring to a portion of a source."
-msgstr ""
+msgstr "指向源中某一部分的时间线对象。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "Do not conflate with source."
-msgstr ""
+msgstr "切勿与源（source）混淆。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "source"
-msgstr ""
+msgstr "source"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "An underlying media file or recorded data."
-msgstr ""
+msgstr "底层的媒体文件或录音数据。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "Distinguish from region."
-msgstr ""
+msgstr "与区域（region）区分。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "playlist"
-msgstr ""
+msgstr "playlist"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "播放列表"
-msgstr ""
+msgstr "播放列表"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "An ordered arrangement of regions for a track."
-msgstr ""
+msgstr "音轨上各个区域的有序排列。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "bus"
-msgstr ""
+msgstr "bus"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "总线"
-msgstr ""
+msgstr "总线"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "A route used to combine or process signals."
-msgstr ""
+msgstr "用于合并或处理信号的路由。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "Not the generic vehicle meaning."
-msgstr ""
+msgstr "并非日常交通工具的含义。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "route"
-msgstr ""
+msgstr "route"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "A signal path represented by a track or bus."
-msgstr ""
+msgstr "由音轨或总线表示的信号路径。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "Keep distinct from track."
-msgstr ""
+msgstr "与音轨（track）保持区分。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "gain"
-msgstr ""
+msgstr "gain"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "增益"
-msgstr ""
+msgstr "增益"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "Signal level change, distinct from the fader position."
-msgstr ""
+msgstr "信号电平的变化量，与推子位置有所区别。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "fader"
-msgstr ""
+msgstr "fader"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "推子"
-msgstr ""
+msgstr "推子"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "A control that adjusts a channel level."
-msgstr ""
+msgstr "用于调整声道电平的控件。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "pan"
-msgstr ""
+msgstr "pan"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "声像"
-msgstr ""
+msgstr "声像"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "Placement of a signal in the stereo field."
-msgstr ""
+msgstr "信号在立体声声场中的定位。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "send"
-msgstr ""
+msgstr "send"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "发送"
-msgstr ""
+msgstr "发送"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "A signal path from a route to another route or bus."
-msgstr ""
+msgstr "从一个路由指向另一个路由或总线的信号路径。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "return"
-msgstr ""
+msgstr "return"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "返回"
-msgstr ""
+msgstr "返回"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "The route receiving a send or effect signal."
-msgstr ""
+msgstr "接收发送信号或效果信号的路由。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "latency"
-msgstr ""
+msgstr "latency"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "延迟"
-msgstr ""
+msgstr "延迟"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "Time taken for audio to pass through a system or process."
-msgstr ""
+msgstr "音频通过系统或处理环节所需的时间。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "latency compensation"
-msgstr ""
+msgstr "latency compensation"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "延迟补偿"
-msgstr ""
+msgstr "延迟补偿"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "Alignment adjustment for processing or I/O delay."
-msgstr ""
+msgstr "针对处理或 I/O 延迟的对齐调整。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "foldback"
-msgstr ""
+msgstr "foldback"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "监听"
-msgstr ""
+msgstr "监听"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "A performer’s monitor mix."
-msgstr ""
+msgstr "面向演奏者的监听混音。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "Usually “监听” in UI compounds."
-msgstr ""
+msgstr "在界面复合词中通常译为“监听”。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "cue"
-msgstr ""
+msgstr "cue"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "乐段"
-msgstr ""
+msgstr "乐段"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "A triggerable or loopable musical item in Ardour’s Cue system."
-msgstr ""
+msgstr "Ardour 乐段系统中可触发或可循环的音乐项。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "Do not confuse with a marker."
-msgstr ""
+msgstr "切勿与标记（marker）混淆。"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "transient"
-msgstr ""
+msgstr "transient"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "瞬态"
-msgstr ""
+msgstr "瞬态"
 
 #: ../../../docs/source/reference/glossary.md:8
 msgid "A short, high-energy event in an audio signal."
-msgstr ""
+msgstr "音频信号中持续时间短、能量高的事件。"
 
 #: ../../../docs/source/reference/glossary.md:27
 msgid ""
 "Add entries with enough context to disambiguate homonyms. If a translation "
 "is uncertain, leave it blank and set the status to `Needs discussion` rather"
 " than inventing a term."
-msgstr ""
+msgstr "添加条目时请提供足够的上下文以消除同形异义词的歧义。若某个译法尚不确定，请留空并将状态设为 `Needs discussion`，切勿自行生造术语。"

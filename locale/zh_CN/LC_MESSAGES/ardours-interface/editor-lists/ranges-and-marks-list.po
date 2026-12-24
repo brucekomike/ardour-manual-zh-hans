@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:1
 msgid "The Ranges and Marks Lists"
-msgstr ""
+msgstr "范围与标记列表"
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:2
 #, python-brace-format
@@ -33,11 +32,11 @@ msgid ""
 "Ranges & Marks list can be used as a single point of control for all range "
 "and location markers (including the punch and loop ranges), or as a "
 "supplement to other methods of working with them."
-msgstr ""
+msgstr "[范围与标记列表]{.dfn}是编辑器窗口右侧[编辑器列表]{.dfn}区域中的一个选项卡。如果编辑器列表区域不可见，可通过勾选 [View \\> Show Editor List]{.kbd .option} 启用。范围与标记列表可用作所有范围标记和位置标记（包括插录范围和循环范围）的统一控制点，也可作为其他操作方式的补充。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:9
 msgid "Common elements"
-msgstr ""
+msgstr "公共元素"
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:11
 #, python-brace-format
@@ -45,7 +44,7 @@ msgid ""
 "Each section has a set of [editable [clock widgets](@@editing-clocks)]{.dfn}"
 " which display the location of a marker, or the start, end, and duration "
 "times of a range, respectively."
-msgstr ""
+msgstr "每个部分都有一组[可编辑的[时钟组件](@@editing-clocks)]{.dfn}，分别显示标记的位置，或范围的开始、结束和时长。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:15
 #, python-brace-format
@@ -54,14 +53,14 @@ msgid ""
 "the current playhead position. A [Middle]{.kbd .mouse} click on any of the "
 "clocks will move the playhead to that location. Both functions are also "
 "available from the clock context menus."
-msgstr ""
+msgstr "[Use PH]{.kbd .menu} 按钮可将对应的时钟设置为当前播放头位置。[Middle]{.kbd .mouse} 单击任意时钟可将播放头移至该位置。这两项功能也可在时钟的右键菜单中使用。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:20
 msgid ""
 "Right clicking on any of the clocks brings up a context menu that allows "
 "changing of the display between Timecode, Bars:Beats, Minutes:Seconds, and "
 "Samples."
-msgstr ""
+msgstr "右键单击任意时钟会弹出上下文菜单，可在时间码、小节:拍、分:秒和采样之间切换显示格式。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:24
 #, python-brace-format
@@ -69,7 +68,7 @@ msgid ""
 "The [---]{.kbd .menu} (subtract) button in front of each user-defined range "
 "or marker in the list allows that particular item to be removed. The name "
 "fields of custom ranges and markers can be edited."
-msgstr ""
+msgstr "列表中每个用户自定义范围或标记前的 [---]{.kbd .menu}（减号）按钮可用于移除该项。自定义范围和标记的名称字段均可编辑。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:28
 #, python-brace-format
@@ -77,7 +76,7 @@ msgid ""
 "The [Hide]{.kbd .option} checkboxes make markers and ranges invisible on the"
 " respective ruler to reduce visual clutter; the markers remain active "
 "however, and can be used normally."
-msgstr ""
+msgstr "[Hide]{.kbd .option} 复选框可使标记和范围在对应标尺上不可见，以减少视觉杂乱；但这些标记仍处于活动状态，可正常使用。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:32
 #, python-brace-format
@@ -87,30 +86,30 @@ msgid ""
 "marker position relative to the current musical position expressed in bars "
 "and beats, rather than the absolute time. This will make the respective "
 "marker follow changes in the tempo map."
-msgstr ""
+msgstr "选择 [Lock]{.kbd .option} 可防止对应标记在解锁前被移动。在适用的情况下，[Glue]{.kbd .option} 可将标记位置固定为相对于当前以小节和拍表示的音乐位置，而非绝对时间。这会使对应标记随速度图的变化而移动。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:38
 msgid "At the bottom of the list are buttons to add new markers or ranges."
-msgstr ""
+msgstr "列表底部有用于添加新标记或范围的按钮。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:40
 msgid "List sections"
-msgstr ""
+msgstr "列表各部分"
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:42
 msgid "Loop/Punch Ranges"
-msgstr ""
+msgstr "循环/插录范围"
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:42
 #, python-brace-format
 msgid ""
 "This list shows the current [loop]{.dfn} and [punch]{.dfn} range settings. "
 "Since these are built-in ranges, they cannot be renamed or removed."
-msgstr ""
+msgstr "此列表显示当前的[循环]{.dfn}和[插录]{.dfn}范围设置。由于它们是内置范围，因此无法重命名或移除。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:42
 msgid "Markers (Including CD Index)"
-msgstr ""
+msgstr "标记（含 CD 索引）"
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:42
 #, python-brace-format
@@ -118,11 +117,11 @@ msgid ""
 "This section lists the session\\'s [markers]{.dfn}. By ticking [CD]{.kbd "
 ".option}, Ardour is instructed to create a [CD track index]{.dfn} from this "
 "marker, which will be included in the TOC or CUE file when exporting."
-msgstr ""
+msgstr "此部分列出会话的[标记]{.dfn}。勾选 [CD]{.kbd .option} 后，Ardour 会从该标记创建 [CD 音轨索引]{.dfn}，并在导出时包含在 TOC 或 CUE 文件中。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:42
 msgid "Ranges (Including CD Track Ranges)"
-msgstr ""
+msgstr "范围（含 CD 音轨范围）"
 
 #: ../../../docs/source/ardours-interface/editor-lists/ranges-and-marks-list.md:42
 #, python-brace-format
@@ -131,4 +130,4 @@ msgid ""
 "Ticking [CD]{.kbd .option} will convert the range to a [CD track]{.dfn}, "
 "which will again be included in exported TOC or CUE files. This is relevant "
 "for Disk-At-Once recordings that may contain audio data between tracks."
-msgstr ""
+msgstr "此列表显示[范围]{.dfn}（包括 [CD 音轨范围]{.dfn}）。勾选 [CD]{.kbd .option} 会将该范围转换为 [CD 音轨]{.dfn}，同样会包含在导出的 TOC 或 CUE 文件中。这适用于音轨之间可能包含音频数据的 Disk-At-Once 刻录。"

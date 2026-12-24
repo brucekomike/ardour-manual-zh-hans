@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/automation-nomenclature.md:1
 msgid "Automation Nomenclature"
-msgstr ""
+msgstr "自动化术语"
 
 #: ../../../docs/source/automation-nomenclature.md:9
 #, python-brace-format
@@ -39,3 +39,4 @@ msgid ""
 "continuous lines or not. [Automation states]{.dfn} govern how a given "
 "automation lane will behave during playback."
 msgstr ""
+"音轨自动化发生在一条或多条[通道]{.dfn}中。每条通道都有一个控件，用于设置与该通道关联的某个[参数]{.dfn}的数值或位置。参数是指可在音轨自动化通道上控制的项目，例如音量、声像、静音、微调等。[自动化曲线]{.dfn}通常由[控制点]{.dfn}连接而成的线条组成，位于通道边界内；它们指示 Ardour 如何随时间变化某个参数。[自动化模式]{.dfn}定义 Ardour 如何在自动化曲线的相邻控制点之间生成数值（是否用连续线条连接）。[自动化状态]{.dfn}决定给定自动化通道在播放期间的行为方式。"

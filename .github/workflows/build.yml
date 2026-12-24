@@ -41,9 +41,10 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r docs/requirements.txt
 
-      - name: Build all manual branches and languages
+      - name: Build single-version manual (latest, EN + zh_CN)
         run: |
           python scripts/build-multiversion.py \
+            --version latest \
             --output build/site \
             --base-path /ardour-manual-zh-hans
 

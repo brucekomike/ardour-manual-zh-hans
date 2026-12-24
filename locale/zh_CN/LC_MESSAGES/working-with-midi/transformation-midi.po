@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:1
 msgid "Transforming MIDI with Mathematical Operations"
-msgstr ""
+msgstr "使用数学运算变换 MIDI"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:8
 msgid ""
@@ -33,13 +32,15 @@ msgid ""
 "velocity, start time and duration of all the notes), creating arpeggios, "
 "automating tedious tasks, transposing, etc."
 msgstr ""
+"考虑到 MIDI 事件的数值本质，通过对 MIDI 区域应用数学运算来进行变换非常实用。Ardour 的 Transform "
+"工具让这类强大的变换变得十分简单，可用于人性化处理（随机化所有音符的力度、起始时间和时长）、创建琶音、自动化繁琐操作、移调等。"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:15
 #, python-brace-format
 msgid ""
 "The Transform tool is accessed by [right]{.kbd .mouse}-clicking the MIDI "
 "region \\> *name_of_the_region* \\> MIDI \\> Transform...."
-msgstr ""
+msgstr "要打开 Transform 工具，请[右键]{.kbd .mouse}单击 MIDI 区域 \\> *name_of_the_region* \\> MIDI \\> Transform....。"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:18
 #, python-brace-format
@@ -52,6 +53,9 @@ msgid ""
 " once everything is set as desired, the [Transform]{.kbd .menu} button is "
 "pressed to apply the transformation."
 msgstr ""
+"首先在 [Set]{.kbd .menu} 字段中选择要修改的属性，然后使用接下来的两个字段更改目标值。如需更多操作数，请单击 [+]{.kbd "
+".menu} 按钮创建新行。多余的行可通过单击该行右侧的 [-]{.kbd .menu} 按钮移除。最后，全部设置完成后，按下 "
+"[Transform]{.kbd .menu} 按钮应用变换。"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:26
 msgid ""
@@ -59,19 +63,19 @@ msgid ""
 "humanization, by slightly changing the velocity of each note of the region "
 "by a random number between -19 and +19 from its original velocity. So the "
 "following three operations are applied:"
-msgstr ""
+msgstr "在上图中，Transform 工具被用于添加一点人性化效果：将区域中每个音符的力度在原始力度基础上随机增减 -19 到 +19 之间的数值。因此应用了以下三项运算："
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:31
 msgid "Set velocity to this note\\'s velocity"
-msgstr ""
+msgstr "将力度设为当前音符的力度"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:32
 msgid "\\+ a random number from 1 to 20"
-msgstr ""
+msgstr "\\+ 一个 1 到 20 之间的随机数"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:33
 msgid "\\- a random number from 1 to 20"
-msgstr ""
+msgstr "\\- 一个 1 到 20 之间的随机数"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:35
 msgid ""
@@ -79,95 +83,95 @@ msgid ""
 "increased by a random number between 1 and 20, then decreased by a random "
 "number between 1 and 20. This will result in a new velocity being applied to"
 " the note, which will be the original velocity plus or minus a value \\<19."
-msgstr ""
+msgstr "每个音符都会触发一次独立计算：其力度先加上一个 1 到 20 之间的随机数，再减去一个 1 到 20 之间的随机数。最终应用于音符的新力度为原始力度加减一个小于 19 的值（\\<19）。"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:41
 msgid "The parameters that can be transformed are:"
-msgstr ""
+msgstr "可变换的参数包括："
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:43
 msgid ""
 "MIDI note number (e.g. [C2 is note number 24, C#2 is 25, etc.](@@midi-notes-"
 "ref))"
-msgstr ""
+msgstr "MIDI 音符编号（例如 [C2 为音符编号 24，C#2 为 25 等](@@midi-notes-ref)）"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:45
 msgid "MIDI velocity (the volume of the note, between 0 and 127)"
-msgstr ""
+msgstr "MIDI 力度（音符音量，范围 0 至 127）"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:46
 msgid "start time (in beats)"
-msgstr ""
+msgstr "起始时间（以拍为单位）"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:47
 msgid "length (in beats)"
-msgstr ""
+msgstr "长度（以拍为单位）"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:48
 msgid "MIDI channel"
-msgstr ""
+msgstr "MIDI 声道"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:50
 msgid "and the transformation can be based on any of the following:"
-msgstr ""
+msgstr "变换可以基于以下任意一项："
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:52
 msgid "this note\\'s"
-msgstr ""
+msgstr "当前音符的"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:53
 msgid "the previous note\\'s"
-msgstr ""
+msgstr "上一个音符的"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:54
 msgid ""
 "this note\\'s index (number of the note, i.e. the first one is 0, the second"
 " is 1, etc.)"
-msgstr ""
+msgstr "当前音符的索引（音符序号，即第一个为 0，第二个为 1，以此类推）"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:56
 msgid "exactly (for a constant value, between 1 and 127)"
-msgstr ""
+msgstr "精确值（常量值，范围 1 至 127）"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:57
 msgid ""
 "a random number from *lower* to *higher* (*lower* and *higher* being "
 "constant values between 1 and 127)"
-msgstr ""
+msgstr "从 *lower* 到 *higher* 的随机数（*lower* 和 *higher* 为 1 至 127 之间的常量值）"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:59
 msgid ""
 "equal steps from *lower* to *higher* (*lower* and *higher* being constant "
 "values between 1 and 127)"
-msgstr ""
+msgstr "从 *lower* 到 *higher* 的等步长值（*lower* 和 *higher* 为 1 至 127 之间的常量值）"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:62
 msgid "The mathematical operators are:"
-msgstr ""
+msgstr "数学运算符包括："
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:64
 msgid "\\+ (addition)"
-msgstr ""
+msgstr "\\+（加）"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:65
 msgid "\\- (subtraction)"
-msgstr ""
+msgstr "\\-（减）"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:66
 msgid "\\* (multiplication)"
-msgstr ""
+msgstr "\\*（乘）"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:67
 msgid "/ (euclidean division)"
-msgstr ""
+msgstr "/（欧几里得除法）"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:68
 msgid "mod (remainder of the euclidean division)"
-msgstr ""
+msgstr "mod（欧几里得除法的余数）"
 
 #: ../../../docs/source/working-with-midi/transformation-midi.md:70
 msgid ""
 "While the Transform tool is powerful, it is not infallible. Things like "
 "division by zero (which does nothing), using the note\\'s index and thinking"
 " that it starts at one (instead of zero), etc. can yield unexpected results."
-msgstr ""
+msgstr "虽然 Transform 工具功能强大，但并非万无一失。诸如除以零（不会执行任何操作）、误以为音符索引从 1（而非 0）开始等情况，都可能导致意外结果。"

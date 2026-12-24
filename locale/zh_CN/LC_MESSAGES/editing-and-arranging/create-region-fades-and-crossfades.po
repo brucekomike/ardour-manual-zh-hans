@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:1
 msgid "Fades and Crossfades"
-msgstr ""
+msgstr "淡化与交叉淡化"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:2
 msgid ""
@@ -30,11 +30,11 @@ msgid ""
 " short, and serves to de-click the transitions at the start and end of the "
 "region. By adjusting the regions fade length, a more gradual transition can "
 "be accomplished."
-msgstr ""
+msgstr "每个区域都有淡入和淡出。默认情况下，区域淡化非常短，用于消除区域开头和结尾过渡处的爆音。通过调整区域淡化长度，可以实现更加平缓的过渡。"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:7
 msgid "Region Fades"
-msgstr ""
+msgstr "区域淡化"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:9
 #, python-brace-format
@@ -45,10 +45,11 @@ msgid ""
 " of the grip displays the region fade cursor tip. Clicking and dragging the "
 "grip left or right in the timeline adjusts the length of the fade."
 msgstr ""
+"所有音频区域的开头和结尾都可以设置[区域淡化]{.dfn}。在对象模式下，当光标悬停在音频区域上方时，其左上角和右上角会出现手柄。将光标放在手柄顶部会显示区域淡化光标提示，单击并左右拖动该手柄即可调整淡化长度。"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:16
 msgid "Crossfades"
-msgstr ""
+msgstr "交叉淡化"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:18
 #, python-brace-format
@@ -62,6 +63,7 @@ msgid ""
 "region to fade smoothly out, while the next region fades smoothly in, like "
 "two pieces of tape that have been cut at an angle, and overlapped."
 msgstr ""
+"[交叉淡化]{.dfn}是指同一音轨上两个音频区域之间平滑过渡（混合）的行为。历史上，这是通过斜切并拼接两段模拟磁带实现的，这一概念也延续到了数字编辑中。每条音轨都是一系列声音文件（区域）的序列。如果两个区域首尾相接，就需要一种方法将它们平滑接合。交叉淡化让前一个区域平滑淡出，同时让后一个区域平滑淡入，就像斜切后重叠在一起的两段磁带。"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:28
 msgid ""
@@ -73,6 +75,7 @@ msgid ""
 " own associated crossfades at each end, and the topmost region must always "
 "crossfade down to the underlying region(s), if any."
 msgstr ""
+"但 Ardour 使用了更为精细的“分层”编辑模型，因此可以在同一位置堆叠多个区域，且不同层之间可以有任意重叠。为此，交叉淡化必须以不同的方式实现：不能假设交叉淡化只是两个区域之间的独立实体，而必须让每个区域在两端各自拥有淡化，且最顶层的区域始终向下交叉淡化至其下方的区域（如果有）。"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:37
 msgid ""
@@ -81,6 +84,7 @@ msgid ""
 " then each region is rendered on top of the one below it, with fades at the "
 "end of each region providing a crossfade to the region(s) beneath it."
 msgstr ""
+"Ardour 通过在每个区域的开头和结尾都放置交叉淡化来解决这一问题：首先渲染最底层的区域淡化，然后逐层渲染其上方的区域，并由每个区域两端的淡化提供向下层区域的交叉淡化。"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:43
 msgid ""
@@ -92,17 +96,18 @@ msgid ""
 " In this way complicated series of crossfades can be created, and then "
 "another region layered atop the others, and faded into a complicated series."
 msgstr ""
+"务必理解：区域淡化*就是*交叉淡化。当一个区域的淡化区下方有一个或多个区域时，你听到的是最顶层区域的淡出与下方区域的淡入相互镜像叠加的效果。最顶层区域的手柄可以调整向下方区域交叉淡化的长度和类型。通过这种方式，可以创建复杂的交叉淡化序列，再在其上叠加另一层区域并淡入其中。"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:52
 msgid ""
 "If a region doesn\\'t have any region(s) under it, then the region is "
 "crossfaded to silence; for convenience this is called a \\\"fade\\\" rather "
 "than a crossfade."
-msgstr ""
+msgstr "如果某个区域下方没有任何其他区域，那么该区域会交叉淡化至静音；为方便起见，这种情况通常简称为“淡化”而非交叉淡化。"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:56
 msgid "Fade Shapes"
-msgstr ""
+msgstr "淡化曲线形状"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:63
 #, python-brace-format
@@ -114,29 +119,30 @@ msgid ""
 "region fade. [Activate/Deactivate]{.kbd .menu} enables and disables the "
 "region fade."
 msgstr ""
+"要激活/停用或更改区域淡入或淡出的形状，请将光标悬停在区域淡化手柄上，直到光标提示显示正在编辑区域淡化，然后 [right]{.kbd .mouse} 单击打开上下文菜单。菜单中列出了区域淡化的各项选项，[Activate/Deactivate]{.kbd .menu} 用于启用或禁用该淡化。"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:70
 #, python-brace-format
 msgid ""
 "Ardour has a setting for the type of fade that\\'s used by default. It can "
 "be changed in the [Edit \\> Preference \\> Editor]{.kbd .menu}."
-msgstr ""
+msgstr "Ardour 提供了默认淡化类型的设置，可在 [Edit \\> Preference \\> Editor]{.kbd .menu} 中修改。"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:73
 msgid ""
 "Because each fade is also a crossfade, it has an inverse fade shape for the "
 "audio beneath the fade. It is important to know how the shapes differ, and "
 "which are most suitable for various editing tasks."
-msgstr ""
+msgstr "由于每次淡化同时也是交叉淡化，它会为下方的音频生成一个反向淡化曲线。了解不同曲线形状的差异及其最适用的编辑场景非常重要。"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:77
 msgid "The different types of fades are:"
-msgstr ""
+msgstr "不同类型的淡化包括："
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:79
 #, python-brace-format
 msgid "[Linear]{.kbd .menu}"
-msgstr ""
+msgstr "[Linear]{.kbd .menu}（线性）"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:79
 msgid ""
@@ -146,11 +152,12 @@ msgid ""
 " at the midpoint. This is the correct crossfade to use with highly-"
 "correlated signals for a smooth transition."
 msgstr ""
+"简单的线性系数衰减及其数学反函数。线性淡化在初期衰减较快，在低电平时截止更为陡峭。用作交叉淡化时，两个信号在中点处各衰减 -6 dB。这是高度相关信号实现平滑过渡时应使用的正确交叉淡化曲线。"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:79
 #, python-brace-format
 msgid "[Constant Power]{.kbd .menu}"
-msgstr ""
+msgstr "[Constant Power]{.kbd .menu}（等功率）"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:79
 msgid ""
@@ -160,11 +167,12 @@ msgid ""
 "the correct crossfade to use when splicing audio in the general "
 "(uncorrelated) case."
 msgstr ""
+"等功率曲线开始淡化较慢，随后陡峭截止。用作两个音频区域之间的交叉淡化时，两个信号对称衰减，在中点处各衰减 -3 dB。这是在一般（不相关）情况下拼接音频时应使用的正确交叉淡化曲线。"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:79
 #, python-brace-format
 msgid "[Symmetric]{.kbd .menu}"
-msgstr ""
+msgstr "[Symmetric]{.kbd .menu}（对称）"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:79
 msgid ""
@@ -175,11 +183,12 @@ msgid ""
 "volumes. This is sometimes useful when editing 2 entire music works together"
 " so that the transition is more gradual."
 msgstr ""
+"对称淡化开始较慢，随后显著衰减，临近末尾时又转为较慢的淡出。用作交叉淡化时，对称曲线不像等功率或线性曲线那样在数学上严格精确，但它在低音量处提供更缓慢的淡出。在将两段完整音乐作品编辑到一起、需要更平缓的过渡时，有时会很有用。"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:79
 #, python-brace-format
 msgid "[Slow]{.kbd .menu}"
-msgstr ""
+msgstr "[Slow]{.kbd .menu}（慢速）"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:79
 msgid ""
@@ -191,11 +200,12 @@ msgid ""
 "symmetric; so its use is limited to those cases where the user finds it "
 "appropriate."
 msgstr ""
+"慢速曲线是修正后的线性分贝淡化。起始部分更平缓，因此在接近单位增益时过渡不那么突兀；之后听起来就像把推子或旋钮极其平滑地推到静音。该形状非常适合作为通用淡出。用作交叉淡化时，其反向曲线保持等功率但因此不对称，所以仅适用于用户觉得合适的场合。"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:79
 #, python-brace-format
 msgid "[Fast]{.kbd .menu}"
-msgstr ""
+msgstr "[Fast]{.kbd .menu}（快速）"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:79
 msgid ""
@@ -205,12 +215,13 @@ msgid ""
 "constant power but is therefore non-symmetric; so its use is limited to "
 "those cases where the user finds it appropriate."
 msgstr ""
+"快速曲线是线性分贝淡化；听起来就像把推子或旋钮极其平滑地推到静音。该形状非常适合作为通用淡入。用作交叉淡化时，其反向曲线保持等功率但因此不对称，所以仅适用于用户觉得合适的场合。"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:87
 msgid ""
 "Although these fade shapes serve specific purposes, any of the shapes is "
 "usable in any situation, so the final decision is mostly an artistic choice."
-msgstr ""
+msgstr "尽管这些淡化形状各有特定用途，但在任何场合都可以使用其中任意一种，最终决定很大程度上取决于艺术选择。"
 
 #: ../../../docs/source/editing-and-arranging/create-region-fades-and-crossfades.md:91
 msgid ""
@@ -223,3 +234,4 @@ msgid ""
 "fade is vanishingly small; and the amount of effort to shorten the fade is "
 "much easier than messing with a crossfade editor dialog."
 msgstr ""
+"这些淡化曲线旨在覆盖一系列常见需求，并在设计上尽量减少曲线“斜率”的变化，从而实现无伪影的交叉淡化。有些 DAW 提供复杂的淡化编辑器，允许用参数化“样条”控制淡化曲线。虽然设计截止更快的淡化曲线听起来很有趣，但它与简单缩短淡化长度在数学上的差异微乎其微，而缩短淡化长度可比折腾交叉淡化编辑器对话框省事多了。"

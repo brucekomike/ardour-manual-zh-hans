@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/editing-and-arranging/strip-silence-from-audio-regions.md:1
 msgid "Strip Silence from Audio Regions"
-msgstr ""
+msgstr "去除音频区域中的静音"
 
 #: ../../../docs/source/editing-and-arranging/strip-silence-from-audio-regions.md:2
 msgid ""
@@ -30,10 +30,11 @@ msgid ""
 "window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/strip-"
 "silence-window.png)"
 msgstr ""
+"![Strip Silence 窗口](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/strip-silence-window.png)"
 
 #: ../../../docs/source/editing-and-arranging/strip-silence-from-audio-regions.md:2
 msgid "The Strip Silence window"
-msgstr ""
+msgstr "Strip Silence 窗口"
 
 #: ../../../docs/source/editing-and-arranging/strip-silence-from-audio-regions.md:4
 #, python-brace-format
@@ -44,6 +45,7 @@ msgid ""
 " threshold parameter. The edit applies to all selected regions, allowing "
 "batch processing."
 msgstr ""
+"[Strip Silence]{.dfn} 工具可以移除一个或多个区域中低于用户定义静音阈值的部分。它*不会*销毁底层音频，而是根据静音阈值参数对区域进行裁剪。该编辑会应用到所有选中的区域，支持批量处理。"
 
 #: ../../../docs/source/editing-and-arranging/strip-silence-from-audio-regions.md:10
 #, python-brace-format
@@ -52,11 +54,12 @@ msgid ""
 "Silence]{.kbd .menu} menu or [[right]{.kbd .mouse} click on a region \\> "
 "*Name_Of_The_Region* \\> Edit \\> Strip Silence]{.kbd .menu}is made of:"
 msgstr ""
+"该窗口可通过 [Region \\> Edit \\> Strip Silence]{.kbd .menu} 菜单或 [[right]{.kbd .mouse} click on a region \\> *Name_Of_The_Region* \\> Edit \\> Strip Silence]{.kbd .menu} 打开，包含以下部分："
 
 #: ../../../docs/source/editing-and-arranging/strip-silence-from-audio-regions.md:14
 #, python-brace-format
 msgid "[Threshold]{.dfn}"
-msgstr ""
+msgstr "[Threshold]{.dfn}（阈值）"
 
 #: ../../../docs/source/editing-and-arranging/strip-silence-from-audio-regions.md:14
 #, python-brace-format
@@ -64,49 +67,50 @@ msgid ""
 "The audio level under which the audio is considered silent (in [dBFS]{.abbr "
 "title=\"Decibels relative to Full Scale\"})"
 msgstr ""
+"低于该值即被判定为静音的音频电平（单位为 [dBFS]{.abbr title=\"Decibels relative to Full Scale\"}）"
 
 #: ../../../docs/source/editing-and-arranging/strip-silence-from-audio-regions.md:14
 #, python-brace-format
 msgid "[Minimum length]{.dfn}"
-msgstr ""
+msgstr "[Minimum length]{.dfn}（最小长度）"
 
 #: ../../../docs/source/editing-and-arranging/strip-silence-from-audio-regions.md:14
 msgid ""
 "A minimum number of samples for Ardour to create a split. Under this number,"
 " the region won\\'t be sliced"
-msgstr ""
+msgstr "Ardour 执行分割所需的最小采样数；低于该采样数时区域不会被切开"
 
 #: ../../../docs/source/editing-and-arranging/strip-silence-from-audio-regions.md:14
 #, python-brace-format
 msgid "[Fade length]{.dfn}"
-msgstr ""
+msgstr "[Fade length]{.dfn}（淡化长度）"
 
 #: ../../../docs/source/editing-and-arranging/strip-silence-from-audio-regions.md:14
 msgid ""
 "Ardour adds fades, both in and out, to the trimmed regions, to the created "
 "region (so the sliced regions are longer by both the in and out fades "
 "duration, expressed in samples)"
-msgstr ""
+msgstr "Ardour 会为裁剪后生成的新区域添加淡入和淡出（因此切分后的区域会比有效内容多出淡入和淡出两段时长，以采样为单位）"
 
 #: ../../../docs/source/editing-and-arranging/strip-silence-from-audio-regions.md:14
 msgid "A progress bar"
-msgstr ""
+msgstr "进度条"
 
 #: ../../../docs/source/editing-and-arranging/strip-silence-from-audio-regions.md:14
 msgid ""
 "showing the time Ardour takes to compute the trimming based on the current "
 "parameters"
-msgstr ""
+msgstr "显示 Ardour 根据当前参数计算裁剪所需的时间"
 
 #: ../../../docs/source/editing-and-arranging/strip-silence-from-audio-regions.md:21
 msgid ""
 "Changing any parameter in the window is reflected in the main editor: the "
 "silent segments are highlighted and the number and durations of the shortest"
 " segments is displayed, helping fine-tune the parameters."
-msgstr ""
+msgstr "在窗口中更改任意参数都会实时反映在主编辑器中：静音片段会被高亮显示，同时显示最短片段的数量和持续时长，方便微调参数。"
 
 #: ../../../docs/source/editing-and-arranging/strip-silence-from-audio-regions.md:34
 msgid ""
 "The minimum length for silence can be useful when editing very percussive "
 "material and just needing to automatically trim the ends of a region."
-msgstr ""
+msgstr "在编辑打击乐等强瞬态素材、只需要自动修剪区域两端静音时，静音最小长度设置非常实用。"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/automation-states.md:1
 msgid "Automation States"
-msgstr ""
+msgstr "自动化状态"
 
 #: ../../../docs/source/automation-states.md:2
 #, python-brace-format
@@ -32,6 +32,7 @@ msgid ""
 "[Play]{.kbd .menu}, [Write]{.kbd .menu}, [Touch]{.kbd .menu}, and "
 "[Latch]{.kbd .menu}."
 msgstr ""
+"要理解 Ardour 中的自动化如何工作，需要了解五种自动化状态：[Manual]{.kbd .menu}、[Play]{.kbd .menu}、[Write]{.kbd .menu}、[Touch]{.kbd .menu} 和 [Latch]{.kbd .menu}。"
 
 #: ../../../docs/source/automation-states.md:12
 #, python-brace-format
@@ -41,13 +42,14 @@ msgid ""
 " level that is manually set for controlling the lane\\'s parameter will "
 "persist during playback like normal."
 msgstr ""
+"[Manual]{.kbd .menu} 状态基本类似于处理器的旁通开关。只要自动化通道处于此状态，它就不会生效，手动为该通道参数设置的任何电平都会在播放期间像平时一样保持。"
 
 #: ../../../docs/source/automation-states.md:17
 #, python-brace-format
 msgid ""
 "In Ardour, every track and processor parameter is initially set to "
 "[Manual]{.kbd .menu} state."
-msgstr ""
+msgstr "在 Ardour 中，每条音轨和每个处理器参数初始都设置为 [Manual]{.kbd .menu} 状态。"
 
 #: ../../../docs/source/automation-states.md:20
 #, python-brace-format
@@ -58,6 +60,7 @@ msgid ""
 "*unresponsive to manual input* and will move automatically in accord with "
 "the lane\\'s automation curve during playback."
 msgstr ""
+"[Play]{.kbd .menu} 状态指示 Ardour *在播放期间*使用该自动化通道中的自动化曲线来控制对应参数的电平。通常用于设置该参数的控件将*不响应手动输入*，并会在播放期间按通道的自动化曲线自动移动。"
 
 #: ../../../docs/source/automation-states.md:26
 #, python-brace-format
@@ -69,6 +72,7 @@ msgid ""
 " As this might be sometimes dangerous, this state is automatically changed "
 "to [Touch]{.kbd .menu} state when playing is stopped."
 msgstr ""
+"[Write]{.kbd .menu} 状态允许在播放期间持续、动态地调整控件；所有调整都会写入该控件所在的通道。这会定义播放区间内的自动化曲线，并覆盖被操作通道中已有的任何自动化曲线。由于这有时可能存在风险，停止播放时该状态会自动切换为 [Touch]{.kbd .menu} 状态。"
 
 #: ../../../docs/source/automation-states.md:34
 #, python-brace-format
@@ -79,6 +83,7 @@ msgid ""
 "automation curve that are desired to be changed, while leaving the rest "
 "unchanged."
 msgstr ""
+"[Touch]{.kbd .menu} 状态与 [Write]{.kbd .menu} 状态类似，区别在于它只在控件发生改变时才覆盖自动化曲线的对应部分。这样就可以只修改自动化曲线中想要改变的部分，而保持其余部分不变。"
 
 #: ../../../docs/source/automation-states.md:40
 #, python-brace-format
@@ -91,3 +96,4 @@ msgid ""
 "a device incapable of sending messages to indicate the start and end of the "
 "\\\"touch\\\"."
 msgstr ""
+"[Latch]{.kbd .menu} 状态与 [Touch]{.kbd .menu} 状态类似，在会话播放期间控件发生改变时同样会修改自动化。但此外，它会一直用最后一次修改的数值覆盖自动化曲线，直到停止播放。当用户希望获得类似 Touch 的行为，但使用的设备无法发送表示“触摸”开始和结束的消息时，Latch 状态也很有用。"

@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,69 +21,69 @@ msgstr ""
 
 #: ../../../docs/source/cue/cue-editing.md:1
 msgid "Editing Cues"
-msgstr ""
+msgstr "编辑乐段"
 
 #: ../../../docs/source/cue/cue-editing.md:2
 msgid ""
 "You can edit pre-loaded or recorded clips in trigger slots directly on the "
 "Cue page. Simply click on a clip to open clip properties and the editor in "
 "the bottom pane."
-msgstr ""
+msgstr "可以直接在乐段页编辑预载入或已录制到触发槽位中的剪辑。只需单击剪辑即可在底部窗格打开剪辑属性和编辑器。"
 
 #: ../../../docs/source/cue/cue-editing.md:6
 msgid ""
 "The editor interface is largely the same as in the [region editor](@@region-"
 "editor) on the Editor page and the separate [pianoroll window](@@pianoroll-"
 "window)."
-msgstr ""
+msgstr "编辑器界面与编辑器页中的[区域编辑器](@@region-editor)以及独立的[钢琴卷帘窗](@@pianoroll-window)大体相同。"
 
 #: ../../../docs/source/cue/cue-editing.md:16
 msgid "The main areas are:"
-msgstr ""
+msgstr "主要区域包括："
 
 #: ../../../docs/source/cue/cue-editing.md:18
 msgid ""
 "Editor toolbar, with view options, editing mode selection, and other "
 "controls."
-msgstr ""
+msgstr "编辑器工具栏，包含视图选项、编辑模式选择和其他控件。"
 
 #: ../../../docs/source/cue/cue-editing.md:20
 msgid ""
 "Zoom control on the left that sets how many octaves you see at once and "
 "which ones."
-msgstr ""
+msgstr "左侧的缩放控件，用于设置同时显示多少个八度以及显示哪几个八度。"
 
 #: ../../../docs/source/cue/cue-editing.md:22
 msgid "The main pianoroll area that displays notes."
-msgstr ""
+msgstr "显示音符的主钢琴卷帘区域。"
 
 #: ../../../docs/source/cue/cue-editing.md:23
 msgid "The automation editing area below."
-msgstr ""
+msgstr "下方的自动化编辑区域。"
 
 #: ../../../docs/source/cue/cue-editing.md:25
 msgid "Editing notes"
-msgstr ""
+msgstr "编辑音符"
 
 #: ../../../docs/source/cue/cue-editing.md:27
 msgid "There are two available editing modes: Draw and Edit."
-msgstr ""
+msgstr "有两种可用的编辑模式：Draw（绘制）和 Edit（编辑）。"
 
 #: ../../../docs/source/cue/cue-editing.md:29
 msgid "With the Draw mode, you can:"
-msgstr ""
+msgstr "在 Draw 模式下，你可以："
 
 #: ../../../docs/source/cue/cue-editing.md:31
 msgid ""
 "Add new notes with predefined length by setting the length in the editor "
 "toolbar and single-clicking on the timeline."
-msgstr ""
+msgstr "通过在编辑器工具栏中设置长度并在时间线上单击，添加预设长度的新音符。"
 
 #: ../../../docs/source/cue/cue-editing.md:33
 msgid ""
 "Draw notes with custom length by clicking on the timeline and dragging to "
 "the right."
-msgstr ""
+msgstr "通过在时间线上单击并向右拖动，绘制自定义长度的音符。"
 
 #: ../../../docs/source/cue/cue-editing.md:35
 #, python-brace-format
@@ -92,62 +91,62 @@ msgid ""
 "Brush notes by pressing [Shift]{.kbd}, clicking, and dragging to the right. "
 "New notes will be painted at an interval defined by global quantization, "
 "with the length defined in the editor toolbar."
-msgstr ""
+msgstr "按住 [Shift]{.kbd} 并单击向右拖动以刷绘音符。新音符会按全局量化定义的间隔、并使用编辑器工具栏中定义的长度进行绘制。"
 
 #: ../../../docs/source/cue/cue-editing.md:39
 msgid ""
 "See this [chapter](@@add-new-notes#add-new-notes-using-the-mouse) for "
 "details on adding MIDI notes."
-msgstr ""
+msgstr "有关添加 MIDI 音符的详细信息，请参阅[本章](@@add-new-notes#add-new-notes-using-the-mouse)。"
 
 #: ../../../docs/source/cue/cue-editing.md:42
 msgid "With the Edit mode, you can:"
-msgstr ""
+msgstr "在 Edit 模式下，你可以："
 
 #: ../../../docs/source/cue/cue-editing.md:44
 msgid "Select multiple notes:"
-msgstr ""
+msgstr "选择多个音符："
 
 #: ../../../docs/source/cue/cue-editing.md:45
 #, python-brace-format
 msgid "with [Ctrl]{.kbd} for any separate notes you click;"
-msgstr ""
+msgstr "使用 [Ctrl]{.kbd} 单击选择任意不相邻的音符；"
 
 #: ../../../docs/source/cue/cue-editing.md:46
 #, python-brace-format
 msgid ""
 "with [Shift]{.kbd} for all notes between the currently selected note and the"
 " clicked-on note;"
-msgstr ""
+msgstr "使用 [Shift]{.kbd} 选择当前所选音符与所单击音符之间的所有音符；"
 
 #: ../../../docs/source/cue/cue-editing.md:48
 msgid ""
 "with rubberband selection cue by clicking on an empty area and dragging "
 "towards notes."
-msgstr ""
+msgstr "在空白区域单击并向音符方向拖动以框选。"
 
 #: ../../../docs/source/cue/cue-editing.md:50
 msgid ""
 "Move notes by selecting them, then clicking on their middle parts and "
 "dragging up/down or left/right."
-msgstr ""
+msgstr "选中音符后，单击其中部并上下或左右拖动即可移动音符。"
 
 #: ../../../docs/source/cue/cue-editing.md:52
 msgid ""
 "Trim and extend notes by pointing at their left/right sides, clicking, and "
 "dragging the edges."
-msgstr ""
+msgstr "将指针移到音符左侧/右侧，单击并拖动边缘即可裁剪或延长音符。"
 
 #: ../../../docs/source/cue/cue-editing.md:54
 #, python-brace-format
 msgid ""
 "Split and join notes using [S]{.kbd} and [J]{.kbd} shortcuts. [See this "
 "chapter](@@note-splitting-joining) for more information."
-msgstr ""
+msgstr "使用 [S]{.kbd} 和 [J]{.kbd} 快捷键拆分与合并音符。详情请参阅[本章](@@note-splitting-joining)。"
 
 #: ../../../docs/source/cue/cue-editing.md:57
 msgid "Editing automation"
-msgstr ""
+msgstr "编辑自动化"
 
 #: ../../../docs/source/cue/cue-editing.md:59
 msgid ""
@@ -155,6 +154,7 @@ msgid ""
 "in the Edit mode. Please refer to [this chapter](@@track-automation) for "
 "details on editing workflows and methods."
 msgstr ""
+"你可以在 Draw 模式下创建新自动化，在 Edit 模式下编辑已有自动化。有关编辑工作流和方法，请参阅[本章](@@track-automation)。"
 
 #: ../../../docs/source/cue/cue-editing.md:64
 msgid ""
@@ -162,15 +162,16 @@ msgid ""
 "disabled by default. Clicking on any of the available controller options "
 "(Velocity, Bender, Pressure, Modulation) enables it."
 msgstr ""
+"自动化编辑区域用于显示音符力度和控制器，默认处于禁用状态。单击任一可用控制器选项（Velocity、Bender、Pressure、Modulation）即可启用。"
 
 #: ../../../docs/source/cue/cue-editing.md:68
 msgid ""
 "To enable or disable an automation lane, click on the small LED indicator to"
 " the left of its name on the bottom toolbar."
-msgstr ""
+msgstr "要启用或禁用自动化通道，请单击底部工具栏上其名称左侧的小型 LED 指示灯。"
 
 #: ../../../docs/source/cue/cue-editing.md:71
 msgid ""
 "The area can display data from multiple controllers, overlaid on top of each"
 " other, but only one automation lane is editable at the time."
-msgstr ""
+msgstr "该区域可以叠加显示多个控制器的数据，但同一时间只能编辑一条自动化通道。"

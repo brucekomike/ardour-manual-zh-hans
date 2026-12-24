@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:1
 msgid "Personal Monitoring Control"
-msgstr ""
+msgstr "个人监听控制"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:2
 msgid ""
@@ -32,10 +32,12 @@ msgid ""
 "added Foldback buses for this purpose and these commands work directly for "
 "those."
 msgstr ""
+"个人监听可让演奏者使用智能手机调整自己的舞台返听音箱或入耳式监听混音。Ardour 5.6 增加了用于辅助总线（aux bus）的 OSC 命令；Ard"
+"our 6.0 专门引入了监听总线（Foldback bus），这些命令可直接用于监听总线。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:8
 msgid "Setup"
-msgstr ""
+msgstr "设置"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:10
 #, python-brace-format
@@ -44,18 +46,20 @@ msgid ""
 "section](@@foldback-strip)) or using the [/cue/new_bus]{.kbd .osc} OSC "
 "command."
 msgstr ""
+"可以通过 GUI 添加监听总线（参见 [监听区](@@foldback-strip)），或使用 [/cue/new_bus]{.kbd .osc} OS"
+"C 命令创建。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:14
 msgid ""
 "Create a bus for each performer who will have personal monitoring. A good "
 "practice is to name the bus with the performers name."
-msgstr ""
+msgstr "为每位需要个人监听的演奏者创建一条监听总线。良好的做法是以演奏者的名字命名总线。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:16
 msgid ""
 "Connect the output of that bus to one of the audio interface\\'s playback "
 "ports that is not otherwise used."
-msgstr ""
+msgstr "将该总线的输出连接到音频接口上一个未被其他用途占用的播放端口。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:18
 msgid ""
@@ -65,34 +69,36 @@ msgid ""
 "bus, adding the foldback send to that bus may make more sense than adding "
 "ten drum channels for example."
 msgstr ""
+"在演奏者需要听到的每条声道上添加一个监听发送（foldback send）。许多演奏者只需要混合三四个声源；如果演奏者需要听一组已经合并到某条总线中的输"
+"入，例如十条鼓声道，直接在该总线上添加监听发送会更合理。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:23
 msgid ""
 "If the performer wishes to hear effects in their monitor, an extra send from"
 " the effects bus or a plugin can be added in line in the foldback bus "
 "itself. Foldback sends are always just before the Fader."
-msgstr ""
+msgstr "如果演奏者希望在监听中听到效果，可以从效果总线额外发送，或在监听总线本身上插入插件。监听发送始终位于推子之前。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:27
 msgid "This gives stage or studio monitoring for the performer."
-msgstr ""
+msgstr "这样即可为演奏者提供舞台或录音棚监听。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:29
 msgid "The OSC commands and feedback for personal monitoring"
-msgstr ""
+msgstr "用于个人监听的 OSC 命令与反馈"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:31
 msgid ""
 "All of the personal monitoring commands and feedback start with a */cue*. It"
 " is expected that a surface used as a personal monitor control will use only"
 " */cue* commands."
-msgstr ""
+msgstr "所有个人监听命令和反馈均以 */cue* 开头。通常用作个人监听控制器的控制面只需使用 */cue* 命令。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:35
 msgid ""
 "There is one OSC command apart from the `/cue` commands: "
 "[`/select/add_fldbck_send`](#select-fldbck)"
-msgstr ""
+msgstr "除 `/cue` 命令外，还有一条相关 OSC 命令：[`/select/add_fldbck_send`](#select-fldbck)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:38
 msgid ""
@@ -102,13 +108,15 @@ msgid ""
 " easy to use controller that fits on most phones while still being "
 "controllable even with big fingers might look like:"
 msgstr ""
+"大多数手机 OSC 应用（TouchOSC、Control）都需要手动设置端口。命令数量通常多于实际需要；例如使用发送启用开关，可能会浪费时间排查为什么"
+"某个发送没有声音。一个在手机上易于操作、手指较粗也能精准控制的布局通常包括："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:51
 msgid ""
 "Ardour is not limited to talking to one personal monitor controller at a "
 "time, but is able to deal with many simultaneously, each controlling its own"
 " foldback bus."
-msgstr ""
+msgstr "Ardour 并非只能同时连接一个个人监听控制器，而是可以同时处理多个控制器，各自控制自己的监听总线。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:55
 msgid ""
@@ -117,67 +125,69 @@ msgid ""
 "*/cue/send/fader/2* to set the level. It is considered that most surfaces "
 "used for this will only be able to handle one parameter."
 msgstr ""
+"所有发送控件和反馈都在 OSC 路径中内联包含发送 ID（1 到 n）。因此第二个发送调节电平的路径是 */cue/send/fader/2*。这样设计"
+"是因为大多数用于此场景的控制面只能处理单个参数。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:60
 msgid "Commands"
-msgstr ""
+msgstr "命令"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:62
 #, python-brace-format
 msgid "[/cue/connect]{.kbd .osc}"
-msgstr ""
+msgstr "[/cue/connect]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:62
 msgid "Returns a list of foldback busses and connects to the first."
-msgstr ""
+msgstr "返回监听总线列表并连接到第一条。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:62
 #, python-brace-format
 msgid "[/cue/bus *index*]{.kbd .osc}"
-msgstr ""
+msgstr "[/cue/bus *index*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:65
 msgid ""
 "where *index* is an integer or float which is the foldback bus number this "
 "surface will use."
-msgstr ""
+msgstr "其中 *index* 是整数或浮点数，表示此控制面将使用的监听总线编号。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:65
 #, python-brace-format
 msgid "[/cue/next_bus]{.kbd .osc}"
-msgstr ""
+msgstr "[/cue/next_bus]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:65
 msgid "Sets the the foldback bus to one bus higher."
-msgstr ""
+msgstr "切换到下一条监听总线。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:65
 #, python-brace-format
 msgid "[/cue/previous_bus]{.kbd .osc}"
-msgstr ""
+msgstr "[/cue/previous_bus]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:65
 msgid ""
 "Sets the foldback bus to one bus lower. This can also be used as a "
 "\\\"connect\\\" button to save space in a phone layout."
-msgstr ""
+msgstr "切换到上一条监听总线。在手机布局中也可以兼作\\\"连接\\\"按钮以节省空间。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:65
 #, python-brace-format
 msgid "[/cue/connect_output *output*]{.kbd .osc}"
-msgstr ""
+msgstr "[/cue/connect_output *output*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:68
 msgid ""
 "where *output* is a string that is the name of an output port or the number "
 "of the output port if the port is a system:playback port to connect the "
 "foldback bus to."
-msgstr ""
+msgstr "其中 *output* 是字符串，表示要将监听总线连接到的输出端口名称；如果是 system:playback 端口，也可以直接填端口号。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:68
 #, python-brace-format
 msgid "[/cue/new_bus *name* *l-output* *r-output*]{.kbd .osc}"
-msgstr ""
+msgstr "[/cue/new_bus *name* *l-output* *r-output*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:69
 msgid ""
@@ -186,150 +196,152 @@ msgid ""
 "present) will make the new foldback bus stereo and connect the right output "
 "port to the named port. All parameters are string type."
 msgstr ""
+"其中 *name* 是新监听总线的名称字符串；*l-output*（可选）是要连接的输出端口名；若提供 *r-output*，则会创建立体声监听总线并将"
+"右输出端口连接到指定端口。所有参数均为字符串类型。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:69
 #, python-brace-format
 msgid "[/cue/new_send *strip*]{.kbd .osc}"
-msgstr ""
+msgstr "[/cue/new_send *strip*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:70
 msgid ""
 "where *strip* is a string with the name of the strip to add a foldback send "
 "to that sends to the current foldback bus."
-msgstr ""
+msgstr "其中 *strip* 是声道条名称字符串，会在该声道条上添加一个发送到当前监听总线的监听发送。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:70
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:81
 #, python-brace-format
 msgid "[/cue/fader *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/cue/fader *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:71
 msgid ""
 "where *position* is a float for the position of the fader between 0.0 and "
 "1.0."
-msgstr ""
+msgstr "其中 *position* 是 0.0 到 1.0 之间的浮点数，表示推子位置。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:71
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:82
 #, python-brace-format
 msgid "[/cue/mute *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/cue/mute *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:72
 msgid ""
 "where *state* is a float of 0.0 for mute off and 1.0 for the foldback bus "
 "mute on."
-msgstr ""
+msgstr "其中 *state* 是浮点数：0.0 表示取消静音，1.0 表示监听总线静音。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:72
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:85
 #, python-brace-format
 msgid "[/cue/send/fader/*id* *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/cue/send/fader/*id* *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:73
 msgid ""
 "where *position* is a float for the position of the send fader between 0.0 "
 "and 1.0."
-msgstr ""
+msgstr "其中 *position* 是 0.0 到 1.0 之间的浮点数，表示发送推子位置。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:73
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:86
 #, python-brace-format
 msgid "[/cue/send/enable/*id* *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/cue/send/enable/*id* *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:74
 msgid "where *state* is a float of 0.0 for disable and 1.0 for enable."
-msgstr ""
+msgstr "其中 *state* 是浮点数：0.0 表示禁用，1.0 表示启用。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:76
 msgid "Feedback"
-msgstr ""
+msgstr "反馈"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:78
 #, python-brace-format
 msgid "[/cue/name *name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/cue/name *name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:80
 msgid ""
 "where *name* is a string that is the name of the currently selected foldback"
 " bus."
-msgstr ""
+msgstr "其中 *name* 是当前选中监听总线的名称字符串。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:80
 #, python-brace-format
 msgid "[/cue/name/*id* *name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/cue/name/*id* *name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:81
 msgid ""
 "where *name* is a string that is the name of the foldback bus that *id* "
 "belongs to."
-msgstr ""
+msgstr "其中 *name* 是 *id* 所属监听总线的名称字符串。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:82
 msgid ""
 "where *position* is a float from 0.0 to 1.0 that shows the fader position "
 "for the selected foldback bus."
-msgstr ""
+msgstr "其中 *position* 是 0.0 到 1.0 之间的浮点数，显示选中监听总线的推子位置。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:83
 msgid ""
 "where *state* is a float of 0.0 or 1.0 that shows the state of the mute for "
 "the selected foldback bus."
-msgstr ""
+msgstr "其中 *state* 是 0.0 或 1.0 的浮点数，显示选中监听总线的静音状态。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:83
 #, python-brace-format
 msgid "[/cue/signal *activity*]{.kbd .osc}"
-msgstr ""
+msgstr "[/cue/signal *activity*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:84
 msgid ""
 "where *activity* is a float of 0.0 or 1.0 that shows audio activity for the "
 "selected foldback bus."
-msgstr ""
+msgstr "其中 *activity* 是 0.0 或 1.0 的浮点数，显示选中监听总线的音频活动状态。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:84
 #, python-brace-format
 msgid "[/cue/send/name/*id* *name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/cue/send/name/*id* *name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:85
 msgid ""
 "where *name* is a string that is the name of the channel that send *id* "
 "belongs to."
-msgstr ""
+msgstr "其中 *name* 是发送 *id* 所属声道的名称字符串。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:86
 msgid ""
 "where *position* is a float from 0.0 to 1.0 that is the position for the "
 "fader for the send that *id* belongs to."
-msgstr ""
+msgstr "其中 *position* 是 0.0 到 1.0 之间的浮点数，表示发送 *id* 的推子位置。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:87
 msgid ""
 "where *state* is a float of 0.0 or 1.0 that is the state of the enable for "
 "the send that *id* belongs to."
-msgstr ""
+msgstr "其中 *state* 是 0.0 或 1.0 的浮点数，表示发送 *id* 的启用状态。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:89
 msgid ""
 "While a fader is being adjusted, the corresponding */\\*/name* text will "
 "give the level in db."
-msgstr ""
+msgstr "调整推子时，对应的 */\\*/name* 文本会以 dB 显示电平值。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:92
 msgid "Setting up a Foldback bus from a selected strip"
-msgstr ""
+msgstr "从所选声道条创建监听总线"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:93
 #, python-brace-format
 msgid "{#select-fldbck}"
-msgstr ""
+msgstr "{#select-fldbck}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-personal-monitoring.md:95
 #, python-brace-format
@@ -341,3 +353,6 @@ msgid ""
 " selected or expanded strip that feeds that bus. If there is no strip of "
 "that name, one will be created."
 msgstr ""
+"所选或扩展的声道条可以使用 [/select/add_fldbck_send *name*]{.kbd .osc} 同时创建监听发送和监听总线，其中 *"
+"name* 是目标监听总线的名称字符串。如果该名称匹配现有监听总线，则会在所选或扩展声道条上添加发送到该总线的监听发送；如果不存在同名总线，则会先创建一"
+"条。"

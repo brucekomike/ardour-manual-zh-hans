@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/troubleshooting/plugin-dsp-load.md:1
 msgid "Plugin DSP Load"
-msgstr ""
+msgstr "插件 DSP 负载"
 
 #: ../../../docs/source/troubleshooting/plugin-dsp-load.md:2
 #, python-brace-format
@@ -32,6 +32,7 @@ msgid ""
 "clicks and pops in the output, but you aren\\'t quire sure which ones are "
 "causing this exactly or you do know, but you need actual stats."
 msgstr ""
+"当某些插件处理缓冲区需要占用过多 CPU 时间，导致输出中出现可闻的咔嗒声和爆音，而你不确定究竟是哪个插件引起（或虽已知晓但需要实际统计数据）时，[插件 DSP 负载]{.dfn}窗口会非常有帮助。"
 
 #: ../../../docs/source/troubleshooting/plugin-dsp-load.md:13
 msgid ""
@@ -41,13 +42,14 @@ msgid ""
 "red for too much CPU time required --- gives you a good overview of what\\'s"
 " going on in the session."
 msgstr ""
+"对于每个正在使用的插件，窗口都会显示一张图表和数值数据，反映其最小、最大和平均 CPU 耗时以及标准差。结合简洁的颜色编码——绿色表示 CPU 耗时处于安全范围，红色表示占用过高——你可以清晰了解会话当前的负载情况。"
 
 #: ../../../docs/source/troubleshooting/plugin-dsp-load.md:25
 msgid ""
 "The Plugin DSP Load window has basic sorting options: by worst-case load or "
 "by average load. This helps easily locating the worst offenders. You can "
 "also click to reset all stats."
-msgstr ""
+msgstr "插件 DSP 负载窗口提供基本的排序选项：按最坏情况负载排序或按平均负载排序，方便快速定位开销最大的插件。你也可以点击按钮重置所有统计数据。"
 
 #: ../../../docs/source/troubleshooting/plugin-dsp-load.md:29
 msgid ""
@@ -55,10 +57,10 @@ msgid ""
 "whether you want to replace a plugin with a less resource-hungry one, freeze"
 " a track, or report a potential bug to the plugin\\'s developer and wait for"
 " an update."
-msgstr ""
+msgstr "你可以根据插件 DSP 负载窗口提供的数据来决定是否将某个插件替换为资源占用更低的插件、冻结音轨，或者向插件开发者报告潜在问题并等待更新。"
 
 #: ../../../docs/source/troubleshooting/plugin-dsp-load.md:34
 msgid ""
 "It\\'s worth noting that certain type of plugins, like convolution reverbs "
 "and guitar amp simulators, tend to consume more resources."
-msgstr ""
+msgstr "需要注意的是，某些类型的插件（如卷积混响和吉他音箱模拟器）往往会消耗更多资源。"

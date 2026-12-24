@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,87 +21,87 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:1
 msgid "The Help Menu"
-msgstr ""
+msgstr "Help 菜单"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:2
 #, python-brace-format
 msgid "The [Help]{.dfn} Menu gives access to useful information about Ardour."
-msgstr ""
+msgstr "[Help]{.dfn} 菜单提供有关 Ardour 的实用信息。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:4
 msgid "□ About"
-msgstr ""
+msgstr "□ About"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:4
 #, python-brace-format
 msgid ""
 "Shows the [About Ardour]{.kbd .menu} window, which contains information "
 "about the version, config, authors, and license of Ardour"
-msgstr ""
+msgstr "显示 [About Ardour]{.kbd .menu} 窗口，其中包含 Ardour 的版本、配置、作者和许可证信息"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:4
 msgid "Chat"
-msgstr ""
+msgstr "Chat"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:4
 msgid ""
 "This is a shortcut to the webchat version of the Freenode IRC channel of "
 "Ardour, where the developers meet, and questions can be asked if the Manual "
 "is not enough"
-msgstr ""
+msgstr "指向 Ardour 的 Freenode IRC 频道网页聊天版本的快捷方式，开发者在此交流，手册不足以解答问题时可前往提问"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:4
 msgid "Tutorial"
-msgstr ""
+msgstr "Tutorial"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:4
 msgid "Link to a FLOSSManual guide to Ardour"
-msgstr ""
+msgstr "指向 Ardour 的 FLOSSManual 指南的链接"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:4
 msgid "Reference"
-msgstr ""
+msgstr "Reference"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:4
 msgid "Link to this manual, hosted on ardour.org"
-msgstr ""
+msgstr "指向本手册（托管于 ardour.org）的链接"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:9
 msgid "User Forums"
-msgstr ""
+msgstr "User Forums"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:9
 msgid "Link to ardour.org\\'s user forum"
-msgstr ""
+msgstr "指向 ardour.org 用户论坛的链接"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:10
 msgid "How to Report a Bug"
-msgstr ""
+msgstr "How to Report a Bug"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:10
 msgid "Link to an helping page about reporting bugs"
-msgstr ""
+msgstr "指向有关如何报告错误（Bug）的帮助页面的链接"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:10
 msgid "Report a Bug"
-msgstr ""
+msgstr "Report a Bug"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:10
 msgid "Link to Ardour\\'s Mantis bugtracker"
-msgstr ""
+msgstr "指向 Ardour 的 Mantis 错误追踪系统的链接"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:10
 msgid "Website"
-msgstr ""
+msgstr "Website"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:10
 msgid "Link to Ardour\\'s main and official website"
-msgstr ""
+msgstr "指向 Ardour 官方网站主页的链接"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:10
 msgid "Development"
-msgstr ""
+msgstr "Development"
 
 #: ../../../docs/source/ardours-interface/main-menu/Help-menu.md:10
 msgid "Link to the developers\\' part of the official website"
-msgstr ""
+msgstr "指向官方网站开发者区域的链接"

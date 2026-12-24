@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:1
 msgid "Plugin Selector"
-msgstr ""
+msgstr "插件选择器"
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:2
 #, python-brace-format
@@ -34,17 +33,18 @@ msgid ""
 "Plugin \\> Plugin Selector...]{.kbd .menu} from the [Processor Box]{.dfn} "
 "context menu."
 msgstr ""
+"[插件选择器]{.dfn}有两个用途：主要用于控制插件的显示状态，也可用于查找插件并将其插入到[处理器框](@@processor-box)中。在[处理器框]{.dfn}中双击，或从其右键菜单选择 [New Plugin \\> Plugin Selector...]{.kbd .menu} 即可打开。"
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:9
 msgid ""
 "Displayed for each plugin is the status (favorite, hidden), name, tags, "
 "creator (author), type, and the number of audio and MIDI connections. The "
 "plugins can be sorted by clicking on a column header."
-msgstr ""
+msgstr "每个插件都会显示状态（收藏、隐藏）、名称、标签、创建者（作者）、类型以及音频和 MIDI 连接数量。单击列标题可对插件排序。"
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:19
 msgid "Plugin Display Status"
-msgstr ""
+msgstr "插件显示状态"
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:21
 #, python-brace-format
@@ -58,31 +58,32 @@ msgid ""
 "plugin from showing in the [Processor Box]{.dfn} context menus [New Plugin "
 "\\> By Creator]{.kbd .menu} or [New Plugin \\> By Category]{.kbd .menu}."
 msgstr ""
+"单击 *Fav*（收藏）或 *Hide*（隐藏）单选按钮可更改插件的显示状态。再次单击已选中的单选按钮会取消该状态，使插件恢复正常显示。标记为收藏的插件会出现在[处理器框]{.dfn}右键菜单的 [New Plugin \\> Favorites]{.kbd .menu} 下以及[收藏插件窗口](@@favorite-plugins-window)中。将插件设为隐藏后，它不会出现在[处理器框]{.dfn}右键菜单的 [New Plugin \\> By Creator]{.kbd .menu} 或 [New Plugin \\> By Category]{.kbd .menu} 中。"
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:31
 msgid "Filtering Listed Plugins"
-msgstr ""
+msgstr "筛选列出的插件"
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:33
 #, python-brace-format
 msgid ""
 "The bottom left part of the [Plugin Selector]{.dfn} is used to filter the "
 "listed plugins."
-msgstr ""
+msgstr "[插件选择器]{.dfn}的左下角用于筛选列出的插件。"
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:36
 #, python-brace-format
 msgid ""
 "The center [Filter]{.dfn} column allows to show only some of the plugins, "
 "based on what they are, their properties, format, creator\\..."
-msgstr ""
+msgstr "中间的 [Filter]{.dfn} 列允许根据插件类型、属性、格式、创建者等条件仅显示部分插件。"
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:39
 msgid ""
 "Moreover, direct text search are available in the the Search text-field on "
 "the bottom left. Only the plugins that match *all* the search terms (space "
 "separated) will show up in the upper list."
-msgstr ""
+msgstr "此外，左下角的搜索文本框支持直接文本搜索。只有匹配*所有*搜索词（以空格分隔）的插件才会显示在上方列表中。"
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:43
 #, python-brace-format
@@ -92,10 +93,11 @@ msgid ""
 "searching]{.kbd .menu} displays all the matching plugins, regardless of the "
 "active *Filters*."
 msgstr ""
+"通过勾选搜索框下方的相关按钮，可按名称和/或标签进行文本匹配。[Ignore Filters when searching]{.kbd .menu} 会显示所有匹配的插件，忽略当前启用的 *Filters*。"
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:48
 msgid "Tags"
-msgstr ""
+msgstr "标签"
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:50
 msgid ""
@@ -103,14 +105,14 @@ msgid ""
 "free in their content, allowing the user to mark a plugin with whatever info"
 " is relevant to him, but cannot include spaces (as spaces are used to "
 "separate tags) or special characters except dashes, colons and underscores."
-msgstr ""
+msgstr "标签是用于标记插件的文本标签。其内容完全自由，便于用户添加任意相关信息，但不能包含空格（空格用于分隔标签）或除连字符、冒号和下划线以外的特殊字符。"
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:56
 #, python-brace-format
 msgid ""
 "Adding or removing tags is as simple as editing the [Tags for Selected "
 "Plugin]{.dfn} field while the targeted plugin is selected."
-msgstr ""
+msgstr "添加或移除标签非常简单：选中目标插件后编辑 [Tags for Selected Plugin]{.dfn} 字段即可。"
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:59
 #, python-brace-format
@@ -119,11 +121,11 @@ msgid ""
 "that are used by default but can be modified at will. It is possible to go "
 "back to this \\\"standard\\\" tagging for a plugin by clicking the "
 "[Reset]{.kbd .menu} button."
-msgstr ""
+msgstr "Ardour 为自带或常见插件提供了大量默认标签，可按需修改。单击 [Reset]{.kbd .menu} 按钮即可恢复插件的“标准”标签。"
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:64
 msgid "Inserting Plugins in the Processor Box"
-msgstr ""
+msgstr "将插件插入处理器框"
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:66
 #, python-brace-format
@@ -134,10 +136,11 @@ msgid ""
 " in the top part, or, if already selected in top left part, by clicking the "
 "[Add]{.kbd .menu} button."
 msgstr ""
+"插件选择器右下方的 [Plugins to be connected]{.dfn} 区域显示已选定要插入[处理器框]{.dfn}的插件。双击上方列表中的插件条目，或在左上方选中后单击 [Add]{.kbd .menu} 按钮，即可添加插件。"
 
 #: ../../../docs/source/working-with-plugins/plugin-selector.md:72
 #, python-brace-format
 msgid ""
 "Plugins can be removed from the right part with a double click, or, if "
 "already selected, by clicking [Remove]{.kbd .menu}."
-msgstr ""
+msgstr "双击右侧列表中的插件，或选中后单击 [Remove]{.kbd .menu}，即可将其移除。"

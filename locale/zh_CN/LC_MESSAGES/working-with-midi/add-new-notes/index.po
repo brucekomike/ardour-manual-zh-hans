@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,20 +21,20 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:1
 msgid "Adding New Notes"
-msgstr ""
+msgstr "添加新音符"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:2
 msgid "MIDI notes can be added a few different ways in Ardour:"
-msgstr ""
+msgstr "在 Ardour 中可以通过以下几种方式添加 MIDI 音符："
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:4
 msgid "Using the mouse"
-msgstr ""
+msgstr "使用鼠标"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:5
 #, python-brace-format
 msgid "{#add-new-notes-using-the-mouse}"
-msgstr ""
+msgstr "{#add-new-notes-using-the-mouse}"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:7
 msgid ""
@@ -43,6 +42,7 @@ msgid ""
 "midi-tracks), and a blank MIDI region has been [created](@@create-midi-"
 "regions) in this track."
 msgstr ""
+"使用鼠标绘制音符前，需要已有 MIDI 音轨（参阅[创建 MIDI 音轨](@@create-midi-tracks)），且该音轨中已[创建](@@create-midi-regions)了空白 MIDI 区域。"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:11
 msgid ""
@@ -53,6 +53,7 @@ msgid ""
 "but allows continuously setting the duration of the note until the mouse "
 "button is released."
 msgstr ""
+"在 *Draw*（绘制）[模式](@@toolbox)下，可以通过单击或单击并拖动添加新音符：鼠标*单击*会在指针位置（启用网格时为最近网格锚点）创建一个时长为 1 个[网格单位](@@grid-controls)的音符；鼠标*拖动*则在创建音符的同时连续设置音符时长，直到松开鼠标按钮。"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:18
 #, python-brace-format
@@ -62,13 +63,14 @@ msgid ""
 "by global quantization ([Edit \\> Snap & Grid \\> Global Quantization]{.kbd "
 ".menu}), with the length defined in the editor toolbar (see below)."
 msgstr ""
+"还可以按住 [Shift]{.kbd} 单击并向右拖动来*刷绘音符*。新音符会按全局量化（[Edit \\> Snap & Grid \\> Global Quantization]{.kbd .menu}）定义的间隔、并使用编辑器工具栏中定义的长度绘制（见下文）。"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:24
 #, python-brace-format
 msgid ""
 "The toolbar available in the [Draw]{.dfn} mode helps drawing notes of exact "
 "length, in a certain MIDI channel, with predefined velocity:"
-msgstr ""
+msgstr "[Draw]{.dfn} 模式下的工具栏有助于按精确长度、指定 MIDI 通道和预设力度绘制音符："
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:27
 #, python-brace-format
@@ -77,10 +79,11 @@ msgid ""
 "toolbar](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/midi-"
 "draw-toolbar.png){style=\"width:75%\"}"
 msgstr ""
+"![MIDI 绘制工具栏](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/midi-draw-toolbar.png){style=\"width:75%\"}"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:27
 msgid "MIDI draw toolbar"
-msgstr ""
+msgstr "MIDI 绘制工具栏"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:29
 #, python-brace-format
@@ -90,49 +93,50 @@ msgid ""
 "Scrolling above the other two drop-down lists will cycle through the "
 "presets."
 msgstr ""
+"虽然 [Velocity]{.dfn} 下拉列表只显示预设值，但将指针悬停在其上并滚动鼠标滚轮可按 1 步进调整当前值；在另外两个下拉列表上滚动滚轮则会在预设之间切换。"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:34
 #, python-brace-format
 msgid ""
 "The [Auto]{.dfn} option in three drop-down lists works differently in all "
 "three cases:"
-msgstr ""
+msgstr "三个下拉列表中的 [Auto]{.dfn} 选项在各自场景下的行为各不相同："
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:37
 msgid "Length"
-msgstr ""
+msgstr "长度"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:37
 msgid "The length will be defined by the grid snapping setting"
-msgstr ""
+msgstr "长度由网格吸附设置决定"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:37
 msgid "Channel"
-msgstr ""
+msgstr "通道"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:37
 msgid "This value will be inherited from the closest note"
-msgstr ""
+msgstr "该值继承自最近的音符"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:37
 msgid "Velocity"
-msgstr ""
+msgstr "力度"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:37
 msgid ""
 "The value will be an interpolation between two closest notes, the position "
 "of the newly added note relative to either of the two notes will also be "
 "taken into consideration"
-msgstr ""
+msgstr "该值由最近的两个音符插值计算得出，同时考虑新添加音符相对于这两个音符的位置"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:43
 msgid "Using Step Entry"
-msgstr ""
+msgstr "使用步进输入"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:44
 #, python-brace-format
 msgid "{#add-new-notes-using-step-entry}"
-msgstr ""
+msgstr "{#add-new-notes-using-step-entry}"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:46
 msgid ""
@@ -141,6 +145,7 @@ msgid ""
 " handy and fast way to create MIDI lines, in a kind of typewriter way, all "
 "the more when using its different keyboard shortcuts."
 msgstr ""
+"[步进输入编辑器](@@step-entry)允许使用虚拟键盘和专用控件按时间顺序依次录入旋律，类似于打字机方式；配合各种键盘快捷键，是创建 MIDI 旋律线的便捷高效方法。"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:52
 #, python-brace-format
@@ -150,15 +155,16 @@ msgid ""
 " Entry]{.kbd .menu}. This will automatically create a MIDI region to type "
 "into at the playhead position, which will automatically expand at each step."
 msgstr ""
+"[右键]{.kbd .mouse}单击 [MIDI 音轨标头](@@midi-track-controls)中的录音按钮并选择 [Step Entry]{.kbd .menu} 即可打开步进输入窗口。这会在播放头位置自动创建一个 MIDI 区域，并随着每一步录入自动扩展。"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:58
 msgid "Using the Virtual Keyboard"
-msgstr ""
+msgstr "使用虚拟键盘"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:59
 #, python-brace-format
 msgid "{#add-new-notes-using-the-virtual-keyboard}"
-msgstr ""
+msgstr "{#add-new-notes-using-the-virtual-keyboard}"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:61
 msgid ""
@@ -166,6 +172,7 @@ msgid ""
 "plugged in as the tracks input --- can be used to record MIDI, as a "
 "microphone would record audio."
 msgstr ""
+"可以使用[虚拟 MIDI 键盘](@@virtual-keyboard)——或接入音轨输入的物理 MIDI 键盘——像用麦克风录制音频那样录制 MIDI。"
 
 #: ../../../docs/source/working-with-midi/add-new-notes/index.md:65
 #, python-brace-format
@@ -176,3 +183,4 @@ msgid ""
 "Step Entry, a MIDI region will be auto-generated at the playhead position, "
 "and expanded as long as the recording lasts."
 msgstr ""
+"可通过 [Window \\> Virtual Keyboard]{.kbd .menu} 菜单打开虚拟键盘。与音频录音完全一样，必须先将音轨预备录音、启用主录音开关，然后启动走带。与步进输入类似，系统会在播放头位置自动生成 MIDI 区域，并在整个录音过程中持续扩展。"

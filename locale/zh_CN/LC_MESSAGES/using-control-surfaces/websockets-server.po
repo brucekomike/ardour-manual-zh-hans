@@ -22,14 +22,14 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:1
 msgid "Using the WebSockets Server"
-msgstr ""
+msgstr "使用 WebSockets 服务器"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:2
 msgid ""
 "The WebSockets Server is an experimental control surface that allows "
 "controlling a running Ardour session via a web browser on any computer in "
 "the same local network."
-msgstr ""
+msgstr "WebSockets 服务器是一个实验性控制面，允许通过同一局域网内任意计算机上的 Web 浏览器控制正在运行的 Ardour 会话。"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:6
 msgid ""
@@ -37,36 +37,38 @@ msgid ""
 "Ardour is two-way: any changes made in the web-based surface are immediately"
 " available in Ardour, and vice versa."
 msgstr ""
+"WebSockets 服务器与运行中的 Ardour 实例之间的连接是双向的：在 Web 控制面上所做的任何更改会立即反映在 Ardour 中，反之亦然"
+"。"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:10
 msgid ""
 "The experimental status means that this control surface is not feature-"
 "complete and might have bugs."
-msgstr ""
+msgstr "实验性状态意味着该控制面功能尚不完整，可能存在缺陷。"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:13
 msgid "Supported features are currently limited to:"
-msgstr ""
+msgstr "目前支持的功能仅限于："
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:15
 msgid ""
 "Adjusting positions of channel faders and panners in tracks and the master "
 "bus, as well as muting and unmuting tracks."
-msgstr ""
+msgstr "调整音轨和主总线的声道推子与声像器位置，以及音轨静音/取消静音。"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:17
 msgid ""
 "Changing settings of LV2 plugins that have already been loaded into tracks "
 "or the master bus."
-msgstr ""
+msgstr "修改已载入音轨或主总线的 LV2 插件设置。"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:19
 msgid "Rolling or pausing transport."
-msgstr ""
+msgstr "启动或暂停走带。"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:21
 msgid "Enabling and Accessing the WebSockets Server"
-msgstr ""
+msgstr "启用和访问 WebSockets 服务器"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:23
 msgid ""
@@ -77,6 +79,9 @@ msgid ""
 "web browser on the same computer and visiting <http://localhost:3818/>. You "
 "should see the home page that looks like this:"
 msgstr ""
+"要启用 WebSockets 服务器控制面，请打开*首选项*对话框并转到 *Control Surfaces* 页面，点击 *Web Sockets S"
+"erver (Experimental)* 启用它。这将立即启动服务器并监听 3818 端口。你可以在同一台计算机上打开浏览器访问 <http://lo"
+"calhost:3818/> 验证是否运行正常，应会看到类似下图的主页："
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:31
 #, python-brace-format
@@ -85,10 +90,12 @@ msgid ""
 "page](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/websockets-"
 "main.png){.hdimage}"
 msgstr ""
+"![WebSockets 服务器主页](https://raw.githubusercontent.com/Ardour/manual/refs/hea"
+"ds/master/source/images/websockets-main.png){.hdimage}"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:31
 msgid "WebSockets Server main page"
-msgstr ""
+msgstr "WebSockets 服务器主页"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:33
 #, python-brace-format
@@ -98,12 +105,16 @@ msgid ""
 "do that, open [Window \\> Log]{.kbd .menu} right after enabling the control "
 "surface and look at the message that says something like this:"
 msgstr ""
+"要从同一网络中的其他设备访问该服务器，需要知道运行 Ardour 的计算机的局域网 IP 地址或主机名。启用控制面后，立即打开 [Window \\> L"
+"og]{.kbd .menu} 查看类似下面的一条消息："
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:39
 msgid ""
 "` 2025-02-28T21:42:14 [INFO]: ArdourWebsockets: listening on: "
 "http://fedora:3818/ `"
 msgstr ""
+"` 2025-02-28T21:42:14 [INFO]: ArdourWebsockets: listening on: http://fedora:"
+"3818/ `"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:41
 msgid ""
@@ -113,38 +124,40 @@ msgid ""
 "number. E.g. if the IP address of the computer running Ardour is "
 "`192.168.1.68`, the entire URL will be `http://192.168.1.68:3818/`."
 msgstr ""
+"或者，也可以使用系统工具查询 IP 地址。得知地址或主机名后，在浏览器中访问该地址加端口号即可打开控制面 Web 应用。例如，若运行 Ardour 的计"
+"算机 IP 地址为 `192.168.1.68`，完整 URL 为 `http://192.168.1.68:3818/`。"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:48
 msgid "Using the WebSockets Server control surface"
-msgstr ""
+msgstr "使用 WebSockets 服务器控制面"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:50
 msgid ""
 "Various features available in the control surface are spread across three "
 "pages: *Mixer*, *Transport*, and *Protocol*."
-msgstr ""
+msgstr "该控制面提供的功能分布在三个页面中：*Mixer*、*Transport* 和 *Protocol*。"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:53
 msgid "Mixer"
-msgstr ""
+msgstr "混音器"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:55
 msgid ""
 "This is where you can view VU meters for each track and the master bus, as "
 "well as make a number of adjustments:"
-msgstr ""
+msgstr "在此页面可查看每条音轨和主总线的 VU 电平表，并执行以下调整："
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:58
 msgid "Change positions of faders and panners."
-msgstr ""
+msgstr "更改推子和声像器的位置。"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:59
 msgid "Enable and disable the *Mute* status."
-msgstr ""
+msgstr "启用和禁用*静音*状态。"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:60
 msgid "Adjust settings of LV2 plugins loaded into mixer channels."
-msgstr ""
+msgstr "调整载入混音器声道的 LV2 插件设置。"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:62
 #, python-brace-format
@@ -153,10 +166,12 @@ msgid ""
 "Server](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/websockets-"
 "mixer.png){.hdimage}"
 msgstr ""
+"![WebSockets 服务器混音器视图](https://raw.githubusercontent.com/Ardour/manual/refs/"
+"heads/master/source/images/websockets-mixer.png){.hdimage}"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:62
 msgid "Mixer view in WebSocketsServer"
-msgstr ""
+msgstr "WebSockets 服务器混音器视图"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:65
 msgid ""
@@ -166,6 +181,8 @@ msgid ""
 "caption appears on top of the mixer channel. Clicking it opens this kind of "
 "an overlay:"
 msgstr ""
+"该控制面目前仅支持修改 LV2 插件的设置，LADSPA、VST2/VST3 和 AU 插件不会列出。当混音器声道载入了 LV2 插件时，声道顶部会出现"
+"一个带\\\"f\\\"字样的按钮，点击它会打开如下覆盖层："
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:71
 #, python-brace-format
@@ -174,20 +191,22 @@ msgid ""
 "Server](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/websockets-"
 "plugins.png){.hdimage}"
 msgstr ""
+"![WebSockets 服务器插件视图](https://raw.githubusercontent.com/Ardour/manual/refs/h"
+"eads/master/source/images/websockets-plugins.png){.hdimage}"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:71
 msgid "Plugins view in WebSocketsServer"
-msgstr ""
+msgstr "WebSockets 服务器插件视图"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:74
 msgid "Transport"
-msgstr ""
+msgstr "走带"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:76
 msgid ""
 "The *Transport* view displays the timecode of the current playhead position "
 "and allows toggling playback."
-msgstr ""
+msgstr "*Transport* 视图显示当前播放头位置的时间码，并允许切换播放状态。"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:79
 #, python-brace-format
@@ -196,25 +215,27 @@ msgid ""
 "Server](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/websockets-"
 "transport.png){.hdimage}"
 msgstr ""
+"![WebSockets 服务器走带视图](https://raw.githubusercontent.com/Ardour/manual/refs/h"
+"eads/master/source/images/websockets-transport.png){.hdimage}"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:79
 msgid "Transport view in WebSocketsServer"
-msgstr ""
+msgstr "WebSockets 服务器走带视图"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:82
 msgid "The *Record* toggle is currently non-functional."
-msgstr ""
+msgstr "*Record* 切换按钮目前尚不可用。"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:84
 msgid "Protocol"
-msgstr ""
+msgstr "协议"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:86
 msgid ""
 "This page is targeted at developers willing to enhance the WebSockets Server"
 " control surface. It displays the data passed between Ardour and the web "
 "browser."
-msgstr ""
+msgstr "此页面面向希望增强 WebSockets 服务器控制面的开发者，显示 Ardour 与 Web 浏览器之间传递的数据。"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:90
 #, python-brace-format
@@ -223,7 +244,9 @@ msgid ""
 "Server](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/websockets-"
 "protocol.png){.hdimage}"
 msgstr ""
+"![WebSockets 服务器协议视图](https://raw.githubusercontent.com/Ardour/manual/refs/h"
+"eads/master/source/images/websockets-protocol.png){.hdimage}"
 
 #: ../../../docs/source/using-control-surfaces/websockets-server.md:90
 msgid "Protocol view in WebSocketsServer"
-msgstr ""
+msgstr "WebSockets 服务器协议视图"

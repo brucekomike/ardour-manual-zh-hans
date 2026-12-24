@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,118 +21,118 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:1
 msgid "The Window Menu"
-msgstr ""
+msgstr "Window 菜单"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:2
 #, python-brace-format
 msgid ""
 "The [Window]{.dfn} menu deals with the layout of the different windows, and "
 "their visibility."
-msgstr ""
+msgstr "[Window]{.dfn} 菜单用于管理各窗口的布局及可见性。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:5
 msgid "□ Audio/MIDI Setup"
-msgstr ""
+msgstr "□ Audio/MIDI Setup"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:5
 #, python-brace-format
 msgid ""
 "Shows the [[Audio/MIDI Setup]{.kbd .menu} window](@@audio-midi-setup), where"
 " the sound system configuration can be modified"
-msgstr ""
+msgstr "显示 [[Audio/MIDI Setup]{.kbd .menu} 窗口](@@audio-midi-setup)，可在其中修改音频系统配置"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:7
 msgid "Editor"
-msgstr ""
+msgstr "Editor"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:7
 msgid "Show Editor"
-msgstr ""
+msgstr "Show Editor"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:7
 msgid "Switches to the Editor view"
-msgstr ""
+msgstr "切换至编辑器视图"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:7
 msgid "Hide"
-msgstr ""
+msgstr "Hide"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:7
 msgid ""
 "Hides the Editor, hence showing the Mixer when the windows are attached"
-msgstr ""
+msgstr "隐藏编辑器，当窗口处于停靠状态时随之显示混音器"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:7
 msgid "Attach"
-msgstr ""
+msgstr "Attach"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:7
 msgid ""
 "If the Editor window is detached, separated from the main window, attach it "
 "back"
-msgstr ""
+msgstr "如果编辑器窗口已分离为主窗口之外的独立窗口，将其重新停靠回去"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:7
 msgid "Detach"
-msgstr ""
+msgstr "Detach"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:7
 msgid ""
 "If the Editor is attached to the main window, detach it (makes the Editor a "
 "separated window, useful for multi-monitor setup)"
-msgstr ""
+msgstr "如果编辑器停靠在主窗口内，将其分离为独立窗口（适用于多显示器环境）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:7
 msgid "Mixer"
-msgstr ""
+msgstr "Mixer"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:7
 msgid "Show Mixer/Hide/Attach/Detach"
-msgstr ""
+msgstr "Show Mixer/Hide/Attach/Detach"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:7
 msgid "Same as for the Editor, for the *Mixer* window"
-msgstr ""
+msgstr "与编辑器类似，用于*混音器*窗口"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:14
 msgid "Recorder"
-msgstr ""
+msgstr "Recorder"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:14
 msgid "Show Recorder/Hide/Attach/Detach"
-msgstr ""
+msgstr "Show Recorder/Hide/Attach/Detach"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:14
 msgid "Same as for the Editor, for the *Recorder* window"
-msgstr ""
+msgstr "与编辑器类似，用于*录音器*窗口"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:16
 msgid "Cue Grid"
-msgstr ""
+msgstr "Cue Grid"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:16
 msgid "Show Cues/Hide/Attach/Detach"
-msgstr ""
+msgstr "Show Cues/Hide/Attach/Detach"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:16
 msgid "Same as for the Editor, for the *Cue Grid* window"
-msgstr ""
+msgstr "与编辑器类似，用于*乐段网格*窗口"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:18
 msgid "Preferences"
-msgstr ""
+msgstr "Preferences"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:18
 msgid "Show/Hide/Attach/Detach"
-msgstr ""
+msgstr "Show/Hide/Attach/Detach"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:18
 msgid "Same as for the Editor, for the *Preferences* window"
-msgstr ""
+msgstr "与编辑器类似，用于*首选项*窗口"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:20
 msgid "Meterbridge"
-msgstr ""
+msgstr "Meterbridge"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:20
 #, python-brace-format
@@ -141,211 +140,211 @@ msgid ""
 "Shows the [[Meterbridge]{.kbd .menu} window](@@meterbridge), that displays "
 "all the tracks\\' meter at once and their recording status, and is very "
 "handy for multitrack recording"
-msgstr ""
+msgstr "显示 [[Meterbridge]{.kbd .menu} 窗口](@@meterbridge)，一次性显示所有音轨的电平表及录音状态，非常适合多轨录音"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:21
 msgid "□ Locations"
-msgstr ""
+msgstr "□ Locations"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:21
 #, python-brace-format
 msgid ""
 "Opens the [[Ranges and Marks]{.kbd .menu} window](@@the-ranges-and-marks-"
 "lists), a single point of control for all range and location markers"
-msgstr ""
+msgstr "打开 [[Ranges and Marks]{.kbd .menu} 窗口](@@the-ranges-and-marks-lists)，统一控制所有范围与位置标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:22
 msgid "□ Big Clock"
-msgstr ""
+msgstr "□ Big Clock"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:22
 msgid ""
 "Opens the [Big Clock](@@big-clock) as its own separate (and huge) window, "
 "which is helpful when recording"
-msgstr ""
+msgstr "以独立（超大）窗口打开[大时钟](@@big-clock)，录音时非常实用"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:23
 msgid "□ Transport Controls"
-msgstr ""
+msgstr "□ Transport Controls"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:23
 msgid ""
 "Opens a floating [Transport Bar](@@transport-bar) as its own separate window"
-msgstr ""
+msgstr "以独立窗口打开浮动[走带栏](@@transport-bar)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:24
 msgid "□ Virtual Keyboard"
-msgstr ""
+msgstr "□ Virtual Keyboard"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:24
 msgid ""
 "Opens up the [virtual MIDI keyboard](@@virtual-keyboard). If a MIDI track is"
 " selected (or many), this keyboard can be used as an hardware device would."
-msgstr ""
+msgstr "打开[虚拟 MIDI 键盘](@@virtual-keyboard)。如果选中了一条或多条 MIDI 音轨，可像使用硬件键盘一样使用它。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:25
 msgid "□ Library Downloader"
-msgstr ""
+msgstr "□ Library Downloader"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:25
 msgid ""
 "Opens up the Library Downloader which allows to download royalty free "
 "loopable material from kind people at "
 "[Looperman](https://www.looperman.com/)."
-msgstr ""
+msgstr "打开库下载器，可从 [Looperman](https://www.looperman.com/) 免费下载无版税循环素材。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:26
 msgid "□ Video Monitor"
-msgstr ""
+msgstr "□ Video Monitor"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:26
 msgid ""
 "If a [video](@@video-timeline-and-monitoring) has been imported in the "
 "session, opens a video window (namely, *Xjadeo*), synced to the timeline"
-msgstr ""
+msgstr "如果会话中已导入[视频](@@video-timeline-and-monitoring)，则打开与时间线同步的视频监视器窗口（即 *Xjadeo*）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:27
 msgid "□ Audio Connections"
-msgstr ""
+msgstr "□ Audio Connections"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:27
 #, python-brace-format
 msgid ""
 "Opens the [[Audio Connection Manager]{.kbd .menu} window](@@patchbay), a way"
 " to make connections to, from and within Ardour\\'s mixer"
-msgstr ""
+msgstr "打开 [[Audio Connection Manager]{.kbd .menu} 窗口](@@patchbay)，管理进出及位于 Ardour 混音器内部的音频连接"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:28
 msgid "□ MIDI Connections"
-msgstr ""
+msgstr "□ MIDI Connections"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:28
 msgid "Same as above, for the MIDI connections"
-msgstr ""
+msgstr "同上，用于管理 MIDI 连接"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:28
 msgid "□ Tracks and Busses"
-msgstr ""
+msgstr "□ Tracks and Busses"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:28
 #, python-brace-format
 msgid ""
 "Opens the [Tracks and Busses]{.kbd .menu} window, which is a shortcut to "
 "many tracks/busses operations (routing, effects, ...)"
-msgstr ""
+msgstr "打开 [Tracks and Busses]{.kbd .menu} 窗口，快捷执行多项音轨/总线操作（路由、效果……）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:28
 msgid "□ Bundle Manager"
-msgstr ""
+msgstr "□ Bundle Manager"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:28
 msgid ""
 "Opens the [Bundle Manager](@@bundle-manager) window, allowing to create and "
 "manage *Bundles*, which are a way to simplify connection management, by "
 "defining groups of ports"
-msgstr ""
+msgstr "打开[端口束管理器](@@bundle-manager)窗口，创建并管理 *Bundles*，通过定义端口组来简化连接管理"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:31
 msgid "□ Plugin Manager"
-msgstr ""
+msgstr "□ Plugin Manager"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:31
 msgid ""
 "Opens the [Plugin Manager](@@plugin-manager), a dedicated tool to deal with "
 "plugins, add new ones, and troubleshoot all plugin-related issues"
-msgstr ""
+msgstr "打开[插件管理器](@@plugin-manager)，专门用于管理插件、添加新插件及排查插件相关问题"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:32
 msgid "□ I/O Plugins"
-msgstr ""
+msgstr "□ I/O Plugins"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:32
 msgid ""
 "Opens the [I/O Plugins window](@@io-plugins), to add I/O plugins, i.e. "
 "plugins that are applied before or after all processing, \\\"outside\\\" the"
 " session."
-msgstr ""
+msgstr "打开 [I/O 插件窗口](@@io-plugins)，添加在所有处理之前或之后、“会话外部”生效的 I/O 插件。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:33
 msgid "Scripting"
-msgstr ""
+msgstr "Scripting"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:33
 msgid ""
 "Opens the [Script console](@@lua-scripting) window where LUA scripts can be "
 "edited and run"
-msgstr ""
+msgstr "打开[脚本控制台](@@lua-scripting)窗口，可编辑和运行 Lua 脚本"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:34
 msgid "Templates"
-msgstr ""
+msgstr "Templates"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:34
 msgid ""
 "Opens the [Template Manager](@@session-templates) window, for both sessions "
 "and tracks templates management"
-msgstr ""
+msgstr "打开[模板管理器](@@session-templates)窗口，管理会话模板和音轨模板"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:35
 msgid "□ Transport Masters"
-msgstr ""
+msgstr "□ Transport Masters"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:35
 msgid ""
 "Opens the [Transport Masters](@@transport-masters) window, where all the "
 "timecode sources are shown to be selected and/or synchronized"
-msgstr ""
+msgstr "打开[走带主控](@@transport-masters)窗口，显示所有时间码源以供选择和/或同步"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:36
 msgid "□ Keyboard Shortcuts"
-msgstr ""
+msgstr "□ Keyboard Shortcuts"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:36
 msgid ""
 "Opens up a [Keyboard Shortcuts window](@@keyboard-shortcuts), which allows "
 "for easy creation or modification of any keyboard binding"
-msgstr ""
+msgstr "打开[键盘快捷键窗口](@@keyboard-shortcuts)，方便创建或修改任意按键绑定"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:37
 msgid "□ Plugin DSP Load"
-msgstr ""
+msgstr "□ Plugin DSP Load"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:37
 msgid ""
 "Opens the [Plugin DSP Load](@@plugin-dsp-load) window showing all the active"
 " effects, plugins, etc... with bar-graphs showing the induced DSP load "
 "latency"
-msgstr ""
+msgstr "打开[插件 DSP 负载](@@plugin-dsp-load)窗口，以柱状图显示所有活动效果、插件等带来的 DSP 负载与延迟"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:38
 msgid "□ Performance Meters"
-msgstr ""
+msgstr "□ Performance Meters"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:38
 msgid ""
 "Opens the [Performance Meters](@@performance-meters) window showing the "
 "current system\\'s load. Considering the buffer size, how much of it is "
 "spent idle or processing, and what takes processing time (engine or session)"
-msgstr ""
+msgstr "打开[性能电平表](@@performance-meters)窗口，显示当前系统负载：在给定缓冲区大小下空闲与处理时间占比，以及处理时间消耗在引擎还是会话上"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:39
 msgid "Midi Tracer"
-msgstr ""
+msgstr "Midi Tracer"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:39
 #, python-brace-format
 msgid ""
 "Opens the [MIDI Tracer]{.kbd .menu} window, allowing to follow each and "
 "every MIDI message entering or leaving Ardour"
-msgstr ""
+msgstr "打开 [MIDI Tracer]{.kbd .menu} 窗口，追踪进出 Ardour 的每一条 MIDI 消息"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:39
 msgid "□ Log"
-msgstr ""
+msgstr "□ Log"
 
 #: ../../../docs/source/ardours-interface/main-menu/Window-menu.md:39
 #, python-brace-format
 msgid ""
 "Shows the [Log]{.kbd .menu} window, where Ardour lists useful information, "
 "warnings and errors"
-msgstr ""
+msgstr "显示 [Log]{.kbd .menu} 窗口，列出 Ardour 的提示信息、警告和错误"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/devices-not-listed.md:1
 msgid "What to do if your Device is not Listed"
-msgstr ""
+msgstr "设备未在列表中时如何处理"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/devices-not-listed.md:2
 msgid ""
@@ -37,3 +37,7 @@ msgid ""
 " tried with any unlisted device before attempting to create a custom "
 "definition file."
 msgstr ""
+"所有 Mackie Control 设备均基于原始 Logic Control 及其随附用户手册中的文档。Mackie Control、Mackie C"
+"ontrol Pro 等都使用同一套协议。其他厂商的设备也会在硬件允许的范围内尽可能采用相同的编码。如果所用设备有多个 Mackie Control 选"
+"项，建议选择 Logic Control 或 LC。按钮模板也应按同样方式选择，因为功能键编辑器会使用这些按钮名称。\\\"Mackie Control\\\""
+" 选项应视为默认选项，在尝试创建自定义定义文件之前，应先用它测试任何未列出的设备。"

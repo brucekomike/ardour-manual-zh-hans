@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/midi-list-editor.md:1
 msgid "MIDI List Editor"
-msgstr ""
+msgstr "MIDI 列表编辑器"
 
 #: ../../../docs/source/midi-list-editor.md:8
 #, python-brace-format
@@ -34,6 +34,7 @@ msgid ""
 "list has a vertical flow, i.e. the first events (in time) are at the top of "
 "the window, and the last are at the bottom."
 msgstr ""
+"[列表编辑器]{.dfn}以表格而非编辑器中的图形方式查看区域的 MIDI 数据。这种查看方式有助于更快速地“调试”MIDI 区域，并进行快速的*非图形化*（即无需鼠标）编辑。列表按时间从上到下排列，最早的事件在窗口顶部，最晚的在底部。"
 
 #: ../../../docs/source/midi-list-editor.md:15
 #, python-brace-format
@@ -43,70 +44,71 @@ msgid ""
 ".mouse} clicking the MIDI region and choosing [*Name_Of_The_Region* \\> MIDI"
 " \\> List Editor...]{.kbd .menu}."
 msgstr ""
+"选中一个 MIDI 区域后，通过菜单 [Region \\> MIDI \\> List Editor...]{.kbd .menu} 或[右键]{.kbd .mouse}单击该 MIDI 区域并选择 [*Name_Of_The_Region* \\> MIDI \\> List Editor...]{.kbd .menu} 即可打开。"
 
 #: ../../../docs/source/midi-list-editor.md:20
 msgid "The window displays the following MIDI data:"
-msgstr ""
+msgstr "窗口显示以下 MIDI 数据："
 
 #: ../../../docs/source/midi-list-editor.md:22
 msgid "Start"
-msgstr ""
+msgstr "Start"
 
 #: ../../../docs/source/midi-list-editor.md:22
 msgid "the timestamp of the start of the note"
-msgstr ""
+msgstr "音符开始的时间戳"
 
 #: ../../../docs/source/midi-list-editor.md:22
 msgid "Channel"
-msgstr ""
+msgstr "Channel"
 
 #: ../../../docs/source/midi-list-editor.md:22
 msgid "the MIDI channel of the event"
-msgstr ""
+msgstr "事件的 MIDI 声道"
 
 #: ../../../docs/source/midi-list-editor.md:22
 msgid "Num"
-msgstr ""
+msgstr "Num"
 
 #: ../../../docs/source/midi-list-editor.md:22
 msgid "The [MIDI number](@@midi-notes-ref) of the note"
-msgstr ""
+msgstr "音符的 [MIDI 编号](@@midi-notes-ref)"
 
 #: ../../../docs/source/midi-list-editor.md:26
 msgid "Name"
-msgstr ""
+msgstr "Name"
 
 #: ../../../docs/source/midi-list-editor.md:26
 msgid ""
 "The MIDI name of the note, made of its English name and octave (e.g. "
 "\\\"C4\\\")"
-msgstr ""
+msgstr "音符的 MIDI 名称，由英文音名和八度组成（例如“C4”）"
 
 #: ../../../docs/source/midi-list-editor.md:26
 msgid "Vel"
-msgstr ""
+msgstr "Vel"
 
 #: ../../../docs/source/midi-list-editor.md:26
 msgid ""
 "the velocity of the note, i.e. its volume, between 0 (silent) and 127 (full)"
-msgstr ""
+msgstr "音符的力度，即音量，范围从 0（无声）到 127（最大）"
 
 #: ../../../docs/source/midi-list-editor.md:26
 msgid "Length"
-msgstr ""
+msgstr "Length"
 
 #: ../../../docs/source/midi-list-editor.md:26
 msgid ""
 "duration of the note, either expressed as a number (in ticks, related to the"
 " tempo) or as a text (fraction of a beat, also related to the tempo)"
-msgstr ""
+msgstr "音符时值，既可以用数字表示（单位为 tick，与速度相关），也可以用文本表示（拍的分数，同样与速度相关）"
 
 #: ../../../docs/source/midi-list-editor.md:31
 #, python-brace-format
 msgid ""
 "At the top of the window is a [Sound Selected MIDI Notes]{.kbd .menu} "
 "button, which toggles playing a note as it is selected."
-msgstr ""
+msgstr "窗口顶部有一个 [Sound Selected MIDI Notes]{.kbd .menu} 按钮，用于切换是否在选中音符时发声。"
 
 #: ../../../docs/source/midi-list-editor.md:34
 #, python-brace-format
@@ -116,3 +118,4 @@ msgid ""
 "edited. To change a note, its number must be changed, which will be "
 "reflected in the *Name* field."
 msgstr ""
+"每个数值都可以[左键]{.kbd .mouse}单击手动修改。但 *Name* 字段由 *Number* 字段推导而来，无法直接编辑。要更改音符，必须修改其编号，*Name* 字段会随之更新。"

@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,75 +21,75 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:1
 msgid "The Region Menu"
-msgstr ""
+msgstr "Region 菜单"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:2
 #, python-brace-format
 msgid ""
 "The [Region]{.kbd .menu} Menu is where the user can tweak its regions, the "
 "parts of audio or MIDI that sit on the timeline."
-msgstr ""
+msgstr "[Region]{.kbd .menu} 菜单用于调整区域（即位于时间线上的音频或 MIDI 片段）。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:7
 msgid "Insert Region from Source List"
-msgstr ""
+msgstr "Insert Region from Source List"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:7
 msgid "If a region is selected in the Editor List, add it at the Edit point"
-msgstr ""
+msgstr "如果在编辑器列表中选中了区域，将其插入到编辑点处"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:10
 msgid "Play Selected Regions"
-msgstr ""
+msgstr "Play Selected Regions"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:10
 msgid ""
 "Starts playback at the beginning of the selected region(s), and stops at "
 "its(their) end"
-msgstr ""
+msgstr "从所选区域的起点开始播放，并在其终点停止"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:13
 msgid "Tag Selected Regions"
-msgstr ""
+msgstr "Tag Selected Regions"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:13
 msgid ""
 "Prompts for a text to tag all the selected regions, this tag is visible in "
 "the [Region list](@@the-region-list)"
-msgstr ""
+msgstr "提示输入文本以标记所有已选区域，该标签会显示在[区域列表](@@the-region-list)中"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:17
 msgid "Loop"
-msgstr ""
+msgstr "Loop"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:17
 msgid ""
 "Creates a loop range on the selected region\\'s boundaries, and starts the "
 "looped playback"
-msgstr ""
+msgstr "根据所选区域的边界创建循环范围，并开始循环播放"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:20
 msgid "Rename..."
-msgstr ""
+msgstr "Rename..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:20
 msgid "Changes the name of the region, that appears in its top left area"
-msgstr ""
+msgstr "更改显示在区域左上角的名称"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:23
 msgid "Properties..."
-msgstr ""
+msgstr "Properties..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:23
 #, python-brace-format
 msgid ""
 "Shows the [Region properties]{.kbd .menu} window, that displays detailed "
 "information about the region and allow for some modifications"
-msgstr ""
+msgstr "显示 [Region properties]{.kbd .menu} 窗口，查看区域的详细信息并进行部分修改"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:27
 msgid "Loudness Analysis..."
-msgstr ""
+msgstr "Loudness Analysis..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:27
 #, python-brace-format
@@ -98,26 +97,26 @@ msgid ""
 "Shows the [Audio Report/Analysis]{.kbd .menu} window, that displays detailed"
 " [dBFS information](@@metering-in-ardour) as well as a spectrogram (dBFS of "
 "frequency against time)"
-msgstr ""
+msgstr "显示 [Audio Report/Analysis]{.kbd .menu} 窗口，显示详细的 [dBFS 信息](@@metering-in-ardour)及声谱图（频率随时间变化的 dBFS 分布）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:32
 msgid "Spectral Analysis..."
-msgstr ""
+msgstr "Spectral Analysis..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:32
 #, python-brace-format
 msgid ""
 "Shows the [Audio Report/Analysis]{.kbd .menu} window, that displays a "
 "integrated spectral view of the region (dBFS against frequency)"
-msgstr ""
+msgstr "显示 [Audio Report/Analysis]{.kbd .menu} 窗口，显示区域的综合频谱视图（dBFS vs 频率）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:36
 msgid "Edit"
-msgstr ""
+msgstr "Edit"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:38
 msgid "Combine"
-msgstr ""
+msgstr "Combine"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:38
 msgid ""
@@ -125,144 +124,144 @@ msgid ""
 "track, and replaces those region with the newly created compound. The same "
 "rules are applied to create the compound as for playback regarding e.g. "
 "layering"
-msgstr ""
+msgstr "将同一音轨上所选的音频区域合并为一个新区域，并用新生成的复合区域替换原区域。合并时遵循与播放相同的规则（例如分层逻辑）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:44
 msgid "Uncombine"
-msgstr ""
+msgstr "Uncombine"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:44
 msgid ""
 "Splits back the compound created by *combining* into its original audio "
 "regions"
-msgstr ""
+msgstr "将通过*合并*生成的复合区域重新拆回原始音频区域"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:47
 msgid "Pitch Shift..."
-msgstr ""
+msgstr "Pitch Shift..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:47
 msgid ""
 "Changes the tune of the audio region, by octave, semitones or percentage, "
 "based on spectral analysis. Optionally, and if they have been set for the "
 "region, preserves the formants"
-msgstr ""
+msgstr "基于频谱分析，按八度、半音或百分比改变音频区域的音高。如果为区域设置了共振峰，也可选择保留共振峰"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:52
 msgid "Split at Percussion Onset"
-msgstr ""
+msgstr "Split at Percussion Onset"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:52
 msgid ""
 "Allows splitting the selected regions on its Percussion Onsets marker as set"
 " by the Rhythm Ferret (Not usable as of 5.5)"
-msgstr ""
+msgstr "在 Rhythm Ferret 设置的打击乐起音标记处拆分所选区域（自 5.5 版起不可用）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:56
 msgid "Make Mono Regions"
-msgstr ""
+msgstr "Make Mono Regions"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:56
 msgid ""
 "Creates mono regions out of a stereo or multichannel region by splitting it "
 "into its discrete channels. The created regions are added to the Editor List"
-msgstr ""
+msgstr "将立体声或多声道区域拆分为各独立声道的单声道区域，并添加到编辑器列表中"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:60
 msgid "Close Gaps"
-msgstr ""
+msgstr "Close Gaps"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:60
 msgid ""
 "Extends (or reduces) the selected regions to be perfectly aligned. "
 "Optionally, sets up a crossfade duration, or a pull-back (spacing between "
 "regions)"
-msgstr ""
+msgstr "延长（或缩短）所选区域以无缝对齐。可选择设置交叉淡化时长或间隙回退距离"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:64
 msgid "Place Transient"
-msgstr ""
+msgstr "Place Transient"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:64
 #, python-brace-format
 msgid ""
 "Places a transient at the Edit Point. Used e.g. for the [Pitch "
 "Shift...]{.kbd .menu} action"
-msgstr ""
+msgstr "在编辑点处放置一个瞬态标记，例如供 [Pitch Shift...]{.kbd .menu} 等操作使用"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:67
 msgid "Rhythm Ferret..."
-msgstr ""
+msgstr "Rhythm Ferret..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:67
 #, python-brace-format
 msgid ""
 "Opens the [Rhythm Ferret]{.kbd .menu} which is a powerful tool to sequence "
 "audio files"
-msgstr ""
+msgstr "打开 [Rhythm Ferret]{.kbd .menu}，这是一个强大的音频文件切片与序列化工具"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:70
 msgid "Strip Silence..."
-msgstr ""
+msgstr "Strip Silence..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:70
 #, python-brace-format
 msgid ""
 "Opens the [Strip Silence]{.kbd .menu} window which is a very handy tool to "
 "remove all audio under a user-chosen threshold (with a preview)"
-msgstr ""
+msgstr "打开 [Strip Silence]{.kbd .menu} 窗口，可移除低于用户指定阈值的所有静音段（支持预览）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:74
 msgid "Reverse"
-msgstr ""
+msgstr "Reverse"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:74
 msgid "Mirrors the audio horizontally"
-msgstr ""
+msgstr "水平反转音频（倒放）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:76
 msgid "Layering"
-msgstr ""
+msgstr "Layering"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:78
 msgid "Raise to Top"
-msgstr ""
+msgstr "Raise to Top"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:78
 msgid "On overlapping regions, puts the selected one(s) on top"
-msgstr ""
+msgstr "在重叠区域中，将所选区域置于最顶层"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:80
 msgid "Raise"
-msgstr ""
+msgstr "Raise"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:80
 msgid "On overlapping region, makes the selected one(s) one layer higher"
-msgstr ""
+msgstr "在重叠区域中，将所选区域上移一层"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:83
 msgid "Lower"
-msgstr ""
+msgstr "Lower"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:83
 msgid "Makes the selected region(s) one layer lower"
-msgstr ""
+msgstr "将所选区域下移一层"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:85
 msgid "Lower to Bottom"
-msgstr ""
+msgstr "Lower to Bottom"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:85
 msgid "Sends the selected region to the background"
-msgstr ""
+msgstr "将所选区域置于最底层"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:87
 msgid "MIDI"
-msgstr ""
+msgstr "MIDI"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:89
 msgid "Transpose..."
-msgstr ""
+msgstr "Transpose..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:89
 #, python-brace-format
@@ -270,89 +269,89 @@ msgid ""
 "On a MIDI region, shows the [[Transpose MIDI]{.kbd .menu} "
 "window](@@transposing-midi), allowing to shift the pitch of the whole MIDI "
 "region by ± *n* semitones or octaves"
-msgstr ""
+msgstr "在 MIDI 区域上显示 [[Transpose MIDI]{.kbd .menu} 窗口](@@transposing-midi)，可将整个 MIDI 区域移调 ± *n* 个半音或八度"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:94
 msgid "Insert Patch Change..."
-msgstr ""
+msgstr "Insert Patch Change..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:94
 msgid ""
 "Inserts a patch change at the Edit Point, allowing a change of patch, "
 "channel, program and/or bank"
-msgstr ""
+msgstr "在编辑点处插入音色切换事件，可修改音色、通道、程序号和/或音色库"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:97
 msgid "Quantize..."
-msgstr ""
+msgstr "Quantize..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:97
 #, python-brace-format
 msgid ""
 "Shows the [[Quantize]{.kbd .menu} window](@@quantize-midi), allowing to "
 "perfectly align the MIDI notes to the musical grid"
-msgstr ""
+msgstr "显示 [[Quantize]{.kbd .menu} 窗口](@@quantize-midi)，将 MIDI 音符精确对齐至音乐网格"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:101
 msgid "Legatize"
-msgstr ""
+msgstr "Legatize"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:101
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:105
 msgid ""
 "Shortens or elongates the MIDI notes to make them perfectly sequential, i.e."
 " the end of a note is the start of the following one"
-msgstr ""
+msgstr "缩短或延长 MIDI 音符使其首尾相连，即前一音符的终点恰为下一音符的起点"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:105
 msgid "Remove Overlap"
-msgstr ""
+msgstr "Remove Overlap"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:109
 msgid "Transform..."
-msgstr ""
+msgstr "Transform..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:109
 #, python-brace-format
 msgid ""
 "[[Transform]{.kbd .menu} window](@@transforming-midi---mathematical-"
 "operations), that allows for mathematical operations on the midi notes"
-msgstr ""
+msgstr "打开 [[Transform]{.kbd .menu} 窗口](@@transforming-midi---mathematical-operations)，对 MIDI 音符执行数学变换操作"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:114
 msgid "Unlink all selected regions"
-msgstr ""
+msgstr "Unlink all selected regions"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:114
 msgid ""
 "Makes the selected MIDI regions independent, e.g. editing this region "
 "won\\'t affect any other one."
-msgstr ""
+msgstr "使所选 MIDI 区域相互独立，例如编辑该区域不会影响其他区域。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:117
 msgid "Unlink from unselected"
-msgstr ""
+msgstr "Unlink from unselected"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:117
 msgid ""
 "Makes the selected MIDI regions independent from regions outside the "
 "selection, but keep the link between the selected ones."
-msgstr ""
+msgstr "使所选 MIDI 区域与未选区域解除链接，但保留已选区域之间的链接。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:121
 msgid "Deinterlace Into Layers"
-msgstr ""
+msgstr "Deinterlace Into Layers"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:121
 msgid ""
 "Splits the selected region(s) to create in-place copies each containing only"
 " one channel. A region containing e.g. 3 channels will generate 3 stacked "
 "regions containing 1 channel each."
-msgstr ""
+msgstr "将所选区域原地拆分为各含单个通道的副本。例如包含 3 个通道的区域将生成 3 个叠放的单通道区域。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:126
 msgid "List Editor..."
-msgstr ""
+msgstr "List Editor..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:126
 #, python-brace-format
@@ -360,398 +359,398 @@ msgid ""
 "Shows the [[List Editor]{.kbd .menu}](@@midi-list-editor) which sequentially"
 " lists all the MIDI events in the region, and allows for precise "
 "modifications"
-msgstr ""
+msgstr "显示 [[List Editor]{.kbd .menu}](@@midi-list-editor)，按顺序列出区域中的所有 MIDI 事件并支持精确修改"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:131
 msgid "Gain"
-msgstr ""
+msgstr "Gain"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:133
 msgid "□ Opaque"
-msgstr ""
+msgstr "□ Opaque"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:133
 msgid ""
 "When checked, makes the region opaque audio-wise, i.e., the underlying "
 "regions won\\'t be audible"
-msgstr ""
+msgstr "勾选后使区域在音频上不透明，即下方的区域不会发声"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:136
 msgid "□ Mute"
-msgstr ""
+msgstr "□ Mute"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:136
 msgid ""
 "When checked, mutes *only* the selected region on the track, without muting "
 "the track. The muted regions will have *!!* prepended to their name and will"
 " be semi-transparent"
-msgstr ""
+msgstr "勾选后*仅*静音音轨上的所选区域，而不静音整条音轨。静音区域名称前会加上 *!!* 并显示为半透明"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:141
 msgid "Normalize..."
-msgstr ""
+msgstr "Normalize..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:141
 #, python-brace-format
 msgid ""
 "Shows the [Normalize region]{.kbd .menu} dialog, which allows to scale the "
 "region level by setting its maximum level, optionally constraining the RMS"
-msgstr ""
+msgstr "显示 [Normalize region]{.kbd .menu} 对话框，通过设定最大电平（可选约束 RMS）来缩放区域电平"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:145
 msgid "Boost Gain"
-msgstr ""
+msgstr "Boost Gain"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:145
 msgid ""
 "Increases the gain on the selected region by boosting the audio, without "
 "touching the envelope or automation"
-msgstr ""
+msgstr "在不改动包络或自动化的前提下提高所选区域的增益"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:148
 msgid "Cut Gain"
-msgstr ""
+msgstr "Cut Gain"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:148
 msgid "Reduces the gain without touching the envelope or automation"
-msgstr ""
+msgstr "在不改动包络或自动化的前提下降低增益"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:151
 msgid "Reset Gain"
-msgstr ""
+msgstr "Reset Gain"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:151
 msgid "If the gain has been edited, revert to its initial value"
-msgstr ""
+msgstr "如果增益被修改过，将其恢复为初始值"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:154
 msgid "Reset Envelope"
-msgstr ""
+msgstr "Reset Envelope"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:154
 msgid ""
 "If the gain envelope has been edited, resets it to its initial value "
 "(constant at 0 dB)"
-msgstr ""
+msgstr "如果增益包络被修改过，将其重置为初始值（恒定 0 dB）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:157
 msgid "□ Invert Polarity"
-msgstr ""
+msgstr "□ Invert Polarity"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:157
 msgid ""
 "When checked, inverts the signal\\'s phase in the selected regions and "
 "renders the symbol (a diagonal line across zero) next to the names of "
 "affected regions"
-msgstr ""
+msgstr "勾选后反转所选区域的信号相位，并在受影响区域的名称旁显示极性反转符号（带斜杠的零）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:161
 msgid "□ Envelope Active"
-msgstr ""
+msgstr "□ Envelope Active"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:161
 msgid ""
 "When unchecked, disables any envelope editing that has been made. The "
 "envelope will be displayed in yellow instead of green."
-msgstr ""
+msgstr "取消勾选后禁用所做的包络编辑。包络线将由绿色变为黄色。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:165
 msgid "Position"
-msgstr ""
+msgstr "Position"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:167
 msgid "Move to Original Position"
-msgstr ""
+msgstr "Move to Original Position"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:167
 msgid ""
 "Moves the region where it was initially recorded or inserted in the session"
-msgstr ""
+msgstr "将区域移回其在会话中最初录制或插入时的位置"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:170
 msgid "Snap Position to Grid"
-msgstr ""
+msgstr "Snap Position to Grid"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:170
 msgid ""
 "If the Grid Mode is set to *Grid*, snaps the region to the nearest grid line"
-msgstr ""
+msgstr "如果网格模式设为 *Grid*，将区域吸附到最近的网格线"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:173
 msgid "□ Lock"
-msgstr ""
+msgstr "□ Lock"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:173
 msgid ""
 "Locks the selected regions at their current positions in time and tracks, "
 "avoiding any movement on the timeline. The region name will be surrounded by"
 " *\\>* and *\\<* brackets"
-msgstr ""
+msgstr "将所选区域锁定在当前时间和音轨位置，防止在时间线上被移动。区域名称两侧会显示 *\\>* 和 *\\<* 括号"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:178
 msgid "□ Lock to Video"
-msgstr ""
+msgstr "□ Lock to Video"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:178
 msgid "Same as above, relative to the position in the video"
-msgstr ""
+msgstr "同上，相对于视频中的位置进行锁定"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:180
 msgid "Set Sync Position"
-msgstr ""
+msgstr "Set Sync Position"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:180
 msgid ""
 "Creates or move the Sync position, i.e. the point of the region that will be"
 " aligned or snapped to the grid, and that is (by default) the beginning of "
 "the region."
-msgstr ""
+msgstr "创建或移动同步点，即区域中用于对齐或吸附到网格的参考点（默认为区域起点）。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:184
 msgid "Remove Sync"
-msgstr ""
+msgstr "Remove Sync"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:184
 msgid ""
 "Removes any user defined Sync point, and resets the sync position to the "
 "beginning of the region"
-msgstr ""
+msgstr "移除用户自定义的同步点，将同步位置重置为区域起点"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:187
 msgid "Nudge Later"
-msgstr ""
+msgstr "Nudge Later"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:187
 msgid ""
 "Moves the region to the right by the amount shown in the [nudge "
 "timer](@@nudge-controls)"
-msgstr ""
+msgstr "将区域向右移动[微移计时器](@@nudge-controls)中设定的时间量"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:190
 msgid "Nudge Earlier"
-msgstr ""
+msgstr "Nudge Earlier"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:190
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:196
 msgid "Same as above, to the left"
-msgstr ""
+msgstr "同上，向左移动"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:192
 msgid "Nudge Later by Capture Offset"
-msgstr ""
+msgstr "Nudge Later by Capture Offset"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:192
 msgid ""
 "Moves the region to the right by the capture latency computed by Ardour "
 "based on the user\\'s settings regarding latency"
-msgstr ""
+msgstr "将区域向右移动 Ardour 根据用户延迟设置计算出的录音偏移量"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:196
 msgid "Nudge Earlier by Capture Offset"
-msgstr ""
+msgstr "Nudge Earlier by Capture Offset"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:198
 msgid "Sequence Regions"
-msgstr ""
+msgstr "Sequence Regions"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:198
 msgid ""
 "Puts the selected regions one after the other, so that the end of one region"
 " is the beginning of the next one, removing any overlap or silence. The "
 "reference point is the earliest region."
-msgstr ""
+msgstr "将所选区域首尾相接依次排列，移除所有重叠和静音间隙。以最早的区域为参考点。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:203
 msgid "Markers"
-msgstr ""
+msgstr "Markers"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:205
 msgid "Add Region Cue Marker"
-msgstr ""
+msgstr "Add Region Cue Marker"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:205
 msgid ""
 "Opens a dialog to enter a region-level marker at the mouse pointer position"
-msgstr ""
+msgstr "打开对话框，在鼠标指针位置添加一个区域级乐段标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:208
 msgid "Clear Region Cue Markers"
-msgstr ""
+msgstr "Clear Region Cue Markers"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:208
 msgid "Removes all markers from the selected regions"
-msgstr ""
+msgstr "移除所选区域中的所有标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:210
 msgid "Convert Region Cue Markers to CD Markers"
-msgstr ""
+msgstr "Convert Region Cue Markers to CD Markers"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:210
 msgid ""
 "Converts all markers from selected regions to CD markers, bit doesn\\'t "
 "delete original region-level markers"
-msgstr ""
+msgstr "将所选区域中的所有标记转换为 CD 标记，但不会删除原有的区域级标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:214
 msgid "Convert Region Cue Markers to Location Markers"
-msgstr ""
+msgstr "Convert Region Cue Markers to Location Markers"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:214
 msgid ""
 "Converts all markers from selected regions to location markers, bit "
 "doesn\\'t delete original region-level markers"
-msgstr ""
+msgstr "将所选区域中的所有标记转换为位置标记，但不会删除原有的区域级标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:218
 msgid "Trim"
-msgstr ""
+msgstr "Trim"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:220
 msgid "Trim Start at Edit Point"
-msgstr ""
+msgstr "Trim Start at Edit Point"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:220
 msgid ""
 "If the Edit Point is within the region boundaries, shortens the region to "
 "align its start with the Edit Point"
-msgstr ""
+msgstr "如果编辑点位于区域边界内，缩短区域使其起点对齐编辑点"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:224
 msgid "Trim End at Edit Point"
-msgstr ""
+msgstr "Trim End at Edit Point"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:224
 msgid "Same as above, for the end of the region"
-msgstr ""
+msgstr "同上，对齐区域终点"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:226
 msgid "Trim to Loop"
-msgstr ""
+msgstr "Trim to Loop"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:226
 msgid "Uses both the start and end Loop markers to shorten the region"
-msgstr ""
+msgstr "使用循环起止标记缩短区域"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:229
 msgid "Trim to Punch"
-msgstr ""
+msgstr "Trim to Punch"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:229
 msgid "Same as above with the Punch markers"
-msgstr ""
+msgstr "同上，使用插录起止标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:231
 msgid "Trim to Previous"
-msgstr ""
+msgstr "Trim to Previous"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:231
 msgid ""
 "On overlapping regions, shortens the selected one so that the previous "
 "region is complete, i.e. the new start point for the selected region is the "
 "end point of the previous region on the timeline"
-msgstr ""
+msgstr "在重叠区域中缩短所选区域，使前一区域完整露出（所选区域的新起点即为前一区域的终点）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:236
 msgid "Trim to Next"
-msgstr ""
+msgstr "Trim to Next"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:236
 msgid ""
 "Same as above, with the end of the selected region aligned to the start of "
 "the following one."
-msgstr ""
+msgstr "同上，使所选区域的终点对齐下一区域的起点。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:239
 msgid "Ranges"
-msgstr ""
+msgstr "Ranges"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:241
 msgid "Set Loop Range"
-msgstr ""
+msgstr "Set Loop Range"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:241
 msgid ""
 "Creates a Loop range based on the selected regions, i.e. the start of the "
 "loop range is the start of the earliest region, and the end of the loop is "
 "the end of the latest region."
-msgstr ""
+msgstr "根据所选区域创建循环范围（起点为最早区域起点，终点为最晚区域终点）。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:246
 msgid "Set Punch"
-msgstr ""
+msgstr "Set Punch"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:246
 msgid "Same as above, for the Punch range"
-msgstr ""
+msgstr "同上，用于设置插录范围"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:248
 msgid "Add Single Range Marker"
-msgstr ""
+msgstr "Add Single Range Marker"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:248
 msgid "Same as above, for the Edit range"
-msgstr ""
+msgstr "同上，用于创建编辑范围标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:250
 msgid "Add Range Marker Per Region"
-msgstr ""
+msgstr "Add Range Marker Per Region"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:250
 msgid ""
 "For each selected region, creates its own Edit range based on the boundaries"
 " of each region"
-msgstr ""
+msgstr "为每个所选区域分别按其边界创建独立的编辑范围标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:253
 msgid "Set Range Selection"
-msgstr ""
+msgstr "Set Range Selection"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:253
 msgid ""
 "Creates a range selection based on the boundaries of the selected regions"
-msgstr ""
+msgstr "根据所选区域的边界创建范围选区"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:256
 msgid "Fades"
-msgstr ""
+msgstr "Fades"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:258
 msgid "□ Fade In"
-msgstr ""
+msgstr "□ Fade In"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:258
 msgid "Activates/deactivates the Fade In at the start of the region"
-msgstr ""
+msgstr "启用/禁用区域开头的淡入"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:261
 msgid "□ Fade Out"
-msgstr ""
+msgstr "□ Fade Out"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:261
 msgid "Same as above, for the Fade out at the end of the region"
-msgstr ""
+msgstr "同上，用于区域结尾的淡出"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:264
 msgid "□ Fades"
-msgstr ""
+msgstr "□ Fades"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:264
 msgid "Shortcut to activate/deactivate both the fade in and fade out"
-msgstr ""
+msgstr "同时启用/禁用淡入和淡出的快捷方式"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:267
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:269
 msgid "Duplicate"
-msgstr ""
+msgstr "Duplicate"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:269
 msgid ""
 "Creates a copy of the selected region(s) and appends it to the original"
-msgstr ""
+msgstr "创建所选区域的副本并紧接在原区域之后"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:272
 msgid "Multi-Duplicate..."
-msgstr ""
+msgstr "Multi-Duplicate..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:272
 #, python-brace-format
@@ -759,54 +758,54 @@ msgid ""
 "Shows the [Duplicate]{.kbd .menu} dialog, allowing to create multiple "
 "copies, or a not-integer number of copies (the last one will then be "
 "truncated)"
-msgstr ""
+msgstr "显示 [Duplicate]{.kbd .menu} 对话框，可创建多个副本或非整数个副本（最后一个副本会被截断）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:276
 msgid "Fill Track"
-msgstr ""
+msgstr "Fill Track"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:276
 msgid ""
 "Creates duplicates until it fills the session, i.e. reaches the End marker "
 "of the session. The last duplicate may be truncated to fit in"
-msgstr ""
+msgstr "重复创建副本直到填满会话（到达会话结束标记）。最后一个副本可能会被截断以适应长度"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:280
 msgid "Export..."
-msgstr ""
+msgstr "Export..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:280
 #, python-brace-format
 msgid ""
 "Shows the [[Export]{.kbd .menu} dialog](@@export-dialog), with all "
 "parameters set to export only the selected region(s)"
-msgstr ""
+msgstr "显示 [[Export]{.kbd .menu} 对话框](@@export-dialog)，并将所有参数预设为仅导出所选区域"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:284
 msgid "Bounce (without processing)"
-msgstr ""
+msgstr "Bounce (without processing)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:284
 msgid ""
 "Creates a bounce, i.e. a version of the region with all the edits "
 "(boundaries, envelope), as a new region in the Editor List, without any of "
 "the effects of the mixer strip"
-msgstr ""
+msgstr "执行并轨：将包含所有编辑（边界、包络）的区域版本生成为编辑器列表中的新区域，但不包含混音器声道条上的任何效果器"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:289
 msgid "Bounce (with processing)"
-msgstr ""
+msgstr "Bounce (with processing)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:289
 msgid "Same as above, *with* the effects of the mixer strip"
-msgstr ""
+msgstr "同上，但*包含*混音器声道条上的效果器处理"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:291
 msgid "Remove"
-msgstr ""
+msgstr "Remove"
 
 #: ../../../docs/source/ardours-interface/main-menu/Region-menu.md:291
 msgid ""
 "Deletes the region from the edit (no file is harmed in the process, and the "
 "region stays in the Editor for later use)"
-msgstr ""
+msgstr "从编辑画布中移除该区域（不会损坏任何文件，该区域仍保留在编辑器列表中供日后使用）"

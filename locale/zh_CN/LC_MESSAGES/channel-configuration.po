@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/channel-configuration.md:1
 msgid "Channel Configuration"
-msgstr ""
+msgstr "声道配置"
 
 #: ../../../docs/source/channel-configuration.md:2
 msgid ""
@@ -33,13 +33,14 @@ msgid ""
 "Tracks](@@adding-tracks-busses-and-vcas) dialog allows to select "
 "\\\"Mono\\\", \\\"Stereo\\\" and few other typical multichannel presets"
 msgstr ""
+"Ardour 音轨可以拥有任意数量的输入和任意数量的输出，且两者的数量都可以随时更改（受音轨中插件的限制）。不过，在最常见的情况下无需手动配置这些内容，因此 [Add Tracks](@@adding-tracks-busses-and-vcas) 对话框允许选择“Mono”、“Stereo”以及其他几种典型的多声道预设。"
 
 #: ../../../docs/source/channel-configuration.md:9
 #, python-brace-format
 msgid ""
 "The name of the preset describes the number of [input channels]{.dfn} of the"
 " track or bus."
-msgstr ""
+msgstr "预设名称表示该音轨或总线的[输入声道]{.dfn}数量。"
 
 #: ../../../docs/source/channel-configuration.md:12
 #, python-brace-format
@@ -49,12 +50,13 @@ msgid ""
 "[bus](@@understanding-basic-concepts-and-terminology#busses)]{.dfn}, to "
 "which the track outputs will be connected."
 msgstr ""
+"如果 Ardour 配置为自动连接新建的音轨和总线，输出数量将由[主[总线](@@understanding-basic-concepts-and-terminology#busses)]{.dfn}的输入数量决定，音轨输出将连接到主总线。"
 
 #: ../../../docs/source/channel-configuration.md:18
 msgid ""
 "For example, with a two-channel master bus, a Mono track has one input and "
 "two outputs; a Stereo track has two inputs and two outputs."
-msgstr ""
+msgstr "例如，对于双声道主总线，单声道音轨有 1 个输入和 2 个输出；立体声音轨有 2 个输入和 2 个输出。"
 
 #: ../../../docs/source/channel-configuration.md:21
 #, python-brace-format
@@ -68,3 +70,4 @@ msgid ""
 "Ardour make connections automatically, even if some changes are manually "
 "done later."
 msgstr ""
+"如果 [Edit \\> Preferences \\> Signal Flow \\> Track and Bus Connections]{.kbd .menu} 设置为 [manual]{.kbd .menu}，则新建音轨默认保持未连接状态，且输出数量与输入数量相同，需要由用户自行按需连接。除非进行非常特殊的信号路由和处理，否则这种工作方式通常并无必要。即使之后需要手动做些调整，也几乎总是建议让 Ardour 自动建立连接。"

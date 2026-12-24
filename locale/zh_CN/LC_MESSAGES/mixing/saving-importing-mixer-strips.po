@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,66 +21,66 @@ msgstr ""
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:1
 msgid "Saving and Importing Mixer Strips"
-msgstr ""
+msgstr "保存与导入混音器声道条"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:2
 msgid "Reusing Mixer Strips"
-msgstr ""
+msgstr "复用混音器声道条"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:4
 msgid ""
 "It\\'s possible to reuse mixer strips in other sessions. This involves "
 "importing:"
-msgstr ""
+msgstr "可以在其他会话中复用混音器声道条。此操作包括导入："
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:7
 msgid "trim gain;"
-msgstr ""
+msgstr "微调增益；"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:8
 msgid "all plugin parameters;"
-msgstr ""
+msgstr "所有插件参数；"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:9
 msgid "pin connections;"
-msgstr ""
+msgstr "引脚连接；"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:10
 msgid "fader position and value."
-msgstr ""
+msgstr "推子位置与数值。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:12
 msgid "Other settings of the affected internal tracks/busses are retained."
-msgstr ""
+msgstr "受影响的内部音轨/总线的其他设置将保留不变。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:14
 msgid ""
 "The three available options for loading processing from mixer strips are:"
-msgstr ""
+msgstr "从混音器声道条载入处理设置的三种可用选项为："
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:17
 msgid ""
 "Local strip templates: these templates are saved into the current "
 "session\\'s folder."
-msgstr ""
+msgstr "本地声道条模板：这些模板保存在当前会话的文件夹中。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:19
 msgid ""
 "Global strip templates: these templates are saved into the user\\'s local "
 "folder with Ardour settings."
-msgstr ""
+msgstr "全局声道条模板：这些模板保存在存放 Ardour 设置的用户本地文件夹中。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:21
 msgid ""
 "Ardour sessions: processing is extracted from arbitrary Ardour sessions on "
 "the disk and applied to existing tracks/busses or imported as new "
 "tracks/busses."
-msgstr ""
+msgstr "Ardour 会话：从磁盘上的任意 Ardour 会话中提取处理设置，并应用到现有音轨/总线或作为新音轨/总线导入。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:25
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:38
 msgid "Saving Mixer Strips"
-msgstr ""
+msgstr "保存混音器声道条"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:27
 #, python-brace-format
@@ -90,25 +89,26 @@ msgid ""
 "processing you want to save, then choose [Session \\> Save Mixer "
 "Strips...]{.kbd .menu}. In the newly opened dialog:"
 msgstr ""
+"要保存混音器声道条以便日后复用，请选择要保存其处理设置的音轨和总线，然后选择 [Session \\> Save Mixer Strips...]{.kbd .menu}。在新打开的对话框中："
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:31
 msgid ""
 "Select whether you want to export mixer strips from the entire session or "
 "just the selected tracks/busses."
-msgstr ""
+msgstr "选择是导出整个会话的混音器声道条，还是仅导出所选音轨/总线。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:33
 msgid "Select whether you want to export a local or a global strip template."
-msgstr ""
+msgstr "选择要导出为本地声道条模板还是全局声道条模板。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:35
 msgid "Provide the name for the template."
-msgstr ""
+msgstr "输入模板名称。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:36
 #, python-brace-format
 msgid "Click [OK]{.kbd .key}."
-msgstr ""
+msgstr "单击 [OK]{.kbd .key}。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:38
 #, python-brace-format
@@ -117,10 +117,11 @@ msgid ""
 "Strips](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-"
 "mixer-strips.png){width=\"400px\"}"
 msgstr ""
+"![保存混音器声道条](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-mixer-strips.png){width=\"400px\"}"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:40
 msgid "Importing Mixer Strips"
-msgstr ""
+msgstr "导入混音器声道条"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:42
 #, python-brace-format
@@ -129,6 +130,7 @@ msgid ""
 ".menu}, then pick an arbitrary session from disk, one of the recently opened"
 " sessions, or other global or local strip template."
 msgstr ""
+"要载入混音器声道条，请选择 [Session \\> Import Mixer Strips...]{.kbd .menu}，然后从磁盘上选择任意会话、最近打开的会话，或其他全局/本地声道条模板。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:46
 #, python-brace-format
@@ -137,10 +139,11 @@ msgid ""
 "Strips](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/import-"
 "mixer-strips.png){width=\"400px\"}"
 msgstr ""
+"![导入混音器声道条](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/import-mixer-strips.png){width=\"400px\"}"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:46
 msgid "Importing MixerStrips"
-msgstr ""
+msgstr "导入混音器声道条"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:49
 #, python-brace-format
@@ -148,14 +151,14 @@ msgid ""
 "Once you select the source of mixer strips, Ardour will display the number "
 "of tracks in either the session or the strip template. Click [Forward]{.kbd "
 ".key} to continue."
-msgstr ""
+msgstr "选择混音器声道条的来源后，Ardour 会显示该会话或声道条模板中的音轨数量。单击 [Forward]{.kbd .key} 继续。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:53
 msgid ""
 "At the next step, Ardour allows you to map internal strips (already "
 "available in the session) and external strips (from the selected Ardour "
 "session or strip template)."
-msgstr ""
+msgstr "在下一步中，Ardour 允许将内部声道条（当前会话中已有）与外部声道条（来自所选 Ardour 会话或声道条模板）进行映射。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:57
 #, python-brace-format
@@ -164,10 +167,11 @@ msgid ""
 "Strips](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/map-"
 "mixer-strips.png){width=\"400px\"}"
 msgstr ""
+"![映射混音器声道条](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/map-mixer-strips.png){width=\"400px\"}"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:57
 msgid "Mapping Mixer Strips"
-msgstr ""
+msgstr "映射混音器声道条"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:59
 #, python-brace-format
@@ -178,39 +182,40 @@ msgid ""
 "selected from the drop-down list below. Selecting \\\"\\-- New Track "
 "\\--\\\" will create a new track with a mixer strip selected on the right."
 msgstr ""
+"[Local track/bus]{.dfn} 列显示当前打开会话中的音轨和总线列表。Ardour 默认显示名称匹配的内部音轨/总线与外部状态配对。可以从下方的下拉列表中选择其他音轨。选择 \\\"\\-- New Track \\--\\\" 将创建一个新音轨，并应用右侧所选的混音器声道条。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:66
 #, python-brace-format
 msgid ""
 "The [External State]{.dfn} column is a list of mixer strips available in "
 "either selected Ardour session or local/global template."
-msgstr ""
+msgstr "[External State]{.dfn} 列显示所选 Ardour 会话或本地/全局模板中可用的混音器声道条列表。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:69
 #, python-brace-format
 msgid ""
 "For a new pair of internal track/bus and external state, click the [+]{.kbd "
 ".key} button to add the mapping to the list."
-msgstr ""
+msgstr "对于新的内部音轨/总线与外部状态配对，单击 [+]{.kbd .key} 按钮将该映射添加到列表中。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:72
 #, python-brace-format
 msgid "The [Actions]{.dfn} drop-down list contains three shortcuts:"
-msgstr ""
+msgstr "[Actions]{.dfn} 下拉列表包含三个快捷操作："
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:74
 #, python-brace-format
 msgid ""
 "[Clear Mapping]{.dfn} removes all mappings between internal tracks/busses "
 "and external states."
-msgstr ""
+msgstr "[Clear Mapping]{.dfn} 会移除内部音轨/总线与外部状态之间的所有映射。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:76
 #, python-brace-format
 msgid ""
 "[Import all as new tracks]{.dfn} removes all mappings and creates new ones "
 "where all external tracks and busses are imported as new tracks."
-msgstr ""
+msgstr "[Import all as new tracks]{.dfn} 会移除所有映射，并创建新映射以将所有外部音轨和总线作为新音轨导入。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:78
 #, python-brace-format
@@ -218,14 +223,14 @@ msgid ""
 "[Import visible as new tracks]{.dfn} removes all mappings and creates new "
 "ones where only visible external tracks and busses are imported as new "
 "tracks."
-msgstr ""
+msgstr "[Import visible as new tracks]{.dfn} 会移除所有映射，并创建新映射以仅将可见的外部音轨和总线作为新音轨导入。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:81
 #, python-brace-format
 msgid ""
 "[Reset]{.dfn} restores default mappings (tracks and busses with matching "
 "names)."
-msgstr ""
+msgstr "[Reset]{.dfn} 会恢复默认映射（名称匹配的音轨和总线）。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:84
 #, python-brace-format
@@ -233,26 +238,26 @@ msgid ""
 "The [Show all local tracks]{.dfn} toggle enabled displaying all available "
 "tracks and busses in the currently opened session rather than the the first "
 "three ones by default."
-msgstr ""
+msgstr "[Show all local tracks]{.dfn} 开关用于启用显示当前打开会话中的所有可用音轨和总线，而不是默认仅显示前三个。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:88
 #, python-brace-format
 msgid ""
 "Click [OK]{.kbd .key} to complete importing mixer strips to the current "
 "session."
-msgstr ""
+msgstr "单击 [OK]{.kbd .key} 完成将混音器声道条导入当前会话的操作。"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:91
 msgid "Managing Mixer Strip Templates"
-msgstr ""
+msgstr "管理混音器声道条模板"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:92
 #, python-brace-format
 msgid "{#managing-strip-templates}"
-msgstr ""
+msgstr "{#managing-strip-templates}"
 
 #: ../../../docs/source/mixing/saving-importing-mixer-strips.md:94
 msgid ""
 "Global mixer strip templates are available for managing in the Template "
 "Manager."
-msgstr ""
+msgstr "全局混音器声道条模板可在模板管理器中进行管理。"

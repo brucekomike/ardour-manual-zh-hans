@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:1
 msgid "Audio/MIDI Mixer Strips"
-msgstr ""
+msgstr "音频/MIDI 混音器声道条"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:7
 #, python-brace-format
@@ -30,86 +29,86 @@ msgid ""
 "A [mixer strip]{.dfn} in Ardour is a vertical view of the track, from a "
 "mixing point of view. This view is convenient to deal with I/O, effects, "
 "panning/muting, gain, etc... It has a general \\\"top to bottom\\\" flow."
-msgstr ""
+msgstr "Ardour 中的[混音器声道条]{.dfn}是从混音角度呈现音轨的垂直视图，方便管理 I/O、效果、声像/静音、增益等。整体信号流大致“从上到下”。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:11
 msgid "The mixer strips breaks down into:"
-msgstr ""
+msgstr "混音器声道条由以下部分组成："
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:13
 msgid "Header"
-msgstr ""
+msgstr "头部"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:14
 msgid "Track name"
-msgstr ""
+msgstr "音轨名称"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:15
 msgid "Input(s)"
-msgstr ""
+msgstr "输入"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:16
 msgid "Polarity *only for audio tracks*"
-msgstr ""
+msgstr "极性（*仅限音频音轨*）"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:17
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:109
 msgid "Processor box"
-msgstr ""
+msgstr "处理器栏"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:18
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:124
 msgid "Panner"
-msgstr ""
+msgstr "声像器"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:19
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:141
 msgid "Recording options"
-msgstr ""
+msgstr "录音选项"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:20
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:157
 msgid "Mute/Solo"
-msgstr ""
+msgstr "静音/独奏"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:21
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:176
 msgid "Gain & Meter"
-msgstr ""
+msgstr "增益与电平表"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:22
 msgid "Control master"
-msgstr ""
+msgstr "控制主控"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:23
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:213
 msgid "Fader automation/mix group/metering point"
-msgstr ""
+msgstr "推子自动化/混音编组/电平表取样点"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:24
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:248
 msgid "Output(s)"
-msgstr ""
+msgstr "输出"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:25
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:253
 msgid "Comments"
-msgstr ""
+msgstr "备注"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:27
 msgid "Headers"
-msgstr ""
+msgstr "头部"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:29
 msgid ""
 "At the top of the window, is the [group tabs](@@the-track-and-bus-group-"
 "list) (here, *recm...*). This allows to group tracks together for common "
 "controls."
-msgstr ""
+msgstr "窗口顶部是[编组标签](@@the-track-and-bus-group-list)（此处为 *recm...*），用于将音轨编组以便统一控制。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:33
 msgid "Below are 3 buttons:"
-msgstr ""
+msgstr "下方有 3 个按钮："
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:35
 #, python-brace-format
@@ -117,11 +116,11 @@ msgid ""
 "The double arrow button allows to shrink/expand the width of the strip. "
 "[]{.kbd .mod1n}[]{.kbd .mod3n}[Click]{.kbd .mouse} the button will "
 "shrink/expand all the tracks at once"
-msgstr ""
+msgstr "双箭头按钮用于缩小/展开声道条宽度。按住 []{.kbd .mod1n}[]{.kbd .mod3n} 并 [Click]{.kbd .mouse} 此按钮可同时缩小/展开所有音轨"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:38
 msgid "The color bar shows the color of the track in the editor"
-msgstr ""
+msgstr "色条显示该音轨在编辑器中的颜色"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:39
 #, python-brace-format
@@ -131,91 +130,91 @@ msgid ""
 "and-busses-list) in the Editor view and check the \\\"V\\\" column on the "
 "track\\'s line or stay in the Mixer view and check the [Show]{.kbd .menu} "
 "column of this strip in the [Strips list](@@strips-list)."
-msgstr ""
+msgstr "[X]{.kbd .menu} 按钮用于关闭该音轨的可见性。要重新显示，可在编辑器视图的[音轨与总线列表](@@the-tracks-and-busses-list)中勾选该音轨行的“V”列，或在混音器视图的[声道条列表](@@strips-list)中勾选该声道条的 [Show]{.kbd .menu} 列。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:46
 #, python-brace-format
 msgid ""
 "[Right]{.kbd .mouse} clicking on the color bar will bring up a context menu,"
 " which is exactly the same as clicking on the Track name button."
-msgstr ""
+msgstr "在色条上 [Right]{.kbd .mouse}击会弹出与单击音轨名称按钮完全相同的右键菜单。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:49
 msgid "Track Name"
-msgstr ""
+msgstr "音轨名称"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:51
 msgid "Clicking the Track name button will bring up a menu:"
-msgstr ""
+msgstr "单击音轨名称按钮会弹出以下菜单："
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
 msgid "Color..."
-msgstr ""
+msgstr "Color..."
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
 msgid "Changes the strip/track color"
-msgstr ""
+msgstr "更改声道条/音轨颜色"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
 msgid "Comments..."
-msgstr ""
+msgstr "Comments..."
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
 msgid ""
 "Shows an editor to put comments about the track, see below the Comments "
 "button"
-msgstr ""
+msgstr "打开编辑器为音轨添加备注，详见下文的备注按钮说明"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
 msgid "Inputs..."
-msgstr ""
+msgstr "Inputs..."
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
 msgid "Shows the Routing grid for the inputs of the track"
-msgstr ""
+msgstr "显示该音轨输入的路由网格"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
 msgid "Outputs..."
-msgstr ""
+msgstr "Outputs..."
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
 msgid "Shows the Routing grid for the outputs of the track"
-msgstr ""
+msgstr "显示该音轨输出的路由网格"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
 msgid "Save As Template..."
-msgstr ""
+msgstr "Save As Template..."
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
 msgid ""
 "Allows to save the track without its media content (I/O, effects,...) for "
 "later reuse"
-msgstr ""
+msgstr "在不包含媒体内容的情况下保存音轨（I/O、效果等），以便日后复用"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
 msgid "Rename..."
-msgstr ""
+msgstr "Rename..."
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
 msgid ""
 "Changes the name of the track (effective both in the Mixer and the Editor)"
-msgstr ""
+msgstr "更改音轨名称（在混音器和编辑器中同步生效）"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
 #, python-brace-format
 msgid "[Active]{.kbd .option}"
-msgstr ""
+msgstr "[Active]{.kbd .option}"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
 msgid ""
 "Select the active status of the track. An inactive track won\\'t output any "
 "sound"
-msgstr ""
+msgstr "设置音轨的活动状态。非活动音轨不会输出任何声音"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
 #, python-brace-format
 msgid "[Strict I/O]{.kbd .option}"
-msgstr ""
+msgstr "[Strict I/O]{.kbd .option}"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:53
 msgid ""
@@ -223,22 +222,22 @@ msgid ""
 "many output as it has inputs, regardless of the effects. When disabled, a "
 "stereo effect put on a mono track will result in a stereo output for the "
 "strip."
-msgstr ""
+msgstr "在 [Strict I/O](@@trackbus-signal-flow) 模式下，无论插入了什么效果器，音轨的输出声道数*始终*与输入声道数相同。禁用时，在单声道音轨上插入立体声效果器会使该声道条变为立体声输出。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
 msgid "Disk I/O"
-msgstr ""
+msgstr "Disk I/O"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
 msgid ""
 "This submenu allows switching between recording pre-fader signal, post-fader"
 " signal, or with custom record and playback positions. Only available for "
 "tracks."
-msgstr ""
+msgstr "此子菜单用于在录制推子前信号、推子后信号或自定义录音与播放位置之间切换。仅适用于音轨。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
 msgid "Pin Connections..."
-msgstr ""
+msgstr "Pin Connections..."
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
 #, python-brace-format
@@ -246,71 +245,71 @@ msgid ""
 "Shows the [Pin Configuration]{.kbd .menu} window that shows (and allows to "
 "modify) all the signal flows inside the track. Only available for tracks and"
 " busses with at least one processor in the mixer strip."
-msgstr ""
+msgstr "显示 [Pin Configuration]{.kbd .menu} 窗口，查看（并修改）音轨内部的所有信号流。仅适用于混音器声道条中至少包含一个处理器的音轨和总线。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
 msgid "Patch selector..."
-msgstr ""
+msgstr "Patch selector..."
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
 msgid ""
 "Opens a dialog for selecting a patch provided by MIDNAM. Only available for "
 "MIDI tracks."
-msgstr ""
+msgstr "打开对话框选择 MIDNAM 提供的音色。仅适用于 MIDI 音轨。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
 msgid "Fan out to Busses..."
-msgstr ""
+msgstr "Fan out to Busses..."
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
 msgid ""
 "Creates one bus per each output of a virtual instrument and connects to "
 "created busses. Only available for MIDI tracks where a virtual instrument "
 "has more than two audio outputs."
-msgstr ""
+msgstr "为虚拟乐器的每个输出创建一条总线并连接。仅适用于虚拟乐器具有超过两个音频输出的 MIDI 音轨。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
 msgid "Fan out to Tracks..."
-msgstr ""
+msgstr "Fan out to Tracks..."
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
 msgid ""
 "Creates one track per each output of a virtual instrument and connects to "
 "created tracks. Only available for MIDI tracks where a virtual instrument "
 "has more than two audio outputs."
-msgstr ""
+msgstr "为虚拟乐器的每个输出创建一条音轨并连接。仅适用于虚拟乐器具有超过两个音频输出的 MIDI 音轨。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
 #, python-brace-format
 msgid "[Protect Against Denormals]{.kbd .option}"
-msgstr ""
+msgstr "[Protect Against Denormals]{.kbd .option}"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:62
 msgid ""
 "Uses a trick to get rid of *denormals*, which are very small numbers the CPU"
 " can have a hard time dealing with. To be used if the CPU consumption for "
 "plugins is noticeably higher than expected"
-msgstr ""
+msgstr "通过技巧消除*非规格化数*（CPU 难以高效处理的极小浮点数）。当插件的 CPU 占用明显高于预期时可启用此选项"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:68
 msgid "Duplicate..."
-msgstr ""
+msgstr "Duplicate..."
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:68
 msgid "Copies the track to a new one, optionally with its playlist"
-msgstr ""
+msgstr "将该音轨复制为新音轨，可选择是否同时复制其播放列表"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:68
 msgid "Remove"
-msgstr ""
+msgstr "Remove"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:68
 msgid "Deletes the track and its playlist"
-msgstr ""
+msgstr "删除该音轨及其播放列表"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:72
 msgid "Inputs"
-msgstr ""
+msgstr "输入"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:74
 msgid ""
@@ -318,68 +317,68 @@ msgid ""
 "to the \\\"in\\\" of the track. By default, each audio track is connected to"
 " the system inputs, ready for recording, as shown by the number(s). Clicking"
 " the dropdown Inputs button will allow to change the inputs, through a menu:"
-msgstr ""
+msgstr "下拉按钮显示当前输入端口，即连接到音轨“输入”的内容。默认情况下，每条音频音轨都会连接到系统输入并显示端口号，随时可以录音。单击输入下拉按钮可通过菜单更改输入："
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:80
 msgid "Disconnect"
-msgstr ""
+msgstr "Disconnect"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:80
 msgid "Disconnects everything, i.e. the track has no input"
-msgstr ""
+msgstr "断开所有连接，即音轨无输入"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:80
 msgid "In *n*"
-msgstr ""
+msgstr "In *n*"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:83
 msgid ""
 "Those are the system inputs, e.g. to record from the soundcard. A mono track"
 " will have *In 1* and *In 2* separated, while a stereo track can have *In "
 "1+2*"
-msgstr ""
+msgstr "系统输入端口，例如用于从声卡录音。单声道音轨会分别列出 *In 1* 和 *In 2*，立体声音轨则可选 *In 1+2*"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:83
 msgid "*Track n output*"
-msgstr ""
+msgstr "*Track n output*"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:84
 msgid ""
 "All the outputs of compatible tracks, e.g., a mono track can only receive a "
 "mono signal, a MIDI track can only receive MIDI signal, ..."
-msgstr ""
+msgstr "所有兼容音轨的输出，例如单声道音轨只能接收单声道信号，MIDI 音轨只能接收 MIDI 信号……"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:84
 msgid "Add Audio Port"
-msgstr ""
+msgstr "Add Audio Port"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:84
 msgid ""
 "Adds an audio input to the track, i.e. a mono audio track becomes a stereo "
 "one"
-msgstr ""
+msgstr "为音轨添加一个音频输入，例如单声道音频音轨会变为立体声"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:84
 msgid "Add MIDI Port"
-msgstr ""
+msgstr "Add MIDI Port"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:84
 msgid ""
 "Adds a MIDI input to the track. Adding it to an audio track makes it a mixed"
 " Audio/MIDI track. This can be useful e.g. to feed some plugins with a MIDI "
 "signal to control the audio, like a vocoder"
-msgstr ""
+msgstr "为音轨添加一个 MIDI 输入。将其添加到音频音轨会使其成为混合音频/MIDI 音轨，例如可用于向声码器等插件馈送 MIDI 信号来控制音频"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:84
 msgid "Routing Grid"
-msgstr ""
+msgstr "Routing Grid"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:84
 #, python-brace-format
 msgid ""
 "Shows the [[Routing Grid]{.kbd .menu} window](@@patchbay), which allows for "
 "more complex input configuration"
-msgstr ""
+msgstr "显示 [[Routing Grid]{.kbd .menu} 窗口](@@patchbay)，支持更复杂的输入配置"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:89
 #, python-brace-format
@@ -388,7 +387,7 @@ msgid ""
 "dropdown Inputs button. It allows to make the connections through a matrix, "
 "and connect things that are not listed in the menu above, or connect to "
 "multiple sources at once, reduce the number of inputs, etc..."
-msgstr ""
+msgstr "右键单击输入下拉按钮同样可以打开 [Routing Grid]{.kbd .menu}。它通过矩阵建立连接，可连接上述菜单未列出的端口、同时连接多个源、减少输入数量等。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:94
 msgid ""
@@ -397,29 +396,29 @@ msgid ""
 " any input, but (when playing back), also the level of the playlist as "
 "displayed in the Editor. It makes sense as while playing, the input of the "
 "track is the playlist, on which the mixer strip acts."
-msgstr ""
+msgstr "在音频音轨上，这是一个与传统调音台相同的增益微调（Trim）旋钮，用于设置音轨的基础输入电平以避免削波。注意，它既微调输入信号，在播放时也微调编辑器中播放列表的电平——因为播放时音轨的输入就是播放列表本身。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:100
 msgid ""
 "On midi tracks, it is replaced by a MIDI Input button, that allows/disallows"
 " MIDI input on the track."
-msgstr ""
+msgstr "在 MIDI 音轨上，此处被替换为 MIDI 输入按钮，用于允许或禁止该音轨的 MIDI 输入。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:103
 msgid "Polarity"
-msgstr ""
+msgstr "极性"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:105
 msgid ""
 "On audio tracks only, the Polarity button(s), 1 per input, allow to reverse "
 "the signal, i.e. a negative value will be positive and vice-versa. This can "
 "help deal with phasing issues."
-msgstr ""
+msgstr "仅音频音轨拥有极性按钮（每个输入一个），用于反相信号（负值变正值，反之亦然），有助于解决相位问题。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:110
 #, python-brace-format
 msgid "{#audio-midi-processor-box}"
-msgstr ""
+msgstr "{#audio-midi-processor-box}"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:112
 msgid ""
@@ -428,19 +427,19 @@ msgid ""
 "and appear in brown, or *post*-fader, where they will appear in dark green. "
 "The signal flow is represented by lines, red for the MIDI and green for the "
 "audio."
-msgstr ""
+msgstr "处理器栏是添加效果器的位置。默认情况下始终存在一个处理器：推子（见下文）。效果器可添加在*推子前*（显示为棕色）或*推子后*（显示为深绿色）。信号流以线条表示：MIDI 为红色，音频为绿色。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:118
 msgid ""
 "It is also where the [Sends](@@aux-sends) come from, whether external or "
 "auxiliary."
-msgstr ""
+msgstr "外部发送和辅助[发送](@@aux-sends)也从此处引出。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:121
 msgid ""
 "To learn more about the processor box, see [The Processor Box](@@processor-"
 "box)."
-msgstr ""
+msgstr "要进一步了解处理器栏，请参阅[处理器栏](@@processor-box)。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:126
 #, python-brace-format
@@ -448,48 +447,48 @@ msgid ""
 "The [Panner]{.dfn} visually displays how the sound will be distributed "
 "between the different outputs. They\\'ll look and behave differently if the "
 "track is mono, stereo, or has multiple channels."
-msgstr ""
+msgstr "[声像器]{.dfn}直观显示声音在各输出之间的分配比例。单声道、立体声和多声道音轨上的声像器外观和行为各不相同。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:130
 msgid "Right clicking the Panner will show a menu:"
-msgstr ""
+msgstr "右键单击声像器会显示菜单："
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:132
 #, python-brace-format
 msgid "[Bypass]{.kbd .option}"
-msgstr ""
+msgstr "[Bypass]{.kbd .option}"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:132
 msgid ""
 "When checked, the panner is grayed, and the signal is not affected by it"
-msgstr ""
+msgstr "勾选后声像器变灰，信号不受其影响"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:132
 msgid "Reset"
-msgstr ""
+msgstr "Reset"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:132
 msgid ""
 "Resets the panner to its default settings, e.g. for a mono signal, it is "
 "centered"
-msgstr ""
+msgstr "将声像器重置为默认设置，例如单声道信号会居中"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:132
 msgid "Edit..."
-msgstr ""
+msgstr "Edit..."
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:132
 #, python-brace-format
 msgid ""
 "Shows a [Panner]{.kbd .menu} dialog, which allows for fine tuning of the "
 "panner"
-msgstr ""
+msgstr "显示 [Panner]{.kbd .menu} 对话框，用于精细调整声像器"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:138
 msgid ""
 "See [Panning](@@panning) to learn more about how to control the panner, and "
 "what kind of panners are available inside Ardour."
-msgstr ""
+msgstr "请参阅[声像](@@panning)了解如何控制声像器以及 Ardour 中提供的声像器类型。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:143
 #, python-brace-format
@@ -499,7 +498,7 @@ msgid ""
 "started, everything that comes from the input of the track will be recorded."
 " Right clicking a disabled record button allows to enable [Rec-Safe]{.kbd "
 ".menu}, thus protecting the track against accidental recording."
-msgstr ""
+msgstr "这里最显眼的是带红色圆圈的“预备录音”按钮。启用后，下次开启全局录音并开始播放时，来自该音轨输入的所有内容都会被录制。右键单击未启用的录音按钮可开启 [Rec-Safe]{.kbd .menu}，防止音轨被误录。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:150
 #, python-brace-format
@@ -507,13 +506,13 @@ msgid ""
 "The buttons on the right, [In]{.kbd .menu} and [Disk]{.kbd .menu}, show what"
 " the user is listening to by lighting up, between the *In*put and the actual"
 " content of the playlist on *Disk*."
-msgstr ""
+msgstr "右侧的 [In]{.kbd .menu} 和 [Disk]{.kbd .menu} 按钮通过点亮来指示用户当前监听的是*输入*信号还是*磁盘*上播放列表的实际内容。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:154
 msgid ""
 "They also allow to override the automatic switching by pressing them to lock"
 " one source or the other to be what the user is hearing."
-msgstr ""
+msgstr "按下它们也可以覆盖自动切换，将监听锁定为其中某一种来源。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:159
 msgid ""
@@ -521,29 +520,29 @@ msgid ""
 "down the gain of the other tracks (totally by default, can be set to "
 "partially in the options). See [Muting and Soloing](@@muting-and-soloing) "
 "for more information."
-msgstr ""
+msgstr "这些按钮用于静音音轨，或独奏该音轨（默认将其他音轨增益完全关闭，可在选项中改为部分衰减）。更多信息请参阅[静音与独奏](@@muting-and-soloing)。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:164
 msgid ""
 "Notice that by default, Solo overrides Mute, i.e. if a track is both Soloed "
 "and Muted, it will play. That can be changed in the preferences."
-msgstr ""
+msgstr "注意，默认情况下独奏优先于静音，即同时独奏和静音的音轨仍会发声。此行为可在首选项中更改。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:167
 msgid "The two led button above are related to solo:"
-msgstr ""
+msgstr "上方的两个 LED 按钮与独奏相关："
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:169
 msgid ""
 "Solo Isolate, as the name suggests, isolates tracks or busses from the solo "
 "system. When tracks or busses are soloed the isolated ones will not mute."
-msgstr ""
+msgstr "Solo Isolate（独奏隔离）：顾名思义，将音轨或总线隔离于独奏系统之外。其他音轨或总线独奏时，被隔离的不会静音。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:172
 msgid ""
 "Solo Lock locks the solo into its current state (i.e. solo on or solo off). "
 "It will not allow the solo state to be changed until the lock is released."
-msgstr ""
+msgstr "Solo Lock（独奏锁定）：将独奏锁定在当前状态（开启或关闭），在解除锁定前不允许更改。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:178
 msgid ""
@@ -551,7 +550,7 @@ msgid ""
 " level of the track\\'s output after the fader. In can be set to display the"
 " signal at any point, see below *Metering Point*. Right clicking this meter "
 "shows a menu allowing to switch the meter type."
-msgstr ""
+msgstr "此部分右侧是一个[电平表](@@metering-in-ardour)，显示推子后音轨输出的电平。可通过下文“电平表取样点”将其设为显示信号流中任意位置的电平。右键单击电平表可切换电平表类型。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:183
 msgid ""
@@ -559,7 +558,7 @@ msgid ""
 "default OdB value is reminded with a white horizontal line, and its precise "
 "value is shown in a text field above it, that doubles as a way to type in a "
 "numeric value."
-msgstr ""
+msgstr "左侧的大型增益滑块用于调整音轨增益。白色的水平线标记默认的 0dB 位置，上方文本框显示精确数值，也可直接输入数字。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:188
 msgid ""
@@ -568,7 +567,7 @@ msgid ""
 "should stay below OdB, and if it goes above this value, the text field will "
 "turn red. Clicking on this field will reset the Peak value (for a new "
 "measurement or a new part of the track)."
-msgstr ""
+msgstr "电平表上方的文本框显示“峰值（Peak）”，即播放过程中达到的最大电平值。为避免失真，该值应保持在 0dB 以下；若超过 0dB，文本框会变为红色。单击此文本框可重置峰值（用于重新测量或测量音轨的新段落）。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:194
 msgid ""
@@ -576,17 +575,17 @@ msgid ""
 "set on \\\"Play\\\" (see below), then the Gain fader is driven by the "
 "automation, and not by the user. The Gain fader will turn grey to show it is"
 " inactive."
-msgstr ""
+msgstr "注意，如果设置了增益自动化且自动化状态设为“Play”（见下文），增益推子将由自动化驱动而非用户手动控制，推子会变灰以表示非活动状态。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:199
 msgid "VCAs"
-msgstr ""
+msgstr "VCA"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:201
 msgid ""
 "If at least one [VCA](@@control-masters-mixer-strips) exists, this button "
 "will show up, allowing the user to link this track to any control master."
-msgstr ""
+msgstr "如果会话中至少存在一个 [VCA](@@control-masters-mixer-strips)，会显示此按钮，便于将该音轨链接到任意控制主控。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:205
 #, python-brace-format
@@ -597,45 +596,45 @@ msgid ""
 " buttons. The displayed number is the number of the VCA, not the count of "
 "VCAs linked to the track. A track with no VCA assigned will show a unique "
 "button with a \\\"[-vca-]{.kbd .menu}\\\" label instead of this number."
-msgstr ""
+msgstr "单击该按钮会列出所有可用的控制主控，以及 [Unassign all]{.kbd .menu} 选项。注意，一条音轨可以同时受会话中任意多个 VCA 控制，此时会出现多个 VCA 按钮。按钮上显示的数字是 VCA 的编号，而非已链接的 VCA 数量。未分配 VCA 的音轨会显示一个标有“[-vca-]{.kbd .menu}”的按钮。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:215
 msgid "Fader automation mode"
-msgstr ""
+msgstr "推子自动化模式"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:217
 msgid "This button allows to choose the mode used regarding automation:"
-msgstr ""
+msgstr "此按钮用于选择自动化模式："
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:219
 msgid "Manual"
-msgstr ""
+msgstr "Manual"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:219
 msgid "*(default)* The playback won\\'t use the fader automation data"
-msgstr ""
+msgstr "*（默认）*播放时不使用推子自动化数据"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:221
 msgid "Play"
-msgstr ""
+msgstr "Play"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:221
 msgid "Enables playback/use of fader automation data"
-msgstr ""
+msgstr "启用推子自动化数据的播放/使用"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:221
 msgid "Write"
-msgstr ""
+msgstr "Write"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:221
 msgid ""
 "While the transport is rolling, all fader changes will be recorded to the "
 "fader automation lane"
-msgstr ""
+msgstr "走带运行时，所有推子变动都会被记录到推子自动化通道中"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:221
 msgid "Touch"
-msgstr ""
+msgstr "Touch"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:221
 msgid ""
@@ -643,11 +642,11 @@ msgid ""
 "all fader changes until the fader is released. When the fader is not being "
 "touched, existing automation data will be played/used to control the gain "
 "level."
-msgstr ""
+msgstr "走带运行时，触碰推子即开始记录所有推子变动，直至松开推子；未触碰时，现有自动化数据会播放并控制增益电平。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:226
 msgid "Mix group"
-msgstr ""
+msgstr "混音编组"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:228
 msgid ""
@@ -656,65 +655,65 @@ msgid ""
 "track from one group to another with a drop down menu, also allowing to "
 "affect the track to a non-adjacent group (which the tab won\\'t easily "
 "allow)."
-msgstr ""
+msgstr "此按钮与头部的标签（见上文）一样显示混音编组信息。它的便利之处在于可以通过下拉菜单快速将音轨切换至其他编组，也能轻松将音轨分配给不相邻的编组（这是头部标签不容易做到的）。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:234
 msgid "Metering Point"
-msgstr ""
+msgstr "电平表取样点"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:236
 msgid ""
 "The metering displayed in the meter is by default is \\'Post\\', i.e. Post "
 "fader. It can be changed with this button to Any point of the signal flow:"
-msgstr ""
+msgstr "电平表默认显示“Post”，即推子后电平。通过此按钮可将其改为信号流中的任意位置："
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
 msgid "In"
-msgstr ""
+msgstr "In"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
 msgid "The input of the track"
-msgstr ""
+msgstr "音轨输入处"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
 msgid "Pre"
-msgstr ""
+msgstr "Pre"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
 msgid "Pre-fader"
-msgstr ""
+msgstr "推子前"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
 msgid "Post"
-msgstr ""
+msgstr "Post"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
 msgid "Post-fader"
-msgstr ""
+msgstr "推子后"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
 msgid "Out"
-msgstr ""
+msgstr "Out"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
 msgid "The output of the track"
-msgstr ""
+msgstr "音轨输出处"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
 msgid "Custom"
-msgstr ""
+msgstr "Custom"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:240
 msgid ""
 "A *Meter* processor is added to the processor box and can be set anywhere "
 "(by dragging and dropping) to probe the signal flow at that point"
-msgstr ""
+msgstr "在处理器栏中添加一个 *Meter* 处理器，可拖放至任意位置以探测该点的信号流"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:250
 msgid ""
 "This button is exactly the same as the *Input* button, but applies to the "
 "*output* of the track."
-msgstr ""
+msgstr "此按钮与*输入*按钮完全相同，但作用于音轨的*输出*。"
 
 #: ../../../docs/source/ardours-interface/audio-midi-mixer-strips.md:255
 msgid ""
@@ -722,4 +721,4 @@ msgid ""
 "written notes to the track, as e.g. a particular setting. The button\\'s "
 "caption is replaced by the beginning of the text, so it can be used as a "
 "\\\"sub\\\" name for the track."
-msgstr ""
+msgstr "此按钮打开一个小型文本编辑器，用于为音轨添加文字备注（例如特定设置）。按钮标题会被替换为文本开头内容，因此也可用作音轨的“副名称”。"

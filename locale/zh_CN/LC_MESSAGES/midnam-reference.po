@@ -22,17 +22,17 @@ msgstr ""
 
 #: ../../../docs/source/midnam-reference.md:1
 msgid "MIDNAM Reference"
-msgstr ""
+msgstr "MIDNAM 参考"
 
 #: ../../../docs/source/midnam-reference.md:2
 msgid ""
 "Add information of how these files are defined instead of telling the user "
 "to go modify an existing file, also, remove the \"you\" language!"
-msgstr ""
+msgstr "补充说明这些文件如何定义，而非要求用户修改现有文件，同时去掉“你”这类人称措辞。"
 
 #: ../../../docs/source/midnam-reference.md:5
 msgid "Adding a custom MIDNAM file"
-msgstr ""
+msgstr "添加自定义 MIDNAM 文件"
 
 #: ../../../docs/source/midnam-reference.md:7
 #, python-brace-format
@@ -42,12 +42,13 @@ msgid ""
 "\\\"Model\\\" of the device, as Ardour will only load each model once (i.e. "
 "it will skip files, if there are clashes)."
 msgstr ""
+"MIDNAM 文件是 [XML]{.abbr title=\"eXtensible Markup Language\"} 格式，可以用任意文本编辑器编辑。修改时请务必更改设备的“Model”，因为 Ardour 对每个型号只会载入一次（若发生冲突会跳过后续文件）。"
 
 #: ../../../docs/source/midnam-reference.md:12
 msgid ""
 "After you have done modifications to a file, it is a good idea to validate "
 "it. This can be done using the tool *xmllint* as shown below:"
-msgstr ""
+msgstr "修改文件后，最好先进行验证。可以如下所示使用 *xmllint* 工具："
 
 #: ../../../docs/source/midnam-reference.md:21
 msgid ""
@@ -58,24 +59,26 @@ msgid ""
 "*patchfiles* not exist yet, just create it. The path and file-names are "
 "case-sensitive. The file should end with \\\"*.midnam*\\\"."
 msgstr ""
+"确认文件无误后，需要将其放到 Ardour 会扫描的位置。最佳位置是主目录中（隐藏的）[Ardour 配置目录](@@files-and-directories-ardour-knows-about)下的 `patchfiles` 子目录。如果 *patchfiles* 子目录尚不存在，直接创建即可。路径和文件名区分大小写，文件应以“*.midnam*”结尾。"
 
 #: ../../../docs/source/midnam-reference.md:29
 msgid ""
 "After restarting Ardour, hit the small Log-button in the upper right corner "
 "of the main window. It should say something like (this is Linux, MacOS or "
 "Windows will be different):"
-msgstr ""
+msgstr "重启 Ardour 后，单击主窗口右上角的小 Log 按钮，应能看到类似输出（以下为 Linux 示例，macOS 或 Windows 会有所不同）："
 
 #: ../../../docs/source/midnam-reference.md:33
 msgid ""
 "\\[INFO\\]: Loading 3 MIDI patches from /home/username/.config/ardour6/patchfiles"
 msgstr ""
+"\\[INFO\\]: Loading 3 MIDI patches from /home/username/.config/ardour6/patchfiles"
 
 #: ../../../docs/source/midnam-reference.md:35
 msgid ""
 "The added device should now show up in the dropdown mentioned in the "
 "previous paragraph."
-msgstr ""
+msgstr "新增设备现在应会出现在上一段提到的下拉列表中。"
 
 #: ../../../docs/source/midnam-reference.md:38
 msgid ""
@@ -84,9 +87,11 @@ msgid ""
 "[gitHub](https://github.com/Ardour/ardour) by hitting the "
 "\\\"Fork\\\"-Button. Go to the patchfiles-directory (and read the README)."
 msgstr ""
+"如果该 MIDNAM 文件对大众有用，欢迎共享：在 [gitHub](https://github.com/Ardour/ardour) 上点击“Fork”按钮复刻 Ardour 项目，进入 patchfiles 目录（并阅读 README）。"
 
 #: ../../../docs/source/midnam-reference.md:43
 msgid ""
 "You can upload the file using the Web-Interface. Be sure to select "
 "\\\"*Create a new branch for this commit and start a pull request*\\\"."
 msgstr ""
+"可以通过 Web 界面上传文件。请务必选择“*Create a new branch for this commit and start a pull request*”。"

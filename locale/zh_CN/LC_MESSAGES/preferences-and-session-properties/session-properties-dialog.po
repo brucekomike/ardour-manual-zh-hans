@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:1
 msgid "Session Properties"
-msgstr ""
+msgstr "会话属性"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:2
 #, python-brace-format
@@ -31,7 +30,7 @@ msgid ""
 "that pertain to the current session only; these settings are initially set "
 "from the template used to create the session. They can be found in [Session "
 "\\> Properties]{.kbd .menu}, and are stored in the session file."
-msgstr ""
+msgstr "[会话属性]{.dfn}控制仅适用于当前会话的工作流程或配置项；这些设置最初继承自创建会话时所用的模板。它们位于 [Session \\> Properties]{.kbd .menu} 中，并保存在会话文件里。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:15
 #, python-brace-format
@@ -41,69 +40,69 @@ msgid ""
 " open the Preferences pages where the first occurrence of the keyword is "
 "available, the setting will be highlighted. Pressing [Enter]{.kbd} again "
 "will highlight the next occurrence (where available)."
-msgstr ""
+msgstr "可以使用首选项窗口左下角的输入框搜索设置项。输入关键词并按 [Enter]{.kbd} 会打开包含该关键词首次出现位置的页面并高亮显示该设置。再次按 [Enter]{.kbd} 可跳至下一处匹配项（如有）。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:22
 msgid "Preferences are grouped by category:"
-msgstr ""
+msgstr "设置按类别分组："
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:24
 msgid "[Timecode](#properties-timecode)"
-msgstr ""
+msgstr "[时间码](#properties-timecode)"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:25
 msgid "[Sync](#properties-sync)"
-msgstr ""
+msgstr "[同步](#properties-sync)"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:26
 msgid "[Fades](#properties-fade)"
-msgstr ""
+msgstr "[淡化](#properties-fade)"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:27
 msgid "[Media](#properties-media)"
-msgstr ""
+msgstr "[媒体](#properties-media)"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:28
 msgid "[Locations](#properties-locations)"
-msgstr ""
+msgstr "[位置](#properties-locations)"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:29
 msgid "[Filenames](#properties-filenames)"
-msgstr ""
+msgstr "[文件名](#properties-filenames)"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:30
 msgid "[Monitoring](#properties-monitoring)"
-msgstr ""
+msgstr "[监听](#properties-monitoring)"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:31
 msgid "[Meterbridge](#properties-meterbridge)"
-msgstr ""
+msgstr "[电平表桥](#properties-meterbridge)"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:32
 msgid "[MIDI](#properties-midi)"
-msgstr ""
+msgstr "[MIDI](#properties-midi)"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:33
 msgid "[Scale and Tuning](#properties-scale-and-tuning)"
-msgstr ""
+msgstr "[音阶与调律](#properties-scale-and-tuning)"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:34
 msgid "[Misc](#properties-misc)"
-msgstr ""
+msgstr "[杂项](#properties-misc)"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:36
 msgid "Timecode"
-msgstr ""
+msgstr "时间码"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:37
 #, python-brace-format
 msgid "{#properties-timecode}"
-msgstr ""
+msgstr "{#properties-timecode}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:39
 #, python-brace-format
 msgid "[Timecode Settings]{.dfn}"
-msgstr ""
+msgstr "[时间码设置]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:40
 #, python-brace-format
@@ -111,7 +110,7 @@ msgid ""
 "[Timecode frames-per-second]{.dfn}: defines how many frames of timecode are "
 "in one second. This can differ from the actual frame rate depending on the "
 "standard used."
-msgstr ""
+msgstr "[Timecode frames-per-second]{.dfn}：定义一秒内包含多少个时间码帧。根据所用标准，该值可能与实际视频帧率不同。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:43
 #, python-brace-format
@@ -119,12 +118,12 @@ msgid ""
 "[Pull-up / pull-down]{.dfn}: sets the speed correction to match one actual "
 "second, e.g. a 4.1667 pull-up matches a 24fps cinema movie to a 25 fps PAL "
 "TV broadcast format."
-msgstr ""
+msgstr "[Pull-up / pull-down]{.dfn}：设置速度校正以匹配实际一秒钟，例如 4.1667 上拉可将 24fps 电影匹配到 25fps PAL 电视广播格式。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:46
 #, python-brace-format
 msgid "[Ext Timecode Offsets]{.dfn}"
-msgstr ""
+msgstr "[外部时间码偏移]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:47
 #, python-brace-format
@@ -132,7 +131,7 @@ msgid ""
 "[Slave Timecode offset]{.dfn}: when an external timecode source is used, "
 "adds or substracts the specified offset to the received timecode (MTC or "
 "LTC)."
-msgstr ""
+msgstr "[Slave Timecode offset]{.dfn}：使用外部时间码源时，对接收到的时间码（MTC 或 LTC）加上或减去指定的偏移量。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:50
 #, python-brace-format
@@ -140,12 +139,12 @@ msgid ""
 "[Timecode Generator offset]{.dfn}: adds the specified offset to the timecode"
 " generated by Ardour (so far only LTC) before sending it to the external "
 "synchronized system."
-msgstr ""
+msgstr "[Timecode Generator offset]{.dfn}：在向外部同步系统发送 Ardour 生成的时间码（目前仅限 LTC）之前，加上指定的偏移量。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:53
 #, python-brace-format
 msgid "[JACK Transport/Time Settings]{.dfn}"
-msgstr ""
+msgstr "[JACK 走带/时间设置]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:54
 #, python-brace-format
@@ -155,21 +154,21 @@ msgid ""
 " can also provide musical time information (Bar/Beat/Tick) for the current "
 "absolute position for all the JACK-aware clients (N.B. the first jack client"
 " that asks for this wins)."
-msgstr ""
+msgstr "[Ardour is JACK Time Master (provides Bar\\|Beat\\|Tick and other information to JACK)]{.dfn}：除了同步所有 JACK 从设备外，Ardour 还可以为所有支持 JACK 的客户端提供当前绝对位置对应的音乐时间信息（小节/拍/tick）。（注意：最先请求此功能的 JACK 客户端将生效。）"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:61
 msgid "Sync"
-msgstr ""
+msgstr "同步"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:62
 #, python-brace-format
 msgid "{#properties-sync}"
-msgstr ""
+msgstr "{#properties-sync}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:64
 #, python-brace-format
 msgid "[A/V Synchronization]{.dfn}"
-msgstr ""
+msgstr "[音视频同步]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:65
 #, python-brace-format
@@ -178,7 +177,7 @@ msgid ""
 "Monitor]{.dfn}: when checked, uses the timecode FPS value of the standard "
 "used by the video file instead of forcing the FPS set in the [Timecode "
 "tab](#properties-timecode)."
-msgstr ""
+msgstr "[Use Video File\\'s FPS Instead of Timecode Value for Timeline and Video Monitor]{.dfn}：勾选后，使用视频文件所用标准的时间码 FPS，而非强制采用[时间码选项卡](#properties-timecode)中设定的 FPS。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:69
 #, python-brace-format
@@ -189,21 +188,21 @@ msgid ""
 "monitoring) as displayed in the editor and to the Video Monitor, resulting "
 "in a shorter/longer video in the editor and a speed-up/down in the Video "
 "Monitor."
-msgstr ""
+msgstr "[Apply Pull-Up/Down to Video Timeline and Video Monitor (Unless using JACK-sync)]{.dfn}：将[时间码选项卡](#properties-timecode)中设置的上拉/下拉应用于编辑器中的[视频时间线](@@video-timeline-and-monitoring)和视频监视器，从而使编辑器中的视频相应变短/变长、视频监视器播放相应加速/减速。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:76
 msgid "Fades"
-msgstr ""
+msgstr "淡化"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:77
 #, python-brace-format
 msgid "{#properties-fade}"
-msgstr ""
+msgstr "{#properties-fade}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:79
 #, python-brace-format
 msgid "[Audio Fades]{.dfn}"
-msgstr ""
+msgstr "[音频淡化]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:80
 #, python-brace-format
@@ -211,14 +210,14 @@ msgid ""
 "[Declick when transport starts and stops]{.dfn}: creates an artificial fade "
 "in/out when starting or stopping playback, to avoid the \\'click\\' sound "
 "resulting in starting it at a non zero value."
-msgstr ""
+msgstr "[Declick when transport starts and stops]{.dfn}：启动或停止播放时执行消除爆音（创建极短的人工淡入/淡出），避免在非零电平处启停产生的爆音。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:83
 #, python-brace-format
 msgid ""
 "[Declick when monitor state changes]{.dfn}: also creates an artificial fade "
 "in/out to avoid clicks when a parameter in the monitor changes."
-msgstr ""
+msgstr "[Declick when monitor state changes]{.dfn}：当监听参数变化时同样执行消除爆音，以避免产生咔哒声。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:86
 #, python-brace-format
@@ -227,7 +226,7 @@ msgid ""
 "[crossfades](@@create-region-fades-and-crossfades) to each region\\'s start "
 "and end. When unchecked, no fades are applied, and clicks may be heard at "
 "regions boundaries."
-msgstr ""
+msgstr "[Region fades active]{.dfn}：勾选后，Ardour 会对每个区域的起点和终点应用区域[交叉淡化](@@create-region-fades-and-crossfades)。取消勾选后不应用淡化，区域边界处可能会听到爆音。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:90
 #, python-brace-format
@@ -235,27 +234,27 @@ msgid ""
 "[Region fades visible]{.dfn}: when checked, the region fades are visible in "
 "the the Editor. Unchecking may increase readability for sessions made of a "
 "lot of tiny regions."
-msgstr ""
+msgstr "[Region fades visible]{.dfn}：勾选后在编辑器中显示区域淡化曲线。对于由大量微小区域组成的会话，取消勾选可提高可读性。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:94
 msgid "Media"
-msgstr ""
+msgstr "媒体"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:95
 #, python-brace-format
 msgid "{#properties-media}"
-msgstr ""
+msgstr "{#properties-media}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:97
 msgid ""
 "Change how sound is stored on disk. These options do not change how sound is"
 " handled internally."
-msgstr ""
+msgstr "更改声音在磁盘上的存储方式。这些选项不会改变声音在 Ardour 内部的处理方式。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:100
 #, python-brace-format
 msgid "[Audio File Format]{.dfn}"
-msgstr ""
+msgstr "[音频文件格式]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:101
 #, python-brace-format
@@ -264,7 +263,7 @@ msgid ""
 "internal representation. 24 and 16-bit integer representation are also "
 "available, for more lightweight sessions at the cost of a reduced audio "
 "definition."
-msgstr ""
+msgstr "[Sample format]{.dfn}：默认为 32 位浮点，与内部表示一致。也可选择 24 位和 16 位整数格式，以降低音频精度为代价减小会话体积。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:105
 #, python-brace-format
@@ -274,28 +273,28 @@ msgid ""
 " timecodes, [CAF]{.abbr title=\"Core Audio                 Format\"} to "
 "overcome WAVE\\'s limitation to 4Gb in size, RF64 to add more channels, etc."
 " The chosen format is usually very workflow-specific."
-msgstr ""
+msgstr "[File type]{.dfn}：定义用于存储音频文件的格式。默认为 WAVE，可改为 Broadcast Wave（存储元数据与时间码）、[CAF]{.abbr title=\"Core Audio                 Format\"}（突破 WAVE 的 4GB 限制）、RF64（支持更多声道）等。具体格式通常取决于工作流程。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:112
 msgid "Locations"
-msgstr ""
+msgstr "位置"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:113
 #, python-brace-format
 msgid "{#properties-locations}"
-msgstr ""
+msgstr "{#properties-locations}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:115
 msgid ""
 "These options add file locations that will be searched to find the audio and"
 " midi files used by the session. This is useful when the files have been "
 "imported into the session but not copied into the session."
-msgstr ""
+msgstr "这些选项用于添加搜索会话所用音频和 MIDI 文件的额外目录。当文件被导入会话但未复制到会话文件夹内时非常有用。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:119
 #, python-brace-format
 msgid "[File Locations]{.dfn}"
-msgstr ""
+msgstr "[文件位置]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:120
 #, python-brace-format
@@ -306,31 +305,31 @@ msgid ""
 "directory will show up in the dialog. The [Remove]{.kbd .menu} button next "
 "to the added directory can be used to remove it from the search path. "
 "Multiple paths can be added this way."
-msgstr ""
+msgstr "[Search for audio files in]{.dfn}：添加音频文件搜索路径。浏览至文件所在目录并选中它，单击 [Open]{.kbd .menu} 即可加入列表。目录旁的 [Remove]{.kbd .menu} 按钮可将其从搜索路径中移除。可按此方式添加多个路径。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:127
 #, python-brace-format
 msgid ""
 "[Search for MIDI files in]{.dfn}: is exactly the same, but for MIDI files."
-msgstr ""
+msgstr "[Search for MIDI files in]{.dfn}：功能完全相同，但用于 MIDI 文件。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:130
 msgid "Filenames"
-msgstr ""
+msgstr "文件名"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:131
 #, python-brace-format
 msgid "{#properties-filenames}"
-msgstr ""
+msgstr "{#properties-filenames}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:133
 msgid "This tab is used to change how Ardour names recorded regions."
-msgstr ""
+msgstr "此选项卡用于修改 Ardour 命名录制区域的方式。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:135
 #, python-brace-format
 msgid "[File Naming]{.dfn}"
-msgstr ""
+msgstr "[文件命名]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:136
 #, python-brace-format
@@ -340,7 +339,7 @@ msgid ""
 "track number is `2`{.sample} and the region would have been named "
 "`Gtr-1.1`{.sample}, with track number prefix turned on the region will be "
 "named `2_Gtr-1.1`{.sample} instead. See [Region Naming](@@region-naming)."
-msgstr ""
+msgstr "[Prefix Track number]{.dfn}：勾选后，编辑器窗口中每条音轨都会显示唯一编号，并作为区域名称的前缀。例如若音轨编号为 `2`{.sample}，原本命名为 `Gtr-1.1`{.sample} 的区域将被命名为 `2_Gtr-1.1`{.sample}。请参阅[区域命名](@@region-naming)。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:142
 #, python-brace-format
@@ -350,32 +349,32 @@ msgid ""
 "trailing number on the end of the take name will be incremented by 1. If the"
 " specified track name doesn\\'t have a number on the end, the number "
 "`1`{.sample} will be suffixed."
-msgstr ""
+msgstr "[Prefix Take Name]{.dfn}：启用后，音轨首次录音时会使用指定的录音条名称。录音停止时，录音条名称末尾的数字会自动加 1；若末尾没有数字，则会自动追加 `1`{.sample}。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:147
 #, python-brace-format
 msgid ""
 "[Take name]{.dfn} specifies what name is prefixed if [Prefix Take Name]{.kbd"
 " .option} is checked."
-msgstr ""
+msgstr "[Take name]{.dfn} 指定在勾选 [Prefix Take Name]{.kbd .option} 时要添加的前缀名称。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:150
 msgid "Monitoring"
-msgstr ""
+msgstr "监听"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:151
 #, python-brace-format
 msgid "{#properties-monitoring}"
-msgstr ""
+msgstr "{#properties-monitoring}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:153
 msgid "Provides options affecting monitoring."
-msgstr ""
+msgstr "提供影响监听行为的选项。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:155
 #, python-brace-format
 msgid "[Monitoring]{.dfn}"
-msgstr ""
+msgstr "[监听]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:156
 #, python-brace-format
@@ -383,14 +382,14 @@ msgid ""
 "[Track Input Monitoring automatically follows transport state (\\\"auto-"
 "input\\\")]{.dfn}: affects how input monitoring is handling. See [Monitor "
 "Setup in Ardour](@@monitor-setup-in-ardour)"
-msgstr ""
+msgstr "[Track Input Monitoring automatically follows transport state (\\\"auto-input\\\")]{.dfn}：控制输入监听的切换方式。请参阅[Ardour 中的监听设置](@@monitor-setup-in-ardour)"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:159
 #, python-brace-format
 msgid ""
 "[Cue containing clips disables implicit (auto) disk monitoring for the "
 "track]{.dfn}: affects monitor playback."
-msgstr ""
+msgstr "[Cue containing clips disables implicit (auto) disk monitoring for the track]{.dfn}：影响乐段监听播放行为。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:161
 #, python-brace-format
@@ -399,71 +398,71 @@ msgid ""
 " section in the Mixer window that is modelled on the similarly named section"
 " on large analog consoles. More information can be found on the [Monitor "
 "Section](@@monitor-section) page."
-msgstr ""
+msgstr "[Use monitor section in this session]{.dfn}：启用后，在混音器窗口中显示一个模拟大型模拟调音台监听区的额外区域。更多信息请参阅[监听区](@@monitor-section)页面。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:166
 msgid "Meterbridge"
-msgstr ""
+msgstr "电平表桥"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:167
 #, python-brace-format
 msgid "{#properties-meterbridge}"
-msgstr ""
+msgstr "{#properties-meterbridge}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:169
 #, python-brace-format
 msgid ""
 "This tab changes what controls are displayed in the Meterbridge that is "
 "available in the [Window \\> Meterbridge]{.kbd .menu} menu."
-msgstr ""
+msgstr "此选项卡控制 [Window \\> Meterbridge]{.kbd .menu} 菜单中电平表桥显示的控件。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:172
 #, python-brace-format
 msgid "[Display Options]{.dfn}"
-msgstr ""
+msgstr "[显示选项]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:173
 #, python-brace-format
 msgid ""
 "[Show Midi Tracks]{.dfn}: displays/hides MIDI tracks (even when no synth, "
 "hence no audio output exists)"
-msgstr ""
+msgstr "[Show Midi Tracks]{.dfn}：显示/隐藏 MIDI 音轨（即使没有合成器或音频输出）"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:175
 #, python-brace-format
 msgid "[Show Busses]{.dfn}: displays/hides [Busses](@@track-types) tracks"
-msgstr ""
+msgstr "[Show Busses]{.dfn}：显示/隐藏[总线](@@track-types)"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:176
 #, python-brace-format
 msgid ""
 "[Include Master Bus]{.dfn}: displays/hides the [Master Bus](@@master-bus-"
 "strip)"
-msgstr ""
+msgstr "[Include Master Bus]{.dfn}：显示/隐藏[主总线](@@master-bus-strip)"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:178
 #, python-brace-format
 msgid "[Button Area]{.dfn}"
-msgstr ""
+msgstr "[按钮区域]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:179
 #, python-brace-format
 msgid ""
 "[Rec-enable Button]{.dfn}: displays/hides the record arm button (for audio "
 "and MIDI tracks only)"
-msgstr ""
+msgstr "[Rec-enable Button]{.dfn}：显示/隐藏预备录音按钮（仅限音频和 MIDI 音轨）"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:181
 #, python-brace-format
 msgid ""
 "[Mute Button]{.dfn}: displays/hides the mute button (for all tracks/busses "
 "types)"
-msgstr ""
+msgstr "[Mute Button]{.dfn}：显示/隐藏静音按钮（适用于所有音轨/总线类型）"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:183
 #, python-brace-format
 msgid "[Solo Button]{.dfn}: same for solo"
-msgstr ""
+msgstr "[Solo Button]{.dfn}：同上，用于独奏按钮"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:184
 #, python-brace-format
@@ -471,33 +470,33 @@ msgid ""
 "[Monitor Buttons]{.dfn}: displays/hides the two (input and "
 "playback)[monitoring](@@monitoring) buttons, selecting what is played at "
 "record and playback time."
-msgstr ""
+msgstr "[Monitor Buttons]{.dfn}：显示/隐藏输入与播放两个[监听](@@monitoring)按钮，用于选择录音和播放时听到的信号。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:187
 #, python-brace-format
 msgid ""
 "[Fader as Gain Knob]{.dfn}: displays/hides a rotary button to control the "
 "gain of the channel."
-msgstr ""
+msgstr "[Fader as Gain Knob]{.dfn}：显示/隐藏用于控制声道增益的旋钮。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:189
 #, python-brace-format
 msgid "[Name Labels]{.dfn}"
-msgstr ""
+msgstr "[名称标签]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:190
 #, python-brace-format
 msgid "[Track Name]{.dfn}: adds the tracks\\' names below the buttons."
-msgstr ""
+msgstr "[Track Name]{.dfn}：在按钮下方显示音轨名称。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:192
 msgid "MIDI"
-msgstr ""
+msgstr "MIDI"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:193
 #, python-brace-format
 msgid "{#properties-midi}"
-msgstr ""
+msgstr "{#properties-midi}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:195
 #, python-brace-format
@@ -505,7 +504,7 @@ msgid ""
 "[Draw tool creates opaque MIDI regions]{.dfn}: if selected, creates MIDI "
 "regions that, when placed on top of other regions, don\\'t mix with content "
 "below during playback."
-msgstr ""
+msgstr "[Draw tool creates opaque MIDI regions]{.dfn}：选中后，绘制工具创建的 MIDI 区域放在其他区域上方时，播放期间不会与下方内容混合。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:198
 #, python-brace-format
@@ -514,95 +513,95 @@ msgid ""
 "is copied or duplicated, the new region is not linked to the region it was "
 "copied from. If it is not selected, the copied regions are linked and any "
 "editing done on one of the linked regions changes all of the linked regions."
-msgstr ""
+msgstr "[MIDI region copies are independent]{.dfn}：选中后，复制或复刻 MIDI 区域时，新区域不与源区域保持链接。未选中时，复制的区域彼此链接，编辑其中一个会同时修改所有链接的区域。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:203
 #, python-brace-format
 msgid ""
 "[Policy for handling overlapping notes on the same MIDI channel:]{.dfn} "
 "selects how Ardour reacts to possibly conflicting MIDI notes:"
-msgstr ""
+msgstr "[Policy for handling overlapping notes on the same MIDI channel:]{.dfn} 选择 Ardour 处理同一 MIDI 通道上可能冲突的重叠音符的策略："
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:206
 msgid "never allow them"
-msgstr ""
+msgstr "始终禁止重叠"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:207
 msgid "don\\'t do anything in particular"
-msgstr ""
+msgstr "不做特殊处理"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:208
 msgid "replace any overlapped existing notes"
-msgstr ""
+msgstr "替换所有被重叠的现有音符"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:209
 msgid "shorten the overlapped existing note"
-msgstr ""
+msgstr "缩短被重叠的现有音符"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:210
 msgid "shorten the overlapping new note"
-msgstr ""
+msgstr "缩短重叠的新音符"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:211
 msgid "replace both overlapping notes with a single note"
-msgstr ""
+msgstr "将两个重叠音符合并替换为单个音符"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:213
 msgid "Scale and Tuning"
-msgstr ""
+msgstr "音阶与调律"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:214
 #, python-brace-format
 msgid "{#properties-scale-and-tuning}"
-msgstr ""
+msgstr "{#properties-scale-and-tuning}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:216
 msgid "This tab helps define session-level key/scale and tuning."
-msgstr ""
+msgstr "此选项卡用于定义会话级别的调性/音阶与调律。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:218
 msgid ""
 "**Tuning System**: The framework of pitches and intervals used to define the"
 " specific frequencies of notes in music. Ardour currently only supports a "
 "12-tone tuning system."
-msgstr ""
+msgstr "**Tuning System（调律系统）**：用于定义音乐中各音符具体频率的音高与音程框架。Ardour 目前仅支持十二平均律（12-tone tuning system）。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:221
 msgid ""
 "**Root note**: The starting pitch chosen from the tuning system. For the "
 "12-tone tuning system, it goes from A to G#/Ab."
-msgstr ""
+msgstr "**Root note（根音）**：从调律系统中选择的起始音高。在十二平均律中范围为 A 到 G#/Ab。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:223
 msgid ""
 "**Scale**: A specific pattern of step intervals selected from the tuning "
 "system, such as Major, Minor, Lydian, Phrygian, etc."
-msgstr ""
+msgstr "**Scale（音阶）**：从调律系统中选定的特定音程排列模式，例如大调（Major）、小调（Minor）、吕底亚（Lydian）、弗里吉亚（Phrygian）等。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:226
 msgid ""
 "Clicking Use this scale sets the session-level key/scale. Existing tracks "
 "will retain their current key/scale. New tracks will inherit the new default"
 " key/scale."
-msgstr ""
+msgstr "单击 Use this scale 会设置会话级别的调性/音阶。现有音轨保留其当前调性/音阶；新建音轨将继承新的默认调性/音阶。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:230
 msgid "Misc"
-msgstr ""
+msgstr "杂项"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:231
 #, python-brace-format
 msgid "{#properties-misc}"
-msgstr ""
+msgstr "{#properties-misc}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:233
 msgid "This tab has several things that don\\'t fit on the other tabs."
-msgstr ""
+msgstr "此选项卡包含不适合归入其他选项卡的若干设置。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:235
 #, python-brace-format
 msgid "[Miscellaneous Options]{.dfn}"
-msgstr ""
+msgstr "[杂项选项]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:236
 #, python-brace-format
@@ -610,12 +609,12 @@ msgid ""
 "[Default time domain]{.dfn}: allows selecting either audio (wallclock) time,"
 " or musical (beats) time. In an already opened session, this changes what "
 "units various markers operate in."
-msgstr ""
+msgstr "[Default time domain]{.dfn}：可在音频（实际时间）域与音乐（节拍）域之间选择。在已打开的会话中，这会改变各种标记所采用的单位。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:239
 #, python-brace-format
 msgid "[Metronome]{.dfn}"
-msgstr ""
+msgstr "[节拍器]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:240
 #, python-brace-format
@@ -624,12 +623,12 @@ msgid ""
 "before the actual recording begins. The Metronome will tick (even if "
 "disabled) during the count-in. Same as recording with [Transport \\> Record "
 "w/Count-In]{.kbd .menu}."
-msgstr ""
+msgstr "[Always count-in when recording]{.dfn}：勾选后，在实际开始录音前等待两小节预备拍。预备拍期间节拍器会发声（即使节拍器已禁用）。效果等同于使用 [Transport \\> Record w/Count-In]{.kbd .menu} 录音。"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:244
 #, python-brace-format
 msgid "[Defaults]{.dfn}"
-msgstr ""
+msgstr "[默认值]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/session-properties-dialog.md:245
 #, python-brace-format
@@ -637,4 +636,4 @@ msgid ""
 "[Use these settings as defaults]{.dfn}: clicking this button makes all the "
 "present Session Properties default, by recording them in the default session"
 " template."
-msgstr ""
+msgstr "[Use these settings as defaults]{.dfn}：单击此按钮会将当前所有会话属性写入默认会话模板，使其成为新建会话的默认值。"

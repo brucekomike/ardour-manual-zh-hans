@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,61 +21,61 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:1
 msgid "The Sources List"
-msgstr ""
+msgstr "源文件列表"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:2
 msgid ""
 "The Sources list shows all the original audio and MIDI files in the session,"
 " either recorded in takes or imported from existing files. Any column "
 "caption can be clicked to sort the list according to the clicked value:"
-msgstr ""
+msgstr "源文件列表显示会话中所有原始的音频和 MIDI 文件，无论是通过录音条录制还是从现有文件导入。单击任意列标题即可按该列值对列表排序："
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
 msgid "Name"
-msgstr ""
+msgstr "Name"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
 msgid "The name of the region, can be modified by double-clicking it."
-msgstr ""
+msgstr "区域的名称，双击即可修改。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
 msgid "\\# Ch"
-msgstr ""
+msgstr "\\# Ch"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
 msgid ""
 "The number of channels, only displayed for audio files (it is 0 for MIDI "
 "files)."
-msgstr ""
+msgstr "声道数，仅对音频文件显示（MIDI 文件为 0）。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
 msgid "Captured for"
-msgstr ""
+msgstr "Captured for"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
 msgid "The name of the track the source was originally captured in."
-msgstr ""
+msgstr "该源文件最初录制所在的音轨名称。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
 msgid "\\# Xruns"
-msgstr ""
+msgstr "\\# Xruns"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
 msgid "How many dropouts occured while capturing the source."
-msgstr ""
+msgstr "录制该源文件期间发生的掉音次数。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
 msgid "Tags"
-msgstr ""
+msgstr "Tags"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:7
 msgid ""
 "All the [tags](@searching-for-files-using-tags) assigned to the source."
-msgstr ""
+msgstr "分配给该源文件的所有[标签](@searching-for-files-using-tags)。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:13
 msgid "Take ID"
-msgstr ""
+msgstr "Take ID"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:13
 msgid ""
@@ -84,11 +83,11 @@ msgid ""
 "source was started. E.g. `2023-10-16 14.08.58` means the capturing started "
 "on October 16, 2023, at 2.08pm. This is only used for audio and MIDI sources"
 " that were captured, not imported."
-msgstr ""
+msgstr "源文件的唯一 ID。使用开始录制该源文件时的时间戳。例如 `2023-10-16 14.08.58` 表示录制开始于 2023 年 10 月 16 日下午 2 点 08 分。此字段仅用于录制的音频和 MIDI 源文件，不适用于导入的文件。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:14
 msgid "Orig Pos"
-msgstr ""
+msgstr "Orig Pos"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:14
 msgid ""
@@ -96,21 +95,21 @@ msgid ""
 "time format is whatever the user chose for the primary clock when the source"
 " was captured. Switching between time formats when capturing sources means "
 "the time format will not be the same for all captured sources."
-msgstr ""
+msgstr "开始录制该源文件时的原始位置。时间格式取决于录制时用户为主时钟选择的格式。如果在录制不同源文件时切换过时间格式，那么各录制源文件的时间格式可能会不一致。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:14
 msgid "Path"
-msgstr ""
+msgstr "Path"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:14
 msgid "File name of the captured or imported source."
-msgstr ""
+msgstr "录制或导入源的文件名。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:18
 msgid ""
 "Hovering the mouse pointer over a column heading shows a tool-tip which can "
 "be handy to remember what the columns are for."
-msgstr ""
+msgstr "将鼠标指针悬停在列标题上会显示工具提示，便于记住各列的用途。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:21
 #, python-brace-format
@@ -118,17 +117,17 @@ msgid ""
 "[right]{.kbd .mouse}-clicking on a source in the list brings up a context "
 "menu with just one item: [Remove the selected Sources]{.kbd .menu}. Choosing"
 " it gives several options to the user:"
-msgstr ""
+msgstr "在列表中的某个源文件上[right]{.kbd .mouse}击会弹出只包含一项的右键菜单：[Remove the selected Sources]{.kbd .menu}。选择它会向用户提供几个选项："
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:25
 msgid "Canceling the requested action and doing nothing."
-msgstr ""
+msgstr "取消请求的操作，不做任何更改。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:26
 msgid ""
 "Removing just the regions that use the selected source, but not the sources "
 "themselves."
-msgstr ""
+msgstr "仅移除使用所选源文件的区域，但保留源文件本身。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/sources-list.md:28
 #, python-brace-format
@@ -137,4 +136,4 @@ msgid ""
 "selected sources. The latter action cannot be undone and requires using the "
 "[Session \\> Cleanup \\> Flush Wastebasket]{.kbd .menu} command to "
 "physically delete the sources."
-msgstr ""
+msgstr "既移除使用所选源文件的区域，也删除所选源文件。后一操作无法撤销，并且需要执行 [Session \\> Cleanup \\> Flush Wastebasket]{.kbd .menu} 命令才能物理删除这些源文件。"

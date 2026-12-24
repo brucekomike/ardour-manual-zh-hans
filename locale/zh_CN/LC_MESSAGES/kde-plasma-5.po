@@ -22,51 +22,51 @@ msgstr ""
 
 #: ../../../docs/source/kde-plasma-5.md:1
 msgid "KDE Plasma 5"
-msgstr ""
+msgstr "KDE Plasma 5"
 
 #: ../../../docs/source/kde-plasma-5.md:2
 #, python-brace-format
 msgid ""
 "Under [KDE Plasma 5]{.dfn}, plugin and various other windows will not stay "
 "on top of any main window; therefore a workaround is required."
-msgstr ""
+msgstr "在 [KDE Plasma 5]{.dfn} 下，插件窗口和其他各种窗口不会保持在主窗口上方，因此需要采取变通方法。"
 
 #: ../../../docs/source/kde-plasma-5.md:5
 msgid "Workaround for ancillary windows not staying on top in KDE Plasma 5"
-msgstr ""
+msgstr "在 KDE Plasma 5 中解决辅助窗口无法置顶的变通方法"
 
 #: ../../../docs/source/kde-plasma-5.md:6
 #, python-brace-format
 msgid "{#workaround}"
-msgstr ""
+msgstr "{#workaround}"
 
 #: ../../../docs/source/kde-plasma-5.md:8
 msgid ""
 "In order to force ancillary windows in Ardour to stay on top, the following "
 "steps are necessary:"
-msgstr ""
+msgstr "要强制 Ardour 中的辅助窗口保持置顶，请按以下步骤操作："
 
 #: ../../../docs/source/kde-plasma-5.md:11
 #, python-brace-format
 msgid "Launch the [System Settings]{.kbd .menu} application."
-msgstr ""
+msgstr "启动 [System Settings]{.kbd .menu} 应用程序。"
 
 #: ../../../docs/source/kde-plasma-5.md:12
 #, python-brace-format
 msgid "Open [Workspace \\> Window Management]{.kbd .menu}."
-msgstr ""
+msgstr "打开 [Workspace \\> Window Management]{.kbd .menu}。"
 
 #: ../../../docs/source/kde-plasma-5.md:13
 #, python-brace-format
 msgid ""
 "Select [Window Rules]{.kbd .menu} in the left-hand sidebar. It should "
 "default to the [Window matching]{.kbd .menu} tab."
-msgstr ""
+msgstr "在左侧栏中选择 [Window Rules]{.kbd .menu}。默认应打开 [Window matching]{.kbd .menu} 选项卡。"
 
 #: ../../../docs/source/kde-plasma-5.md:15
 #, python-brace-format
 msgid "Click on the [New...]{.kbd .menu} button."
-msgstr ""
+msgstr "单击 [New...]{.kbd .menu} 按钮。"
 
 #: ../../../docs/source/kde-plasma-5.md:16
 #, python-brace-format
@@ -75,6 +75,7 @@ msgid ""
 "combo box to [Substring Match]{.kbd .menu} and type [ardour]{.kbd .user} in "
 "the text entry field."
 msgstr ""
+"在 [Window class (application)]{.kbd .menu} 一行，将下拉框设为 [Substring Match]{.kbd .menu}，并在文本输入框中输入 [ardour]{.kbd .user}。"
 
 #: ../../../docs/source/kde-plasma-5.md:19
 #, python-brace-format
@@ -83,11 +84,12 @@ msgid ""
 "option [Dialog Window]{.kbd .menu}, then press and hold [Ctrl]{.kbd} while "
 "clicking on the second option [Utility Window]{.kbd .menu}."
 msgstr ""
+"在标有 [Window types:]{.kbd .menu} 的列表框中，单击 [Dialog Window]{.kbd .menu}，然后按住 [Ctrl]{.kbd} 并单击第二个选项 [Utility Window]{.kbd .menu}。"
 
 #: ../../../docs/source/kde-plasma-5.md:23
 #, python-brace-format
 msgid "Select the [Arrangement & Access]{.kbd .menu} tab."
-msgstr ""
+msgstr "选择 [Arrangement & Access]{.kbd .menu} 选项卡。"
 
 #: ../../../docs/source/kde-plasma-5.md:24
 #, python-brace-format
@@ -96,26 +98,27 @@ msgid ""
 " select [Force]{.kbd .menu} from the combo box, then click on the [Yes]{.kbd"
 " .menu} radio button for that line."
 msgstr ""
+"勾选 [Keep above]{.kbd .menu} 选项旁的复选框。在同一行的下拉框中选择 [Force]{.kbd .menu}，然后单击该行的 [Yes]{.kbd .menu} 单选按钮。"
 
 #: ../../../docs/source/kde-plasma-5.md:27
 #, python-brace-format
 msgid "Click on the [OK]{.kbd .menu} button to dismiss the dialog."
-msgstr ""
+msgstr "单击 [OK]{.kbd .menu} 按钮关闭对话框。"
 
 #: ../../../docs/source/kde-plasma-5.md:29
 #, python-brace-format
 msgid ""
 "At this point the [System Settings]{.kbd .menu} application can be closed."
-msgstr ""
+msgstr "此时可以关闭 [System Settings]{.kbd .menu} 应用程序。"
 
 #: ../../../docs/source/kde-plasma-5.md:32
 msgid "Background Info"
-msgstr ""
+msgstr "背景信息"
 
 #: ../../../docs/source/kde-plasma-5.md:33
 #, python-brace-format
 msgid "{#bg-info}"
-msgstr ""
+msgstr "{#bg-info}"
 
 #: ../../../docs/source/kde-plasma-5.md:35
 #, python-brace-format
@@ -128,6 +131,7 @@ msgid ""
 "out of the box on every other [WM]{.abbr title=\"Window Manager\"} out "
 "there."
 msgstr ""
+"[据 KDE 的一位主要开发者称](https://bugs.kde.org/show_bug.cgi?id=172615#c26)，他们不愿遵循针对工具窗口的 [ICCCM]{.abbr title=\"Inter-Client Communication Conventions Manual\"} 标准。显然只有他们持此立场，因为 Linux 下其他所有 [WM]{.abbr title=\"Window Manager\"} 中的 Ardour 插件窗口都能开箱即用。"
 
 #: ../../../docs/source/kde-plasma-5.md:43
 #, python-brace-format
@@ -137,3 +141,4 @@ msgid ""
 "into forcing certain window types to be on top of their parent windows, but "
 "this no longer works under KDE Plasma 5."
 msgstr ""
+"在 KDE 4 下，Ardour 曾提供一个变通选项（[Preferences \\> Theme \\> All floating windows are dialogs]{.kbd .menu}），用于“欺骗”KDE 强制将特定窗口类型保持在父窗口之上，但这在 KDE Plasma 5 下已不再有效。"

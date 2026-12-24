@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,11 +21,11 @@ msgstr ""
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:1
 msgid "Populating the Cue Grid"
-msgstr ""
+msgstr "填充乐段网格"
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:2
 msgid "Adding tracks"
-msgstr ""
+msgstr "添加音轨"
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:4
 #, python-brace-format
@@ -37,13 +36,14 @@ msgid ""
 "part is to enable the [Show on Cue Page]{.kbd .option} checkbox in the newly"
 " opened dialog."
 msgstr ""
+"可以在 [Cue]{.dfn}（乐段）窗口中按常规方式添加音轨：双击画布中的空白区域，或选择 [Track \\> Add Track, Bus, or VCA]{.kbd .menu} 菜单项。重要的一点是在新打开的对话框中启用 [Show on Cue Page]{.kbd .option} 复选框。"
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:10
 msgid ""
 "Alternatively, it\\'s possible to drop an existing audio or MIDI file into "
 "the empty part of the canvas to automatically create the cue track and fill "
 "the first empty trigger slot with it."
-msgstr ""
+msgstr "此外，也可以将现有的音频或 MIDI 文件拖放到画布的空白区域，以自动创建乐段音轨并将其填入第一个空触发槽位。"
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:14
 msgid ""
@@ -55,28 +55,29 @@ msgid ""
 "wants to use the same clip with some variations (e.g. a custom follow "
 "length)."
 msgstr ""
+"触发槽位不仅可用作拖放目标，也可用作拖放源。可以将现有触发槽位中的内容拖到画布的空白区域，以创建新音轨并用原槽位的内容填充第一个槽位。也可以将一个槽位的内容拖放到另一个槽位，以便使用同一剪辑并做一些变化（例如自定义后续长度）。"
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:22
 msgid "Loading clips to slots"
-msgstr ""
+msgstr "将剪辑载入槽位"
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:24
 msgid "There are several ways to load a clip into a trigger slot:"
-msgstr ""
+msgstr "有多种方法可以将剪辑载入触发槽位："
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:26
 #, python-brace-format
 msgid ""
 "From right click menu: right-click over a trigger slot, choose [Load]{.kbd "
 ".menu}, select an audio or a MIDI file."
-msgstr ""
+msgstr "通过右键菜单：在触发槽位上单击右键，选择 [Load]{.kbd .menu}，然后选择音频或 MIDI 文件。"
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:28
 #, python-brace-format
 msgid ""
 "From [Clip Properties]{.dfn} box: click the [Load]{.kbd .button} button, "
 "select an audio or a MIDI file."
-msgstr ""
+msgstr "通过 [Clip Properties]{.dfn}（剪辑属性）框：单击 [Load]{.kbd .button} 按钮，然后选择音频或 MIDI 文件。"
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:30
 #, python-brace-format
@@ -84,14 +85,14 @@ msgid ""
 "From the [Clips]{.dfn} library: choose an audio or a MIDI file, listen to it"
 " before adding, then pick, drag towards the grid and drop into a trigger "
 "slot."
-msgstr ""
+msgstr "通过 [Clips]{.dfn}（剪辑）库：选择音频或 MIDI 文件，可在添加前试听，然后将其拖向网格并放入触发槽位。"
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:33
 #, python-brace-format
 msgid ""
 "From the [Regions]{.dfn} list: choose a region, drag it towards the grid and"
 " drop it into a trigger slot."
-msgstr ""
+msgstr "通过 [Regions]{.dfn}（区域）列表：选择一个区域，将其拖向网格并放入触发槽位。"
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:35
 #, python-brace-format
@@ -101,37 +102,38 @@ msgid ""
 "processing)]{.kbd .menu}, then enable the [Bounce to Trigger Slot]{.kbd "
 ".option} checkbox and choose the cue."
 msgstr ""
+"通过时间线：选择一个区域，单击右键，选择 [{Region Name} \\> Bounce (with processing)]{.kbd .menu} 或 [{Region Name} \\> Bounce (without processing)]{.kbd .menu}，然后启用 [Bounce to Trigger Slot]{.kbd .option} 复选框并选择乐段。"
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:39
 msgid ""
 "Using bounce to create and name new clips will keep the Cue Track title and "
 "Cue Clip names easily recognizable."
-msgstr ""
+msgstr "使用并轨创建和命名新剪辑可以让乐段音轨标题和乐段剪辑名称保持易于辨认。"
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:42
 msgid ""
 "The type of data must match the type of tracks a clip is being inserted to. "
 "E.g. it\\'s impossible to place a MIDI clip into a trigger slot of an audio "
 "track."
-msgstr ""
+msgstr "数据类型必须与剪辑所插入的音轨类型相匹配。例如，无法将 MIDI 剪辑放入音频音轨的触发槽位中。"
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:46
 msgid "Clearing trigger slots"
-msgstr ""
+msgstr "清除触发槽位"
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:48
 msgid ""
 "There are two ways to remove an assigned clip from a selected trigger slot:"
-msgstr ""
+msgstr "有两种方法可以从所选触发槽位中移除已分配的剪辑："
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:51
 #, python-brace-format
 msgid "Pressing [Delete]{.kbd .button} or [Backspace]{.kbd .button}"
-msgstr ""
+msgstr "按下 [Delete]{.kbd .button} 或 [Backspace]{.kbd .button}"
 
 #: ../../../docs/source/cue/setting-up-cues/populating-the-cue-grid.md:52
 #, python-brace-format
 msgid ""
 "[Right]{.kbd .mouse}-clicking on the trigger slot and selecting [Clear]{.kbd"
 " .menu} in the menu."
-msgstr ""
+msgstr "[右键]{.kbd .mouse}单击触发槽位，然后在菜单中选择 [Clear]{.kbd .menu}。"

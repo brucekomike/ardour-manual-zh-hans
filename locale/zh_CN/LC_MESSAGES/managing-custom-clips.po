@@ -22,23 +22,23 @@ msgstr ""
 
 #: ../../../docs/source/managing-custom-clips.md:1
 msgid "Managing Custom Clips"
-msgstr ""
+msgstr "管理自定义剪辑"
 
 #: ../../../docs/source/managing-custom-clips.md:2
 msgid "Managing the custom clips folder"
-msgstr ""
+msgstr "管理自定义剪辑文件夹"
 
 #: ../../../docs/source/managing-custom-clips.md:3
 #, python-brace-format
 msgid "{#managing-custom-clips-folder}"
-msgstr ""
+msgstr "{#managing-custom-clips-folder}"
 
 #: ../../../docs/source/managing-custom-clips.md:5
 msgid ""
 "As of version 7.0, Ardour does not provide a way to reorganize clips in the "
 "main custom folder. For the time being, it is suggested to use a file "
 "manager to manage the folder."
-msgstr ""
+msgstr "截至 7.0 版本，Ardour 尚未提供在主自定义文件夹中重新整理剪辑的功能。目前建议通过文件管理器来管理该文件夹。"
 
 #: ../../../docs/source/managing-custom-clips.md:9
 msgid ""
@@ -48,6 +48,7 @@ msgid ""
 "will be reflected in the clips browser after you switch to another folder "
 "and back."
 msgstr ""
+"由于你已经添加到工程中的所有剪辑都已被复制，因此重新整理自定义剪辑文件夹时无需关闭 Ardour。你可以自由创建新子文件夹并移动文件。切换到其他文件夹再切回来后，所有更改都会反映在剪辑浏览器中。"
 
 #: ../../../docs/source/managing-custom-clips.md:15
 msgid ""
@@ -55,25 +56,25 @@ msgid ""
 "clip will have little impact on the performance, and copying a file into the"
 " project should be likewise fast even from a hard disk. You can even use a "
 "network drive to store and access all your clips and loops."
-msgstr ""
+msgstr "自定义剪辑文件夹不需要高速磁盘。播放短剪辑对性能影响很小，从普通硬盘复制文件到工程中也足够快。你甚至可以使用网络驱动器来存放和访问所有剪辑与循环素材。"
 
 #: ../../../docs/source/managing-custom-clips.md:21
 msgid "Adding custom clips"
-msgstr ""
+msgstr "添加自定义剪辑"
 
 #: ../../../docs/source/managing-custom-clips.md:23
 #, python-brace-format
 msgid ""
 "There are three major ways to add new clips to your custom [Clips]{.dfn} "
 "folder."
-msgstr ""
+msgstr "有三种主要方式可以将新剪辑添加到你的自定义 [Clips]{.dfn} 文件夹中。"
 
 #: ../../../docs/source/managing-custom-clips.md:26
 msgid ""
 "In the Editor window, drag a region from the list of regions to the Clips "
 "tab. Ardour will automatically switch to the Clips tab, display the main "
 "custom clips library, and let you drop the region there."
-msgstr ""
+msgstr "在编辑器窗口中，将区域从区域列表拖放到 Clips 选项卡。Ardour 会自动切换到 Clips 选项卡，显示主自定义剪辑库，让你在其中放下该区域。"
 
 #: ../../../docs/source/managing-custom-clips.md:30
 msgid ""
@@ -85,33 +86,34 @@ msgid ""
 " automatically insert a bounced clip into the slot of a particular scene for"
 " that track."
 msgstr ""
+"在编辑器窗口中，使用右键菜单将区域或范围并轨到剪辑库。你可以选择并轨经过处理的版本（含所有效果）或未经处理的版本（不含效果）。并轨对话框中会提供并轨到剪辑库的选项。此外，如果相关音轨在乐段窗口中可见，你还可以自动将并轨后的剪辑插入该音轨特定场景的槽位中。"
 
 #: ../../../docs/source/managing-custom-clips.md:37
 msgid ""
 "You can use the file manager to navigate to the location of the custom clips"
 " library and place audio and/or MIDI files there."
-msgstr ""
+msgstr "你可以使用文件管理器打开自定义剪辑库所在位置，并将音频和/或 MIDI 文件放入其中。"
 
 #: ../../../docs/source/managing-custom-clips.md:40
 msgid ""
 "Changes will take effect in Ardour once you switch to another folder and "
 "back."
-msgstr ""
+msgstr "切换到其他文件夹再切回来后，更改即会在 Ardour 中生效。"
 
 #: ../../../docs/source/managing-custom-clips.md:43
 msgid "Removing custom clips"
-msgstr ""
+msgstr "移除自定义剪辑"
 
 #: ../../../docs/source/managing-custom-clips.md:45
 msgid "Use a file manager to navigate to your main custom clips folder."
-msgstr ""
+msgstr "使用文件管理器打开主自定义剪辑文件夹。"
 
 #: ../../../docs/source/managing-custom-clips.md:46
 msgid "Locate the file you do not need any more, remove it to the trash bin."
-msgstr ""
+msgstr "找到不再需要的文件，将其移至回收站。"
 
 #: ../../../docs/source/managing-custom-clips.md:49
 msgid ""
 "Likewise, changes will take effect in Ardour once you switch to another "
 "folder and back."
-msgstr ""
+msgstr "同样，切换到其他文件夹再切回来后，更改即会在 Ardour 中生效。"

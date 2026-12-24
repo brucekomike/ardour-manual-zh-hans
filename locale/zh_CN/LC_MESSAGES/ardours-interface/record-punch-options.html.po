@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,91 +21,91 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:1
 msgid "Record/Punch Options"
-msgstr ""
+msgstr "录音/插录选项"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:2
 msgid "Punch controls"
-msgstr ""
+msgstr "插录控制"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:3
 #, python-brace-format
 msgid "{#punch_controls}"
-msgstr ""
+msgstr "{#punch_controls}"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:5
 msgid ""
 "![The punch "
 "controls](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/punch-"
 "controls.png)"
-msgstr ""
+msgstr "![插录控制](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/punch-controls.png)"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:5
 msgid "The punch controls"
-msgstr ""
+msgstr "插录控制"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:7
 msgid ""
 "The punch controls available in the main toolbar, work in conjunction with "
 "the punch clocks, only visible while in Editor Mode."
-msgstr ""
+msgstr "主工具栏中提供的插录控制与插录时钟配合使用，仅在编辑器模式下可见。"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:10
 #, python-brace-format
 msgid ""
 "The [In]{.kbd .menu} and [Out]{.kbd .menu} buttons relate to the Punch "
 "range, and allow to use only one of the two punch boundaries, or both:"
-msgstr ""
+msgstr "[In]{.kbd .menu} 和 [Out]{.kbd .menu} 按钮对应插录范围，可只使用其中一侧边界，或同时使用两侧："
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:13
 msgid "In only"
-msgstr ""
+msgstr "仅 In"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:13
 msgid "Records from the In marker on, without an end boundary"
-msgstr ""
+msgstr "从 In 标记开始录音，没有结束边界"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:13
 msgid "Out only"
-msgstr ""
+msgstr "仅 Out"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:13
 msgid "Records until the Out marker, without a beginning boundary"
-msgstr ""
+msgstr "录音至 Out 标记为止，没有起始边界"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:13
 msgid "In *and* Out"
-msgstr ""
+msgstr "In *和* Out"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:17
 msgid "Records only between the In and Out markers"
-msgstr ""
+msgstr "仅在 In 与 Out 标记之间录音"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:19
 msgid "Recording mode"
-msgstr ""
+msgstr "录音模式"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:20
 #, python-brace-format
 msgid "{#rec-mode}"
-msgstr ""
+msgstr "{#rec-mode}"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:22
 msgid "The recording mode affects how the tracks behave when overdubbing:"
-msgstr ""
+msgstr "录音模式决定叠录时音轨的行为："
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:24
 msgid "Layered"
-msgstr ""
+msgstr "Layered"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:24
 msgid ""
 "New regions will be layered on top of existing ones. Only the top layer will"
 " be played. This is the recommended mode for most workflows."
-msgstr ""
+msgstr "新区域会叠加在现有区域之上，仅播放最上层区域。这是大多数工作流程的推荐模式。"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:24
 msgid "Non-Layered"
-msgstr ""
+msgstr "Non-Layered"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:24
 msgid ""
@@ -115,11 +114,11 @@ msgid ""
 "expanded again at will. Non-layered mode can be very useful for spoken word "
 "material, especially in combination with [push/pull trimming](@@pushpull-"
 "trimming)."
-msgstr ""
+msgstr "现有区域会被修剪以避免重叠。这不会影响此前录制的音频数据，被修剪的区域随时可以重新展开。非分层模式对于人声朗读/配音素材非常有用，尤其是配合[推拉修剪](@@pushpull-trimming)使用时。"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:27
 msgid "Snd on Snd"
-msgstr ""
+msgstr "Snd on Snd"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:27
 msgid ""
@@ -127,8 +126,8 @@ msgid ""
 "This means all overlapping layers will be played at the same time. This mode"
 " is typically recommended for progressively building up MIDI tracks, e.g. a "
 "drum track, in each individual take."
-msgstr ""
+msgstr "新区域会叠加在现有区域之上并设为透明。这意味着所有重叠的层级会同时播放。此模式通常建议用于通过多次录音条逐步构建 MIDI 音轨（例如鼓组音轨）。"
 
 #: ../../../docs/source/ardours-interface/record-punch-options.html.md:30
 msgid "See [Track Modes](@@track-modes) for more information."
-msgstr ""
+msgstr "更多信息请参阅[音轨模式](@@track-modes)。"

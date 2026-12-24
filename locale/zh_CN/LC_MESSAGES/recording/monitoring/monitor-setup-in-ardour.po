@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/recording/monitoring/monitor-setup-in-ardour.md:1
 msgid "Monitor Setup in Ardour"
-msgstr ""
+msgstr "在 Ardour 中设置监听"
 
 #: ../../../docs/source/recording/monitoring/monitor-setup-in-ardour.md:2
 #, python-brace-format
@@ -32,6 +32,7 @@ msgid ""
 "by]{.kbd .menu}. There are two or three options here, depending on the "
 "capabilities of the hardware."
 msgstr ""
+"Ardour 有两项主要设置会影响监听方式。第一项是 [Edit \\> Preferences \\> Monitoring \\> Record monitoring handled by]{.kbd .menu}。根据硬件能力的不同，这里会提供两个或三个选项。"
 
 #: ../../../docs/source/recording/monitoring/monitor-setup-in-ardour.md:7
 #, python-brace-format
@@ -39,17 +40,18 @@ msgid ""
 "The other setting is the [Session \\> Properties \\> Track Input Monitoring "
 "automatically follows transport state (auto-input)]{.kbd .option}."
 msgstr ""
+"另一项设置是 [Session \\> Properties \\> Track Input Monitoring automatically follows transport state (auto-input)]{.kbd .option}。"
 
 #: ../../../docs/source/recording/monitoring/monitor-setup-in-ardour.md:11
 msgid ""
 "Monitoring also depends on the state of the track\\'s record-enable button "
 "and the session record-enable button, as well as on whether or not the "
 "transport is rolling."
-msgstr ""
+msgstr "监听行为还取决于音轨的预备录音按钮状态、会话预备录音按钮状态，以及走带是否正在走动。"
 
 #: ../../../docs/source/recording/monitoring/monitor-setup-in-ardour.md:15
 #, python-brace-format
 msgid ""
 "If Ardour is set to [external monitoring]{.dfn}, Ardour does not do any "
 "monitoring."
-msgstr ""
+msgstr "如果 Ardour 设为[外部监听]{.dfn}，Ardour 将不会执行任何监听。"

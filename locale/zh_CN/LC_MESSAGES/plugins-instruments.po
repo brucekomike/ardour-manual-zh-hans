@@ -22,12 +22,12 @@ msgstr ""
 
 #: ../../../docs/source/plugins-instruments.md:1
 msgid "Instruments"
-msgstr ""
+msgstr "乐器"
 
 #: ../../../docs/source/plugins-instruments.md:2
 #: ../../../docs/source/plugins-instruments.md:8
 msgid "ACE Fluid Synth"
-msgstr ""
+msgstr "ACE Fluid Synth"
 
 #: ../../../docs/source/plugins-instruments.md:4
 msgid ""
@@ -35,6 +35,7 @@ msgid ""
 "comes with two built-in effects that are part of FluidSynth: reverb and "
 "chorus."
 msgstr ""
+"这是一款基于 FluidSynth 的简易合成器，使用 SF2 采样，并内置了 FluidSynth 自带的两个效果：混响（reverb）和合唱（chorus）。"
 
 #: ../../../docs/source/plugins-instruments.md:8
 #, python-brace-format
@@ -42,63 +43,64 @@ msgid ""
 "![ACE Fluid "
 "Synth](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-fluidsynth.png){style=\"width:75%;\"}"
 msgstr ""
+"![ACE Fluid Synth](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-fluidsynth.png){style=\"width:75%;\"}"
 
 #: ../../../docs/source/plugins-instruments.md:10
 msgid "Available settings are:"
-msgstr ""
+msgstr "可用设置包括："
 
 #: ../../../docs/source/plugins-instruments.md:12
 msgid "**Reverb enable**. Toggles the reverb effect."
-msgstr ""
+msgstr "**Reverb enable**：切换混响效果。"
 
 #: ../../../docs/source/plugins-instruments.md:13
 msgid "**Chorus enable**. Toggles the chorus effect."
-msgstr ""
+msgstr "**Chorus enable**：切换合唱效果。"
 
 #: ../../../docs/source/plugins-instruments.md:14
 msgid "**Output level**. Adjusts the output gain."
-msgstr ""
+msgstr "**Output level**：调整输出增益。"
 
 #: ../../../docs/source/plugins-instruments.md:15
 msgid "**Reverb Room Size**. Controls the room size of the reverb effect."
-msgstr ""
+msgstr "**Reverb Room Size**：控制混响效果的房间大小。"
 
 #: ../../../docs/source/plugins-instruments.md:16
 msgid ""
 "**Reverb Damping**. Controls the absorption of high frequencies in the "
 "reverb."
-msgstr ""
+msgstr "**Reverb Damping**：控制混响中的高频吸收。"
 
 #: ../../../docs/source/plugins-instruments.md:18
 msgid "**Reverb Width**. Adjusts the stereo spread of the reverb signal."
-msgstr ""
+msgstr "**Reverb Width**：调整混响信号的立体声宽度。"
 
 #: ../../../docs/source/plugins-instruments.md:19
 msgid ""
 "**Reverb Dry/Wet**. Changes the mix in favor of either \\\"dry\\\" "
 "unprocessed signal that is being fed into the effect or the \\\"wet\\\" "
 "signal processed by the effect."
-msgstr ""
+msgstr "**Reverb Dry/Wet**：调整输入到效果器的“干声”与经效果处理的“湿声”之间的混合比例。"
 
 #: ../../../docs/source/plugins-instruments.md:22
 msgid "**Chorus Voice Count**. The voice count of the chorus."
-msgstr ""
+msgstr "**Chorus Voice Count**：合唱的声部数量。"
 
 #: ../../../docs/source/plugins-instruments.md:23
 msgid "**Chorus Speed**. The modulation speed in Hz."
-msgstr ""
+msgstr "**Chorus Speed**：调制速度，单位为 Hz。"
 
 #: ../../../docs/source/plugins-instruments.md:24
 msgid "**Chorus Depth**. The modulation depth of the chorus."
-msgstr ""
+msgstr "**Chorus Depth**：合唱的调制深度。"
 
 #: ../../../docs/source/plugins-instruments.md:25
 msgid "**Chorus Level**. The output level of the chorus signal."
-msgstr ""
+msgstr "**Chorus Level**：合唱信号的输出电平。"
 
 #: ../../../docs/source/plugins-instruments.md:26
 msgid "**Chorus Type**. The type of the modulation wave, sine or triangle."
-msgstr ""
+msgstr "**Chorus Type**：调制波形类型，正弦波或三角波。"
 
 #: ../../../docs/source/plugins-instruments.md:28
 msgid ""
@@ -107,10 +109,11 @@ msgid ""
 "find-nice-soundfonts/107686) on the Ardour forum has a number of links to "
 "royalty-free samples in the SF2 file format."
 msgstr ""
+"此乐器插件必须配合第三方 SF2 文件才能发声，否则将保持静音。Ardour 论坛的[此帖子](https://discourse.ardour.org/t/where-to-find-nice-soundfonts/107686)汇总了多个免费免版税 SF2 格式采样链接。"
 
 #: ../../../docs/source/plugins-instruments.md:34
 msgid "General MIDI Synth"
-msgstr ""
+msgstr "General MIDI Synth"
 
 #: ../../../docs/source/plugins-instruments.md:36
 msgid ""
@@ -121,6 +124,7 @@ msgid ""
 " with it as 3rd party software in the official builds available from "
 "Ardour\\'s website."
 msgstr ""
+"这是一款用于播放标准 MIDI 文件的便捷插件。它使用 FluidSynth 引擎以及 S. Christian Collins 制作的 GeneralUser GS 音色库，并自带 MIDI 映射以便在界面中轻松选择音色。General MIDI Synth 在 Ardour 之外开发，作为第三方软件随 Ardour 官网提供的官方构建一同附带。"
 
 #: ../../../docs/source/plugins-instruments.md:43
 #, python-brace-format
@@ -129,18 +133,19 @@ msgid ""
 "Synth](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/general-"
 "midi-synth.png){style=\"width:75%;\"}"
 msgstr ""
+"![General MIDI Synth](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/general-midi-synth.png){style=\"width:75%;\"}"
 
 #: ../../../docs/source/plugins-instruments.md:43
 msgid "General MIDISynth"
-msgstr ""
+msgstr "General MIDISynth"
 
 #: ../../../docs/source/plugins-instruments.md:46
 msgid "ACE Reasonable Synth"
-msgstr ""
+msgstr "ACE Reasonable Synth"
 
 #: ../../../docs/source/plugins-instruments.md:48
 msgid ""
 "This is a very minimal synth with a piano-like sound, developed primarily "
 "for auditioning MIDI files. It comes with no controls, however it can be "
 "used creatively with a number of effects running on top of it."
-msgstr ""
+msgstr "这是一款非常精简的类似钢琴音色的合成器，主要用于试听 MIDI 文件。它没有任何控制参数，但可以配合其后的各种效果器进行创意使用。"

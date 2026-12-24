@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/patch-change.md:1
 msgid "Patch Change"
-msgstr ""
+msgstr "音色变更（Patch Change）"
 
 #: ../../../docs/source/working-with-midi/patch-change.md:9
 #, python-brace-format
@@ -34,10 +33,11 @@ msgid ""
 "with a vertical line showing where in the region the patch change will "
 "occur."
 msgstr ""
+"[Patch Change]{.dfn} 在 Ardour 中指 MIDI Program Change 与 Bank Select 消息的组合，通常用于指示合成器或采样器在指定通道上选择某个音色。音色变更在 MIDI 区域内显示为小矩形或[旗标]{.dfn}，并带有竖线标示其在区域内发生的位置。"
 
 #: ../../../docs/source/working-with-midi/patch-change.md:16
 msgid "Inserting Patch Changes"
-msgstr ""
+msgstr "插入音色变更"
 
 #: ../../../docs/source/working-with-midi/patch-change.md:35
 #, python-brace-format
@@ -48,16 +48,17 @@ msgid ""
 "MIDI \\> Insert Patch Change\\...]{.kbd .menu}. The desired patch is then "
 "chosen from the dialog that appears."
 msgstr ""
+"插入音色变更时，请先确保鼠标处于[抓取模式](@@toolbox)，然后在 MIDI 区域中需要插入的位置[右键]{.kbd .mouse}单击，选择 [\\<Region Name\\> \\> MIDI \\> Insert Patch Change\\...]{.kbd .menu}，再在弹出的对话框中选择目标音色。"
 
 #: ../../../docs/source/working-with-midi/patch-change.md:41
 msgid ""
 "Inserted patch changes always appear in the selected region at the [Edit "
 "Point](@@edit-point-control)."
-msgstr ""
+msgstr "插入的音色变更始终出现在所选区域的[编辑点](@@edit-point-control)位置。"
 
 #: ../../../docs/source/working-with-midi/patch-change.md:44
 msgid "Modifying Patch Changes"
-msgstr ""
+msgstr "修改音色变更"
 
 #: ../../../docs/source/working-with-midi/patch-change.md:46
 #, python-brace-format
@@ -70,37 +71,38 @@ msgid ""
 "modified similarly by holding down the []{.kbd .mod3} key while moving the "
 "mouse wheel until the desired bank is selected."
 msgstr ""
+"在[内部编辑模式](@@toolbox)下，[右键]{.kbd .mouse}单击音色变更并从弹出菜单中选择所需音色即可修改。也可以将鼠标指针悬停在音色变更上并滚动鼠标滚轮以切换音色编号（Program）；按住 []{.kbd .mod3} 键并滚动鼠标滚轮则可切换音色库编号（Bank）。"
 
 #: ../../../docs/source/working-with-midi/patch-change.md:54
 msgid "Moving Patch Changes"
-msgstr ""
+msgstr "移动音色变更"
 
 #: ../../../docs/source/working-with-midi/patch-change.md:56
 #, python-brace-format
 msgid ""
 "A patch change can be moved, within the region in which it resides, by "
 "[left]{.kbd .mouse}-clicking it and dragging it to the desired location."
-msgstr ""
+msgstr "在所在区域内，[左键]{.kbd .mouse}单击音色变更并拖动到目标位置即可移动它。"
 
 #: ../../../docs/source/working-with-midi/patch-change.md:59
 msgid "Removing Patch Changes"
-msgstr ""
+msgstr "移除音色变更"
 
 #: ../../../docs/source/working-with-midi/patch-change.md:61
 #, python-brace-format
 msgid ""
 "A patch change can be removed by holding down the []{.kbd .mod3} key and "
 "then [right]{.kbd .mouse}-clicking on it."
-msgstr ""
+msgstr "按住 []{.kbd .mod3} 键并[右键]{.kbd .mouse}单击音色变更即可将其移除。"
 
 #: ../../../docs/source/working-with-midi/patch-change.md:64
 msgid "Names for Patch Numbers: MIDNAM files"
-msgstr ""
+msgstr "音色编号名称：MIDNAM 文件"
 
 #: ../../../docs/source/working-with-midi/patch-change.md:65
 #, python-brace-format
 msgid "{#midnam}"
-msgstr ""
+msgstr "{#midnam}"
 
 #: ../../../docs/source/working-with-midi/patch-change.md:67
 msgid ""
@@ -110,10 +112,11 @@ msgid ""
 "included with Ardour, [a custom MIDNAM file can be created](@@midnam-ref) "
 "for device in question."
 msgstr ""
+"MIDNAM 文件为 MIDI 合成器和设备的“音色坐标”（Program Change、Bank Select）赋予可读名称。Ardour 自带了多个 MIDNAM 文件；如果未包含某个设备的文件，可以为其[创建自定义 MIDNAM 文件](@@midnam-ref)。"
 
 #: ../../../docs/source/working-with-midi/patch-change.md:73
 msgid "Selecting a device"
-msgstr ""
+msgstr "选择设备"
 
 #: ../../../docs/source/working-with-midi/patch-change.md:75
 msgid ""
@@ -123,3 +126,4 @@ msgid ""
 "the MIDI track\\'s header, usually directly below the track\\'s fader. See "
 "[MIDI Track Controls](@@midi-track-controls) for more details."
 msgstr ""
+"只有当目标音轨上没有加载 MIDI 合成器，或该合成器未关联 MIDNAM 文件时，才可手动选择 MIDNAM。此时可在 MIDI 音轨标头的下拉框中选择（通常位于音轨推子正下方）。详情请参阅[MIDI 音轨控件](@@midi-track-controls)。"

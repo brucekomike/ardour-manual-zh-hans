@@ -22,33 +22,33 @@ msgstr ""
 
 #: ../../../docs/source/adding-pre-existing-material.md:1
 msgid "Adding Pre-existing Material"
-msgstr ""
+msgstr "添加现有素材"
 
 #: ../../../docs/source/adding-pre-existing-material.md:2
 msgid ""
 "There are several ways to importing an audio or MIDI file into a session:"
-msgstr ""
+msgstr "有多种方式可以将音频或 MIDI 文件导入会话："
 
 #: ../../../docs/source/adding-pre-existing-material.md:5
 #, python-brace-format
 msgid "Main menu: [Session \\> Import]{.kbd .menu}"
-msgstr ""
+msgstr "主菜单：[Session \\> Import]{.kbd .menu}"
 
 #: ../../../docs/source/adding-pre-existing-material.md:6
 #, python-brace-format
 msgid "Region List context menu: [Import To Region List]{.kbd .menu}"
-msgstr ""
+msgstr "区域列表右键菜单：[Import To Region List]{.kbd .menu}"
 
 #: ../../../docs/source/adding-pre-existing-material.md:7
 #, python-brace-format
 msgid "Track context menu: [Import Existing Media]{.kbd .menu}"
-msgstr ""
+msgstr "音轨右键菜单：[Import Existing Media]{.kbd .menu}"
 
 #: ../../../docs/source/adding-pre-existing-material.md:9
 msgid ""
 "These methods are all equivalent: they open the [Add Existing "
 "Media](@@import-dialog) dialog."
-msgstr ""
+msgstr "这些方式完全等效，都会打开 [Add Existing Media](@@import-dialog) 对话框。"
 
 #: ../../../docs/source/adding-pre-existing-material.md:12
 #, python-brace-format
@@ -58,9 +58,10 @@ msgid ""
 "manager). Files can either be dragged onto the [Region List]{.dfn}, into the"
 " desired [track]{.dfn} or into an empty space in the editor track display."
 msgstr ""
+"最后，也可以直接从其他应用程序（例如系统文件管理器）拖放文件来导入到工程中。文件可以拖放到[区域列表]{.dfn}、目标[音轨]{.dfn}或编辑器音轨显示区的空白处。"
 
 #: ../../../docs/source/adding-pre-existing-material.md:18
 msgid ""
 "The file will be imported and copied into the session, and placed at the "
 "position where the drag ended."
-msgstr ""
+msgstr "文件会被导入并复制到会话中，并放置在拖放结束的位置。"

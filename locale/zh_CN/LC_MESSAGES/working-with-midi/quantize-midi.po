@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:1
 msgid "Quantizing MIDI"
-msgstr ""
+msgstr "MIDI 量化"
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:2
 #, python-brace-format
@@ -31,10 +30,11 @@ msgid ""
 "dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/quantize.png){alt=\"the"
 " Quantize dialog\" width=\"50%\"}"
 msgstr ""
+"![量化对话框](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/quantize.png){alt=\"the Quantize dialog\" width=\"50%\"}"
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:2
 msgid "The Quantize dialog"
-msgstr ""
+msgstr "量化对话框"
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:5
 msgid ""
@@ -42,7 +42,7 @@ msgid ""
 "consists in perfectly aligning the notes with the grid by shifting the notes"
 " positions to the closest grid line. The result is a perfectly timed MIDI "
 "region, allowing to correct rhythmically poor performance."
-msgstr ""
+msgstr "量化 MIDI 区域（通常录制自 MIDI 乐器）是指将音符移动到最近的网格线以使其与网格精确对齐，从而修正节奏不稳的演奏。"
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:10
 #, python-brace-format
@@ -53,41 +53,42 @@ msgid ""
 "Quantize\\...]{.kbd .menu} or with the default [5]{.kbd .mod2} shortcut and "
 "includes:"
 msgstr ""
+"选中 MIDI 区域后，可通过 [Region \\> MIDI \\> Quantize\\...]{.kbd .menu}、[右键]{.kbd .mouse}单击 MIDI 区域后选择 [*Name_Of_The_Region* \\> MIDI \\> Quantize\\...]{.kbd .menu} 或默认快捷键 [5]{.kbd .mod2} 打开此对话框，其中包含："
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:16
 msgid "Snap note start"
-msgstr ""
+msgstr "吸附音符起点"
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:16
 msgid ""
 "If checked, the start of the notes will be aligned to the grid as defined in"
 " the following combo-box (see below)"
-msgstr ""
+msgstr "勾选后，音符起点将对齐到下方下拉框所定义的网格。"
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:16
 msgid "Snap note end"
-msgstr ""
+msgstr "吸附音符终点"
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:16
 msgid ""
 "If checked, the end of the notes will be aligned to the grid as defined in "
 "the following combo-box (see below)"
-msgstr ""
+msgstr "勾选后，音符终点将对齐到下方下拉框所定义的网格。"
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:16
 msgid "Threshold (ticks)"
-msgstr ""
+msgstr "阈值（tick）"
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:16
 msgid ""
 "Defines how close from a grid point a note must be in order to be quantized."
 " Notes farther than this number of [ticks](@@timecode-generators-and-slaves)"
 " will not be affected."
-msgstr ""
+msgstr "定义音符必须距离网格点多近才会被量化。距离超过该 [tick](@@timecode-generators-and-slaves) 数的音符不受影响。"
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:20
 msgid "Strength"
-msgstr ""
+msgstr "强度"
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:20
 msgid ""
@@ -95,23 +96,23 @@ msgid ""
 "percentage of the nominal distance (allowing for a non-perfect quantization,"
 " i.e. just making the performance rhythmically better without giving it a "
 "machine-generated feel)"
-msgstr ""
+msgstr "以标称距离的百分比定义音符向新位置移动的程度（允许不完全量化，使节奏更规整但不至于显得生硬机械）。"
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:20
 msgid "Swing"
-msgstr ""
+msgstr "摇摆（Swing）"
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:20
 msgid ""
 "Applies a *swing* to the midi notes, i.e. delays every 2nd note by this "
 "amount, to e.g. simulate a groovy drummer"
-msgstr ""
+msgstr "为 MIDI 音符应用 *swing*（摇摆），即按此量延迟每隔一个音符（第 2、4……个），以模拟富有律动感的鼓手演奏。"
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:24
 msgid ""
 "The grid selection combo boxes allow a choice between the current *main "
 "grid*, or many beat subdivisions."
-msgstr ""
+msgstr "网格选择下拉框允许在当前*主网格*或多种拍子细分之间进行选择。"
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:27
 #, python-brace-format
@@ -121,6 +122,7 @@ msgid ""
 "[swing]{.kbd .menu} and [Strength]{.kbd .menu} parameters), then their ends "
 "are aligned."
 msgstr ""
+"可以同时选中音符起点和音符终点，这将执行两遍量化：先将音符起点对齐到网格（可结合 [swing]{.kbd .menu} 和 [Strength]{.kbd .menu} 参数），再对齐音符终点。"
 
 #: ../../../docs/source/working-with-midi/quantize-midi.md:32
 msgid ""
@@ -128,4 +130,4 @@ msgid ""
 " grid type: every note which is considered a second note (i.e. close enough "
 "to an odd grid line as per the threshold value) will be delayed by this "
 "number of ticks."
-msgstr ""
+msgstr "摇摆取值范围为 0 到 130，且相对于所选网格类型：每个被判定为第二拍/弱拍的音符（即按阈值距离奇数网格线足够近的音符）都会延迟该 tick 数。"

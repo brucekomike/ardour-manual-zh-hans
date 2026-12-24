@@ -22,11 +22,11 @@ msgstr ""
 
 #: ../../../docs/source/signal-routing.md:1
 msgid "Signal Routing"
-msgstr ""
+msgstr "信号路由"
 
 #: ../../../docs/source/signal-routing.md:2
 msgid "Routing for audio tracks"
-msgstr ""
+msgstr "音频音轨的路由"
 
 #: ../../../docs/source/signal-routing.md:4
 msgid ""
@@ -36,6 +36,7 @@ msgid ""
 "ports are also accessible by other applications and can be routed "
 "externally."
 msgstr ""
+"Ardour 为信号链的各个部分暴露了多个端口以便相互连接：音轨输入与输出、总线输入与输出、发送与插入、监听区输出。使用 JACK 音频后端时，这些端口也可以被其他应用程序访问并从外部进行路由。"
 
 #: ../../../docs/source/signal-routing.md:15
 msgid ""
@@ -47,16 +48,17 @@ msgid ""
 "section, then finally connects to physical outputs like studio monitors or "
 "headphones."
 msgstr ""
+"右侧图表展示了一个常见的乐器录音信号流：吉他插入音频接口的前置输入，信号直接进入音轨输出，经过包含插件、推子和声像器的[处理器框](@@processor-box)，连接到主总线输入，经过主总线的处理器框，然后进入监听区，最后连接到物理输出（如监听音箱或耳机）。"
 
 #: ../../../docs/source/signal-routing.md:23
 msgid "This configuration can have multiple variations, such as:"
-msgstr ""
+msgstr "该配置可以有多种变体，例如："
 
 #: ../../../docs/source/signal-routing.md:25
 msgid ""
 "There can be a DI box sitting between the guitar and the front input, if the"
 " guitar has a passive pickup."
-msgstr ""
+msgstr "如果吉他使用被动拾音器，可以在吉他和前置输入之间接入一个 DI 盒。"
 
 #: ../../../docs/source/signal-routing.md:27
 msgid ""
@@ -65,26 +67,27 @@ msgid ""
 "track, so that the musician has both processed sound and dry sound that can "
 "be re-amped later on."
 msgstr ""
+"吉他的信号可以先经过 DI 盒进入一条音轨，另一条路径则经过前级/音箱/箱体/麦克风进入另一条音轨，这样音乐人就能同时保留处理后的声音和便于后续重新放大的干声。"
 
 #: ../../../docs/source/signal-routing.md:31
 msgid ""
 "The same can be achieved by creating an input I/O plugin (a guitar amp/cab "
 "simulator), passing a copy of guitar\\'s DI\\'ed signal through it and "
 "feeding the I/O plugin\\'s output to another track."
-msgstr ""
+msgstr "也可以通过创建输入 I/O 插件（吉他音箱/箱体模拟器），将吉他经 DI 的信号副本送入该插件，再把该 I/O 插件的输出送入另一条音轨，从而实现相同效果。"
 
 #: ../../../docs/source/signal-routing.md:34
 msgid ""
 "Monitoring could be done with hardware, so that there would be no monitor "
 "section, and thus the master bus would be connected to physical output ports"
 " directly."
-msgstr ""
+msgstr "监听也可以通过硬件完成，此时无需监听区，主总线将直接连接到物理输出端口。"
 
 #: ../../../docs/source/signal-routing.md:38
 msgid ""
 "When Ardour creates multiple tracks and/or busses at once, this is what "
 "happens."
-msgstr ""
+msgstr "当 Ardour 一次创建多条音轨和/或总线时，默认行为如下。"
 
 #: ../../../docs/source/signal-routing.md:41
 #, python-brace-format
@@ -101,27 +104,28 @@ msgid ""
 "connections](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/round-"
 "robin-connections.png){width=\"60%\"}"
 msgstr ""
+"[音轨输入]{.dfn}可选择按轮询（round-robin）顺序自动连接到硬件输入。在下例中，音频接口只有两个输入，新建了 8 条音轨：Ardour 会将第一个输入连到第一条音轨，第二个输入连到第二条音轨，再将第一个输入连到第三条音轨，如此循环直到所有音轨都分配到输入。具体配置取决于在 [[Session \\> New Session]{.kbd .menu} 对话框](@@newopen-session-dialog)中为每条新音轨选择的声道数。 ![轮询方式分配连接](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/round-robin-connections.png){width=\"60%\"}"
 
 #: ../../../docs/source/signal-routing.md:41
 msgid "Round-robin assignment ofconnections"
-msgstr ""
+msgstr "轮询方式分配连接"
 
 #: ../../../docs/source/signal-routing.md:52
 #, python-brace-format
 msgid "[Bus inputs]{.dfn} are left disconnected."
-msgstr ""
+msgstr "[总线输入]{.dfn}保持未连接。"
 
 #: ../../../docs/source/signal-routing.md:53
 #, python-brace-format
 msgid ""
 "The number of [track and bus outputs]{.dfn} are equal to the number of "
 "inputs of the master bus."
-msgstr ""
+msgstr "[音轨和总线输出]{.dfn}的数量等于主总线的输入数量。"
 
 #: ../../../docs/source/signal-routing.md:55
 msgid ""
 "Track and bus outputs are always auto-connected to the master bus inputs."
-msgstr ""
+msgstr "音轨和总线输出始终自动连接到主总线输入。"
 
 #: ../../../docs/source/signal-routing.md:57
 #, python-brace-format
@@ -131,29 +135,30 @@ msgid ""
 " the first time and can be changed on the [Monitoring Page]{.kbd .title} of "
 "the [Preferences]{.kbd .window} dialog)."
 msgstr ""
+"如果新会话默认没有监听区，主总线输出会连接到硬件输出（此项在用户首次运行 Ardour 时设置，也可在 [Preferences]{.kbd .window} 对话框的 [Monitoring Page]{.kbd .title} 中更改）。"
 
 #: ../../../docs/source/signal-routing.md:62
 msgid ""
 "This configuration is sufficient to do basic tracking and playback of many "
 "sessions without any adjustment by the user. Changing these connections is "
 "generally not necessary and often leads to problems."
-msgstr ""
+msgstr "对于许多会话，这套配置无需用户调整即可完成基本的录制与播放。通常没有必要更改这些连接，随意更改反而常常导致问题。"
 
 #: ../../../docs/source/signal-routing.md:66
 msgid ""
 "However, for many workflows during mixing, more complicated signal routing "
 "is required. Ardour offers many possibilities for connecting things to fit "
 "any particular workflow."
-msgstr ""
+msgstr "不过，在混音期间的许多工作流程中，需要更复杂的信号路由。Ardour 提供了多种连接方式，以适应各种具体工作流程。"
 
 #: ../../../docs/source/signal-routing.md:70
 msgid "Routing for MIDI tracks"
-msgstr ""
+msgstr "MIDI 音轨的路由"
 
 #: ../../../docs/source/signal-routing.md:72
 msgid ""
 "Typical routing for MIDI tracks is very similar to that of audio tracks."
-msgstr ""
+msgstr "MIDI 音轨的典型路由与音频音轨非常相似。"
 
 #: ../../../docs/source/signal-routing.md:79
 msgid ""
@@ -163,23 +168,24 @@ msgid ""
 "channels that are automatically connected to the master bus, and master bus "
 "outputs are connected to studio monitors or headphones."
 msgstr ""
+"MIDI 键盘的输出进入音频接口的 MIDI IN 端口，然后 MIDI 事件通过 USB 传输到 MIDI 音轨并发送给软件合成器。合成器插件输出两路或多路音频声道，这些声道自动连接到主总线，主总线输出再连接到监听音箱或耳机。"
 
 #: ../../../docs/source/signal-routing.md:85
 msgid ""
 "Notably, the processor box for MIDI tracks and busses always has a MIDI "
 "THROUGH port that carries a copy of all events coming through MIDI IN."
-msgstr ""
+msgstr "值得注意的是，MIDI 音轨和总线的处理器框始终包含一个 MIDI THROUGH 端口，用于传递所有经由 MIDI IN 输入的事件副本。"
 
 #: ../../../docs/source/signal-routing.md:88
 msgid "There are also some variations here possible:"
-msgstr ""
+msgstr "这里同样存在多种可能的变体："
 
 #: ../../../docs/source/signal-routing.md:90
 msgid ""
 "The first plugin in the track can be a MIDI plugin that somehow transforms "
 "incoming events, e.g. transposes them by two octaves or builds arpeggios and"
 " *then* send the resulting notes to a software synthesizer or a sampler."
-msgstr ""
+msgstr "音轨中的第一个插件可以是对输入事件进行变换的 MIDI 插件，例如将其移调两个八度或生成琶音，*然后*再将生成的音符发送给软件合成器或采样器。"
 
 #: ../../../docs/source/signal-routing.md:94
 msgid ""
@@ -187,12 +193,13 @@ msgid ""
 " an arpeggiator that sends resulted MIDI events to a MIDI track for "
 "capturing and to a hardware synthesizer for playback."
 msgstr ""
+"来自音频接口的 MIDI 输出可以连接到带有琶音器的 MIDI 总线，由该总线将生成的 MIDI 事件分别发送到 MIDI 音轨进行录制，以及发送到硬件合成器进行播放。"
 
 #: ../../../docs/source/signal-routing.md:97
 msgid ""
 "The MIDI keyboard can be also connected directly to a laptop or a desktop "
 "via a USB port."
-msgstr ""
+msgstr "MIDI 键盘也可以通过 USB 端口直接连接到笔记本或台式计算机。"
 
 #: ../../../docs/source/signal-routing.md:100
 msgid ""
@@ -201,3 +208,4 @@ msgid ""
 "connected, Ardour will connect the newest created track to its own internal "
 "virtual MIDI keyboard and keep the other MIDI tracks not connected."
 msgstr ""
+"一次创建多条 MIDI 音轨时，Ardour 使用相同的轮询逻辑将 MIDI 端口连接到 MIDI 音轨。不过，当没有连接 MIDI 设备时，Ardour 会将最新创建的音轨连接到其内置虚拟 MIDI 键盘，其余 MIDI 音轨保持未连接。"

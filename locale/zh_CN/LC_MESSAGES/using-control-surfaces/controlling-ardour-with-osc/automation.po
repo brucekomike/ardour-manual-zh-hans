@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:1
 msgid "Automation"
-msgstr ""
+msgstr "自动化"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:2
 msgid ""
@@ -30,67 +30,68 @@ msgid ""
 " can control what automation mode a fader uses. ([See "
 "Automation.](@@automation))"
 msgstr ""
+"Ardour 为许多控件提供了自动化模式。自 5.9 版本起，OSC 可以控制推子所用的自动化模式。（[参见自动化。](@@automation)）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:6
 msgid "The form of the automation mode command is:"
-msgstr ""
+msgstr "自动化模式命令的格式为："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:8
 msgid "`/strip/[control]/automation ii ssid mode`"
-msgstr ""
+msgstr "`/strip/[control]/automation ii ssid mode`"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:10
 msgid ""
 "/strip may also be /select in which case the only parameter is the mode."
-msgstr ""
+msgstr "/strip 也可以替换为 /select，此时唯一参数是 mode。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:12
 msgid "\\[control\\] as of Ardour version 5.9 control can be:"
-msgstr ""
+msgstr "自 Ardour 5.9 起，\\[control\\] 可以是："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:13
 msgid "gain"
-msgstr ""
+msgstr "gain"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:14
 msgid "fader"
-msgstr ""
+msgstr "fader"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:16
 msgid "This list will expand."
-msgstr ""
+msgstr "此列表还将继续扩展。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:17
 msgid ""
 "ssid can be a parameter as shown or inline (automation/\\[ssid\\]). /select "
 "has no ssid."
-msgstr ""
+msgstr "ssid 可以如图所示作为参数传入，也可以内联（automation/\\[ssid\\]）。/select 不带 ssid。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:19
 msgid "mode can be one of:"
-msgstr ""
+msgstr "mode 可以是以下值之一："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:20
 msgid "`0` Manual mode"
-msgstr ""
+msgstr "`0` 手动模式"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:21
 msgid "`1` Play mode"
-msgstr ""
+msgstr "`1` 播放模式"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:22
 msgid "`2` Write mode"
-msgstr ""
+msgstr "`2` 写入模式"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:23
 msgid "`3` Touch mode"
-msgstr ""
+msgstr "`3` 触摸模式"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:25
 msgid ""
 "The mode value may be sent as a float allowing a \\\"pot\\\" or "
 "\\\"slider\\\" with a range of 0 to 3 to be used to control mode."
-msgstr ""
+msgstr "mode 值也可以作为浮点数发送，以便使用范围 0 到 3 的\\\"电位器\\\"或\\\"滑块\\\"控制模式。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:28
 msgid ""
@@ -99,19 +100,21 @@ msgid ""
 "character of the string (M, P, W or T) instead of the whole string (this is "
 "in git now)."
 msgstr ""
+"下一版 Ardour 将新增 `/strip/[control]/automation_name is ssid mode_name` 作为反馈。控制面"
+"可以选择仅使用字符串的首字母（M、P、W 或 T）而非整个字符串（目前已在 git 中）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:33
 msgid ""
 "The touch mode needs more input so there is a Touch command as well (added "
 "post 5.9). It is almost identical to the automation command:"
-msgstr ""
+msgstr "触摸模式需要更多输入，因此还提供了一个 Touch 命令（5.9 之后新增），它与 automation 命令几乎相同："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:36
 msgid "`/strip/[control]/touch ii ssid touch`"
-msgstr ""
+msgstr "`/strip/[control]/touch ii ssid touch`"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/automation.md:38
 msgid ""
 "The only difference is the last parameter is 1 for touched and 0 for touch "
 "released. All of the rest of the explanation above applies."
-msgstr ""
+msgstr "唯一区别是最后一个参数：1 表示触摸按下，0 表示触摸释放。上文的其余说明全部适用。"

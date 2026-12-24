@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/automation-modes.md:1
 msgid "Automation Modes"
-msgstr ""
+msgstr "自动化模式"
 
 #: ../../../docs/source/automation-modes.md:2
 #, python-brace-format
@@ -32,6 +32,7 @@ msgid ""
 "[Right]{.kbd .mouse} click on the automation lane header and choosing the "
 "mode from the mode menu."
 msgstr ""
+"Ardour 为自动化控制点的插值提供两种模式：[Linear]{.kbd .menu} 和 [Discrete]{.kbd .menu}。在自动化通道标题栏上[右键]{.kbd .mouse}单击并从模式菜单中选择即可更改模式。"
 
 #: ../../../docs/source/automation-modes.md:14
 #, python-brace-format
@@ -42,6 +43,7 @@ msgid ""
 "Typically, this is what is desired and is the default mode for all "
 "automation lanes."
 msgstr ""
+"[Linear]{.kbd .menu} 模式通过直线连接控制点来对给定自动化曲线的控制点之间进行插值；播放时的数值取自这些直线上的点。这通常是所需的行为，也是所有自动化通道的默认模式。"
 
 #: ../../../docs/source/automation-modes.md:20
 #, python-brace-format
@@ -53,9 +55,10 @@ msgid ""
 "points. Typically this is used for parameters such as mute or sustain pedal "
 "(e.g., on a MIDI piano track)."
 msgstr ""
+"[Discrete]{.kbd .menu} 模式*不*在给定自动化曲线的控制点之间进行插值。控制点设定的数值在到达下一个控制点之前保持不变，到达后直接切换到下一个控制点的数值，依此类推直至没有更多控制点。此模式通常用于静音或延音踏板（例如 MIDI 钢琴音轨）等参数。"
 
 #: ../../../docs/source/automation-modes.md:27
 msgid ""
 "When recording automation via MIDI (e.g., pitch bend from a MIDI keyboard), "
 "Ardour always uses discrete mode."
-msgstr ""
+msgstr "通过 MIDI 录制自动化时（例如来自 MIDI 键盘的弯音），Ardour 始终使用离散模式。"

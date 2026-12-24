@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:1
 msgid "Making Selections"
-msgstr ""
+msgstr "进行选择"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:2
 #, python-brace-format
@@ -33,6 +33,7 @@ msgid ""
 "region is selected, it will appear in a darker color than unselected "
 "regions."
 msgstr ""
+"Ardour 中的许多编辑操作都需要先[选中一个或多个区域]{.dfn}，才能以某种方式修改它们。可以选中单个区域，也可以选中多个区域（包括位于不同音轨上的区域）。选中的区域会显示得比未选中的区域更深。"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:8
 #, python-brace-format
@@ -44,10 +45,11 @@ msgid ""
 "more information on precisely how selections will be propagated to other "
 "tracks."
 msgstr ""
+"如果某条音轨属于某个处于活动状态且启用了 [Select]{.kbd .option} 属性的编组，Ardour 会尝试将一条音轨上的选择同步匹配到编组中的其他每一条音轨。有关选择如何精确传播到其他音轨的更多信息，请参阅[对应区域选择](@@corresponding-regions-selection)。"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:15
 msgid "Track Selection"
-msgstr ""
+msgstr "选择音轨"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:17
 #, python-brace-format
@@ -57,10 +59,11 @@ msgid ""
 ".mouse} clicks, or a range of consecutive tracks with [Left]{.kbd .mod3 "
 ".mouse}."
 msgstr ""
+"单击编辑器窗口左侧的音轨头即可[选中音轨]{.dfn}。使用 [Left]{.kbd .mod1 .mouse} 单击可选中多条音轨，使用 [Left]{.kbd .mod3 .mouse} 单击可选中一段连续音轨。"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:22
 msgid "Region Selection"
-msgstr ""
+msgstr "选择区域"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:24
 #, python-brace-format
@@ -69,10 +72,11 @@ msgid ""
 "region selects it. If [Smart mode](@@toolbox) is enabled, the lower half of "
 "the region must be clicked."
 msgstr ""
+"使用[抓取模式工具](@@toolbox)，对区域执行 [left]{.kbd .mouse} 单击即可选中它。如果启用了[智能模式](@@toolbox)，则必须单击区域的下半部分。"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:28
 msgid "Deselecting a Region"
-msgstr ""
+msgstr "取消选择区域"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:30
 #, python-brace-format
@@ -81,26 +85,27 @@ msgid ""
 ".mod1}-clicking the region deselects it. If [Smart mode](@@toolbox) is "
 "enabled, the lower half of the region must be clicked."
 msgstr ""
+"同样使用[抓取模式工具](@@toolbox)，对区域执行 [Left]{.kbd .mouse .mod1} 单击即可取消选中。如果启用了[智能模式](@@toolbox)，则必须单击区域的下半部分。"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:34
 #, python-brace-format
 msgid ""
 "Note that a [left]{.kbd .mouse .mod1} click simply toggles the selected "
 "status of an object, so it can be used to select unselected regions too."
-msgstr ""
+msgstr "注意，[left]{.kbd .mouse .mod1} 单击只是切换对象的选中状态，因此也可以用来选中未选中的区域。"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:37
 msgid "Selecting Multiple Regions in a Track"
-msgstr ""
+msgstr "在一条音轨上选择多个区域"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:39
 msgid "This can be achieved in different ways:"
-msgstr ""
+msgstr "可以通过以下几种方式实现："
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:41
 #, python-brace-format
 msgid "[Left]{.kbd .mouse .mod1}-clicking each region."
-msgstr ""
+msgstr "对每个区域依次执行 [Left]{.kbd .mouse .mod1} 单击。"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:42
 #, python-brace-format
@@ -109,17 +114,18 @@ msgid ""
 "region to select to a point within or after the last region to select. Using"
 " [left]{.kbd .mouse .mod1}-drag allows doing it multiple times."
 msgstr ""
+"在音轨内第一个待选区域前的空白处按下鼠标并拖出选框，覆盖至最后一个待选区域内部或之后。使用 [left]{.kbd .mouse .mod1} 拖动可以多次累加框选。"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:46
 #, python-brace-format
 msgid ""
 "If the regions are all adjacent to one another, clicking the first region to"
 " select, then [Left]{.kbd .mouse .mod3}-clicking the last one."
-msgstr ""
+msgstr "如果所有区域彼此相邻，可以先单击第一个区域，再对最后一个区域执行 [Left]{.kbd .mouse .mod3} 单击。"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:50
 msgid "Selecting All Regions in a Track"
-msgstr ""
+msgstr "选择音轨中的所有区域"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:52
 #, python-brace-format
@@ -128,31 +134,32 @@ msgid ""
 "([Right]{.kbd .mouse} click on the track) selects all the regions in the "
 "track at once."
 msgstr ""
+"上下文菜单（在音轨上 [Right]{.kbd .mouse} 单击）中的 [Select \\> Select All In Track]{.kbd .menu} 选项可一次选中该音轨中的所有区域。"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:56
 msgid ""
 "See the [Track Context Menu](@@track-context-menu) for more information on "
 "other per-track selection operations that are available."
-msgstr ""
+msgstr "有关其他按音轨选择操作的更多信息，请参阅[音轨上下文菜单](@@track-context-menu)。"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:59
 msgid "Selecting Multiple Regions Across Different Tracks"
-msgstr ""
+msgstr "跨不同音轨选择多个区域"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:61
 #, python-brace-format
 msgid ""
 "This can be achieved by a [left]{.kbd .mouse .mod1}-click or [Left]{.kbd "
 ".mouse .mod3}-click on the regions to select."
-msgstr ""
+msgstr "对要选中的区域执行 [left]{.kbd .mouse .mod1} 单击或 [Left]{.kbd .mouse .mod3} 单击即可。"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:64
 msgid "Selecting a Region From the Region List"
-msgstr ""
+msgstr "从区域列表中选择区域"
 
 #: ../../../docs/source/editing-and-arranging/select-regions.md:66
 msgid ""
 "Clicking the name of the region in the [Region List](@@the-region-list). "
 "selects it. This will do nothing for whole-file regions, since they do not "
 "exist anywhere in a playlist or track."
-msgstr ""
+msgstr "在[区域列表](@@the-region-list)中单击区域名称即可选中它。此操作对整文件区域无效，因为它们不存在于任何播放列表或音轨中。"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:1
 msgid "The Virtual MIDI Keyboard"
-msgstr ""
+msgstr "虚拟 MIDI 键盘"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:2
 #, python-brace-format
@@ -31,6 +31,7 @@ msgid ""
 "[VMPK](https://vmpk.sourceforge.io/) that can be used like a hardware "
 "musical keyboard would, to emit MIDI events."
 msgstr ""
+"[虚拟键盘]{.dfn}是一款类似于 [VMPK](https://vmpk.sourceforge.io/) 的软件 MIDI 乐器，可以像硬件音乐键盘一样发送 MIDI 事件。"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:12
 msgid ""
@@ -39,22 +40,23 @@ msgid ""
 "The keyboard layout can be chosen in the [MIDI "
 "Preferences](@@preferences#preferences-midi)."
 msgstr ""
+"它可用于测试或录制 MIDI 音符和事件，因为计算机键盘可以（且默认已）映射到虚拟 MIDI 键盘。键盘布局可在 [MIDI 首选项](@@preferences#preferences-midi)中选择。"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:17
 msgid ""
 "The lower part of the window is a piano keyboard. The current keyboard "
 "mapping is overlaid on the notes, as are the different *C* notes, indicating"
 " what octaves are shown."
-msgstr ""
+msgstr "窗口下半部分是钢琴键盘。当前键盘按键映射以及各个 *C* 音符（标示当前显示的八度）会叠加显示在琴键上。"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:21
 msgid "The upper part comprises (from left to right):"
-msgstr ""
+msgstr "上半部分从左到右包含："
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:23
 msgid ""
 "A channel selector to choose on which MIDI channel the events are generated"
-msgstr ""
+msgstr "声道选择器：选择在哪个 MIDI 声道上生成事件"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:25
 msgid ""
@@ -64,10 +66,11 @@ msgid ""
 "position in the virtual keyboard to 8192. If the synth operates in the +/- 2"
 " semitones range, that makes 1 semitone 4096 units large. The controls are:"
 msgstr ""
+"弯音轮（Pitch Bend）：可在虚拟乐器允许的范围内弯音。MIDI 规范将弯音范围定义为 \\[0..16383\\]，Ardour 会将该范围映射到合成器的实际范围，并将虚拟键盘的中间/中性位置设为 8192。如果合成器的弯音范围为 ±2 个半音，则 1 个半音对应 4096 个单位。控制方式如下："
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:31
 msgid "Mousewheel up/down : persistent bend up/down"
-msgstr ""
+msgstr "鼠标滚轮向上/向下：持续向上/向下弯音"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:32
 #, python-brace-format
@@ -75,69 +78,69 @@ msgid ""
 "Mouse-drag up/down (by [left]{.kbd .mouse}-clicking anywhere in the slider) "
 ": sprung-mode bend up/down (returns to +0 semitone when the mouse button is "
 "released)"
-msgstr ""
+msgstr "鼠标上下拖动（在滑块任意位置按住[左键]{.kbd .mouse}）：弹簧模式向上/向下弯音（松开鼠标按钮后归零至 +0 半音）"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:35
 #, python-brace-format
 msgid "[F1]{.kbd}: abruptly all the way down"
-msgstr ""
+msgstr "[F1]{.kbd}：立即弯至最低"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:36
 #, python-brace-format
 msgid "[F2]{.kbd}: abruptly half the way down"
-msgstr ""
+msgstr "[F2]{.kbd}：立即向下弯至一半"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:37
 #, python-brace-format
 msgid "[F3]{.kbd}: abruptly half the way up"
-msgstr ""
+msgstr "[F3]{.kbd}：立即向上弯至一半"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:38
 #, python-brace-format
 msgid "[F4]{.kbd}: abruptly all the way up"
-msgstr ""
+msgstr "[F4]{.kbd}：立即弯至最高"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:39
 #, python-brace-format
 msgid "[↓]{.kbd}: ramps all the way down"
-msgstr ""
+msgstr "[↓]{.kbd}：渐变弯至最低"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:40
 #, python-brace-format
 msgid "[↑]{.kbd}: ramps all the way up."
-msgstr ""
+msgstr "[↑]{.kbd}：渐变弯至最高。"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:41
 msgid ""
 "A modulator, with a modulation depth between 0 and 127, 127 being a "
 "modulation of ± 1 semitone, so 2 semtones peak-to-peak."
-msgstr ""
+msgstr "调制轮（Modulator）：调制深度范围 0 至 127，127 表示 ±1 个半音（峰峰值 2 个半音）的调制。"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:43
 msgid "Four assignable knobs. By default, they are:"
-msgstr ""
+msgstr "四个可分配旋钮。默认分配为："
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:44
 msgid "CC-7 (Channel Volume)"
-msgstr ""
+msgstr "CC-7（声道音量）"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:45
 msgid "CC-8 (Balance)"
-msgstr ""
+msgstr "CC-8（平衡）"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:46
 msgid "CC-91 (Reverb)"
-msgstr ""
+msgstr "CC-91（混响）"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:47
 msgid "CC-7 (Chorus)"
-msgstr ""
+msgstr "CC-7（合唱）"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:49
 msgid ""
 "These controls can be assigned as needed by clicking the button under each "
 "knob and selecting a different Control Number."
-msgstr ""
+msgstr "单击每个旋钮下方的按钮并选择其他控制器编号（Control Number），即可按需重新分配这些控件。"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:51
 #, python-brace-format
@@ -149,20 +152,21 @@ msgid ""
 "is set to 3, in a QWERTY setup, the leftmost (lowest) note, [Z]{.kbd}, is "
 "mapped to C3. The controls are:"
 msgstr ""
+"*Octave*（八度）：选择键盘视图当前位于哪个八度。所选八度为显示的第二个八度，即如果“Octave”设为 3，则最左侧显示的八度为 2。所选八度也是键盘映射的基准八度：若设为 3，在 QWERTY 布局下，最左侧（最低）按键 [Z]{.kbd} 映射到 C3。控制方式："
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:59
 #, python-brace-format
 msgid "[←]{.kbd}: decrease Octave by one (i.e., scroll the view to the left)"
-msgstr ""
+msgstr "[←]{.kbd}：将八度减一（即向左滚动视图）"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:61
 #, python-brace-format
 msgid "[→]{.kbd}: increase Octave by one (i.e., scroll the view to the right)"
-msgstr ""
+msgstr "[→]{.kbd}：将八度加一（即向右滚动视图）"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:63
 msgid "*Range* determines how many octaves are displayed."
-msgstr ""
+msgstr "*Range*（范围）：决定显示多少个八度。"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:64
 msgid ""
@@ -172,33 +176,34 @@ msgid ""
 "scrolling the mouse over the control, as with the other selectors, allows to"
 " change its value with a finer in/decrement. Available shortcuts are:"
 msgstr ""
+"*Velocity*（力度）：设置音符强度，影响音频音量，并可能根据虚拟乐器的不同参与采样层选择。尽管下拉菜单只列出了几个预设值，但与其他选择器一样，在控件上滚动鼠标滚轮可以更精细地增减数值。可用快捷键："
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:71
 #, python-brace-format
 msgid "[F5]{.kbd}: sets velocity to 32"
-msgstr ""
+msgstr "[F5]{.kbd}：将力度设为 32"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:72
 #, python-brace-format
 msgid "[F6]{.kbd}: sets velocity to 64"
-msgstr ""
+msgstr "[F6]{.kbd}：将力度设为 64"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:73
 #, python-brace-format
 msgid "[F7]{.kbd}: sets velocity to 96"
-msgstr ""
+msgstr "[F7]{.kbd}：将力度设为 96"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:74
 #, python-brace-format
 msgid "[F8]{.kbd}: sets velocity to 127"
-msgstr ""
+msgstr "[F8]{.kbd}：将力度设为 127"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:75
 msgid ""
 "A *Transpose* selector, that shifts the notes played by its value in "
 "semitones, either up or down, effectively tuning the whole keyboard."
-msgstr ""
+msgstr "*Transpose*（移调）选择器：将演奏的音符按半音向上或向下整体移调，相当于为整个键盘调音。"
 
 #: ../../../docs/source/the-virtual-midi-keyboard.md:77
 msgid "A *Panic* button, to immediately stop all MIDI sound."
-msgstr ""
+msgstr "*Panic*（紧急静音）按钮：立即停止所有 MIDI 发声。"

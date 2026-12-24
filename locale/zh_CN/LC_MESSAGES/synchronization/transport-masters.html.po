@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -23,7 +22,7 @@ msgstr ""
 #: ../../../docs/source/synchronization/transport-masters.html.md:1
 #: ../../../docs/source/synchronization/transport-masters.html.md:6
 msgid "Transport Masters"
-msgstr ""
+msgstr "走带主控"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:2
 #, python-brace-format
@@ -32,6 +31,7 @@ msgid ""
 "timecode source) for Ardour to sync to, as well as tweaking additional "
 "settings."
 msgstr ""
+"[走带主控]{.dfn}对话框用于选择供 Ardour 同步的走带主控（时间码源），以及调整其他附加设置。"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:6
 #, python-brace-format
@@ -40,26 +40,27 @@ msgid ""
 "Masters](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/transport-"
 "masters.png){style=\"width:75%;\"}"
 msgstr ""
+"![走带主控](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/transport-masters.png){style=\"width:75%;\"}"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:8
 msgid "Supported protocols are:"
-msgstr ""
+msgstr "支持的协议包括："
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:10
 msgid "JACK Transport"
-msgstr ""
+msgstr "JACK Transport"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:11
 msgid "MIDI Time Code (MTC)"
-msgstr ""
+msgstr "MIDI 时间码（MTC）"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:12
 msgid "Linear (or Longitudinal) Timecode (LTC)"
-msgstr ""
+msgstr "线性时间码（LTC）"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:13
 msgid "MIDI Beat Clock, or MIDI Clock"
-msgstr ""
+msgstr "MIDI 节拍时钟（MIDI Clock）"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:15
 msgid ""
@@ -67,15 +68,16 @@ msgid ""
 "read timecode signal from, view sync position and drift (delta), see when "
 "any message was received the last time, and toggle additional options.\\`"
 msgstr ""
+"对于每种受支持的协议，都可以选择读取时间码信号的端口，查看同步位置和漂移（差值），查看上次收到消息的时间，以及切换其他附加选项。\\`"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:20
 msgid "Selecting a Transport Master"
-msgstr ""
+msgstr "选择走带主控"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:21
 #, python-brace-format
 msgid "{#selecting-transport-master}"
-msgstr ""
+msgstr "{#selecting-transport-master}"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:23
 msgid ""
@@ -84,6 +86,7 @@ msgid ""
 "Clicking the radio button to the left of the master\\'s name selects that "
 "transport master."
 msgstr ""
+"该对话框将所有走带主控的信息和设置集中在一处，但 Ardour 一次只能同步到一个时间码源。单击主控名称左侧的单选按钮即可选择该走带主控。"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:28
 #, python-brace-format
@@ -92,10 +95,11 @@ msgid ""
 "protocol) to read timecode data from. Relevant ports are listed for each "
 "transport master in the dropdown list in the [Source]{.dfn} section."
 msgstr ""
+"还需要选择一个音频或 MIDI 端口（取决于协议）来读取时间码数据。每个走带主控的相关端口都列在 [Source]{.dfn} 区域的下拉列表中。"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:32
 msgid "Keeping Track of Sync"
-msgstr ""
+msgstr "监控同步状态"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:34
 #, python-brace-format
@@ -105,6 +109,7 @@ msgid ""
 "LTC will display a frame rate such as 25 fps, MIDI Clock will be "
 "transmitting tempo such as 120 beats per minute."
 msgstr ""
+"[Format]{.dfn} 根据各个走带主控的协议特性显示其时间码格式。例如，MTC 和 LTC 会显示 25 fps 等帧率，而 MIDI Clock 会传输 120 BPM 等速度。"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:39
 #, python-brace-format
@@ -114,6 +119,7 @@ msgid ""
 "per timecode source. This difference (delta) accumulates as long as "
 "Ardour\\'s transport isn\\'t rolling."
 msgstr ""
+"[Sync Position + Delta]{.dfn} 显示时间码指示的当前位置，以及 Ardour 当前位置与时间码源位置之间的差值。只要 Ardour 的走带未在运行，该差值就会持续累积。"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:44
 #, python-brace-format
@@ -122,14 +128,15 @@ msgid ""
 "timecode source, as well as the time since the last transmission was "
 "received."
 msgstr ""
+"[Last Message + Age]{.dfn} 显示时间码源传输的最新位置，以及自上次收到传输以来经过的时间。"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:48
 msgid "Additional Options"
-msgstr ""
+msgstr "附加选项"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:50
 msgid "It\\'s possible to set several additional options."
-msgstr ""
+msgstr "还可以设置以下附加选项。"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:52
 #, python-brace-format
@@ -138,18 +145,19 @@ msgid ""
 "actions in Ardour at the cost of decoupling from the transport master. "
 "Supported options are:"
 msgstr ""
+"[Active Commands]{.dfn} 允许在 Ardour 中执行某些类型的操作，但代价是与走带主控解耦。支持的选项有："
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:56
 msgid "Accept start/stop commands (displays \\'Start/Stop\\' on the button)"
-msgstr ""
+msgstr "接受启动/停止命令（按钮上显示 'Start/Stop'）"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:57
 msgid "Accept speed-changing commands (displays \\'Speed\\' on the button)"
-msgstr ""
+msgstr "接受变速命令（按钮上显示 'Speed'）"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:58
 msgid "Accept locate commands (displays \\'Locate\\' on the button)"
-msgstr ""
+msgstr "接受定位命令（按钮上显示 'Locate'）"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:60
 msgid ""
@@ -158,6 +166,7 @@ msgid ""
 "button\\'s caption will be \\'Complex\\'. When all three options are "
 "enabled, the caption will be \\'All\\'."
 msgstr ""
+"当仅启用一个命令时，其简称会显示在按钮标题上（见上文）。当启用其中两个选项时，按钮标题会显示为 'Complex'。当三个选项全部启用时，标题会显示为 'All'。"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:65
 #, python-brace-format
@@ -167,6 +176,7 @@ msgid ""
 "interest, the press [Spacebar]{.kbd .button} to toggle that option without "
 "subsequently closing the drop-down menu."
 msgstr ""
+"同时选择两三个选项最简便的方法是：打开下拉菜单，使用上下方向键移至目标选项，然后按 [Spacebar]{.kbd .button} 切换该选项，这样不会自动关闭下拉菜单。"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:70
 #, python-brace-format
@@ -175,6 +185,7 @@ msgid ""
 "source is assumed to be sample-clock synced to the audio interface that is "
 "being used by Ardour"
 msgstr ""
+"[Clock Synced]{.dfn} --- 启用此选项后，假定外部时间码源已与 Ardour 所用的音频接口保持采样时钟同步"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:74
 #, python-brace-format
@@ -183,6 +194,7 @@ msgid ""
 "source is assumed to use 29.97 fps exactly rather than 30000/1001 (which is "
 "29.97002997)."
 msgstr ""
+"[29.97/30]{.dfn} --- 启用此选项后，假定外部时间码源恰好使用 29.97 fps，而不是 30000/1001（即 29.97002997）。"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:78
 #, python-brace-format
@@ -191,28 +203,29 @@ msgid ""
 " [MIDI Beat Clock]{.dfn} that operates in the musical time domain and "
 "transmits beats per minute rather that seconds and frames."
 msgstr ""
+"[Clock Synced]{.dfn} 和 [29.97/30]{.dfn} 这两个选项均不适用于 [MIDI Beat Clock]{.dfn}，因为后者运行在音乐时间域中，传输的是每分钟拍数而非秒和帧。"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:82
 msgid "Adding and Removing Custom Transport Masters"
-msgstr ""
+msgstr "添加和移除自定义走带主控"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:83
 #, python-brace-format
 msgid "{#add-remove-custom-masters}"
-msgstr ""
+msgstr "{#add-remove-custom-masters}"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:85
 #, python-brace-format
 msgid ""
 "It is possible to [add]{.dfn} additional masters of the same type, e.g. two "
 "difference sources of LTC."
-msgstr ""
+msgstr "可以[添加]{.dfn}同一类型的多个走带主控，例如两个不同的 LTC 源。"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:88
 #, python-brace-format
 msgid ""
 "Clicking [Add a New Transport Master]{.kbd .button} opens a new dialog."
-msgstr ""
+msgstr "单击 [Add a New Transport Master]{.kbd .button} 会打开一个新对话框。"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:90
 #, python-brace-format
@@ -221,23 +234,24 @@ msgid ""
 "master](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/add-"
 "transport-master.png){style=\"width:50%;\"}"
 msgstr ""
+"![添加新走带主控](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/add-transport-master.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:90
 msgid "Add a new transportmaster"
-msgstr ""
+msgstr "添加新走带主控"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:93
 msgid ""
 "It\\'s usually a good idea to give the custom transport master a descriptive"
 " name, especially if there are multiple ones available using the same "
 "protocol."
-msgstr ""
+msgstr "通常建议为自定义走带主控指定一个描述性名称，尤其是在同一协议下有多个主控时。"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:97
 msgid ""
 "The next step is selecting the audio or MIDI port where the timecode signal "
 "will be coming from."
-msgstr ""
+msgstr "下一步是选择时间码信号所来自的音频或 MIDI 端口。"
 
 #: ../../../docs/source/synchronization/transport-masters.html.md:100
 #, python-brace-format
@@ -247,3 +261,4 @@ msgid ""
 ".button} to the right of the window. No confirmation will be asked upon "
 "clicking this button."
 msgstr ""
+"单击即可[移除]{.dfn}额外的走带主控。每个自定义走带主控在窗口右侧都有一个带十字准星图标的按钮 [X]{.kbd .button}。单击该按钮时不会弹出确认提示。"

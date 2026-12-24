@@ -22,12 +22,12 @@ msgstr ""
 
 #: ../../../docs/source/plugins-filters.md:1
 msgid "Filters and Effects"
-msgstr ""
+msgstr "滤波器与效果器"
 
 #: ../../../docs/source/plugins-filters.md:2
 #: ../../../docs/source/plugins-filters.md:10
 msgid "ACE Compressor"
-msgstr ""
+msgstr "ACE Compressor"
 
 #: ../../../docs/source/plugins-filters.md:4
 msgid ""
@@ -37,6 +37,7 @@ msgid ""
 "user-defined threshold measured in dB, then the gain of all the sound gets "
 "increased to make up for lost loudness."
 msgstr ""
+"此滤波器的作用是通过降低动态范围（即最响与最轻部分之间的差距）使音频听起来更响亮。ACE Compressor 会降低超过用户设定 dB 阈值的响亮声音的音量，然后整体提升增益以补偿损失的响度。"
 
 #: ../../../docs/source/plugins-filters.md:10
 #, python-brace-format
@@ -44,56 +45,57 @@ msgid ""
 "![ACE "
 "Compressor](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-compressor.png){style=\"width:50%;\"}"
 msgstr ""
+"![ACE Compressor](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-compressor.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-filters.md:12
 #: ../../../docs/source/plugins-filters.md:45
 #: ../../../docs/source/plugins-filters.md:80
 msgid "Available settings are:"
-msgstr ""
+msgstr "可用设置包括："
 
 #: ../../../docs/source/plugins-filters.md:14
 msgid ""
 "**Threshold**. This setting defines the loudness at which the compressor "
 "will start working."
-msgstr ""
+msgstr "**Threshold**：定义压缩器开始工作的响度。"
 
 #: ../../../docs/source/plugins-filters.md:16
 msgid ""
 "**Knee**. Whether the transition from uncompressed to compressed is soft or "
 "hard. The effect is more noticeable with larger ratios."
-msgstr ""
+msgstr "**Knee**：从未压缩到压缩的过渡是软拐点还是硬拐点。压缩比越大，效果越明显。"
 
 #: ../../../docs/source/plugins-filters.md:18
 msgid ""
 "**Ratio**. How much the gain is reduced above a certain threshold. If the "
 "ratio is e.g. 5:1, 5dB will become 1dB."
-msgstr ""
+msgstr "**Ratio**：超过阈值后增益衰减的比例。例如 5:1 表示 5dB 会被压缩为 1dB。"
 
 #: ../../../docs/source/plugins-filters.md:20
 msgid "**Attack**. How long (in ms) it takes to apply maximum compression."
-msgstr ""
+msgstr "**Attack**：施加最大压缩所需的时间（ms）。"
 
 #: ../../../docs/source/plugins-filters.md:21
 msgid "**Release**. How long it takes to return to zero compression."
-msgstr ""
+msgstr "**Release**：恢复到零压缩所需的时间。"
 
 #: ../../../docs/source/plugins-filters.md:22
 msgid ""
 "**Makeup Gain**. How much the overall level should be increased after "
 "reducing loud sections."
-msgstr ""
+msgstr "**Makeup Gain**：降低响亮部分后整体电平提升的幅度。"
 
 #: ../../../docs/source/plugins-filters.md:24
 msgid ""
 "**Sidechain**. Whether the effect should be activate by the loadness of "
 "audio signal in another track passing a certain threshold."
-msgstr ""
+msgstr "**Sidechain**：是否由另一条音轨的音频信号响度超过阈值来触发此效果。"
 
 #: ../../../docs/source/plugins-filters.md:27
 msgid ""
 "The plugin also provides an opt-out inline display that shows input signal, "
 "threshold, and resulting gain reduction:"
-msgstr ""
+msgstr "该插件还提供可关闭的内联显示，展示输入信号、阈值以及产生的增益衰减："
 
 #: ../../../docs/source/plugins-filters.md:30
 #, python-brace-format
@@ -102,17 +104,18 @@ msgid ""
 "display](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-compressor-"
 "inline.png){alt=\"Inline ACE Compressor display\" style=\"width:75%;\"}"
 msgstr ""
+"![内联显示](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-compressor-inline.png){alt=\"Inline ACE Compressor display\" style=\"width:75%;\"}"
 
 #: ../../../docs/source/plugins-filters.md:30
 #: ../../../docs/source/plugins-filters.md:66
 #: ../../../docs/source/plugins-filters.md:143
 msgid "Inlinedisplay"
-msgstr ""
+msgstr "内联显示"
 
 #: ../../../docs/source/plugins-filters.md:34
 #: ../../../docs/source/plugins-filters.md:43
 msgid "ACE Expander"
-msgstr ""
+msgstr "ACE Expander"
 
 #: ../../../docs/source/plugins-filters.md:36
 msgid ""
@@ -122,6 +125,7 @@ msgid ""
 " the level of a signal below a user-defined threshold by user-defined ratio,"
 " then optionally increases the overall gain to make up for lost loudness."
 msgstr ""
+"与压缩器相反，扩展器通过让轻声更轻（向下扩展器）或让响声更响（向上扩展器）来增大动态范围。*ACE Expander* 是一款向下扩展器：它将低于用户设定阈值的信号按设定比例衰减，并可选择提升整体增益以补偿响度。"
 
 #: ../../../docs/source/plugins-filters.md:43
 #, python-brace-format
@@ -129,52 +133,53 @@ msgid ""
 "![ACE "
 "Expander](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-expander.png){style=\"width:50%;\"}"
 msgstr ""
+"![ACE Expander](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-expander.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-filters.md:47
 msgid ""
 "**Attack**. How long (in ms) it takes to apply maximum reduction of the "
 "quiet sections."
-msgstr ""
+msgstr "**Attack**：对轻声部分施加最大衰减所需的时间（ms）。"
 
 #: ../../../docs/source/plugins-filters.md:49
 msgid ""
 "**Release**. How long it takes to stop reducing the quiet signal at all."
-msgstr ""
+msgstr "**Release**：完全停止衰减轻声信号所需的时间。"
 
 #: ../../../docs/source/plugins-filters.md:51
 msgid ""
 "**Knee**. Whether the transition from non-reduced to reduced signal level is"
 " soft or hard. The effect is more noticeable with larger ratios."
-msgstr ""
+msgstr "**Knee**：从不衰减到衰减的过渡是软拐点还是硬拐点。压缩比越大，效果越明显。"
 
 #: ../../../docs/source/plugins-filters.md:54
 msgid ""
 "**Ratio**. How much the gain is reduced below a certain threshold. If the "
 "ratio is e.g. 3:1, -10dB will become -30dB."
-msgstr ""
+msgstr "**Ratio**：低于阈值时增益衰减的比例。例如 3:1 表示 -10dB 会变成 -30dB。"
 
 #: ../../../docs/source/plugins-filters.md:56
 msgid "**Threshold**. The loudness at which the expander will start working."
-msgstr ""
+msgstr "**Threshold**：扩展器开始工作的响度。"
 
 #: ../../../docs/source/plugins-filters.md:57
 msgid ""
 "**Makeup Gain**. How much the overall level should be increased after "
 "reducing quiet sections."
-msgstr ""
+msgstr "**Makeup Gain**：降低轻声部分后整体电平提升的幅度。"
 
 #: ../../../docs/source/plugins-filters.md:59
 msgid ""
 "**Sidechain**. Whether the effect should be activated by the loudness of "
 "audio signal in another track passing a certain threshold."
-msgstr ""
+msgstr "**Sidechain**：是否由另一条音轨的音频信号响度超过阈值来触发此效果。"
 
 #: ../../../docs/source/plugins-filters.md:62
 msgid ""
 "*ACE Expander* also comes with an inline widget for mixer channels that "
 "displays the input signal level, the threshold, and the amount of reduced "
 "signal."
-msgstr ""
+msgstr "*ACE Expander* 同样为混音器声道条提供内联显示，展示输入信号电平、阈值及衰减量。"
 
 #: ../../../docs/source/plugins-filters.md:66
 #, python-brace-format
@@ -183,11 +188,12 @@ msgid ""
 "display](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-expander-"
 "inline.png){alt=\"Inline ACE Expander display\" style=\"width:75%;\"}"
 msgstr ""
+"![内联显示](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-expander-inline.png){alt=\"Inline ACE Expander display\" style=\"width:75%;\"}"
 
 #: ../../../docs/source/plugins-filters.md:70
 #: ../../../docs/source/plugins-filters.md:78
 msgid "ACE Delay"
-msgstr ""
+msgstr "ACE Delay"
 
 #: ../../../docs/source/plugins-filters.md:72
 msgid ""
@@ -197,6 +203,7 @@ msgid ""
 "delay in music production, it\\'s usually best to sync to project\\'s tempo,"
 " especially if there are tempo ramps in a song."
 msgstr ""
+"延迟效果器在用户设定的时间间隔后重复原始信号。在 *ACE Delay* 中，该间隔由速度和分音值（divisor，如四分音符或附点十六分音符等音乐时间单位）计算得出。音乐制作中使用延迟时，通常最好同步到工程速度，尤其是在歌曲含有速度渐变时。"
 
 #: ../../../docs/source/plugins-filters.md:78
 #, python-brace-format
@@ -204,54 +211,55 @@ msgid ""
 "![ACE "
 "Delay](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-delay.png){style=\"width:50%;\"}"
 msgstr ""
+"![ACE Delay](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-delay.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-filters.md:82
 msgid "**Tempo**. Amount of beats per minute."
-msgstr ""
+msgstr "**Tempo**：每分钟拍数。"
 
 #: ../../../docs/source/plugins-filters.md:83
 msgid "**Sync**. This toggles the syncing to project\\'s tempo."
-msgstr ""
+msgstr "**Sync**：切换是否同步到工程速度。"
 
 #: ../../../docs/source/plugins-filters.md:84
 msgid ""
 "**Divisor**. The interval between the original sound and its delayed copy, "
 "expressed in whole or fractional notes (1/4th, 1/8th etc.)"
-msgstr ""
+msgstr "**Divisor**：原始声音与其延迟副本之间的间隔，以整音符或分数音符表示（1/4、1/8 等）。"
 
 #: ../../../docs/source/plugins-filters.md:86
 msgid ""
 "**Dotted**. When enabled, adds half the divisor unit to the delay interval, "
 "e.g. a 1/8th note becomes a dotted 1/8th note."
-msgstr ""
+msgstr "**Dotted**：启用后，在延迟间隔上增加半个分音单位，例如八分音符变为附点八分音符。"
 
 #: ../../../docs/source/plugins-filters.md:88
 msgid "**Time**. The final delay time expressed in milliseconds."
-msgstr ""
+msgstr "**Time**：最终的延迟时间，单位为毫秒。"
 
 #: ../../../docs/source/plugins-filters.md:89
 msgid ""
 "**Feedback**. How much of the processed signal goes back into the delay "
 "effect\\'s input."
-msgstr ""
+msgstr "**Feedback**：有多少处理后的信号重新送回延迟效果器的输入。"
 
 #: ../../../docs/source/plugins-filters.md:91
 msgid ""
 "**Low-Pass Filter (LPF)**. This helps simulating analog delay effects where "
 "the repeated signal gets dull."
-msgstr ""
+msgstr "**Low-Pass Filter (LPF)**：有助于模拟模拟延迟效果器中重复信号逐渐变暗的特性。"
 
 #: ../../../docs/source/plugins-filters.md:93
 msgid "**Invert**. This option inverts the polarity of the output signal."
-msgstr ""
+msgstr "**Invert**：此选项反转输出信号的极性。"
 
 #: ../../../docs/source/plugins-filters.md:94
 msgid "**Output Gain**. Reduces or increases the level of the output signal."
-msgstr ""
+msgstr "**Output Gain**：降低或提高输出信号的电平。"
 
 #: ../../../docs/source/plugins-filters.md:96
 msgid "ACE Reverb"
-msgstr ""
+msgstr "ACE Reverb"
 
 #: ../../../docs/source/plugins-filters.md:98
 msgid ""
@@ -262,6 +270,7 @@ msgid ""
 "to-no reflections. That way, a reverb effect makes the most sense as it "
 "gives you a clean slate and more freedom to shape your sound."
 msgstr ""
+"混响效果器模拟声波在封闭空间（小房间到大教堂）墙壁间的反射。该效果通常应用于“干声”录音，即在经过声学吸音处理的小房间中录制、几乎没有反射的声音。这样混响效果才能最自然地塑造空间感。"
 
 #: ../../../docs/source/plugins-filters.md:106
 msgid ""
@@ -270,6 +279,7 @@ msgid ""
 "here](https://ccrma.stanford.edu/~jos/pasp/Schroeder_Reverberators.html) for"
 " technical details). There are just two controls:"
 msgstr ""
+"*ACE Reverb* 非常简洁，基于 Manfred Schroeder 和 Ben Logan 早期对人工混响的研究（技术细节见[此处](https://ccrma.stanford.edu/~jos/pasp/Schroeder_Reverberators.html)）。它只有两个控件："
 
 #: ../../../docs/source/plugins-filters.md:111
 msgid ""
@@ -277,29 +287,29 @@ msgid ""
 "unprocessed signal that is being fed into the effect or the \\\"wet\\\" "
 "processed by the effect. 0 means you only hear the unprocessed signal, 1 "
 "mean you only hear the processed signal."
-msgstr ""
+msgstr "**Blend**：调整输入到效果器的“干声”与经效果处理的“湿声”之间的混合比例。0 表示只听未处理信号，1 表示只听处理后的信号。"
 
 #: ../../../docs/source/plugins-filters.md:115
 msgid ""
 "**Room Size**. This control changes the size of the virtual room and "
 "therefore the amount of decay."
-msgstr ""
+msgstr "**Room Size**：调整虚拟房间的大小，从而改变衰减时长。"
 
 #: ../../../docs/source/plugins-filters.md:118
 msgid "ACE High/Low Pass Filter"
-msgstr ""
+msgstr "ACE High/Low Pass Filter"
 
 #: ../../../docs/source/plugins-filters.md:119
 #, python-brace-format
 msgid "{#ace-high-low-pass-filter}"
-msgstr ""
+msgstr "{#ace-high-low-pass-filter}"
 
 #: ../../../docs/source/plugins-filters.md:121
 msgid ""
 "High-pass and low-pass filters reduce the signal below and above a certain "
 "frequency respectively. The *ACE High/Low Pass* filter combines the two "
 "filters in one."
-msgstr ""
+msgstr "高通和低通滤波器分别衰减低于和高于某一频率的信号。*ACE High/Low Pass* 滤波器将二者合二为一。"
 
 #: ../../../docs/source/plugins-filters.md:125
 #, python-brace-format
@@ -309,40 +319,41 @@ msgid ""
 "hpf.png){alt=\"Inline ACE High/Low Pass Filter display\" "
 "style=\"width:50%;\"}"
 msgstr ""
+"![ACE High/Low Pass Filter](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-lpf-hpf.png){alt=\"Inline ACE High/Low Pass Filter display\" style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-filters.md:125
 msgid "ACE High/Low PassFilter"
-msgstr ""
+msgstr "ACE High/Low Pass Filter"
 
 #: ../../../docs/source/plugins-filters.md:129
 msgid "Each of the two bandpass filters has three controls:"
-msgstr ""
+msgstr "两个滤波器各有三个控件："
 
 #: ../../../docs/source/plugins-filters.md:131
 msgid ""
 "**Steepness**. How much the filter reduces the signal per each step "
 "(12dB/oct to 48dB/oct). Setting steepness to *Off* disables the filter "
 "entirely."
-msgstr ""
+msgstr "**Steepness**：滤波器每倍频程的衰减斜率（12dB/oct 至 48dB/oct）。设为 *Off* 将完全禁用该滤波器。"
 
 #: ../../../docs/source/plugins-filters.md:134
 msgid ""
 "**Cutoff frequency**. The base frequency where the filter begins cutting off"
 " the data."
-msgstr ""
+msgstr "**Cutoff frequency**：滤波器开始衰减信号的基准频率。"
 
 #: ../../../docs/source/plugins-filters.md:136
 msgid ""
 "**Resonance**. How much the signal around the cutoff frequency is suppressed"
 " (lower values) or emphasized (higher values). The plugins defaults to 0.707"
 " which roughly translates to \\\"do nothing\\\"."
-msgstr ""
+msgstr "**Resonance**：截止频率附近的信号被抑制（较低值）或强调（较高值）的程度。默认为 0.707，大致相当于“无额外染色”。"
 
 #: ../../../docs/source/plugins-filters.md:140
 msgid ""
 "The plugin also comes with an inline display visualizing the effect that the"
 " filters have."
-msgstr ""
+msgstr "该插件还提供内联显示，可视化滤波器的效果。"
 
 #: ../../../docs/source/plugins-filters.md:143
 #, python-brace-format
@@ -352,23 +363,24 @@ msgid ""
 "hpf-inline.png){alt=\"Inline ACE High/Low Pass Filter display\" "
 "style=\"width:75%;\"}"
 msgstr ""
+"![内联显示](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-lpf-hpf-inline.png){alt=\"Inline ACE High/Low Pass Filter display\" style=\"width:75%;\"}"
 
 #: ../../../docs/source/plugins-filters.md:147
 msgid "ACE EQ"
-msgstr ""
+msgstr "ACE EQ"
 
 #: ../../../docs/source/plugins-filters.md:149
 msgid ""
 "Equalizers are commonly used to shape the sound, change timbre of an "
 "instrument and generally help it sit better in a mix."
-msgstr ""
+msgstr "均衡器通常用于塑造声音、改变乐器音色，并帮助各声部在混音中更和谐地融合。"
 
 #: ../../../docs/source/plugins-filters.md:152
 msgid ""
 "ACE EQ is a simple 4-band equalizer with a low and a high shelves. All bands"
 " and shelves are optional and can be disabled by clicking on the outer "
 "border of respective parameters boxes."
-msgstr ""
+msgstr "ACE EQ 是一款简洁的 4 段均衡器，带低频和高频搁架。所有频段和搁架均可选，单击各自参数框外边框即可禁用。"
 
 #: ../../../docs/source/plugins-filters.md:156
 msgid ""
@@ -380,6 +392,7 @@ msgid ""
 "one is very narrow, but the third one is wide enough so that changes begin "
 "affecting frequencies that belong to neighboring frequency bands."
 msgstr ""
+"每个频段均可设置基准频率、增益电平和带宽。带宽决定基准频率周围有多宽的范围会受到增益调整的影响。下例中，第一段带宽最窄（0.1），第三段为默认带宽（1.0）。虽然两段增益均为 +10dB，但第一段非常窄，第三段则宽到足以影响相邻频段。"
 
 #: ../../../docs/source/plugins-filters.md:165
 #, python-brace-format
@@ -388,28 +401,29 @@ msgid ""
 "bandwidths](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-eq-"
 "bandwidths.png){style=\"width:50%;\"}"
 msgstr ""
+"![ACE EQ 带宽](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-eq-bandwidths.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-filters.md:165
 msgid "ACE EQ bandwidths"
-msgstr ""
+msgstr "ACE EQ 带宽"
 
 #: ../../../docs/source/plugins-filters.md:167
 msgid "There are three ways to adjust both frequency, gain, and bandwidth:"
-msgstr ""
+msgstr "有三种方式可以调整频率、增益和带宽："
 
 #: ../../../docs/source/plugins-filters.md:169
 msgid ""
 "**Directly on the diagram**. Dragging the band mark (1 through 4) left and "
 "right changes the frequency, dragging it up and down changes the gain. "
 "Scrolling the mouse wheel over the band mark changes the bandwidth."
-msgstr ""
+msgstr "**直接在图表上**：左右拖动频段标记（1 至 4）可调整频率，上下拖动可调整增益。在频段标记上滚动鼠标滚轮可调整带宽。"
 
 #: ../../../docs/source/plugins-filters.md:174
 msgid ""
 "**In the bottom parameters boxes**. Scrolling the mouse wheel over a setting"
 " changes its value. This is also where and how the master output can be "
 "adjusted."
-msgstr ""
+msgstr "**在底部参数框中**：在设置项上滚动鼠标滚轮可更改其数值。主输出电平也在此处调整。"
 
 #: ../../../docs/source/plugins-filters.md:178
 msgid ""
@@ -417,10 +431,11 @@ msgid ""
 "displayed by right-clicking on the plugin in the mixer channel and choosing "
 "the *Edit with generic controls...* option."
 msgstr ""
+"**通过通用插件 UI 精确输入数值**：在混音器声道条上右键单击插件并选择 *Edit with generic controls...* 即可打开该界面。"
 
 #: ../../../docs/source/plugins-filters.md:182
 msgid "ACE EQ also provides an inline display for mixer channels:"
-msgstr ""
+msgstr "ACE EQ 还为混音器声道条提供内联显示："
 
 #: ../../../docs/source/plugins-filters.md:184
 #, python-brace-format
@@ -429,15 +444,16 @@ msgid ""
 "display](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-eq-"
 "inline.png){alt=\"Inline ACE EQ display\" style=\"width:75%;\"}"
 msgstr ""
+"![内联显示](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-eq-inline.png){alt=\"Inline ACE EQ display\" style=\"width:75%;\"}"
 
 #: ../../../docs/source/plugins-filters.md:184
 msgid "Inline display"
-msgstr ""
+msgstr "内联显示"
 
 #: ../../../docs/source/plugins-filters.md:187
 #: ../../../docs/source/plugins-filters.md:194
 msgid "ACE Notch Bank"
-msgstr ""
+msgstr "ACE Notch Bank"
 
 #: ../../../docs/source/plugins-filters.md:189
 msgid ""
@@ -445,7 +461,7 @@ msgid ""
 "of harmonics (stages) starting at a user-defined base frequency. The filter "
 "is mostly useful as a demonstration for Ardour\\'s built-in biquadratic "
 "filter that can be used in Lua scripts."
-msgstr ""
+msgstr "这是一款非常基础的谐波滤波器，从用户设定的基频开始抑制指定数量的谐波（级数）。它主要用于演示 Ardour 内置的双二阶滤波器（可在 Lua 脚本中使用）。"
 
 #: ../../../docs/source/plugins-filters.md:194
 #, python-brace-format
@@ -454,6 +470,7 @@ msgid ""
 "Bank](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/ace-"
 "notch-bank.png){alt=\"ACE Notch bank\" style=\"width:50%;\"}"
 msgstr ""
+"![ACE Notch Bank](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/ace-notch-bank.png){alt=\"ACE Notch bank\" style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-filters.md:197
 msgid ""
@@ -462,6 +479,7 @@ msgid ""
 "starting at 120Hz with 8 stages completeles silences the signal (the purple "
 "line for processed signal is not even visible):"
 msgstr ""
+"下例是 120Hz 正弦波及其幅度递减的各次谐波。应用从 120Hz 开始、8 级的 ACE Notch Bank 滤波器后，信号被完全静音（代表处理后信号的紫色线条甚至不可见）："
 
 #: ../../../docs/source/plugins-filters.md:202
 #, python-brace-format
@@ -470,7 +488,8 @@ msgid ""
 "Bank](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/ace-"
 "notch-bank-before-after.png){style=\"width:75%;\"}"
 msgstr ""
+"![应用 ACE Notch Bank 的效果](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/ace-notch-bank-before-after.png){style=\"width:75%;\"}"
 
 #: ../../../docs/source/plugins-filters.md:202
 msgid "Results of applying ACE NotchBank"
-msgstr ""
+msgstr "应用 ACE Notch Bank 的效果"

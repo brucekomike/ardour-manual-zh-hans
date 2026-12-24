@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/signal-routing/inserts.md:1
 msgid "Inserts"
-msgstr ""
+msgstr "插入"
 
 #: ../../../docs/source/signal-routing/inserts.md:2
 #, python-brace-format
@@ -33,12 +32,13 @@ msgid ""
 "connecting the remainder of the channel strip to the [Insert "
 "return(s)]{.dfn}, both of which are either audio device or JACK ports."
 msgstr ""
+"[插入]{.dfn}是可以放置在声道条任意位置的信号提取点。与辅助发送不同，插入会中断信号流：将插入点之前的信号送至其[插入发送]{.dfn}，并将声道条的其余部分连接到其[插入返回]{.dfn}；两者均为音频设备或 JACK 端口。"
 
 #: ../../../docs/source/signal-routing/inserts.md:9
 msgid ""
 "When an insert is created, the signal will be interrupted until the relevant"
 " connections to the insert ports are made!"
-msgstr ""
+msgstr "创建插入后，在完成到插入端口的相应连接之前，信号将被中断！"
 
 #: ../../../docs/source/signal-routing/inserts.md:12
 msgid ""
@@ -49,12 +49,13 @@ msgid ""
 " to be used. This is not very common any more but there are some older jack "
 "clients that require using jack."
 msgstr ""
+"JACK 端口对其他 JACK 应用程序可见，而 ALSA 端口仅适用于接入计算机外部的音频硬件设备。如果需要插入软件处理器，首选是插件；如果没有对应插件，则必须使用 jackd 音频后端。这种情况如今已不常见，但仍有一些较旧的 JACK 客户端需要使用 JACK。"
 
 #: ../../../docs/source/signal-routing/inserts.md:19
 msgid ""
 "Inserts work the same as the inserts on analog consoles except they are not "
 "normalled like most jacks on an analog console."
-msgstr ""
+msgstr "插入的工作方式与模拟调音台上的插入相同，但它们不像大多数模拟调音台插孔那样默认直通。"
 
 #: ../../../docs/source/signal-routing/inserts.md:22
 #, python-brace-format
@@ -67,6 +68,7 @@ msgid ""
 " [Send/Output]{.kbd .tab} and [Return/Input]{.kbd .tab} tabs of the "
 "[Insert]{.kbd .window} dialog respectively."
 msgstr ""
+"插入既可用于接入没有插件版本的特殊外部 DSP JACK 应用程序，也可用于将外部模拟设备（如复古压缩器、电子管均衡器等）接入声道条。在后一种情况下，需先将插入连接到一对硬件端口，再将硬件端口连接到外部设备。这分别在 [Insert]{.kbd .window} 对话框的 [Send/Output]{.kbd .tab} 和 [Return/Input]{.kbd .tab} 标签页中完成。"
 
 #: ../../../docs/source/signal-routing/inserts.md:31
 #, python-brace-format
@@ -75,26 +77,27 @@ msgid ""
 "tab](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/port-"
 "insert-send.png){.hdimage alt=\"Insert / Send\"}"
 msgstr ""
+"![插入对话框，Send/Output 标签页](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/port-insert-send.png){.hdimage alt=\"Insert / Send\"}"
 
 #: ../../../docs/source/signal-routing/inserts.md:31
 msgid "Insert Dialog, the Send/Outputtab"
-msgstr ""
+msgstr "插入对话框，Send/Output 标签页"
 
 #: ../../../docs/source/signal-routing/inserts.md:34
 msgid ""
 "Apart from providing access to the connections matrix, the dialog allows "
 "adjusting the output gain and toggling phase inversion for Send/Output, as "
 "well as measuring and adjusting latency for the insert."
-msgstr ""
+msgstr "除提供连接矩阵外，该对话框还允许调整 Send/Output 的输出增益、切换反相，以及测量和调整插入的延迟。"
 
 #: ../../../docs/source/signal-routing/inserts.md:38
 msgid ""
 "Inserts will incur an additional period of latency, which can be measured "
 "and compensated for during mixing, but not during tracking!"
-msgstr ""
+msgstr "插入会引入额外的延迟周期；该延迟可在混音时进行测量和补偿，但在录音时无法补偿！"
 
 #: ../../../docs/source/signal-routing/inserts.md:41
 msgid ""
 "Disabling (bypassing) an insert is done by clicking on its LED in the "
 "processor box."
-msgstr ""
+msgstr "单击处理器框中该插入的 LED 即可禁用（旁通）它。"

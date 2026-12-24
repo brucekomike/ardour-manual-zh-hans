@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/copy-midi-region.md:1
 msgid "Independent and Dependent MIDI Region Copies"
-msgstr ""
+msgstr "独立与关联的 MIDI 区域副本"
 
 #: ../../../docs/source/working-with-midi/copy-midi-region.md:2
 #, python-brace-format
@@ -33,10 +32,11 @@ msgid ""
 "both of them. If it refers to an independent copy of the data then each one "
 "can be edited without affecting the other."
 msgstr ""
+"[复制 MIDI 区域]{.dfn}时，Ardour 需要决定副本是否与原区域引用同一份数据。如果引用同一份数据，那么编辑副本或原区域都会同时影响两者；如果引用的是独立副本，则两者可以各自编辑而互不影响。"
 
 #: ../../../docs/source/working-with-midi/copy-midi-region.md:8
 msgid "Changing dependent/independent copying for the entire session"
-msgstr ""
+msgstr "为整个会话更改关联/独立复制方式"
 
 #: ../../../docs/source/working-with-midi/copy-midi-region.md:10
 #, python-brace-format
@@ -45,29 +45,30 @@ msgid ""
 "independent]{.kbd .menu} can be used to control the default behaviour when "
 "making a copy of a MIDI region."
 msgstr ""
+"可以通过 [Session \\> Properties \\> MIDI \\> MIDI region copies are independent]{.kbd .menu} 控制复制 MIDI 区域时的默认行为。"
 
 #: ../../../docs/source/working-with-midi/copy-midi-region.md:14
 msgid ""
 "When enabled, every new copy of a MIDI region results in a copy being made "
 "of the MIDI data used by the region, and the new copy of the region will "
 "refer to that data."
-msgstr ""
+msgstr "启用后，每次复制 MIDI 区域都会生成一份该区域所用 MIDI 数据的独立副本，新区域副本将引用这份新数据。"
 
 #: ../../../docs/source/working-with-midi/copy-midi-region.md:18
 msgid ""
 "When disabled, every new copy of a MIDI region will refer to the same MIDI "
 "data, and thus editing any copy will change the contents of all of them."
-msgstr ""
+msgstr "禁用后，每个新的 MIDI 区域副本都会引用相同的 MIDI 数据，因此编辑任意副本都会更改所有副本的内容。"
 
 #: ../../../docs/source/working-with-midi/copy-midi-region.md:22
 msgid ""
 "Changing the status of this option has no effect on the existing "
 "dependent/independent status of existing region copies."
-msgstr ""
+msgstr "更改此选项的状态不会影响已有区域副本当前的关联/独立状态。"
 
 #: ../../../docs/source/working-with-midi/copy-midi-region.md:25
 msgid "Making an existing copy of a MIDI region independent"
-msgstr ""
+msgstr "将已有 MIDI 区域副本转为独立副本"
 
 #: ../../../docs/source/working-with-midi/copy-midi-region.md:27
 #, python-brace-format
@@ -78,6 +79,7 @@ msgid ""
 " the copy will affect only the copy. Other copies will continue to share "
 "data."
 msgstr ""
+"[右键]{.kbd .mouse}单击要独立的 MIDI 区域，然后选择 [MIDI \\> Unlink From Other Copies]{.kbd .menu} 即可使其独立：该副本将使用自己的数据版本，对其进行的编辑只影响自身，其他副本仍会继续共享原有数据。"
 
 #: ../../../docs/source/working-with-midi/copy-midi-region.md:33
 msgid ""
@@ -88,3 +90,4 @@ msgid ""
 "independent copy of a trimmed MIDI region only retains the visible part of "
 "it."
 msgstr ""
+"注意：复制的数据仅覆盖执行复制时区域所显示的范围。如果区域此前已被裁剪，那么独立副本将无法访问超出裁剪边界的数据。换言之，为已裁剪的 MIDI 区域创建独立副本时，只会保留其可见部分。"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:1
 msgid "Controlling a Track with Automation"
-msgstr ""
+msgstr "使用自动化控制音轨"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:7
 #, python-brace-format
@@ -32,13 +32,14 @@ msgid ""
 "that appears. The same menu is displayed in the [Automation]{.kbd .menu} "
 "submenu in track\\'s [right]{.kbd .mouse}-click menu."
 msgstr ""
+"单击音轨上的 [A]{.kbd .menu} 按钮，从弹出的菜单中选择要控制的参数，即可对该音轨上的参数进行自动化。同样的菜单也位于音轨[右键]{.kbd .mouse}菜单的 [Automation]{.kbd .menu} 子菜单中。"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:13
 msgid ""
 "Once a parameter has been selected, an automation lane for that parameter "
 "will appear beneath the track. The lane thus shown will be empty; from here "
 "an automation curve must be defined."
-msgstr ""
+msgstr "选择参数后，该参数的自动化通道会出现在音轨下方。此时该通道为空，接下来需要定义一条自动化曲线。"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:17
 #, python-brace-format
@@ -46,29 +47,29 @@ msgid ""
 "If the height of the automation lane is too small to see all of its "
 "controls, the height can be increased by [left]{.kbd .mouse}-clicking on the"
 " bottom border of the lane and dragging it down."
-msgstr ""
+msgstr "如果自动化通道高度太小、无法看清全部控件，可以[左键]{.kbd .mouse}单击通道下边界并向下拖动以增加高度。"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:21
 msgid "There are three ways to define an automation curve:"
-msgstr ""
+msgstr "有三种方式可以定义自动化曲线："
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:23
 #, python-brace-format
 msgid "Recording it using [Write]{.kbd .menu} mode"
-msgstr ""
+msgstr "使用 [Write]{.kbd .menu} 模式录制"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:24
 #, python-brace-format
 msgid "Recording it using [Touch]{.kbd .menu} mode"
-msgstr ""
+msgstr "使用 [Touch]{.kbd .menu} 模式录制"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:25
 msgid "Drawing it using the mouse"
-msgstr ""
+msgstr "使用鼠标绘制"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:27
 msgid "Recording an Automation Curve Using Write Mode"
-msgstr ""
+msgstr "使用 Write 模式录制自动化曲线"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:29
 #, python-brace-format
@@ -82,6 +83,7 @@ msgid ""
 "playhead is moving. When the desired automation curve has been recorded, "
 "stop the transport."
 msgstr ""
+"要使用 [Write]{.kbd .menu} 模式创建自动化曲线，先将通道的模式选择器设为 [Write]{.kbd .menu}，把播放头移至自动化曲线开始的位置，然后开始走带播放。播放头移动期间，Ardour 会持续记录对通道推子所做的任何更改。即使没有移动推子，也会覆盖播放头经过处的原有内容。录制完所需的自动化曲线后，停止走带。"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:38
 #, python-brace-format
@@ -92,15 +94,16 @@ msgid ""
 "destructive operation that makes it easy to inadvertently overwrite existing"
 " automation curves."
 msgstr ""
+"走带停止后，通道的模式选择器会自动切换为 [Touch]{.kbd .menu} 模式——通常不建议让自动化通道停留在 [Write]{.kbd .menu} 模式，因为它是破坏性操作，很容易无意间覆盖已有的自动化曲线。"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:44
 msgid "Recording an Automation Curve Using Touch Mode"
-msgstr ""
+msgstr "使用 Touch 模式录制自动化曲线"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:45
 #, python-brace-format
 msgid "{#track-automation-record-curve}"
-msgstr ""
+msgstr "{#track-automation-record-curve}"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:47
 #, python-brace-format
@@ -111,6 +114,7 @@ msgid ""
 "the lane\\'s fader is moved---at all other times, whatever was in the "
 "automation curve will remain as it was."
 msgstr ""
+"使用 [Touch]{.kbd .menu} 模式创建自动化曲线的方法与 [Write]{.kbd .menu} 模式类似；唯一区别是*只有*在移动通道推子时才会将更改写入自动化曲线，其余时间原有曲线保持不变。"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:53
 #, python-brace-format
@@ -119,22 +123,23 @@ msgid ""
 "curve need touching up versus [Write]{.kbd .menu} mode, which is usually "
 "used to create the automation curve in the first place."
 msgstr ""
+"与通常用于初次创建自动化曲线的 [Write]{.kbd .menu} 模式相比，[Touch]{.kbd .menu} 模式更适合对自动化曲线的局部进行微调。"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:57
 msgid "Drawing an Automation Curve Using the Mouse"
-msgstr ""
+msgstr "使用鼠标绘制自动化曲线"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:58
 #, python-brace-format
 msgid "{#track-automation-draw-curve}"
-msgstr ""
+msgstr "{#track-automation-draw-curve}"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:60
 #, python-brace-format
 msgid ""
 "In [[Draw]{.dfn} mode](@@toolbox), [control points]{.dfn} can be entered in "
 "the automation lane in multiple ways."
-msgstr ""
+msgstr "在[[绘制]{.dfn}模式](@@toolbox)下，可以通过多种方式在自动化通道中输入[控制点]{.dfn}："
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:63
 #, python-brace-format
@@ -146,13 +151,14 @@ msgid ""
 "automation with many control points can cause some plugins to overuse "
 "available system resources."
 msgstr ""
+"在通道中没有控制点的位置[左键]{.kbd .mouse}单击添加控制点。添加后，可[左键]{.kbd .mouse}单击并拖动控制点到任意所需位置。将鼠标悬停在控制点上可显示其当前数值。**警告：**创建包含大量控制点的冗长自动化曲线可能会导致某些插件过度占用系统资源。"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:69
 #, python-brace-format
 msgid ""
 "By [left]{.kbd .mouse}-clicking in the lane and drawing a free line from "
 "left to right."
-msgstr ""
+msgstr "在通道中[左键]{.kbd .mouse}单击并从左向右自由绘制曲线。"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:71
 #, python-brace-format
@@ -160,7 +166,7 @@ msgid ""
 "By pressing [Ctrl]{.kbd}, then pressing [left]{.kbd .mouse} in the lane and "
 "moving the mouse pointer from left to right or from right to left to preview"
 " a line segment, then releasing the mouse button to complete the action."
-msgstr ""
+msgstr "按住 [Ctrl]{.kbd}，然后在通道中按下[左键]{.kbd .mouse}并从左向右或从右向左移动指针以预览直线段，松开鼠标按钮完成绘制。"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:76
 #, python-brace-format
@@ -168,16 +174,16 @@ msgid ""
 "It\\'s possible to combine free and straight lines in one go by pressing "
 "[Ctrl]{.kbd} for when you need a straight line and releasing the button when"
 " you\\'re done drawing a straight line segment."
-msgstr ""
+msgstr "通过在需要直线时按住 [Ctrl]{.kbd}、画完直线段后松开，可以在一次操作中混合绘制自由曲线和直线段。"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:80
 msgid "Controlling the Track"
-msgstr ""
+msgstr "控制音轨"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:81
 #, python-brace-format
 msgid "{#track-automation-controlling-track}"
-msgstr ""
+msgstr "{#track-automation-controlling-track}"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:83
 #, python-brace-format
@@ -188,22 +194,23 @@ msgid ""
 "playback, as the playhead moves through the automation curve, the lane\\'s "
 "control will move in accord with the curve."
 msgstr ""
+"通过上述任一方法定义好自动化曲线后，在将该曲线所在通道设为 [Play]{.kbd .menu} 模式之前，音轨不会对其作出任何响应。设为该模式后，在播放期间当播放头经过自动化曲线时，通道的控件会随曲线自动移动。"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:89
 #, python-brace-format
 msgid ""
 "The lane\\'s fader will *not* be responsive to manual input while it is in "
 "[Play]{.kbd .menu} mode."
-msgstr ""
+msgstr "在 [Play]{.kbd .menu} 模式下，通道的推子*不会*响应手动输入。"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:92
 msgid "Removing Automation"
-msgstr ""
+msgstr "移除自动化"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:93
 #, python-brace-format
 msgid "{#track-automation-removing}"
-msgstr ""
+msgstr "{#track-automation-removing}"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:95
 #, python-brace-format
@@ -211,6 +218,7 @@ msgid ""
 "To remove a control point, [left]{.kbd .mouse}-click it and press "
 "[Delete]{.kbd}, or []{.kbd .mod3n} [right]{.kbd .mouse}-click on it."
 msgstr ""
+"要移除单个控制点，可[左键]{.kbd .mouse}单击它并按 [Delete]{.kbd}，或按住修饰键 []{.kbd .mod3n} [右键]{.kbd .mouse}单击该控制点。"
 
 #: ../../../docs/source/controlling-a-track-with-automation.md:103
 #, python-brace-format
@@ -218,4 +226,4 @@ msgid ""
 "Clearing the entire automation lane is done by [right]{.kbd .mouse}-clicking"
 " on the lane to be cleared, and selecting [Clear]{.kbd .menu} from the menu "
 "that appears."
-msgstr ""
+msgstr "要清空整条自动化通道，在需要清空的通道上[右键]{.kbd .mouse}单击，并从弹出的菜单中选择 [Clear]{.kbd .menu}。"

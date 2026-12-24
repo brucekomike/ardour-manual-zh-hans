@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:1
 msgid "Using the Tascam US-2400"
-msgstr ""
+msgstr "使用 Tascam US-2400"
 
 #: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:2
 #, python-brace-format
@@ -33,6 +33,9 @@ msgid ""
 " section with a motorized fader for the master bus, transport controls, a "
 "joystick, a jog dial, and several function keys."
 msgstr ""
+"TASCAM US-2400 是一款配备 3 组共 24 条声道条的控制面，每条声道条均带有连续旋转编码器、电动推子、[MUTE]{.kbd .butt"
+"on}、[SOLO]{.kbd .button} 和 [SEL]{.kbd .button} 按钮。它还设有带主总线电动推子的主控区、走带控制、摇杆、微"
+"调轮以及多个功能键。"
 
 #: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:8
 #, python-brace-format
@@ -41,14 +44,17 @@ msgid ""
 "US-2400](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/tascam-"
 "us-2400-device.svg){.invert-in-dark style=\"width:75%;\"}"
 msgstr ""
+"![TASCAM US-2400](https://raw.githubusercontent.com/Ardour/manual/refs/heads"
+"/master/source/images/tascam-us-2400-device.svg){.invert-in-dark style=\"widt"
+"h:75%;\"}"
 
 #: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:8
 msgid "TASCAM US-2400"
-msgstr ""
+msgstr "TASCAM US-2400"
 
 #: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:11
 msgid "Connecting the US-2400"
-msgstr ""
+msgstr "连接 US-2400"
 
 #: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:13
 msgid ""
@@ -56,6 +62,8 @@ msgid ""
 "computer. The device will be automatically recognized by your operating "
 "system and will appear in any of the lists of possible MIDI ports in Ardour."
 msgstr ""
+"将 US-2400 的 USB 线缆插入计算机上的 USB2 或 USB3 端口。操作系统会自动识别该设备，它也会出现在 Ardour 的可用 MIDI"
+" 端口列表中。"
 
 #: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:18
 #, python-brace-format
@@ -65,17 +73,20 @@ msgid ""
 ".option} checkbox opposite to \\\"Tascam US-2400\\\" to activate Ardour\\'s "
 "US-2400 support."
 msgstr ""
+"要将 US-2400 连接到 Ardour，请打开 [Preferences]{.kbd .window} 对话框，然后点击 [Control Surf"
+"aces]{.kbd}。勾选\\\"Tascam US-2400\\\"对应的 [Enable]{.kbd .option} 复选框以启用 Ardour 的 U"
+"S-2400 支持。"
 
 #: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:23
 #, python-brace-format
 msgid ""
 "Once the device is activated, click [Show Protocol Settings]{.kbd} and in "
 "the newly opened window configure the device."
-msgstr ""
+msgstr "启用设备后，点击 [Show Protocol Settings]{.kbd}，在新打开的窗口中配置设备。"
 
 #: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:26
 msgid "US-2400 Configuration"
-msgstr ""
+msgstr "US-2400 配置"
 
 #: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:28
 msgid ""
@@ -83,12 +94,13 @@ msgid ""
 "as map functions keys to various actions in Ardour. To make it work, you "
 "need to select mode 4 on the US-2400 unit."
 msgstr ""
+"配置对话框允许设置发送和接收端口，以及将功能键映射到 Ardour 中的各种动作。要使其正常工作，需要在 US-2400 硬件上选择模式 4。"
 
 #: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:32
 msgid ""
 "It\\'s possible to define MIDI send/receive ports for the three groups of "
 "faders (1..8, 9..16, 17..24) and the joystick."
-msgstr ""
+msgstr "可以为三组推子（1..8、9..16、17..24）以及摇杆分别定义 MIDI 发送/接收端口。"
 
 #: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:35
 #, python-brace-format
@@ -97,14 +109,17 @@ msgid ""
 "settings](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/tascam-"
 "us2400-port-settings.png){style=\"width:50%;\"}"
 msgstr ""
+"![TASCAM US-2400 端口设置](https://raw.githubusercontent.com/Ardour/manual/refs/"
+"heads/master/source/images/tascam-us2400-port-settings.png){style=\"width:50%"
+";\"}"
 
 #: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:35
 msgid "TASCAM US-2400 portsettings"
-msgstr ""
+msgstr "TASCAM US-2400 端口设置"
 
 #: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:38
 msgid "It\\'s also possible to map device keys to various actions in Ardour:"
-msgstr ""
+msgstr "也可以将设备按键映射到 Ardour 中的各种动作："
 
 #: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:40
 #, python-brace-format
@@ -113,7 +128,10 @@ msgid ""
 "mapping](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/tascam-"
 "us2400-functions-mapping.png){style=\"width:50%;\"}"
 msgstr ""
+"![TASCAM US-2400 功能键映射](https://raw.githubusercontent.com/Ardour/manual/refs"
+"/heads/master/source/images/tascam-us2400-functions-mapping.png){style=\"widt"
+"h:50%;\"}"
 
 #: ../../../docs/source/using-control-surfaces/Tascam_US-2400.md:40
 msgid "TASCAM US-2400 function keysmapping"
-msgstr ""
+msgstr "TASCAM US-2400 功能键映射"

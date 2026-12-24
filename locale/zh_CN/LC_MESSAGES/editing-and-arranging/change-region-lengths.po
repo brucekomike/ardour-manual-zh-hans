@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:1
 msgid "Trimming Regions"
-msgstr ""
+msgstr "裁剪区域"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:2
 #, python-brace-format
@@ -31,10 +31,11 @@ msgid ""
 "often known as [trimming]{.dfn}. There are several ways to accomplish this "
 "with Ardour, and some very useful specialized trimming operations."
 msgstr ""
+"更改区域的[长度]{.dfn}是一种非常常见的编辑操作，通常称为[裁剪]{.dfn}。在 Ardour 中有多种方式可以完成此操作，同时还提供了一些非常实用的专用裁剪命令。"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:7
 msgid "Drag-Trimming With the Mouse"
-msgstr ""
+msgstr "使用鼠标拖动裁剪"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:16
 #, python-brace-format
@@ -43,14 +44,15 @@ msgid ""
 "changes the cursor to indicate that trimming is possible, and the edge of "
 "the region can then be [Left]{.kbd .mouse}-dragged in both directions."
 msgstr ""
+"在抓取（Grab）模式下，将指针移动到区域开头或结尾附近时，光标会发生变化以提示可以裁剪；此时即可用 [Left]{.kbd .mouse} 拖动区域边缘向两个方向调整长度。"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:21
 msgid "Trimming will obey [Snap settings](@@grid-controls)."
-msgstr ""
+msgstr "裁剪操作会遵循[吸附设置](@@grid-controls)。"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:23
 msgid "Other Trimming operations"
-msgstr ""
+msgstr "其他裁剪操作"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:25
 msgid ""
@@ -59,6 +61,7 @@ msgid ""
 "bound to any keys by default (but could be via the [Keybindings "
 "Editor](@@keyboard-shortcuts))."
 msgstr ""
+"Ardour 提供了多条区域裁剪命令。其中一些使用[编辑点](@@edit-point-control)来确定裁剪目标位置。部分命令默认没有绑定快捷键（但可以通过[快捷键编辑器](@@keyboard-shortcuts)进行设置）。"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:30
 #, python-brace-format
@@ -67,54 +70,55 @@ msgid ""
 "a region selected) or in the context menu of a region, [ [right]{.kbd "
 ".mouse} click on a region \\> *Name_Of_The_Region* \\> Trim]{.kbd .menu}"
 msgstr ""
+"这些命令同时位于主菜单 [Region \\> Trim]{.kbd .menu}（选中区域后）以及区域的上下文菜单 [ [right]{.kbd .mouse} click on a region \\> *Name_Of_The_Region* \\> Trim]{.kbd .menu} 中："
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
 #, python-brace-format
 msgid "[Trim Start at Edit Point]{.dfn} ([j]{.kbd})"
-msgstr ""
+msgstr "[Trim Start at Edit Point]{.dfn}（[j]{.kbd}）"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
 msgid "Trim selected region(s) start to edit point."
-msgstr ""
+msgstr "将所选区域的起点裁剪到编辑点。"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
 #, python-brace-format
 msgid "[Trim End at Edit Point]{.dfn} ([k]{.kbd})"
-msgstr ""
+msgstr "[Trim End at Edit Point]{.dfn}（[k]{.kbd}）"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
 msgid "Trim selected region(s) end to edit point."
-msgstr ""
+msgstr "将所选区域的终点裁剪到编辑点。"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
 #, python-brace-format
 msgid "[Trim to Loop/Punch]{.dfn}"
-msgstr ""
+msgstr "[Trim to Loop/Punch]{.dfn}"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
 msgid ""
 "Trim selected region(s) beginning and end to the loop/punch boundaries (if "
 "it exists)."
-msgstr ""
+msgstr "将所选区域的起点和终点裁剪到循环/插录范围的边界（如果存在）。"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
 #, python-brace-format
 msgid "[Trim to Previous]{.dfn} ([j]{.kbd .mod1})"
-msgstr ""
+msgstr "[Trim to Previous]{.dfn}（[j]{.kbd .mod1}）"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
 msgid ""
 "Trim the start of selected region(s) to the end of the previous region. If "
 "the region is too short, it is extended to its maximum to the left."
-msgstr ""
+msgstr "将所选区域的起点裁剪至前一个区域的终点。如果当前区域过短，则会向左扩展至其最大可用长度。"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
 #, python-brace-format
 msgid "[Trim to Next]{.dfn} ([k]{.kbd .mod1})"
-msgstr ""
+msgstr "[Trim to Next]{.dfn}（[k]{.kbd .mod1}）"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths.md:35
 msgid ""
 "Trim the end of selected region(s) to the start of the following region. If "
 "the region is too short, it is extended to its maximum to the right."
-msgstr ""
+msgstr "将所选区域的终点裁剪至后一个区域的起点。如果当前区域过短，则会向右扩展至其最大可用长度。"

@@ -22,18 +22,18 @@ msgstr ""
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:1
 msgid "Editing Velocity"
-msgstr ""
+msgstr "编辑力度"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:2
 msgid "Velocity lane"
-msgstr ""
+msgstr "力度通道"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:4
 #, python-brace-format
 msgid ""
 "To open the velocity lane, right-click on the MIDI track header and select "
 "[Automation \\> Velocity]{.kbd .menu}."
-msgstr ""
+msgstr "要打开力度通道，请右键单击 MIDI 音轨头并选择 [Automation \\> Velocity]{.kbd .menu}。"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:7
 #, python-brace-format
@@ -42,56 +42,57 @@ msgid ""
 "track](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/velocity-"
 "lane.png){width=\"75%\"}"
 msgstr ""
+"![MIDI 音轨下方的力度通道](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/velocity-lane.png){width=\"75%\"}"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:7
 msgid "Velocity lane below a MIDItrack"
-msgstr ""
+msgstr "MIDI 音轨下方的力度通道"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:10
 msgid ""
 "Each notes\\'s velocity is represented as a lollipop-shaped object. Each "
 "lollipop object has two characteristics that represent the velocity value:"
-msgstr ""
+msgstr "每个音符的力度都用一个棒棒糖形状的对象表示，它通过两个特征反映力度值："
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:14
 msgid ""
 "The vertical position: the lower the lollipop head is, the lower is the "
 "velocity value, and vice versa."
-msgstr ""
+msgstr "垂直位置：圆头越低，力度值越低，反之亦然。"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:16
 msgid ""
 "The color: just like with notes on the timeline, it goes from pale yellow "
 "(low velocity) to bright red (high velocity)."
-msgstr ""
+msgstr "颜色：与时间线上的音符相同，从淡黄色（低力度）渐变到鲜红色（高力度）。"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:19
 msgid "Editing single notes"
-msgstr ""
+msgstr "编辑单个音符"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:21
 msgid ""
 "To edit a single note\\'s velocity *on the timeline*, click to select the "
 "note in either Draw or Edit mode, then scroll the mouse wheel up or down. "
 "The new value will be displayed in an overlay."
-msgstr ""
+msgstr "要在*时间线上*编辑单个音符的力度，在绘图模式或编辑模式下单击选中该音符，然后上下滚动鼠标滚轮，新值会以叠加提示显示。"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:25
 msgid ""
 "To edit a single note\\'velocity *on the velocity lane*, switch to the Edit "
 "mode, grab the note\\'s velocity lollipop, then drag it up or down:"
-msgstr ""
+msgstr "要在*力度通道上*编辑单个音符的力度，切换到编辑模式，抓取该音符的力度棒棒糖，然后上下拖动："
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:28
 msgid ""
 "To edit a single note in a chord *on the velocity lane*, switch to the Edit "
 "mode, select the note in the timeline, then draw its velocity lollipop up or"
 " down:"
-msgstr ""
+msgstr "要在*力度通道上*编辑和弦中的单个音符，切换到编辑模式，先在时间线上选中该音符，再上下拖动其力度棒棒糖："
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:32
 msgid "Editing multiple notes"
-msgstr ""
+msgstr "编辑多个音符"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:34
 #, python-brace-format
@@ -103,18 +104,19 @@ msgid ""
 "Velocities will be adjusted in all selected notes relatively, i.e. by the "
 "same amount."
 msgstr ""
+"要在*时间线上*编辑多个音符的力度，在编辑模式下框选相邻音符，或按住 [Ctrl]{.kbd} 键选中不相邻音符（[Shift]{.kbd} 可选中整个和弦），然后将鼠标悬停在任意选中音符上并上下滚动滚轮。所有选中音符的力度都会按相同的相对量进行调整。"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:41
 msgid ""
 "It\\'s also possibly to edit the velocity of multiple notes in a MIDI region"
 " by drawing free or straight lines in the velocity lane."
-msgstr ""
+msgstr "也可以在力度通道中绘制自由曲线或直线，一次性编辑 MIDI 区域中多个音符的力度。"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:44
 msgid ""
 "To draw a free line, in Draw mode, click and draw the mouse pointer over the"
 " velocity lane from left to right:"
-msgstr ""
+msgstr "绘制自由曲线：在绘图模式下，按住鼠标左键在力度通道上从左向右拖动："
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:47
 #, python-brace-format
@@ -123,6 +125,7 @@ msgid ""
 "click and drag the mouse pointer to draw a straight line. Once you get the "
 "line you expected, release the mouse button and then the [Ctrl]{.kbd} key."
 msgstr ""
+"绘制直线：在绘图模式下，按住 [Ctrl]{.kbd} 键，然后单击并拖动鼠标绘制直线。达到预期效果后，先松开鼠标按键，再松开 [Ctrl]{.kbd} 键。"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:52
 #, python-brace-format
@@ -132,9 +135,10 @@ msgid ""
 "line, release the [Ctrl]{.kbd} key, continue drawing free lines, release the"
 " mouse button when you are\\'done drawing."
 msgstr ""
+"与自动化线条一样，也可以在一次操作中混合绘制自由曲线和直线：先绘制自由曲线，然后按下 [Ctrl]{.kbd} 绘制直线，松开 [Ctrl]{.kbd} 键继续绘制自由曲线，最后松开鼠标按键结束绘制。"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/editing-velocity.md:57
 msgid ""
 "When multiple notes are selected on the pianoroll, free and straight lines "
 "in the velocity lane will only affect selected notes."
-msgstr ""
+msgstr "当钢琴卷帘窗中选中了多个音符时，在力度通道中绘制自由曲线和直线只会影响选中的音符。"

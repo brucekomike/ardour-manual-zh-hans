@@ -22,17 +22,17 @@ msgstr ""
 
 #: ../../../docs/source/plugins-inline-scopes.md:1
 msgid "Inline Scopes"
-msgstr ""
+msgstr "内联示波器"
 
 #: ../../../docs/source/plugins-inline-scopes.md:2
 msgid "ACE Inline Scope"
-msgstr ""
+msgstr "ACE Inline Scope"
 
 #: ../../../docs/source/plugins-inline-scopes.md:4
 msgid ""
 "This inline scope displays the waveform of audio being played in the track "
 "or streamed into track\\'s input. The waveform moves downwards."
-msgstr ""
+msgstr "此内联示波器显示音轨正在播放或流入音轨输入的音频波形。波形向下滚动。"
 
 #: ../../../docs/source/plugins-inline-scopes.md:7
 #, python-brace-format
@@ -41,24 +41,25 @@ msgid ""
 "Scope](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-"
 "scope.png){style=\"width:50%;\"}"
 msgstr ""
+"![内联示波器](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-scope.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-inline-scopes.md:7
 msgid "Inline Scope"
-msgstr ""
+msgstr "内联示波器"
 
 #: ../../../docs/source/plugins-inline-scopes.md:9
 msgid "The scope has a few settings:"
-msgstr ""
+msgstr "示波器提供以下设置："
 
 #: ../../../docs/source/plugins-inline-scopes.md:11
 msgid ""
 "**Timescale**. How many seconds of audio fit into the display at any time."
-msgstr ""
+msgstr "**Timescale**：显示区中任意时刻容纳的音频秒数。"
 
 #: ../../../docs/source/plugins-inline-scopes.md:13
 #: ../../../docs/source/plugins-inline-scopes.md:34
 msgid "**Height (Aspect)**. The aspect ratio of the inline display."
-msgstr ""
+msgstr "**Height (Aspect)**：内联显示区的纵横比。"
 
 #: ../../../docs/source/plugins-inline-scopes.md:15
 #, python-brace-format
@@ -67,20 +68,21 @@ msgid ""
 "Options](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-"
 "scope-options.png){style=\"width:50%;\"}"
 msgstr ""
+"![内联示波器选项](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-scope-options.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-inline-scopes.md:15
 msgid "Inline ScopeOptions"
-msgstr ""
+msgstr "内联示波器选项"
 
 #: ../../../docs/source/plugins-inline-scopes.md:18
 msgid "ACE Inline Spectrogram"
-msgstr ""
+msgstr "ACE Inline Spectrogram"
 
 #: ../../../docs/source/plugins-inline-scopes.md:20
 msgid ""
 "This plugin displays a spectrogram of audio signal being played in the track"
 " or streamed into track\\'s input."
-msgstr ""
+msgstr "此插件显示音轨正在播放或流入音轨输入的音频信号的频谱图。"
 
 #: ../../../docs/source/plugins-inline-scopes.md:23
 #, python-brace-format
@@ -89,42 +91,43 @@ msgid ""
 "Spectrogram](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-"
 "spectrogram.png){style=\"width:50%;\"}"
 msgstr ""
+"![ACE Inline Spectrogram](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-spectrogram.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-inline-scopes.md:23
 msgid "ACE InlineSpectrogram"
-msgstr ""
+msgstr "ACE Inline Spectrogram"
 
 #: ../../../docs/source/plugins-inline-scopes.md:26
 msgid "The plugin has a number of options:"
-msgstr ""
+msgstr "该插件提供以下选项："
 
 #: ../../../docs/source/plugins-inline-scopes.md:28
 msgid ""
 "**Logscale**. Whether the plugin should use a logarithmic rather than a "
 "linear scale."
-msgstr ""
+msgstr "**Logscale**：使用对数刻度还是线性刻度。"
 
 #: ../../../docs/source/plugins-inline-scopes.md:30
 msgid ""
 "**1/f scale**. Whether the spectrum analyzer should adjust for 1/f aka "
 "\\\"pink noise\\\" to provide a more useful representation of the signal."
-msgstr ""
+msgstr "**1/f scale**：频谱分析仪是否按 1/f（又称“粉红噪声”）进行校正，以提供更直观的信号显示。"
 
 #: ../../../docs/source/plugins-inline-scopes.md:32
 msgid ""
 "**FFT size**. This is the frequency resolution. The more bins in analysis "
 "window, the better resolution."
-msgstr ""
+msgstr "**FFT size**：频率分辨率。分析窗口中的频点数（bins）越多，分辨率越高。"
 
 #: ../../../docs/source/plugins-inline-scopes.md:35
 msgid "**Range**. The dynamic range of the spectrum analyzer in dB."
-msgstr ""
+msgstr "**Range**：频谱分析仪的动态范围，单位为 dB。"
 
 #: ../../../docs/source/plugins-inline-scopes.md:36
 msgid ""
 "**Offset**. Optional gain correction of the original signal if it\\'s too "
 "quiet or too loud."
-msgstr ""
+msgstr "**Offset**：如果原始信号过轻或过响，可在此应用可选增益修正。"
 
 #: ../../../docs/source/plugins-inline-scopes.md:39
 #, python-brace-format
@@ -133,20 +136,21 @@ msgid ""
 "options](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-"
 "spectrogram-options.png){alt=\"Inline Spectrogram \" style=\"width:50%;\"}"
 msgstr ""
+"![内联频谱图选项](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-spectrogram-options.png){alt=\"Inline Spectrogram \" style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-inline-scopes.md:39
 msgid "Inline Spectrogramoptions"
-msgstr ""
+msgstr "内联频谱图选项"
 
 #: ../../../docs/source/plugins-inline-scopes.md:43
 msgid "ACE MIDI Monitor"
-msgstr ""
+msgstr "ACE MIDI Monitor"
 
 #: ../../../docs/source/plugins-inline-scopes.md:45
 msgid ""
 "This inline tool displays all incoming or outgoing MIDI events in a track or"
 " a bus."
-msgstr ""
+msgstr "此内联工具显示音轨或总线中所有输入或输出的 MIDI 事件。"
 
 #: ../../../docs/source/plugins-inline-scopes.md:48
 #, python-brace-format
@@ -155,54 +159,55 @@ msgid ""
 "Monitor](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-"
 "midi-monitor.png){style=\"width:50%;\"}"
 msgstr ""
+"![ACE MIDI Monitor](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-midi-monitor.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/plugins-inline-scopes.md:48
 msgid "ACE MIDIMonitor"
-msgstr ""
+msgstr "ACE MIDI Monitor"
 
 #: ../../../docs/source/plugins-inline-scopes.md:51
 msgid "There are several options:"
-msgstr ""
+msgstr "提供以下选项："
 
 #: ../../../docs/source/plugins-inline-scopes.md:53
 msgid ""
 "**Hexadecimal**. Whether values should be displayed in hexadecimal notation,"
 " e.g. 1E00 instead of 7680."
-msgstr ""
+msgstr "**Hexadecimal**：是否以十六进制显示数值，例如显示 1E00 而非 7680。"
 
 #: ../../../docs/source/plugins-inline-scopes.md:55
 msgid ""
 "**System messages**. Whether the Monitor should display system control and "
 "real-time messages"
-msgstr ""
+msgstr "**System messages**：监听是否显示系统控制消息与实时消息。"
 
 #: ../../../docs/source/plugins-inline-scopes.md:57
 msgid ""
 "**Numeric notes**. Whether the Monitor should display notes in the numeric "
 "notation, e.g. 48 instead of C3."
-msgstr ""
+msgstr "**Numeric notes**：是否以数字记谱显示音符，例如显示 48 而非 C3。"
 
 #: ../../../docs/source/plugins-inline-scopes.md:59
 msgid "**Font size**. The font size used to display events."
-msgstr ""
+msgstr "**Font size**：用于显示事件的字体大小。"
 
 #: ../../../docs/source/plugins-inline-scopes.md:60
 msgid ""
 "**Line count**. How many lines the MIDI MOnitor should display in the mixer "
 "strip."
-msgstr ""
+msgstr "**Line count**：MIDI Monitor 在混音器声道条中显示的行数。"
 
 #: ../../../docs/source/plugins-inline-scopes.md:63
 #: ../../../docs/source/plugins-inline-scopes.md:69
 msgid "LTC Reader"
-msgstr ""
+msgstr "LTC Reader"
 
 #: ../../../docs/source/plugins-inline-scopes.md:65
 msgid ""
 "This is a Linear Timecode (LTC) decoder with an inline display in the mixer "
 "strip. It can display either the LTC data from regions in a track or any LTC"
 " data streamed into track\\'s input."
-msgstr ""
+msgstr "这是一款在混音器声道条中带内联显示的线性时间码（LTC）解码器。它可以显示音轨中区域内的 LTC 数据，也可以显示流入音轨输入的任意 LTC 数据。"
 
 #: ../../../docs/source/plugins-inline-scopes.md:69
 #, python-brace-format
@@ -211,3 +216,4 @@ msgid ""
 "Reader](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-"
 "ltc-reader.png){style=\"width:50%;\"}"
 msgstr ""
+"![LTC Reader](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/a-inline-ltc-reader.png){style=\"width:50%;\"}"

@@ -22,13 +22,13 @@ msgstr ""
 
 #: ../../../docs/source/recording/monitoring.md:1
 msgid "Monitoring"
-msgstr ""
+msgstr "监听"
 
 #: ../../../docs/source/recording/monitoring.md:2
 msgid ""
 "When recording, it is important that performers hear themselves, and any "
 "pre-recorded tracks they are performing with."
-msgstr ""
+msgstr "录音时，让演奏者既能听到自己的演奏，又能听到所配合的预录音轨至关重要。"
 
 #: ../../../docs/source/recording/monitoring.md:5
 #, python-brace-format
@@ -36,10 +36,10 @@ msgid ""
 "Audio recorders typically allow [monitoring]{.dfn} (i.e. listening to) the "
 "input signal of all tracks that are armed for recording, and playing back "
 "the unarmed tracks."
-msgstr ""
+msgstr "音频录音器通常支持对所有已预备录音的音轨的输入信号进行[监听]{.dfn}，同时回放未预备录音的音轨。"
 
 #: ../../../docs/source/recording/monitoring.md:9
 msgid ""
 "Ardour also includes a [Foldback section](@@foldback-strip) to provide "
 "separate monitor mixes for each performer."
-msgstr ""
+msgstr "Ardour 还提供[监听区](@@foldback-strip)，可为每位演奏者提供独立的监听混音。"

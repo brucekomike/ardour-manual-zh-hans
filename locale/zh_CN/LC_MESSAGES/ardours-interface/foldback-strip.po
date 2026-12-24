@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:1
 msgid "Foldback Section"
-msgstr ""
+msgstr "监听区（Foldback）"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:7
 #, python-brace-format
@@ -32,14 +31,14 @@ msgid ""
 "setup with only the control room. However, for a separate studio and "
 "multiple monitor mixes for in-ear use, a separate set of Foldback buses "
 "provides that flexibility."
-msgstr ""
+msgstr "[监听区（Foldback）]{.dfn}是一项可选功能，用于提供舞台监听混音。在仅设控制室的环境中，通常直接使用主混音；但在独立录音室及需要为入耳式监听提供多组独立监听混音时，专门的 Foldback 监听总线能提供充分的灵活性。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:13
 msgid ""
 "These foldback buses may be mono for a stage monitor wedge or stereo to "
 "allow in-ear or headphones to have different mixes for each ear, such as "
 "one\\'s self in one ear and the rest of the music in the other."
-msgstr ""
+msgstr "这些监听总线可以是单声道（用于舞台返听音箱），也可以是立体声（使入耳式或头戴式监听的左右耳获得不同混音，例如一侧听自己、另一侧听其余乐器）。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:17
 #, python-brace-format
@@ -48,24 +47,24 @@ msgid ""
 "created, from the [Track \\> Add Track, Bus or VCA]{.kbd .menu} Window. Once"
 " at least one Foldback bus has been created, the Foldback strip will appear "
 "in the mixer window."
-msgstr ""
+msgstr "监听总线的创建方式与其他总线相同，通过 [Track \\> Add Track, Bus or VCA]{.kbd .menu} 窗口即可创建。至少创建一条监听总线后，监听声道条就会出现在混音器窗口中。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:22
 #, python-brace-format
 msgid ""
 "Foldback sends can be created from the processor box context menu by "
 "selecting [New Foldback Send]{.kbd .menu} and then the Foldback bus desired."
-msgstr ""
+msgstr "监听发送可在处理器栏的右键菜单中选择 [New Foldback Send]{.kbd .menu}，然后选择目标监听总线来创建。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:26
 msgid ""
 "![create "
 "send](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/foldbacksend.png)"
-msgstr ""
+msgstr "![创建发送](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/foldbacksend.png)"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:26
 msgid "create send"
-msgstr ""
+msgstr "创建发送"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:28
 #, python-brace-format
@@ -73,7 +72,7 @@ msgid ""
 "A second method is to select all the source channels and then use the "
 "Foldback bus sendbox context menu and select either [Assign Selected "
 "Tracks]{.kbd .menu} or [Assign Selected Tracks and Buses]{.kbd .menu}."
-msgstr ""
+msgstr "第二种方法是选中所有源声道，然后在监听总线的发送栏右键菜单中选择 [Assign Selected Tracks]{.kbd .menu} 或 [Assign Selected Tracks and Buses]{.kbd .menu}。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:32
 #, python-brace-format
@@ -81,70 +80,70 @@ msgid ""
 "The [View \\> Mixer: Show Foldback Strip]{.kbd .menu} checkbox will "
 "determine if the Foldback strip is visible. The Foldback strip appears just "
 "to the left of the Master strip in the Mixer window. It comprises:"
-msgstr ""
+msgstr "[View \\> Mixer: Show Foldback Strip]{.kbd .menu} 复选框决定是否显示监听声道条。监听声道条位于混音器窗口中主总线声道条的紧左侧，包含："
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:36
 msgid "Previous and Next buttons"
-msgstr ""
+msgstr "上一条与下一条按钮（Previous / Next）"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:37
 msgid "Hide button"
-msgstr ""
+msgstr "隐藏按钮（Hide）"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:38
 msgid "Foldback bus name button"
-msgstr ""
+msgstr "监听总线名称按钮"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:39
 msgid "Invert button"
-msgstr ""
+msgstr "反相按钮（Invert）"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:40
 msgid "Show sends button"
-msgstr ""
+msgstr "显示发送按钮（Show Sends）"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:41
 msgid "Send controls"
-msgstr ""
+msgstr "发送控制"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:42
 msgid "Bus pan control"
-msgstr ""
+msgstr "总线声像控制"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:43
 msgid "Processor box"
-msgstr ""
+msgstr "处理器栏"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:44
 msgid "Listen button"
-msgstr ""
+msgstr "试听按钮（Listen）"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:45
 msgid "Foldback bus level control"
-msgstr ""
+msgstr "监听总线电平控制"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:46
 msgid "Foldback bus output routing"
-msgstr ""
+msgstr "监听总线输出路由"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:47
 msgid "Comments button"
-msgstr ""
+msgstr "备注按钮（Comments）"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:49
 msgid "Previous and Next"
-msgstr ""
+msgstr "上一条与下一条"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:51
 msgid ""
 "The Previous button shows the previous Foldback bus in the Foldback strip. "
 "The Next button shows the next Foldback strip. The button will be disabled "
 "if there are no more Foldback buses in that direction."
-msgstr ""
+msgstr "Previous 按钮在监听声道条中显示上一条监听总线，Next 按钮显示下一条监听总线。如果该方向上没有更多监听总线，按钮将被禁用。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:55
 msgid "Hide"
-msgstr ""
+msgstr "隐藏"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:57
 #, python-brace-format
@@ -152,11 +151,11 @@ msgid ""
 "The hide button hides the Foldback strip when not being adjusted. The "
 "Foldback strip can be shown again from the main menu [View \\> Mixer: Show "
 "Foldback Strip]{.kbd .menu} item."
-msgstr ""
+msgstr "在不需要调整时，隐藏按钮可收起监听声道条。可再次通过主菜单 [View \\> Mixer: Show Foldback Strip]{.kbd .menu} 重新显示监听声道条。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:61
 msgid "Name button"
-msgstr ""
+msgstr "名称按钮"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:63
 msgid ""
@@ -164,19 +163,19 @@ msgid ""
 "menus: the Foldback bus selection menu, activated with a mouse button 1 "
 "click, and the context menu, activated with a mouse button 3 click. The "
 "context menu has these items in it:"
-msgstr ""
+msgstr "名称按钮显示当前监听总线的名称。它有两个菜单：单击鼠标左键打开监听总线选择菜单；单击鼠标右键打开上下文菜单，其中包含以下选项："
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:68
 #, python-brace-format
 msgid ""
 "[Comments]{.kbd .menu} is the same as the Comments button at the bottom of "
 "the strip"
-msgstr ""
+msgstr "[Comments]{.kbd .menu}：与声道条底部的备注按钮功能相同"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:70
 #, python-brace-format
 msgid "[Outputs]{.kbd .menu} shows the output routing grid"
-msgstr ""
+msgstr "[Outputs]{.kbd .menu}：显示输出路由网格"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:71
 #, python-brace-format
@@ -184,36 +183,36 @@ msgid ""
 "[Save as a template]{.kbd .menu} opens the template save dialog. The "
 "template saved has the same number of channels and the same processors but "
 "does not have any sends selected."
-msgstr ""
+msgstr "[Save as a template]{.kbd .menu}：打开模板保存对话框。保存的模板保留相同的声道数和处理器，但不包含已选中的发送。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:74
 #, python-brace-format
 msgid ""
 "[Rename]{.kbd .menu} shows a rename dialog that allows the Foldback bus name"
 " to be renamed"
-msgstr ""
+msgstr "[Rename]{.kbd .menu}：显示重命名对话框，用于修改监听总线名称"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:76
 #, python-brace-format
 msgid ""
 "[Active]{.kbd .menu} toggles The active status of the current Foldback bus"
-msgstr ""
+msgstr "[Active]{.kbd .menu}：切换当前监听总线的活动状态"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:78
 #, python-brace-format
 msgid ""
 "[Protect Against Denormals]{.kbd .menu} turns on denormal protection for the"
 " current Foldback bus"
-msgstr ""
+msgstr "[Protect Against Denormals]{.kbd .menu}：为当前监听总线开启非规格化数保护"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:80
 #, python-brace-format
 msgid "[Remove]{.kbd .menu} will remove the current Foldback bus"
-msgstr ""
+msgstr "[Remove]{.kbd .menu}：移除当前监听总线"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:82
 msgid "Invert Buttons"
-msgstr ""
+msgstr "反相按钮"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:84
 msgid ""
@@ -221,11 +220,11 @@ msgid ""
 "be useful in some situations for controlling feedback. However, proper "
 "microphone and monitor placement or the use of head phones or in ear "
 "monitoring will be more effective."
-msgstr ""
+msgstr "反相按钮（每个声道一个）用于反转音频信号极性。在某些情况下这有助于控制反馈啸叫。不过，合理摆放话筒和监听音箱，或使用头戴式/入耳式监听会更有效。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:89
 msgid "Show Sends"
-msgstr ""
+msgstr "显示发送（Show Sends）"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:91
 msgid ""
@@ -234,31 +233,31 @@ msgid ""
 "controls will change color to indicate this mode and the show sends button "
 "will flash to indicate this mode. Changing the current Foldback bus will "
 "disable this mode."
-msgstr ""
+msgstr "Show sends 允许直接通过源音轨的主推子来控制发送电平和声像。推子和声像控件会改变颜色以指示此模式，Show Sends 按钮也会闪烁提示。切换当前监听总线会禁用此模式。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:97
 msgid "The Send Box"
-msgstr ""
+msgstr "发送栏"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:99
 msgid ""
 "The send box shows controls for each send. There is a context menu available"
 " by clicking mouse button 3 anywhere in the send box."
-msgstr ""
+msgstr "发送栏显示每个发送的控件。在发送栏任意位置单击鼠标右键可打开上下文菜单。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:102
 #, python-brace-format
 msgid ""
 "[Assign Selected Tracks]{.kbd .menu} creates Foldback sends on each selected"
 " track that feed the current Foldback bus"
-msgstr ""
+msgstr "[Assign Selected Tracks]{.kbd .menu}：在每条已选音轨上创建指向当前监听总线的监听发送"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:104
 #, python-brace-format
 msgid ""
 "[Assign Selected Tracks and Buses]{.kbd .menu} creates Foldback sends on "
 "each selected track and bus that feed the current Foldback bus"
-msgstr ""
+msgstr "[Assign Selected Tracks and Buses]{.kbd .menu}：在每条已选音轨和总线上创建指向当前监听总线的监听发送"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:106
 #, python-brace-format
@@ -266,49 +265,49 @@ msgid ""
 "[Copy track/bus gains to sends]{.kbd .menu} Sets the gain on the send to be "
 "the same as the gain of the track or bus the send comes from for the current"
 " Foldback bus"
-msgstr ""
+msgstr "[Copy track/bus gains to sends]{.kbd .menu}：将指向当前监听总线的发送增益设为与其来源音轨或总线相同的增益"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:109
 #, python-brace-format
 msgid ""
 "[Set sends gain to -inf]{.kbd .menu} sets the gain on all sends for the "
 "current Foldback bus to −∞ (the lowest gain possible)"
-msgstr ""
+msgstr "[Set sends gain to -inf]{.kbd .menu}：将当前监听总线的所有发送增益设为 −∞（最低可能增益）"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:111
 #, python-brace-format
 msgid ""
 "[Set sends gain to 0dB]{.kbd .menu} sets the gain on all sends for the "
 "current Foldback bus to 0dB"
-msgstr ""
+msgstr "[Set sends gain to 0dB]{.kbd .menu}：将当前监听总线的所有发送增益设为 0dB"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:114
 msgid "The Send Control Block"
-msgstr ""
+msgstr "发送控制块"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:116
 msgid ""
 "![The Foldback "
 "send](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/foldback-"
 "send.png)"
-msgstr ""
+msgstr "![监听发送](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/foldback-send.png)"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:116
 msgid "The Foldback send"
-msgstr ""
+msgstr "监听发送"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:118
 msgid ""
 "There is a send control block for every send to the current Foldback bus. "
 "The Send control block features three controls:"
-msgstr ""
+msgstr "每个指向当前监听总线的发送都有一个发送控制块，包含三个控件："
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:121
 msgid ""
 "The button which shows the Foldback bus\\' name, has an active \\\"LED\\\" "
 "indicator that can be clicked to enable or disable that send and has a menu "
 "(mouse button 1) with items for that send:"
-msgstr ""
+msgstr "显示监听总线名称的按钮，带有一个活动“LED”指示灯（单击可启用或禁用该发送）以及一个左键菜单，包含该发送的相关操作："
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:124
 #, python-brace-format
@@ -316,81 +315,81 @@ msgid ""
 "[Copy track/bus gain to send]{.kbd .menu} Sets the gain on the send to be "
 "the same as the gain of the track or bus the send comes from for the current"
 " Foldback bus"
-msgstr ""
+msgstr "[Copy track/bus gain to send]{.kbd .menu}：将该发送的增益设为与其来源音轨或总线相同的增益"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:127
 #, python-brace-format
 msgid ""
 "[Set send gain to -inf]{.kbd .menu} sets the send gain for the current "
 "Foldback bus to −∞ (the lowest gain possible)"
-msgstr ""
+msgstr "[Set send gain to -inf]{.kbd .menu}：将当前监听总线的该发送增益设为 −∞（最低可能增益）"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:129
 #, python-brace-format
 msgid ""
 "[Set send gain to 0dB]{.kbd .menu} sets the send gain for the current "
 "Foldback bus to 0dB"
-msgstr ""
+msgstr "[Set send gain to 0dB]{.kbd .menu}：将当前监听总线的该发送增益设为 0dB"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:131
 #, python-brace-format
 msgid ""
 "[Remove This Send]{.kbd .menu} removes the send from the sending track or "
 "bus."
-msgstr ""
+msgstr "[Remove This Send]{.kbd .menu}：从发送源音轨或总线中移除该发送。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:133
 msgid ""
 "The knob, only present on a stereo Foldback bus, which controls the pan "
 "azimuth"
-msgstr ""
+msgstr "仅在立体声监听总线上出现的旋钮，用于控制声像方位"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:135
 msgid "The horizontal slider which control the level input from that channel"
-msgstr ""
+msgstr "水平滑块，用于控制来自该声道的输入电平"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:137
 msgid "The Pan Control"
-msgstr ""
+msgstr "声像控制"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:139
 msgid ""
 "This is just like every other track or bus strip and works the same way."
-msgstr ""
+msgstr "与所有其他音轨或总线声道条完全相同，操作方式一致。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:141
 msgid "The Processor Box"
-msgstr ""
+msgstr "处理器栏"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:143
 msgid ""
 "This processor box is the same as on the other tracks and buses and allows "
 "for adding things like reverb to the Foldback mix without writing it to the "
 "track. It would also be possible to add in sound from a reverb bus instead."
-msgstr ""
+msgstr "此处理器栏与其他音轨和总线上的相同，可用于为监听混音添加混响等效果，而不会将其写入音轨本身。也可以选择从混响总线引入声音。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:148
 msgid "The Listen Button"
-msgstr ""
+msgstr "试听按钮（Listen）"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:150
 msgid ""
 "This is only available in PFL or AFL mode as it uses the same code as the "
 "solo on other tracks and buses. It allows the control room monitor or "
 "headphones to hear what the performer will hear in their monitor."
-msgstr ""
+msgstr "仅在 PFL 或 AFL 模式下可用，因为它在内部使用与其他音轨和总线独奏相同的机制。它允许控制室监听音箱或耳机听到演奏者在其监听中所听到的内容。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:154
 msgid "The Foldback Level Knob"
-msgstr ""
+msgstr "监听电平旋钮"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:156
 msgid "This controls the output level being sent to the stage monitor."
-msgstr ""
+msgstr "控制发送到舞台监听音箱的输出电平。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:158
 msgid "The Output Port Selector"
-msgstr ""
+msgstr "输出端口选择器"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:160
 msgid ""
@@ -398,14 +397,14 @@ msgid ""
 "in only a few ways. First it is never automatically connected. A Foldback "
 "bus is always meant to be directly connected to an output device and never "
 "to master or the monitor bus. The choices shown therefore reflect this."
-msgstr ""
+msgstr "与音轨和总线上的输出选择器类似，但有几点区别。首先它从不自动连接；监听总线始终设计为直接连接到输出设备，而绝不连接到主总线或监听区总线，因此显示的选项也体现了这一点。"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:166
 msgid "The Comment Button"
-msgstr ""
+msgstr "备注按钮"
 
 #: ../../../docs/source/ardours-interface/foldback-strip.md:168
 msgid ""
 "Just like the track and bus comment button, this allows opening a window to "
 "type in notes about the current Foldback bus for future reference."
-msgstr ""
+msgstr "与音轨和总线的备注按钮相同，用于打开窗口记录当前监听总线的备注信息以便日后参考。"

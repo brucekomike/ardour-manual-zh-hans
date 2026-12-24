@@ -22,22 +22,22 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:1
 msgid "Generic MIDI Learn"
-msgstr ""
+msgstr "通用 MIDI 学习"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:2
 msgid "Philosophy"
-msgstr ""
+msgstr "设计理念"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:4
 msgid ""
 "There are no \\\"best\\\" ways to map an arbitrary MIDI controller for "
 "controlling Ardour. There may be very legitimate reasons for different users"
 " to prefer quite different mappings."
-msgstr ""
+msgstr "对于将任意 MIDI 控制器映射到 Ardour，并没有\\\"最佳\\\"方式。不同用户出于完全合理的理由，可能偏好截然不同的映射方案。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:8
 msgid "Basics"
-msgstr ""
+msgstr "基本步骤"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:10
 #, python-brace-format
@@ -45,34 +45,36 @@ msgid ""
 "Enable Generic MIDI control: [Edit \\> Preferences \\> Control Surfaces \\> "
 "Generic MIDI]{.kbd .menu}"
 msgstr ""
+"启用通用 MIDI 控制：[Edit \\> Preferences \\> Control Surfaces \\> Generic MIDI]{.kbd "
+".menu}"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:12
 #, python-brace-format
 msgid ""
 "Connect Ardour\\'s MIDI port named `control`{.sample} to whatever hardware "
 "or software you want (using a MIDI patchbay app)"
-msgstr ""
+msgstr "使用 MIDI 跳线盘应用，将 Ardour 名为 `control`{.sample} 的 MIDI 端口连接到所需的硬件或软件"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:14
 #, python-brace-format
 msgid ""
 "[Middle]{.kbd .mod1 .mouse}-click on whatever on-screen fader, plugin "
 "parameter control, button etc. you want to control"
-msgstr ""
+msgstr "对屏幕上要控制的推子、插件参数控件、按钮等执行[Middle]{.kbd .mod1 .mouse}键单击"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:16
 msgid "A small window appears that says \\\"Operate Controller now\\\""
-msgstr ""
+msgstr "会出现一个提示\\\"Operate Controller now\\\"的小窗口"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:17
 msgid "Move the hardware knob or fader, or press the note/key."
-msgstr ""
+msgstr "移动硬件旋钮或推子，或按下音符/按键。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:18
 msgid ""
 "The binding is complete. Moving the hardware should control the Ardour fader"
 " etc."
-msgstr ""
+msgstr "绑定即完成。现在移动硬件应可控制 Ardour 的推子等控件。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:21
 msgid ""
@@ -82,35 +84,37 @@ msgid ""
 "\\...\\\" above, we are referring to an \"Ardour-owned\" control of some "
 "sort. You can get access to that in one of 3 ways:"
 msgstr ""
+"不过，这里存在一个限制：你不能在插件自带的 GUI 上使用 MIDI 学习，无论插件格式或平台为何。上文提到的\\\"屏幕上的推子……\\\"是指 Ardour"
+" 自身拥有的控件。你可以通过以下 3 种方式之一访问它们："
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:27
 msgid ""
 "right click on the processor element in the mixer strip, and choose \"Edit "
 "with Generic GUI\""
-msgstr ""
+msgstr "右键点击混音器声道条中的处理器元素，选择\"Edit with Generic GUI\""
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:29
 msgid ""
 "right click on the processor element in the mixer strip, and from "
 "\"Controls\", make the desired parameter visible inline in the mixer strip"
-msgstr ""
+msgstr "右键点击混音器声道条中的处理器元素，在\"Controls\"中将所需参数内联显示在混音器声道条中"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:32
 msgid ""
 "in the editor, click on the \"A\" (automation) button for the track, find "
 "the desired parameter. This will make the automation lane for that parameter"
 " visible, and it comes with a fader you can use for MIDI learn."
-msgstr ""
+msgstr "在编辑器中，点击音轨的\"A\"（自动化）按钮，找到所需参数。这会显示该参数的自动化通道，其中附带一个可用于 MIDI 学习的推子。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:37
 msgid ""
 "You can't just \"click the GUI\" because the plugin owns the GUI, and cannot"
 " (and should not) be a part of the MIDI learn process."
-msgstr ""
+msgstr "你不能直接\"点击插件 GUI\"，因为 GUI 由插件拥有，不能（也不应）参与 MIDI 学习过程。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:40
 msgid "Cancelling a Learned MIDI Binding"
-msgstr ""
+msgstr "取消已学习的 MIDI 绑定"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:42
 #, python-brace-format
@@ -119,10 +123,11 @@ msgid ""
 "control in the same way as you did to learn it in the first place, but click"
 " on the popup to cancel it."
 msgstr ""
+"要取消已学习的 MIDI 绑定，按学习时的相同方式对控件执行[Middle]{.kbd .mod1 .mouse}键单击，然后点击弹出的取消选项即可。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:46
 msgid "Avoiding work in the future"
-msgstr ""
+msgstr "避免重复操作"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-learn.md:48
 #, python-brace-format
@@ -132,3 +137,5 @@ msgid ""
 " .menu}. Then, when creating new sessions, select that template and all the "
 "bindings will be automatically set up for you."
 msgstr ""
+"如果希望在每个会话中自动使用已设置的绑定，最简单的方法是使用 [Session \\> Save Template]{.kbd .menu}。之后创建新会"
+"话时，选择该模板即可自动套用所有绑定。"

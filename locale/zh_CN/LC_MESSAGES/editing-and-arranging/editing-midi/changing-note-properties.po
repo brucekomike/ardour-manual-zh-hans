@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:1
 msgid "Changing Note Properties"
-msgstr ""
+msgstr "修改音符属性"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:2
 msgid ""
@@ -30,20 +30,20 @@ msgid ""
 "The dialog that pops up also allows for the modification of all properties "
 "of the selected notes. Individual properties can also be modified more "
 "efficiently using the techniques described below:"
-msgstr ""
+msgstr "在所选音符上右键单击（上下文单击）即可查看它们的全部详细信息。弹出的对话框还允许修改所选音符的所有属性。此外，也可以使用以下技巧更高效地修改单个属性："
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:9
 msgid "Moving notes"
-msgstr ""
+msgstr "移动音符"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:9
 #, python-brace-format
 msgid "[←]{.kbd} and [→]{.kbd} move selected notes earlier and later in time."
-msgstr ""
+msgstr "[←]{.kbd} 和 [→]{.kbd} 分别将所选音符在时间线上向前和向后移动。"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:13
 msgid "Changing pitch values"
-msgstr ""
+msgstr "修改音高值"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:13
 #, python-brace-format
@@ -55,10 +55,11 @@ msgid ""
 "default shift distance is one semitone. [ ]{.kbd .mod3} alters this to one "
 "octave."
 msgstr ""
+"[↑]{.kbd} 升高所选音符的音高，[↓]{.kbd} 降低所选音符的音高。如果所选音符中已有音符达到最大值或最小值，为保持相对音高关系，所有音符都不会再变动；使用 [ ]{.kbd .mod2} 可以覆盖此限制。默认移动距离为一个半音，[ ]{.kbd .mod3} 可将其改为一个八度。"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:28
 msgid "Changing velocity values"
-msgstr ""
+msgstr "修改力度值"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:28
 #, python-brace-format
@@ -73,10 +74,11 @@ msgid ""
 " same way as the arrow keys (note that, like the arrow keys, it only affects"
 " selected notes---not the note the pointer is over)."
 msgstr ""
+"[↑]{.kbd .mod1} 增加所选音符的力度，[↓]{.kbd .mod1} 降低所选音符的力度。如果所选音符中已有音符达到最大值或最小值，为保持相对力度关系，所有音符都不会再变动；使用 [ ]{.kbd .mod2} 可以覆盖此限制。此外，按 [v]{.kbd} 会弹出对话框，允许设置所有所选音符的绝对力度值。最后，鼠标滚轮 [⇑]{.kbd .mouse} [⇓]{.kbd .mouse} 也能像方向键一样调整音符（注意：与方向键一样，它只作用于所选音符，而不是指针悬停的音符）。"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:50
 msgid "Changing channel"
-msgstr ""
+msgstr "修改通道"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:50
 #, python-brace-format
@@ -84,11 +86,11 @@ msgid ""
 "Pressing [c]{.kbd} brings up a dialog that allows viewing and/or altering "
 "the MIDI channel of the selected notes. If the selected notes use different "
 "channels, they will all be forced to the newly selected channel."
-msgstr ""
+msgstr "按 [c]{.kbd} 会弹出对话框，用于查看和/或修改所选音符的 MIDI 通道。如果所选音符原本使用不同的通道，它们会被全部统一改为新选定的通道。"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:58
 msgid "Changing start/end/duration"
-msgstr ""
+msgstr "修改起点/终点/时值"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:58
 #, python-brace-format
@@ -101,10 +103,11 @@ msgid ""
 "start/end positions by 1/128th of a beat, the [ ]{.kbd .mod2} modifier must "
 "be added to these shortcuts."
 msgstr ""
+"要拉长音符，[,]{.kbd}（逗号）修改音符起点，[.]{.kbd}（句点）修改音符终点。要缩短音符（起点后移或终点前移），可使用 [,]{.kbd .mod1}/[.]{.kbd .mod1}。无论拉长还是缩短，音符长度的变化量均由当前网格设置决定。要以 1/128 拍为步长调整起点/终点位置，需在这些快捷键上加上 [ ]{.kbd .mod2} 修饰键。"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:75
 msgid "Quantization"
-msgstr ""
+msgstr "量化"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:75
 #, python-brace-format
@@ -114,13 +117,14 @@ msgid ""
 "quantize settings are: quantize note starts to the current grid setting, no "
 "swing, no threshold, full strength."
 msgstr ""
+"[q]{.kbd} 会显示量化（Quantize）对话框，允许编辑当前量化设置，然后对所选音符执行量化。默认量化设置为：将音符起点量化到当前网格设置，无摇摆（swing），无阈值，全强度。"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:85
 msgid "Step Entry, Quantize, etc."
-msgstr ""
+msgstr "步进录入、量化等"
 
 #: ../../../docs/source/editing-and-arranging/editing-midi/changing-note-properties.md:85
 msgid ""
 "Refer to the [Step Entry](@@step-entry), [Quantizing MIDI](@@quantize-midi),"
 " etc. specific pages."
-msgstr ""
+msgstr "请参阅[步进录入](@@step-entry)、[量化 MIDI](@@quantize-midi) 等专门页面。"

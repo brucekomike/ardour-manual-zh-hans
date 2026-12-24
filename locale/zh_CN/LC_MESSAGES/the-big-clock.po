@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/the-big-clock.md:1
 msgid "The Big Clock"
-msgstr ""
+msgstr "大时钟"
 
 #: ../../../docs/source/the-big-clock.md:2
 #, python-brace-format
@@ -31,10 +31,11 @@ msgid ""
 "mode](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bigclock.png){alt=\"The"
 " big clock\" style=\"width:50%;\"}"
 msgstr ""
+"![大时钟（小节:拍模式）](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bigclock.png){alt=\"The big clock\" style=\"width:50%;\"}"
 
 #: ../../../docs/source/the-big-clock.md:2
 msgid "The Big Clock, in Bars:Beatsmode"
-msgstr ""
+msgstr "大时钟（小节:拍模式）"
 
 #: ../../../docs/source/the-big-clock.md:5
 #, python-brace-format
@@ -43,6 +44,7 @@ msgid ""
 "clock](@@transport-clocks), in its own window, and is activated by checking "
 "[Window \\> Big Clock]{.kbd .option}."
 msgstr ""
+"[大时钟]{.dfn}是主[走带时钟](@@transport-clocks)在独立窗口中的副本，通过勾选 [Window \\> Big Clock]{.kbd .option} 启用。"
 
 #: ../../../docs/source/the-big-clock.md:9
 msgid ""
@@ -52,6 +54,7 @@ msgid ""
 "position clearly (such as when working with a remote control device across a"
 " room), or when showing the time on its own screen."
 msgstr ""
+"该窗口始终置顶于其他窗口（无论是 Ardour 还是其他程序），支持自由缩放，且时钟数字会始终填满窗口。当你远离屏幕但仍需清晰查看播放头位置时（例如在房间另一端使用遥控设备），或在独立屏幕上显示时间时，它都非常实用。"
 
 #: ../../../docs/source/the-big-clock.md:15
 #, python-brace-format
@@ -62,6 +65,7 @@ msgid ""
 "time. The big clock will also change its visual appearance to indicate when "
 "active recording is taking place, by changing color."
 msgstr ""
+"与大多数其他时钟一样，[右键]{.kbd .mouse}单击大时钟可以更改其[时钟模式](@@editing-clocks#clock-modes)。也可以[编辑其数值](@@editing-clocks)以将播放头走带至特定时间点。当正在进行录音时，大时钟还会通过改变颜色来提示录音状态。"
 
 #: ../../../docs/source/the-big-clock.md:21
 #, python-brace-format
@@ -70,7 +74,8 @@ msgid ""
 "recording](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bigclock-"
 "recording.png){alt=\"The big clock, recording\" style=\"width:50%;\"}"
 msgstr ""
+"![大时钟（分:秒模式，录音中）](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bigclock-recording.png){alt=\"The big clock, recording\" style=\"width:50%;\"}"
 
 #: ../../../docs/source/the-big-clock.md:21
 msgid "The Big Clock, in Minutes:Seconds mode, whilerecording"
-msgstr ""
+msgstr "大时钟（分:秒模式，录音中）"

@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:1
 msgid "Muting and Soloing"
-msgstr ""
+msgstr "静音与独奏"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:2
 #, python-brace-format
@@ -31,39 +30,40 @@ msgid ""
 "signal flow: [mute]{.dfn} and [solo]{.dfn}. The behaviour of these buttons "
 "is configurable in Ardour, to suit different studio set-ups."
 msgstr ""
+"每条音轨和总线都有两个对信号流至关重要的按钮：[静音]{.dfn}和[独奏]{.dfn}。这些按钮的行为可在 Ardour 中进行配置，以适应不同的录音室设置。"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:6
 msgid "Without a monitor bus"
-msgstr ""
+msgstr "没有监听总线时"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:8
 msgid ""
 "When using Ardour without a monitor bus, there is only one way in which mute"
 " and solo will work:"
-msgstr ""
+msgstr "在没有监听总线的情况下使用 Ardour 时，静音和独奏只有一种工作方式："
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:11
 msgid ""
 "Mute on a track or bus will mute that track on the master bus, so that it "
 "will not be heard."
-msgstr ""
+msgstr "对音轨或总线启用静音会在主总线上将该音轨静音，因此不会听到它的声音。"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:13
 msgid ""
 "Solo on a track or bus will solo that track or bus and mute all others. "
 "Soloing a bus will also solo any tracks or busses which feed that bus."
-msgstr ""
+msgstr "对音轨或总线启用独奏会独奏该音轨或总线并静音其他所有音轨和总线。独奏某条总线还会同时独奏所有送入该总线的音轨或总线。"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:17
 msgid ""
 "The Solo status indicator button in the Toolbar blinks when one or more "
 "tracks are being soloed. Clicking this button disables any active explicit "
 "and implicit solo on all tracks and busses."
-msgstr ""
+msgstr "当一条或多条音轨处于独奏状态时，工具栏中的独奏状态指示按钮会闪烁。单击此按钮可禁用所有音轨和总线上的显式和隐式独奏。"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:21
 msgid "With a monitor bus"
-msgstr ""
+msgstr "有监听总线时"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:23
 #, python-brace-format
@@ -72,6 +72,7 @@ msgid ""
 "by the setting of the [Solo controls are Listen controls]{.kbd .option} "
 "option in [Edit \\> Preferences \\> Monitoring.]{.kbd .menu}"
 msgstr ""
+"对于配置了监听总线的设置，可用选项更多，主要由 [Edit \\> Preferences \\> Monitoring.]{.kbd .menu} 中的 [Solo controls are Listen controls]{.kbd .option} 选项控制。"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:27
 #, python-brace-format
@@ -81,6 +82,7 @@ msgid ""
 "solo behave the same, and the monitor bus is fed from the master bus, so it "
 "sees the same thing."
 msgstr ""
+"取消勾选 [Solo controls are Listen controls]{.kbd .optoff} 时，行为与没有监听总线时几乎完全相同：静音和独奏保持不变，监听总线由主总线馈送，因此听到的是相同的内容。"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:32
 #, python-brace-format
@@ -92,18 +94,19 @@ msgid ""
 "point, either [A]{.kbd .menu} for After fader or [P]{.kbd .menu} for Pre "
 "fader."
 msgstr ""
+"勾选 [Solo controls are Listen controls]{.kbd .option} 时，主总线和监听总线的行为会有所不同。在此模式下，独奏控制更准确地称为[试听]{.dfn}控制，Ardour 的独奏按钮标签会从表示 Solo 的 [S]{.kbd .menu} 改为显示试听点：推子后为 [A]{.kbd .menu}，推子前为 [P]{.kbd .menu}。"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:39
 msgid ""
 "Now, without any mute or listen, the monitor bus remains fed by the master "
 "bus. Also:"
-msgstr ""
+msgstr "此时，在没有任何静音或试听操作时，监听总线仍由主总线馈送。此外："
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:42
 msgid ""
 "Mute will mute the track or bus, so that it will not be heard anywhere "
 "(neither on the master nor monitor busses), much as before."
-msgstr ""
+msgstr "静音会将音轨或总线静音，使其在任何地方（无论是主总线还是监听总线）都听不到，与之前相同。"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:44
 msgid ""
@@ -111,7 +114,7 @@ msgid ""
 "monitor bus now only receives things that are \\\"listened to\\\". Listen "
 "will not perform any muting, and hence the master bus will not be affected "
 "by a listened track or bus."
-msgstr ""
+msgstr "试听会断开监听总线与主总线的连接，使监听总线只接收正在“试听”的内容。试听不会执行任何静音操作，因此主总线不受被试听音轨或总线的影响。"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:49
 #, python-brace-format
@@ -121,10 +124,11 @@ msgid ""
 "to get the signal from can further be configured using the [PFL signals come"
 " from]{.kbd .menu} and [AFL signals come from]{.kbd .menu} options."
 msgstr ""
+"当独奏控制作为试听控制时，试听点可设为推子后试听（AFL）或推子前试听（PFL）。获取信号的具体位置还可通过 [PFL signals come from]{.kbd .menu} 和 [AFL signals come from]{.kbd .menu} 选项进一步配置。"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:55
 msgid "The solo-mute arrangement with a monitor bus is shown below:"
-msgstr ""
+msgstr "带有监听总线的独奏/静音结构如下图所示："
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:62
 msgid ""
@@ -135,28 +139,29 @@ msgid ""
 "becomes just those AFL/PFL feeds; the rest of the time, the monitor out is "
 "fed from the master bus."
 msgstr ""
+"这里有多条音轨或总线（橙色部分），每条都有送往主总线的输出。此外，每条还具有 PFL 和 AFL 输出，可自行选择使用哪一种。来自各音轨或总线的 PFL/AFL 信号会进行混合。每当有内容设为 AFL/PFL 时，监听输出就只包含这些 AFL/PFL 馈送；其余时间，监听输出由主总线馈送。"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:69
 msgid ""
 "In this scheme Solo has no effect other than to mute other non-soloed "
 "tracks; with solo (rather than listen), the monitor out is fed from the "
 "master bus."
-msgstr ""
+msgstr "在这种方案下，独奏只会静音其他未独奏的音轨；使用独奏（而非试听）时，监听输出由主总线馈送。"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:73
 msgid "Other solo options"
-msgstr ""
+msgstr "其他独奏选项"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:75
 #, python-brace-format
 msgid ""
 "[Edit \\> Preferences \\> Monitoring]{.kbd .menu} has some more solo "
 "options:"
-msgstr ""
+msgstr "[Edit \\> Preferences \\> Monitoring]{.kbd .menu} 中还包含其他一些独奏选项："
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:78
 msgid "Solo-in-place mute cut"
-msgstr ""
+msgstr "就地独奏静音衰减"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:80
 msgid ""
@@ -171,21 +176,22 @@ msgid ""
 "material. In Ardour, this is not a distinct mode, but instead the mute cut "
 "control offers any level of \\\"in-front-ness\\\" that is desired."
 msgstr ""
+"使用就地独奏（SiP），即在主总线上监听独奏音轨时，此推子指定为静音其他音轨而施加的增益。设为 −∞ dB 表示完全听不到其他音轨；设为大于 −∞ dB 但小于 0dB 的值表示仍可听到未独奏的音轨，只是音量低于独奏音轨。使用大于 −∞ dB 的值在其他 DAW 中有时称为“Solo-In-Front”，因为听众会感觉独奏内容位于其他内容“前方”。在 Ardour 中，这并不是独立模式，而是由静音衰减控制提供任意所需的“前置”程度。"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:92
 msgid "Exclusive solo"
-msgstr ""
+msgstr "独占独奏"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:94
 msgid ""
 "If this is enabled, only one track or bus will ever be soloed at once; "
 "soloing track B while track A is currently soloed will un-solo track A "
 "before soloing track B."
-msgstr ""
+msgstr "启用此项后，同时只能独奏一条音轨或总线；当音轨 A 处于独奏状态时独奏音轨 B，会先取消音轨 A 的独奏再独奏音轨 B。"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:98
 msgid "Show solo muting"
-msgstr ""
+msgstr "显示独奏静音"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:100
 msgid ""
@@ -193,25 +199,25 @@ msgid ""
 "outlined to indicate that the track or bus is muted because something else "
 "is soloed. This is enabled by default, and it is recommended to leave it "
 "that way unless extremely comfortable with Ardour\\'s mute/solo behaviour."
-msgstr ""
+msgstr "启用此项后，因其他音轨独奏而被静音的音轨和总线其静音按钮会以轮廓线显示。此项默认启用，除非你非常熟悉 Ardour 的静音/独奏行为，否则建议保持启用。"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:106
 msgid "Soloing overrides muting"
-msgstr ""
+msgstr "独奏覆盖静音"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:108
 msgid ""
 "If this is enabled, a track or bus that is both soloed and muted will behave"
 " as if it is soloed."
-msgstr ""
+msgstr "启用此项后，同时处于独奏和静音状态的音轨或总线会表现为独奏状态。"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:111
 msgid "Mute affects..."
-msgstr ""
+msgstr "静音影响……"
 
 #: ../../../docs/source/mixing/muting-and-soloing.md:113
 msgid ""
 "These options dictate whether muting the track will affect various routes "
 "out of the track; through the sends, through the control outputs (to the "
 "monitor bus) and to the main outputs."
-msgstr ""
+msgstr "这些选项决定对音轨静音是否会影响从该音轨出发的各条路由：经由发送、经由控制输出（至监听总线）以及至主输出。"

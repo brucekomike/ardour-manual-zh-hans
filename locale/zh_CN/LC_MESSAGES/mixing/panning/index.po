@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/mixing/panning/index.md:1
 msgid "Panning"
-msgstr ""
+msgstr "声像定位"
 
 #: ../../../docs/source/mixing/panning/index.md:2
 #, python-brace-format
@@ -30,18 +29,18 @@ msgid ""
 "[Panning]{.dfn} is the process of distributing one or more signals across a "
 "series of outputs so that the listener will have the experience of them "
 "coming from a particular point or area of the overall listening field."
-msgstr ""
+msgstr "[声像定位]{.dfn}是将一个或多个信号分配到一组输出上，使听众感受到声音来自整体听音场中特定位置或区域的过程。"
 
 #: ../../../docs/source/mixing/panning/index.md:7
 msgid ""
 "It is used to create a sense of space and/or a sense of motion in an audio "
 "mix. Different signals can be spread out across the space, and moved over "
 "time."
-msgstr ""
+msgstr "它用于在音频混音中营造空间感和/或运动感：不同信号可以分布在空间中的各个位置，并随时间移动。"
 
 #: ../../../docs/source/mixing/panning/index.md:11
 msgid "Types of Panners"
-msgstr ""
+msgstr "声像器类型"
 
 #: ../../../docs/source/mixing/panning/index.md:13
 msgid ""
@@ -50,6 +49,7 @@ msgid ""
 "distributing a single signal to 2 outputs, which is the common case when "
 "using a \\\"mono\\\" track and a stereo speaker setup."
 msgstr ""
+"声像器的工作方式很大程度上取决于它要处理多少个信号以及发送到多少个输出。最简单的情况是将单个信号分配给 2 个输出，这在单声道音轨配合立体声扬声器时最为常见。"
 
 #: ../../../docs/source/mixing/panning/index.md:18
 msgid ""
@@ -58,29 +58,30 @@ msgid ""
 " panners for each different situation. Currently, it has dedicated panners "
 "for the following situations:"
 msgstr ""
+"理论上，Ardour 中的声像定位可以将任意数量的信号分配到任意数量的输出。但实际上，Ardour 并未为每种情况都提供独立声像器，目前仅针对以下场景提供专用声像器："
 
 #: ../../../docs/source/mixing/panning/index.md:23
 msgid "1 signal distributed to 2 outputs (the [mono panner](@@mono-panner))"
-msgstr ""
+msgstr "1 个信号分配至 2 个输出（[单声道声像器](@@mono-panner)）"
 
 #: ../../../docs/source/mixing/panning/index.md:24
 msgid ""
 "2 signals distributed to 2 outputs (the [stereo panner](@@stereo-panner))"
-msgstr ""
+msgstr "2 个信号分配至 2 个输出（[立体声声像器](@@stereo-panner)）"
 
 #: ../../../docs/source/mixing/panning/index.md:26
 msgid "N signals distributed to M outputs (the [VBAP panner](@@vbap-panner))"
-msgstr ""
+msgstr "N 个信号分配至 M 个输出（[VBAP 声像器](@@vbap-panner)）"
 
 #: ../../../docs/source/mixing/panning/index.md:28
 msgid ""
 "Even for each of these cases, there are many different ways to implement "
 "panning. Ardour currently offers just one solution to each of these "
 "situations, but in the future will offer more."
-msgstr ""
+msgstr "即便在这些场景中，声像定位也有多种实现方式。Ardour 目前为每种场景提供一种方案，未来可能会提供更多。"
 
 #: ../../../docs/source/mixing/panning/index.md:32
 msgid ""
 "In addition to the panners, Ardour has a balance control for subtle "
 "corrections to existing stereo images."
-msgstr ""
+msgstr "除了声像器外，Ardour 还提供了平衡控制，用于对现有立体声声场进行微调。"

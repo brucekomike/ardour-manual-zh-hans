@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,52 +21,52 @@ msgstr ""
 
 #: ../../../docs/source/cue/setting-up-cues/clip-properties.md:1
 msgid "Setting Up Clip Properties"
-msgstr ""
+msgstr "设置剪辑属性"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-properties.md:2
 msgid ""
 "The contents of this options box partially depends on the type of data in "
 "the clip, audio or MIDI. The common settings are:"
-msgstr ""
+msgstr "此选项框的内容部分取决于剪辑中的数据类型（音频或 MIDI）。通用设置包括："
 
 #: ../../../docs/source/cue/setting-up-cues/clip-properties.md:5
 #, python-brace-format
 msgid ""
 "[Name]{.dfn}: the full name of the clip\\'s file, usually visible in its "
 "shortened form."
-msgstr ""
+msgstr "[Name]{.dfn}（名称）：剪辑文件的完整名称，通常以缩写形式显示。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-properties.md:7
 #, python-brace-format
 msgid ""
 "[Load]{.dfn}: this button allows loading a clip\\'s file into the selected "
 "trigger slot."
-msgstr ""
+msgstr "[Load]{.dfn}（载入）：此按钮用于将剪辑文件载入所选的触发槽位。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-properties.md:9
 #, python-brace-format
 msgid ""
 "[Color]{.dfn}: opens up a color chooser dialog to set the color of the "
 "clip\\'s title inside the trigger slot."
-msgstr ""
+msgstr "[Color]{.dfn}（颜色）：打开颜色选择对话框，用于设置触发槽位中剪辑标题的颜色。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-properties.md:12
 #, python-brace-format
 msgid ""
 "The only audio-specific setting is [Gain (dB)]{.dfn} which adjusts the "
 "output volume of a clip."
-msgstr ""
+msgstr "唯一的音频专用设置是 [Gain (dB)]{.dfn}（增益），用于调整剪辑的输出音量。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-properties.md:15
 msgid "For MIDI clips, there are several specific options:"
-msgstr ""
+msgstr "对于 MIDI 剪辑，有几个专用选项："
 
 #: ../../../docs/source/cue/setting-up-cues/clip-properties.md:17
 #, python-brace-format
 msgid ""
 "[Velocity Adj]{.dfn}: this effectively adjusts the output volume by "
 "increasing the velocity of MIDI notes."
-msgstr ""
+msgstr "[Velocity Adj]{.dfn}（力度调整）：通过增加 MIDI 音符的力度来有效调整输出音量。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-properties.md:19
 #, python-brace-format
@@ -75,11 +74,11 @@ msgid ""
 "[Send Patches]{.dfn}: this enables sending a control message to load a "
 "particular patch. This is typically used for external MIDI gear such a "
 "hardware synthesizers."
-msgstr ""
+msgstr "[Send Patches]{.dfn}（发送音色）：启用后可发送控制消息以载入指定音色。这通常用于硬件合成器等外部 MIDI 设备。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-properties.md:22
 #, python-brace-format
 msgid ""
 "[MIDI Patches]{.dfn}: clicking this button will open a dialog where a patch "
 "can be selected to send when a MIDI clip is triggered."
-msgstr ""
+msgstr "[MIDI Patches]{.dfn}（MIDI 音色）：单击此按钮会打开一个对话框，可选择在触发 MIDI 剪辑时要发送的音色。"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:1
 msgid "Track Height"
-msgstr ""
+msgstr "音轨高度"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:2
 #, python-brace-format
@@ -32,10 +32,11 @@ msgid ""
 "combination of the two. To facilitate this, the [height]{.dfn} can be "
 "configured individually for each track in the editor window, or globally."
 msgstr ""
+"在制作的某些阶段，你可能需要快速概览尽可能多的音轨，或者详细查看其中几条，亦或两者兼顾。为此，可以在编辑器窗口中分别为每条音轨或全局配置[高度]{.dfn}。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:8
 msgid "Resizing one or a few tracks"
-msgstr ""
+msgstr "调整一条或几条音轨的大小"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:10
 #, python-brace-format
@@ -44,6 +45,7 @@ msgid ""
 "[Height]{.kbd .menu} menu, and allow to choose from a list of standard "
 "sizes. All selected tracks will be redrawn using that height."
 msgstr ""
+"在音轨头上执行 [right]{.kbd .mouse} 单击会弹出 [Height]{.kbd .menu} 菜单，可供从标准高度列表中选择。所有选中的音轨都会按所选高度重新绘制。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:14
 #, python-brace-format
@@ -51,11 +53,11 @@ msgid ""
 "Alternatively, moving the pointer to the bottom edge of a track header will "
 "change the cursor to a two-way vertical arrow shape. [Left]{.kbd "
 ".mouse}-dragging dynamically resizes all selected tracks."
-msgstr ""
+msgstr "或者，将鼠标指针移动到音轨头的下边缘，光标会变为双向垂直箭头；此时执行 [Left]{.kbd .mouse} 拖动即可动态调整所有选中音轨的高度。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:18
 msgid "Resizing all the tracks"
-msgstr ""
+msgstr "调整所有音轨的大小"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:20
 msgid ""
@@ -64,10 +66,11 @@ msgid ""
 "display a selected number of tracks in the editor, or all the selected ones,"
 " etc."
 msgstr ""
+"工具栏中[缩放控件](@@zoom-controls)最右侧的三个按钮，可用于一次性快速调整多条音轨的高度，或在编辑器中显示指定数量的音轨或所有选中音轨等。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:25
 msgid "Fitting to the Editor Window"
-msgstr ""
+msgstr "适应编辑器窗口"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:27
 #, python-brace-format
@@ -79,10 +82,11 @@ msgid ""
 "fill the vertical space available, unless the tracks cannot be fitted even "
 "at the smallest possible size."
 msgstr ""
+"要让一条或多条音轨适应编辑器窗口，请选中目标音轨，然后选择 [Track \\> Height \\> Fit Selection (Vertical)]{.kbd .menu} 或按下快捷键 [f]{.kbd}。Ardour 会调整音轨高度和视图，使所选音轨完全填满可用的垂直空间（除非即使缩至最小尺寸也仍放不下）。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-height.md:34
 #, python-brace-format
 msgid ""
 "The [Visual Undo]{.dfn} (default shortcut: [Z]{.kbd .mod3}) can be used to "
 "revert this operation."
-msgstr ""
+msgstr "可以使用[视图撤销]{.dfn}（默认快捷键：[Z]{.kbd .mod3}）来还原此操作。"

@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/reference/ui-string-reference.md:1
 msgid "UI String Reference / 界面字符串索引"
-msgstr ""
+msgstr "界面字符串索引 / UI String Reference"
 
 #: ../../../docs/source/reference/ui-string-reference.md:3
 msgid ""
@@ -33,10 +32,11 @@ msgid ""
 "a locator, not a complete description of the screen or interaction; verify "
 "it in the running application before changing wording."
 msgstr ""
+"使用实时的 Ardour gettext 目录查找英文界面字符串、其当前简体中文译文，以及 Ardour 标记该字符串为可翻译的源码文件/行号。随后检查该源码位置，并按下方对应的手册入口核对。目录中的源码引用只是定位信息，而非界面或交互的完整说明；修改用词前请在运行中的应用程序中核实。"
 
 #: ../../../docs/source/reference/ui-string-reference.md:10
 msgid "Search the current catalogs"
-msgstr ""
+msgstr "搜索当前目录"
 
 #: ../../../docs/source/reference/ui-string-reference.md:12
 msgid ""
@@ -45,6 +45,7 @@ msgid ""
 "context, and prints catalog names, source references, and a nearby source-"
 "code line when available."
 msgstr ""
+"搜索工具会检索私有翻译覆盖层所使用的五个目录，匹配英文 `msgid`、现有 `msgstr` 和译者上下文，并在可用时输出目录名、源码引用以及附近的源码行。"
 
 #: ../../../docs/source/reference/ui-string-reference.md:23
 msgid ""
@@ -55,28 +56,29 @@ msgid ""
 "is read directly from the PO files, so the results stay in step with the "
 "working source checkout."
 msgstr ""
+"如果源码检出位于 `~/Workspace/ardour/ardour-custom-build-ci/ardour`，可省略 `--source` 选项。添加 `--exact` 可匹配完整消息，添加 `--limit 100` 可显示更多结果，添加 `--no-manual` 可跳过在手册文本中搜索。当前界面用词直接从 PO 文件读取，因此结果始终与工作源码检出同步。"
 
 #: ../../../docs/source/reference/ui-string-reference.md:29
 msgid "For a quick exact lookup, search the catalog as well:"
-msgstr ""
+msgstr "若需快速精确查找，也可直接搜索目录："
 
 #: ../../../docs/source/reference/ui-string-reference.md:36
 msgid "After the finder reports a `file.cc:line` reference:"
-msgstr ""
+msgstr "在搜索工具报告 `file.cc:line` 引用后："
 
 #: ../../../docs/source/reference/ui-string-reference.md:38
 msgid ""
 "Open that source location and inspect nearby code to understand whether the "
 "text is a menu item, dialog title, button, status label, or explanatory "
 "message. Search the file or related UI code for the surrounding widget."
-msgstr ""
+msgstr "打开该源码位置并检查附近代码，确认该文本是菜单项、对话框标题、按钮、状态标签还是说明消息，并在该文件或相关界面代码中查看周围控件。"
 
 #: ../../../docs/source/reference/ui-string-reference.md:41
 msgid ""
 "Open the corresponding manual topic and check the visible label in context. "
 "Catalog references identify code locations; they do not prove which window "
 "is currently visible or which action produced it."
-msgstr ""
+msgstr "打开对应的手册主题并在上下文中核对可见标签。目录引用只表明代码位置，并不证明当前可见窗口或触发它的具体操作。"
 
 #: ../../../docs/source/reference/ui-string-reference.md:44
 msgid ""
@@ -84,36 +86,38 @@ msgid ""
 "glossary](https://github.com/brucekomike/pro-audio-"
 "reference/blob/main/docs/source/glossary/pro-audio.md)."
 msgstr ""
+"查阅 `ui-translation-glossary.md` 和共享的[专业音频术语表](https://github.com/brucekomike/pro-audio-reference/blob/main/docs/source/glossary/pro-audio.md)。"
 
 #: ../../../docs/source/reference/ui-string-reference.md:46
 msgid ""
 "Record useful manual cross-links in the maintained entry-point table below "
 "when a string has a stable, user-facing manual location."
-msgstr ""
+msgstr "当某字符串具有稳定且面向用户的手册位置时，请将其交叉链接记录在下方的已维护入口表中。"
 
 #: ../../../docs/source/reference/ui-string-reference.md:48
 msgid ""
 "Edit only the intended PO overlay. Keep `msgid`, references, placeholders, "
 "and markup intact, then run `msgfmt --check --check-format` and rebuild."
 msgstr ""
+"仅编辑目标 PO 覆盖层，保持 `msgid`、引用、占位符和标记完整，然后运行 `msgfmt --check --check-format` 并重新构建。"
 
 #: ../../../docs/source/reference/ui-string-reference.md:51
 msgid ""
 "If the finder returns no catalog entry, the phrase may not be marked for "
 "translation yet. Search the UI implementation directly before concluding it "
 "does not exist:"
-msgstr ""
+msgstr "如果搜索工具未返回目录条目，该短语可能尚未标记为可翻译。在断定其不存在前，请直接搜索界面实现："
 
 #: ../../../docs/source/reference/ui-string-reference.md:60
 msgid ""
 "Strings that should be translated but are absent from the catalogs are "
 "source issues to report upstream; do not silently add an AI-authored source "
 "change to the Ardour checkout."
-msgstr ""
+msgstr "应当翻译但未出现在目录中的字符串属于需要向上游报告的源码问题；不要在 Ardour 检出中悄悄添加 AI 编写的源码改动。"
 
 #: ../../../docs/source/reference/ui-string-reference.md:64
 msgid "Maintained manual entry points"
-msgstr ""
+msgstr "已维护的手册入口点"
 
 #: ../../../docs/source/reference/ui-string-reference.md:66
 msgid ""
@@ -124,121 +128,122 @@ msgid ""
 "finder for the exact current string and consult the surrounding source and "
 "UI."
 msgstr ""
+"这些是为手册作者维护的起点索引，并非声称某短语仅出现在单一位置。机器可读列表见 [`ui-string-manual-map.json`](https://github.com/brucekomike/ardour-manual-zh-hans/blob/main/docs/source/_static/ui-string-manual-map.json)。请使用搜索工具查询当前精确字符串，并结合周围源码和界面核实。"
 
 #: ../../../docs/source/reference/ui-string-reference.md:72
 msgid "UI area or common string"
-msgstr ""
+msgstr "界面区域或常见字符串"
 
 #: ../../../docs/source/reference/ui-string-reference.md:72
 msgid "Manual starting point"
-msgstr ""
+msgstr "手册起点"
 
 #: ../../../docs/source/reference/ui-string-reference.md:72
 msgid "Notes"
-msgstr ""
+msgstr "说明"
 
 #: ../../../docs/source/reference/ui-string-reference.md:72
 msgid "Audio/MIDI Setup, Audio Connections"
-msgstr ""
+msgstr "Audio/MIDI Setup、Audio Connections"
 
 #: ../../../docs/source/reference/ui-string-reference.md:72
 msgid "[Audio/MIDI Setup](../audio-midi-setup.md)"
-msgstr ""
+msgstr "[Audio/MIDI 设置](../audio-midi-setup.md)"
 
 #: ../../../docs/source/reference/ui-string-reference.md:74
 msgid "Device and engine configuration dialogs"
-msgstr ""
+msgstr "设备与引擎配置对话框"
 
 #: ../../../docs/source/reference/ui-string-reference.md:74
 msgid "Preferences"
-msgstr ""
+msgstr "首选项"
 
 #: ../../../docs/source/reference/ui-string-reference.md:74
 msgid ""
 "[Preferences dialog](../preferences-and-session-properties/preferences-"
 "dialog.md)"
-msgstr ""
+msgstr "[首选项对话框](../preferences-and-session-properties/preferences-dialog.md)"
 
 #: ../../../docs/source/reference/ui-string-reference.md:75
 msgid "Options are grouped by page and may require restart"
-msgstr ""
+msgstr "选项按页面分组，部分选项可能需要重启生效"
 
 #: ../../../docs/source/reference/ui-string-reference.md:75
 msgid "Editor, Mixer"
-msgstr ""
+msgstr "编辑器、混音器"
 
 #: ../../../docs/source/reference/ui-string-reference.md:75
 msgid ""
 "[Mixer and editor strips](../ardours-interface/audio-midi-mixer-strips.md)"
-msgstr ""
+msgstr "[混音器与编辑器声道条](../ardours-interface/audio-midi-mixer-strips.md)"
 
 #: ../../../docs/source/reference/ui-string-reference.md:76
 msgid "Strip labels depend on selected view and route type"
-msgstr ""
+msgstr "声道条标签取决于所选视图和路由类型"
 
 #: ../../../docs/source/reference/ui-string-reference.md:76
 msgid "Track, Bus"
-msgstr ""
+msgstr "音轨、总线"
 
 #: ../../../docs/source/reference/ui-string-reference.md:76
 msgid "[Tracks](../working-with-tracks/index.md)"
-msgstr ""
+msgstr "[音轨](../working-with-tracks/index.md)"
 
 #: ../../../docs/source/reference/ui-string-reference.md:77
 msgid "Track and bus labels share some controls"
-msgstr ""
+msgstr "音轨与总线标签共用部分控件"
 
 #: ../../../docs/source/reference/ui-string-reference.md:77
 msgid "Region"
-msgstr ""
+msgstr "区域"
 
 #: ../../../docs/source/reference/ui-string-reference.md:77
 msgid "[Region list](../ardours-interface/editor-lists/region-list.md)"
-msgstr ""
+msgstr "[区域列表](../ardours-interface/editor-lists/region-list.md)"
 
 #: ../../../docs/source/reference/ui-string-reference.md:78
 msgid "A region is not the same object as its source or playlist"
-msgstr ""
+msgstr "区域与其来源或播放列表并非同一对象"
 
 #: ../../../docs/source/reference/ui-string-reference.md:78
 msgid "Playlist"
-msgstr ""
+msgstr "播放列表"
 
 #: ../../../docs/source/reference/ui-string-reference.md:78
 msgid "[Playlists](../working-with-playlists/index.md)"
-msgstr ""
+msgstr "[播放列表](../working-with-playlists/index.md)"
 
 #: ../../../docs/source/reference/ui-string-reference.md:79
 msgid "Track-associated ordered region collections"
-msgstr ""
+msgstr "与音轨关联的有序区域集合"
 
 #: ../../../docs/source/reference/ui-string-reference.md:79
 msgid "Source"
-msgstr ""
+msgstr "来源"
 
 #: ../../../docs/source/reference/ui-string-reference.md:79
 msgid "[Sources list](../ardours-interface/editor-lists/sources-list.md)"
-msgstr ""
+msgstr "[来源列表](../ardours-interface/editor-lists/sources-list.md)"
 
 #: ../../../docs/source/reference/ui-string-reference.md:80
 msgid "Source labels refer to underlying media objects"
-msgstr ""
+msgstr "来源标签指向底层媒体对象"
 
 #: ../../../docs/source/reference/ui-string-reference.md:80
 msgid "Tempo"
-msgstr ""
+msgstr "速度"
 
 #: ../../../docs/source/reference/ui-string-reference.md:80
 msgid "[Tempo](../tempo.md)"
-msgstr ""
+msgstr "[速度](../tempo.md)"
 
 #: ../../../docs/source/reference/ui-string-reference.md:81
 msgid "Check whether the UI means a tempo value, map, or operation"
-msgstr ""
+msgstr "请核实界面所指的是速度值、速度映射还是速度操作"
 
 #: ../../../docs/source/reference/ui-string-reference.md:83
 msgid ""
 "When a translation choice is still uncertain, leave the catalog entry "
 "untranslated and add a question/context note to the glossary rather than "
 "guessing from the English string alone."
-msgstr ""
+msgstr "如果某个译法仍不确定，请将该目录条目保留未翻译，并在术语表中添加疑问/语境说明，而不是仅凭英文字符串猜测。"

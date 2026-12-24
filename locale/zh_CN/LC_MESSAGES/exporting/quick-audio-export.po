@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/exporting/quick-audio-export.md:1
 msgid "Quick Audio Export"
-msgstr ""
+msgstr "快速音频导出"
 
 #: ../../../docs/source/exporting/quick-audio-export.md:2
 #, python-brace-format
@@ -32,6 +31,7 @@ msgid ""
 "exporting an entire session (or part of it) to something like a WAV file at "
 "the session rate."
 msgstr ""
+"[Quick Audio Export]{.kbd .window} 对话框是完整导出对话框的精简版，最适合只需将整个会话（或其一部分）导出为会话采样率的 WAV 文件等常见场景。"
 
 #: ../../../docs/source/exporting/quick-audio-export.md:7
 #, python-brace-format
@@ -40,27 +40,28 @@ msgid ""
 "Dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/quick-"
 "audio-export-dialog.png){.hdimage}"
 msgstr ""
+"![快速音频导出对话框](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/quick-audio-export-dialog.png){.hdimage}"
 
 #: ../../../docs/source/exporting/quick-audio-export.md:7
 msgid "Quick Audio ExportDialog"
-msgstr ""
+msgstr "快速音频导出对话框"
 
 #: ../../../docs/source/exporting/quick-audio-export.md:10
 msgid "The three available options are:"
-msgstr ""
+msgstr "三个可用选项如下："
 
 #: ../../../docs/source/exporting/quick-audio-export.md:12
 msgid "Format preset"
-msgstr ""
+msgstr "格式预设"
 
 #: ../../../docs/source/exporting/quick-audio-export.md:12
 msgid ""
 "Lists popular options such as FLAC, WAV @ session rate, MP3, and others."
-msgstr ""
+msgstr "列出常用选项，例如 FLAC、会话采样率 WAV、MP3 等。"
 
 #: ../../../docs/source/exporting/quick-audio-export.md:12
 msgid "Export range"
-msgstr ""
+msgstr "导出范围"
 
 #: ../../../docs/source/exporting/quick-audio-export.md:12
 msgid ""
@@ -68,20 +69,20 @@ msgid ""
 "(from session start marker to session end marker), or ranges defined by "
 "range markers. If neither selection nor range markers are available, only "
 "the entire session can be exported."
-msgstr ""
+msgstr "允许选择导出选区（范围）、整个会话（从会话起始标记到结束标记），或由范围标记定义的范围。如果既没有选区也没有范围标记，则只能导出整个会话。"
 
 #: ../../../docs/source/exporting/quick-audio-export.md:12
 msgid "After export"
-msgstr ""
+msgstr "导出后"
 
 #: ../../../docs/source/exporting/quick-audio-export.md:12
 msgid ""
 "Allows choosing whether to open the folder where the audio file has been "
 "exported to, or do nothing."
-msgstr ""
+msgstr "允许选择在导出完成后打开目标文件夹，或不执行任何操作。"
 
 #: ../../../docs/source/exporting/quick-audio-export.md:18
 #, python-brace-format
 msgid ""
 "Ongoing export can be canceled by pressing the [Abort]{.kbd .button} button."
-msgstr ""
+msgstr "按下 [Abort]{.kbd .button} 按钮可取消正在进行的导出。"

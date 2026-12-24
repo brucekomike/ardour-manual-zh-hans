@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/default-keyboard-bindings.md:1
 msgid "Default Keyboard Bindings"
-msgstr ""
+msgstr "默认按键绑定"
 
 #: ../../../docs/source/default-keyboard-bindings.md:2
 #, python-brace-format
@@ -33,6 +33,7 @@ msgid ""
 "Ardour comes with a rich set of default [key bindings]{.dfn} for the most "
 "commonly used functions."
 msgstr ""
+"Ardour 中几乎所有可用功能都可以绑定到键盘快捷键（少数无法绑定的功能通常也会响应 [[OSC]{.abbr title=\"Open Sound Control\"} 命令](@@controlling-ardour-with-osc)）。Ardour 为最常用的功能提供了一套丰富的默认[按键绑定]{.dfn}。"
 
 #: ../../../docs/source/default-keyboard-bindings.md:8
 #, python-brace-format
@@ -44,6 +45,7 @@ msgid ""
 "there are alternative binding sets for that---but it does make it simpler "
 "for newcomers to remember some of the most useful ones, for example:"
 msgstr ""
+"这些绑定力求[助记]{.dfn}（即容易且直观地记住），并遵循广泛接受的惯例。一般而言，如果可用，会使用操作英文名称的首字母作为快捷键。这未必是快速编辑时最符合人体工学的方案——为此提供了其他绑定方案——但确实让新手更容易记住最常用的一些操作，例如："
 
 #: ../../../docs/source/default-keyboard-bindings.md:16
 #, python-brace-format
@@ -51,19 +53,20 @@ msgid ""
 "[S]{.kbd} for [Region \\> Edit \\> Split]{.kbd .menu} or [P]{.kbd} for "
 "[Transport \\> Playhead \\> Playhead to Mouse]{.kbd .menu}."
 msgstr ""
+"[S]{.kbd} 对应 [Region \\> Edit \\> Split]{.kbd .menu}，[P]{.kbd} 对应 [Transport \\> Playhead \\> Playhead to Mouse]{.kbd .menu}。"
 
 #: ../../../docs/source/default-keyboard-bindings.md:19
 msgid ""
 "Existing key bindings in menus are listed on the right side of the menu "
 "items."
-msgstr ""
+msgstr "菜单中已有的按键绑定会列在菜单项的右侧。"
 
 #: ../../../docs/source/default-keyboard-bindings.md:22
 #, python-brace-format
 msgid ""
 "Almost every key binding in Ardour can be looked for and/or changed in "
 "[Window \\> Keyboard Shortcuts]{.kbd .menu}."
-msgstr ""
+msgstr "Ardour 中几乎所有按键绑定都可以在 [Window \\> Keyboard Shortcuts]{.kbd .menu} 中查找和/或更改。"
 
 #: ../../../docs/source/default-keyboard-bindings.md:25
 msgid ""
@@ -74,6 +77,7 @@ msgid ""
 "binding---which will have a completely different effect on the system with "
 "the modified key bindings."
 msgstr ""
+"如果你尝试重新分配一个已被占用的组合键，Ardour 会弹出“Colliding Keybindings”警告。尽管如此，仍请留意：修改默认绑定后，在寻求帮助时若他人按标准按键绑定进行说明，在你的系统上可能会产生完全不同的效果，从而造成混淆。"
 
 #: ../../../docs/source/default-keyboard-bindings.md:32
 #, python-brace-format
@@ -82,3 +86,4 @@ msgid ""
 "[]{.kbd .mod3n}, etc.) differ among platforms, so different default bindings"
 " for each are provided."
 msgstr ""
+"不同平台使用修饰键（[]{.kbd .mod1n}、[]{.kbd .mod2n}、[]{.kbd .mod3n} 等）的惯例有所不同，因此各平台提供了不同的默认绑定。"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:1
 msgid "Interchange with other DAWs"
-msgstr ""
+msgstr "与其他 DAW 交换数据"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:2
 #, python-brace-format
@@ -31,70 +31,71 @@ msgid ""
 "[DAW]{.abbr title=\"Digital Audio Workstation\"} to another. There are two "
 "[interchange standards]{.dfn} that have reasonably widespread support:"
 msgstr ""
+"在不同 [DAW]{.abbr title=\"Digital Audio Workstation\"} 之间迁移会话或工程从来都不是件容易的事。目前有两种得到相对广泛支持的[交换标准]{.dfn}："
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:7
 msgid ""
 "OMF (Open Media Framework), also known as OMFI. Developed and controlled by "
 "Avid, never standardized"
-msgstr ""
+msgstr "OMF（Open Media Framework），又称 OMFI。由 Avid 开发并控制，从未正式标准化"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:9
 msgid ""
 "AAF (Advanced Authoring Format). Developed by a consortium of media-related "
 "corporations."
-msgstr ""
+msgstr "AAF（Advanced Authoring Format）。由多家媒体相关企业组成的联盟开发。"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:12
 msgid ""
 "In practice both of these standards have such complex and/or incomplete "
 "specifications that different DAWs support them only partially, differently,"
 " or not at all."
-msgstr ""
+msgstr "在实践中，这两种标准的规范都过于复杂且/或不完整，导致不同 DAW 对它们的支持程度各不相同，甚至完全不支持。"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:16
 msgid "Transferring an Ardour session from / to another DAW"
-msgstr ""
+msgstr "在其他 DAW 与 Ardour 之间迁移会话"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:18
 msgid ""
 "To move a session from another DAW to Ardour, or from Ardour to another DAW,"
 " there are two basic choices:"
-msgstr ""
+msgstr "要将其他 DAW 的会话迁入 Ardour，或将 Ardour 会话迁至其他 DAW，主要有两种基本方式："
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:21
 msgid "[Stem exports](@@stem-exports)"
-msgstr ""
+msgstr "[分轨导出](@@stem-exports)"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:22
 msgid "[Using AATranslator](#using-aatranslator)"
-msgstr ""
+msgstr "[使用 AATranslator](#using-aatranslator)"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:24
 msgid "Importing AAF files"
-msgstr ""
+msgstr "导入 AAF 文件"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:26
 msgid ""
 "Ardour supports importing AAF session files, including fades, volume "
 "automation, pan and multichannel tracks/regions."
-msgstr ""
+msgstr "Ardour 支持导入 AAF 会话文件，包括淡化、音量自动化、声像以及多声道音轨/区域。"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:29
 msgid ""
 "To import an AAF file, you have to open the session file selection dialog :"
-msgstr ""
+msgstr "要导入 AAF 文件，请打开会话文件选择对话框："
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:32
 #, python-brace-format
 msgid ""
 "By clicking the [Other Sessions]{.kbd .menu} button on the [Session Setup "
 "Dialog](@@newopen-session-dialog),"
-msgstr ""
+msgstr "在[会话设置对话框](@@newopen-session-dialog)上点击 [Other Sessions]{.kbd .menu} 按钮，"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:34
 #, python-brace-format
 msgid "Or by going to [Session \\> Open\\...]{.kbd .menu} menu."
-msgstr ""
+msgstr "或通过 [Session \\> Open\\...]{.kbd .menu} 菜单打开。"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:42
 #, python-brace-format
@@ -102,10 +103,11 @@ msgid ""
 "Select [Advanced Authoring Format (AAF)]{.kbd .menu} in the file type "
 "filter, then select an AAF file and click [Open]{.kbd .menu}."
 msgstr ""
+"在文件类型筛选器中选择 [Advanced Authoring Format (AAF)]{.kbd .menu}，然后选择 AAF 文件并点击 [Open]{.kbd .menu}。"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:45
 msgid "Importing ProTools® files"
-msgstr ""
+msgstr "导入 ProTools® 文件"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:47
 #, python-brace-format
@@ -113,6 +115,7 @@ msgid ""
 "Ardour provides a basic import tool for ProTools® sessions, in the [Session "
 "\\> Import PT Session]{.kbd .menu} menu."
 msgstr ""
+"Ardour 在 [Session \\> Import PT Session]{.kbd .menu} 菜单中为 ProTools® 会话提供了一个基础导入工具。"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:50
 msgid ""
@@ -120,22 +123,23 @@ msgid ""
 "5, 8, 9, 10, 11 have been tested with varying degrees of success. (versions "
 "6 and 7 are not supported)."
 msgstr ""
+"虽然尚不完整，但该导入工具面向 ptf 和 ptx 文件。已对 Protools® 5、8、9、10、11 进行测试，支持程度不一（不支持版本 6 和 7）。"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:54
 msgid "The elements of the files that are imported are:"
-msgstr ""
+msgstr "会导入的文件元素包括："
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:56
 msgid "Audio regions data & position"
-msgstr ""
+msgstr "音频区域数据及位置"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:57
 msgid "MIDI notes (fused to a unique region)."
-msgstr ""
+msgstr "MIDI 音符（合并为单个区域）。"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:59
 msgid "Using AATranslator"
-msgstr ""
+msgstr "使用 AATranslator"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:61
 #, python-brace-format
@@ -145,6 +149,7 @@ msgid ""
 "present time (December 2016), it can read and write Ardour 2.X sessions, and"
 " can read Ardour 3 sessions."
 msgstr ""
+"[AATranslator]{.dfn} 是一款 Windows 应用程序，可将来自多种不同 DAW 的会话/工程转换为其他格式。目前（2016 年 12 月），它可以读写 Ardour 2.X 会话，并可读取 Ardour 3 会话。"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:66
 msgid ""
@@ -154,6 +159,7 @@ msgid ""
 "time. Ardour users have reported great results using AATranslator on Ardour "
 "2.X sessions."
 msgstr ""
+"该程序通过 [Wine](http://www.winehq.org/)（Linux 上的 Windows 兼容环境）在 Linux 上运行非常良好。OS X 上也有类似运行 Windows 应用的方案，但我们目前尚无相关经验。Ardour 用户反馈称，在 Ardour 2.X 会话上使用 AATranslator 效果很好。"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:72
 msgid ""
@@ -161,6 +167,7 @@ msgid ""
 " on supported formats and DAWs. The list includes ProTools, Live, Reaper, "
 "OMF, AAF and many more."
 msgstr ""
+"[AATranslator 网站](http://www.aatranslator.com.au/)提供了所支持格式和 DAW 的完整详情，包括 ProTools、Live、Reaper、OMF、AAF 等。"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws.md:76
 msgid ""
@@ -168,3 +175,4 @@ msgid ""
 "2017, the cost is 59 USD for the \\\"Standard\\\" version, and 199 USD for "
 "the \\\"Enhanced\\\" version)."
 msgstr ""
+"AATranslator 是闭源收费软件（截至本文撰写时，2017 年 6 月，“Standard”版售价 59 美元，“Enhanced”版售价 199 美元）。"

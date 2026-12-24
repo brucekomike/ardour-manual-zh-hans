@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,40 +21,40 @@ msgstr ""
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:1
 msgid "Overview of all Timecode related settings"
-msgstr ""
+msgstr "所有时间码相关设置概览"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:2
 msgid "Timecode settings are accessed from the menu in three places:"
-msgstr ""
+msgstr "可以从菜单中的以下三个位置访问时间码设置："
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:4
 #, python-brace-format
 msgid "[Session \\> Properties \\> Timecode]{.kbd .menu}"
-msgstr ""
+msgstr "[会话 \\> 属性 \\> 时间码]{.kbd .menu}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:5
 #, python-brace-format
 msgid "[Edit \\> Preferences \\> Transport]{.kbd .menu}"
-msgstr ""
+msgstr "[编辑 \\> 首选项 \\> 走带]{.kbd .menu}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:6
 #, python-brace-format
 msgid "[Edit \\> Preferences \\> MIDI]{.kbd .menu}"
-msgstr ""
+msgstr "[编辑 \\> 首选项 \\> MIDI]{.kbd .menu}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:8
 msgid "Timecode Settings"
-msgstr ""
+msgstr "时间码设置"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:9
 #, python-brace-format
 msgid "{#tc-settings}"
-msgstr ""
+msgstr "{#tc-settings}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:11
 #, python-brace-format
 msgid "[Timecode frames-per-second]{.kbd .menu}"
-msgstr ""
+msgstr "[时间码帧率]{.kbd .menu}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:11
 msgid ""
@@ -63,11 +62,12 @@ msgid ""
 "drop, 30, 30 drop, 59.94, 60). Note that all fractional framerates are "
 "actually fps\\*(1000.0/1001.0)."
 msgstr ""
+"配置时间码的每秒帧数（23.976、24、24.975、25、29.97、29.97 drop、30、30 drop、59.94、60）。注意，所有带小数的帧率实际上都是 fps\\*(1000.0/1001.0)。"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:11
 #, python-brace-format
 msgid "[Pull up/down]{.kbd .menu}"
-msgstr ""
+msgstr "[上拉/下拉]{.kbd .menu}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:11
 msgid ""
@@ -75,62 +75,63 @@ msgid ""
 "changing a film soundtrack from one frame rate to another. See "
 "[Telecine](http://en.wikipedia.org/wiki/Telecine)"
 msgstr ""
+"视频上拉模式会改变 Ardour 的有效采样率，以便将电影原声音轨从一种帧率转换为另一种帧率。参见 [Telecine](http://en.wikipedia.org/wiki/Telecine)。"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:14
 #, python-brace-format
 msgid "[Slave Timecode offset]{.kbd .menu}"
-msgstr ""
+msgstr "[从属时间码偏移]{.kbd .menu}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:14
 msgid "The specified offset is added to the received timecode (MTC or LTC)."
-msgstr ""
+msgstr "指定的偏移量会加到接收到的时间码（MTC 或 LTC）上。"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:14
 #, python-brace-format
 msgid "[Timecode Generator offset]{.kbd .menu}"
-msgstr ""
+msgstr "[时间码生成器偏移]{.kbd .menu}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:14
 msgid ""
 "Specify an offset which is added to the generated timecode (so far only "
 "LTC)."
-msgstr ""
+msgstr "指定要加到生成的时间码（目前仅限 LTC）上的偏移量。"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:14
 #, python-brace-format
 msgid "[JACK Time Master]{.kbd .option}"
-msgstr ""
+msgstr "[JACK 时间主控]{.kbd .option}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:14
 msgid "Provide Bar|Beat|Tick and other information to JACK."
-msgstr ""
+msgstr "向 JACK 提供小节|拍|Tick 及其他信息。"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:19
 msgid "These settings are session specific."
-msgstr ""
+msgstr "这些设置仅针对当前会话。"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:21
 msgid "Transport Preferences"
-msgstr ""
+msgstr "走带首选项"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:22
 #, python-brace-format
 msgid "{#transports-prefs}"
-msgstr ""
+msgstr "{#transports-prefs}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:24
 #, python-brace-format
 msgid "[External timecode source]{.kbd .menu}"
-msgstr ""
+msgstr "[外部时间码源]{.kbd .menu}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:24
 msgid "Select timecode source: JACK, LTC, MTC, MIDI Clock"
-msgstr ""
+msgstr "选择时间码源：JACK、LTC、MTC、MIDI Clock"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:24
 #, python-brace-format
 msgid "[Match session video frame rate to external timecode]{.kbd .option}"
-msgstr ""
+msgstr "[使会话视频帧率匹配外部时间码]{.kbd .option}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:24
 msgid ""
@@ -142,22 +143,23 @@ msgid ""
 "the main clock will flash red and Ardour will convert between the external "
 "timecode standard and the session standard."
 msgstr ""
+"此选项控制在*跟踪*外部时间码源时的视频帧率值。启用后，会话视频帧率将更改为与所选外部时间码源一致。禁用后，会话视频帧率不会更改为匹配外部时间码源；主时钟中的帧率指示会闪烁红光，且 Ardour 会在外部时间码标准和会话标准之间进行转换。"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
 #, python-brace-format
 msgid "[External timecode is sync locked]{.kbd .option}"
-msgstr ""
+msgstr "[外部时间码已同步锁定]{.kbd .option}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
 msgid ""
 "Indicates that the selected external timecode source shares sync (Black & "
 "Burst, Wordclock, etc) with the audio interface."
-msgstr ""
+msgstr "表示所选外部时间码源与音频接口共享同步信号（Black & Burst、字时钟等）。"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
 #, python-brace-format
 msgid "[Lock to 29.9700 fps instead of 30000/1001]{.kbd .option}"
-msgstr ""
+msgstr "[锁定到 29.9700 fps 而不是 30000/1001]{.kbd .option}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
 msgid ""
@@ -170,29 +172,30 @@ msgid ""
 "specs---because the variant of using exactly 29.97 fps has zero timecode "
 "drift."
 msgstr ""
+"假定外部时间码源使用 29.97 fps 而不是 30000/1001。SMPTE 12M-1999 规定 29.97df 为 30000/1001。该规范还提到，丢帧时间码在 24 小时周期内有 -86ms 的累积误差。丢帧时间码正好可以补偿 30 \\* 0.9990（即 29.970000）的 NTSC 彩色帧率，但这并非实际帧率。然而，尽管不符合规范，部分厂商仍会使用该帧率，因为恰好使用 29.97 fps 的变体没有时间码漂移。"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
 #, python-brace-format
 msgid "[LTC incoming port]{.kbd .menu}"
-msgstr ""
+msgstr "[LTC 输入端口]{.kbd .menu}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
 msgid "Offers a session agnostic way to retain the LTC port connection."
-msgstr ""
+msgstr "提供一种与会话无关的方式来保留 LTC 端口连接。"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
 #, python-brace-format
 msgid "[Enable LTC generator]{.kbd .option}"
-msgstr ""
+msgstr "[启用 LTC 生成器]{.kbd .option}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
 msgid "Does just what it says."
-msgstr ""
+msgstr "作用如其名称所示。"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
 #, python-brace-format
 msgid "[Send LTC while stopped]{.kbd .option}"
-msgstr ""
+msgstr "[停止时发送 LTC]{.kbd .option}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
 msgid ""
@@ -200,49 +203,50 @@ msgid ""
 "(playhead) is not moving. This mode is intended to drive analog tape "
 "machines which unspool the tape if no LTC timecode is received."
 msgstr ""
+"启用后，即使走带（播放头）没有移动，也会继续发送 LTC 信息。此模式用于驱动模拟磁带机——如果收不到 LTC 时间码，这些磁带机会松开磁带。"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
 #, python-brace-format
 msgid "[LTC generator level]{.kbd .menu}"
-msgstr ""
+msgstr "[LTC 生成器电平]{.kbd .menu}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:27
 msgid ""
 "Specify the Peak Volume of the generated LTC signal in dbFS. A good value is"
 " 0 dBu (which is -18 dbFS in an EBU calibrated system)."
-msgstr ""
+msgstr "以 dbFS 为单位指定生成的 LTC 信号的峰值音量。合适的取值是 0 dBu（在按 EBU 校准的系统中为 -18 dbFS）。"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:35
 msgid "These settings are common to all sessions."
-msgstr ""
+msgstr "这些设置对所有会话通用。"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:37
 msgid "MIDI Preferences"
-msgstr ""
+msgstr "MIDI 首选项"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:38
 #, python-brace-format
 msgid "{#midi-prefs}"
-msgstr ""
+msgstr "{#midi-prefs}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:40
 #, python-brace-format
 msgid "[Send MIDI Timecode]{.kbd .option}"
-msgstr ""
+msgstr "[发送 MIDI 时间码]{.kbd .option}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:40
 msgid "Enable MTC generator"
-msgstr ""
+msgstr "启用 MTC 生成器"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:40
 #, python-brace-format
 msgid "[Send MIDI Clock]{.kbd .option}"
-msgstr ""
+msgstr "[发送 MIDI 时钟]{.kbd .option}"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:40
 msgid "Enable MIDI Clock generator"
-msgstr ""
+msgstr "启用 MIDI 时钟生成器"
 
 #: ../../../docs/source/synchronization/overview-of-timecode-related-settings.md:45
 msgid "These settings are also common to all sessions."
-msgstr ""
+msgstr "这些设置同样对所有会话通用。"

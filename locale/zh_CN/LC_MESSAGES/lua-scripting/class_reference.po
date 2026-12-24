@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,14 +21,14 @@ msgstr ""
 
 #: ../../../docs/source/lua-scripting/class_reference.md:1
 msgid "Lua Bindings Class Reference"
-msgstr ""
+msgstr "Lua 绑定类参考"
 
 #: ../../../docs/source/lua-scripting/class_reference.md:2
 msgid ""
 "This documentation is far from complete may be inaccurate and subject to "
 "change."
-msgstr ""
+msgstr "本文档远未完善，可能存在不准确之处，且随时可能变更。"
 
 #: ../../../docs/source/lua-scripting/class_reference.md:30156
 msgid "Ardour 9.3  -  Wed, 13 May 2026 02:00:55 +0000"
-msgstr ""
+msgstr "Ardour 9.3  -  Wed, 13 May 2026 02:00:55 +0000"

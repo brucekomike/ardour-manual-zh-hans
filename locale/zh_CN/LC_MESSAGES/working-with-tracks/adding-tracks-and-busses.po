@@ -22,33 +22,33 @@ msgstr ""
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:1
 msgid "Adding Tracks, Busses and VCAs"
-msgstr ""
+msgstr "添加音轨、总线和 VCA"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:8
 msgid "A track, bus or VCA can be added to a session by either:"
-msgstr ""
+msgstr "可以通过以下任一方式向会话中添加音轨、总线或 VCA："
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:10
 #, python-brace-format
 msgid "Choosing [Track \\> Add Track, Bus or VCA...]{.kbd .menu}"
-msgstr ""
+msgstr "选择 [Track \\> Add Track, Bus or VCA...]{.kbd .menu}"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:11
 #, python-brace-format
 msgid ""
 "[Right]{.kbd .mouse}-clicking in an empty part of the track controls area"
-msgstr ""
+msgstr "在音轨控制区的空白处执行 [Right]{.kbd .mouse} 单击"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:13
 #, python-brace-format
 msgid ""
 "Clicking the [Plus (+)]{.kbd .menu} button underneath the list of tracks in "
 "the mixer"
-msgstr ""
+msgstr "单击混音器中音轨列表下方的 [Plus (+)]{.kbd .menu} 按钮"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:16
 msgid "Any of these actions will open the Add Track/Bus/VCA dialog."
-msgstr ""
+msgstr "以上任意操作都会打开“Add Track/Bus/VCA”对话框。"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:18
 #, python-brace-format
@@ -60,33 +60,34 @@ msgid ""
 "typical number of tracks for a common band setup. See [New "
 "Session](@@newopen-session-dialog) for more information about templates."
 msgstr ""
+"左侧面板中列出了可用的音轨模板（包括出厂预设模板和用户创建的模板），可供选择[音轨类型](@@track-types)（例如音频、MIDI、总线、VCA 等）。部分模板还能完成更多操作，例如出厂提供的 [Live Band]{.kbd .menu} 会自动为常见乐队编制创建一组典型音轨。有关模板的更多信息请参阅[新建会话](@@newopen-session-dialog)。"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:26
 msgid "Any template can be fine-tuned using the controls in the dialog:"
-msgstr ""
+msgstr "使用对话框中的控件可以对任意模板进行微调："
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:28
 msgid "Add"
-msgstr ""
+msgstr "Add（添加数量）"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:28
 msgid "Selects the number of tracks, busses or VCAs to create."
-msgstr ""
+msgstr "选择要创建的音轨、总线或 VCA 数量。"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:28
 msgid "Name"
-msgstr ""
+msgstr "Name（名称）"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:28
 msgid ""
 "Defines the name of the new track. If multiple tracks are to be created, or "
 "if a track with the same name already exists, a space and number will be "
 "appended to the end (e.g.: Audio 1, Audio 2...)."
-msgstr ""
+msgstr "定义新音轨的名称。如果一次创建多条音轨，或已存在同名音轨，则会在末尾自动追加空格和序号（例如：Audio 1、Audio 2…）。"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:28
 msgid "Configuration"
-msgstr ""
+msgstr "Configuration（配置）"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:28
 #, python-brace-format
@@ -98,20 +99,21 @@ msgid ""
 "[Add]{.kbd}, Ardour will ask for the number of channels to initiate a new "
 "audio track, bus, or foldback bus with."
 msgstr ""
+"此菜单允许从多种路由模板中选择，从而决定输入端口数量，并可选择性包含插件及其他混音器声道条配置。最常见的选项是 *Mono* 和 *Stereo*。选择 *Custom* 选项后，点击 [Add]{.kbd} 时 Ardour 会询问要为新音频音轨、总线或监听总线创建多少个声道。"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:32
 msgid "Instrument"
-msgstr ""
+msgstr "Instrument（乐器）"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:32
 msgid ""
 "This option is only available for MIDI tracks and busses and allows the "
 "selection of a default instrument from the list of available plugins."
-msgstr ""
+msgstr "此选项仅对 MIDI 音轨和总线可用，允许从可用插件列表中选择默认乐器。"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:32
 msgid "Group"
-msgstr ""
+msgstr "Group（编组）"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:32
 msgid ""
@@ -119,11 +121,11 @@ msgid ""
 "operations are applied to all members of the group at the same time "
 "(selecting record enable, or editing, for example). This option assigns the "
 "new track/bus to an existing group, or creates a new group."
-msgstr ""
+msgstr "可以将音轨和总线分配到编组中，以便同时对编组内所有成员应用一组选定操作（例如预备录音或编辑）。此选项可将新音轨/总线分配给现有编组，或创建新编组。"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:32
 msgid "Pin Mode"
-msgstr ""
+msgstr "Pin Mode（引脚模式）"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:32
 msgid ""
@@ -133,10 +135,11 @@ msgid ""
 "mode, it will automatically adapt to the I/O of its plugins. See [Signal "
 "flow](@@trackbus-signal-flow) for details."
 msgstr ""
+"定义当添加输出声道数与音轨本身不同的插件时，音轨输出声道数如何响应。在 *Strict I/O* 模式下，插件无法改变音轨的声道数；在 *Flexible I/O* 模式下，音轨会自动适应插件的 I/O。详见[信号流](@@trackbus-signal-flow)。"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:35
 msgid "Position"
-msgstr ""
+msgstr "Position（位置）"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:35
 msgid ""
@@ -144,6 +147,7 @@ msgid ""
 " i.e. after all the tracks and busses, and can also be *First*, *Before "
 "Selection* (to place it just above the selected track) or *After selection*."
 msgstr ""
+"定义新音轨在音轨列表中的创建位置。默认为 *Last*（即所有音轨和总线之后），也可以选为 *First*、*Before Selection*（紧邻所选音轨上方）或 *After selection*。"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:38
 #, python-brace-format
@@ -153,17 +157,18 @@ msgid ""
 "conjunction with the [Add]{.kbd .menu} field, allows for a very fast and "
 "efficient way to create an initial track setup."
 msgstr ""
+"使用 [Add selected items (and leave dialog open)]{.kbd .menu} 按钮结合 [Add]{.kbd .menu} 字段，可以快速高效地一次性创建多种类型的初始音轨配置。"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:43
 msgid ""
 "New tracks appear in both the editor and mixer windows. The editor window "
 "shows the timeline, with any recorded data, and the mixer shows just the "
 "processor elements of the track (its plugins, fader, etc)."
-msgstr ""
+msgstr "新建的音轨会同时出现在编辑器和混音器窗口中。编辑器窗口显示时间线及录制的各类数据，混音器窗口则仅显示音轨的处理元素（插件、推子等）。"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:47
 msgid "Removing Tracks and Busses"
-msgstr ""
+msgstr "移除音轨和总线"
 
 #: ../../../docs/source/working-with-tracks/adding-tracks-and-busses.md:49
 #, python-brace-format
@@ -173,3 +178,4 @@ msgid ""
 "dialog will ask for confirmation as track removal cannot be undone; this "
 "option should be used with care!"
 msgstr ""
+"选中音轨和总线，[right]{.kbd .mouse} 单击并从菜单中选择 [Remove]{.kbd .menu} 即可将其[移除]{.dfn}。由于移除音轨无法撤销，系统会弹出警告对话框请求确认，请谨慎使用此选项！"

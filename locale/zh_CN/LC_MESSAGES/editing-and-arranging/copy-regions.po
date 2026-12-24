@@ -22,11 +22,11 @@ msgstr ""
 
 #: ../../../docs/source/editing-and-arranging/copy-regions.md:1
 msgid "Copy Regions"
-msgstr ""
+msgstr "复制区域"
 
 #: ../../../docs/source/editing-and-arranging/copy-regions.md:2
 msgid "Copy a Single Region"
-msgstr ""
+msgstr "复制单个区域"
 
 #: ../../../docs/source/editing-and-arranging/copy-regions.md:4
 #, python-brace-format
@@ -37,10 +37,11 @@ msgid ""
 "[Move Regions](@@move-regions-with-the-mouse) for more details on moving the"
 " copied region."
 msgstr ""
+"复制区域使用[抓取鼠标模式](@@toolbox)：将鼠标指针移至区域内，然后使用 [left]{.kbd .mouse .mod1} 拖动。Ardour 会创建一个新区域，并随鼠标指针移动。有关移动复制区域的更多详情请参阅[移动区域](@@move-regions-with-the-mouse)。"
 
 #: ../../../docs/source/editing-and-arranging/copy-regions.md:10
 msgid "Copy Multiple Regions"
-msgstr ""
+msgstr "复制多个区域"
 
 #: ../../../docs/source/editing-and-arranging/copy-regions.md:12
 #, python-brace-format
@@ -50,10 +51,11 @@ msgid ""
 " regions as they move. The copied regions will keep their positions relative"
 " to each other."
 msgstr ""
+"复制多个区域前必须先选中它们。然后对其中任意一个选中区域执行 [left]{.kbd .mouse .mod1} 拖动，即可在移动的同时复制所有选中的区域，并保持它们彼此之间的相对位置。"
 
 #: ../../../docs/source/editing-and-arranging/copy-regions.md:17
 msgid "Fixed-Time Copying"
-msgstr ""
+msgstr "固定时间复制"
 
 #: ../../../docs/source/editing-and-arranging/copy-regions.md:19
 #, python-brace-format
@@ -61,4 +63,4 @@ msgid ""
 "Copying region(s) to other track(s) while keeping the copies at the same "
 "exact position on the timeline as the originals is done by simply using a "
 "[Middle]{.kbd .mouse .mod1}-drag instead."
-msgstr ""
+msgstr "要将区域复制到其他音轨，同时保持副本与原区域在时间线上的位置完全一致，只需改用 [Middle]{.kbd .mouse .mod1} 拖动即可。"

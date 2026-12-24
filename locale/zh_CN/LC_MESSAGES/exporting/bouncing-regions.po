@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/exporting/bouncing-regions.md:1
 msgid "Bouncing Regions"
-msgstr ""
+msgstr "并轨区域"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:2
 msgid ""
@@ -30,6 +29,7 @@ msgid ""
 " to dedicated files. This creates audio files on the disk inside project\\'s"
 " \\'interchange\\' folder and automatically adds them to the Sources list."
 msgstr ""
+"可将任意音轨中选定的单个或多个区域导出为独立文件。此操作会在工程的 \\'interchange\\' 文件夹中创建音频文件，并自动将它们添加到源列表中。"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:7
 #, python-brace-format
@@ -39,52 +39,53 @@ msgid ""
 "[Region]{.kbd .menu} menu, as well as in the context (right-click) menu of "
 "regions."
 msgstr ""
+"有两种命令可用于此操作：[Bouncing without processing]{.kbd .menu} 和 [Bouncing with processing]{.kbd .menu}，两者都位于顶层 [Region]{.kbd .menu} 菜单以及区域的右键菜单中。"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:12
 msgid "Bouncing without processing"
-msgstr ""
+msgstr "无处理并轨"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:14
 msgid ""
 "This method disables all processing in the mixer channel, including "
 "fader/panner and pre- and post-fader processors. It will however apply non-"
 "destructive gain adjustment and fade in/out envelopes to audio clips."
-msgstr ""
+msgstr "此方法会禁用混音器声道中的所有处理，包括推子/声像器以及推子前和推子后处理器；但仍会将无损增益调整和淡入/淡出包络应用到音频剪辑上。"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:19
 msgid ""
 "Dropping all processing in the mixer channel effectively means that in the "
 "case of MIDI regions, MIDI files will be exported to the disk."
-msgstr ""
+msgstr "忽略混音器声道中的所有处理意味着对于 MIDI 区域，将直接把 MIDI 文件导出到磁盘。"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:22
 msgid ""
 "The dialog with bouncing settings will provide different options based on "
 "several possible scenarios."
-msgstr ""
+msgstr "并轨设置对话框会根据以下几种可能的使用场景提供不同选项。"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:25
 #: ../../../docs/source/exporting/bouncing-regions.md:72
 msgid "One track, one region"
-msgstr ""
+msgstr "单条音轨，单个区域"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:27
 msgid ""
 "If just one region is selected, Ardour will automatically suggest using the "
 "region name as is. It will also provide two options:"
-msgstr ""
+msgstr "如果只选中了一个区域，Ardour 会自动建议直接沿用该区域名称，并提供两个选项："
 
 #: ../../../docs/source/exporting/bouncing-regions.md:30
 msgid ""
 "Automatically loading the exported file into a respective slot of a cue of "
 "user\\'s choice."
-msgstr ""
+msgstr "自动将导出的文件载入用户所选乐段的对应槽位中。"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:32
 msgid ""
 "Bouncing the region to a user-defined Clips folder so that it could be "
 "reused across sessions."
-msgstr ""
+msgstr "将区域并轨到用户定义的 Clips 文件夹中，以便跨会话复用。"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:35
 #, python-brace-format
@@ -93,14 +94,15 @@ msgid ""
 "processing](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bounce-"
 "single-region.png){.hdimage}"
 msgstr ""
+"![无处理并轨单个区域](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bounce-single-region.png){.hdimage}"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:35
 msgid "Bouncing a single region withoutprocessing"
-msgstr ""
+msgstr "无处理并轨单个区域"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:38
 msgid "Multiple tracks, one region per each track"
-msgstr ""
+msgstr "多条音轨，每条音轨一个区域"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:40
 msgid ""
@@ -112,6 +114,7 @@ msgid ""
 "\\\"piano\\\" and \\\"bass\\\" regions of respective mono tracks will create"
 " \\\"take1-piano.wav\\\" and \\\"take1-bass.wav\\\" files."
 msgstr ""
+"当选区包含多个区域且每个区域位于不同音轨时，可以将导出的文件自动添加到乐段中的对应槽位。但由于选中了多个区域，如果用户输入了前缀文本，Ardour 会将其添加到原始区域名称前。例如，为各自单声道音轨上的 \\\"piano\\\" 和 \\\"bass\\\" 区域添加 \\\"take1-\\\" 前缀，将生成 \\\"take1-piano.wav\\\" 和 \\\"take1-bass.wav\\\" 文件。"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:48
 #, python-brace-format
@@ -120,14 +123,15 @@ msgid ""
 "tracks](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bounce-"
 "single-regions-different-tracks.png){.hdimage}"
 msgstr ""
+"![并轨不同音轨上的单个区域](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bounce-single-regions-different-tracks.png){.hdimage}"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:48
 msgid "Bouncing single regions on differenttracks"
-msgstr ""
+msgstr "并轨不同音轨上的单个区域"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:51
 msgid "One or more tracks, two and more regions per track"
-msgstr ""
+msgstr "一条或多条音轨，每条音轨两个及以上区域"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:53
 msgid ""
@@ -136,6 +140,7 @@ msgid ""
 "clips cannot be loaded into the same slot. Ardour will also ask for an "
 "optional prefix and provide an option to bounce to the Clips folder."
 msgstr ""
+"当选区中同一音轨至少包含两个区域时，将并轨文件添加到乐段槽位的选项不可用，因为同一槽位无法载入两个及以上剪辑。Ardour 同样会询问可选前缀，并提供并轨到 Clips 文件夹的选项。"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:58
 #, python-brace-format
@@ -144,14 +149,15 @@ msgid ""
 "track](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bounce-"
 "single-regions-same-track.png){.hdimage}"
 msgstr ""
+"![并轨同一音轨上的多个区域](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bounce-single-regions-same-track.png){.hdimage}"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:58
 msgid "Bouncing single regions on the sametrack"
-msgstr ""
+msgstr "并轨同一音轨上的多个区域"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:61
 msgid "Bouncing with processing"
-msgstr ""
+msgstr "带处理并轨"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:63
 msgid ""
@@ -161,18 +167,19 @@ msgid ""
 "data, bouncing to trigger slots is unavailable as MIDI tracks cannot contain"
 " audio data."
 msgstr ""
+"此方法会应用混音器声道中的所有处理。如果原始数据是 MIDI 且经过虚拟乐器转换为音频，则会导出音频文件。由于这改变了数据性质，且 MIDI 音轨无法包含音频数据，因此无法并轨到触发槽位。"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:69
 msgid ""
 "Just like in the case of bouncing without processing, availability of "
 "options depends on the use case."
-msgstr ""
+msgstr "与无处理并轨一样，选项的可用性取决于具体使用场景。"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:74
 msgid ""
 "In this scenario, Ardour will automatically suggest using region\\'s name "
 "and provide an option to bounce to the Clips folder."
-msgstr ""
+msgstr "在此场景中，Ardour 会自动建议使用区域名称，并提供并轨到 Clips 文件夹的选项。"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:77
 #, python-brace-format
@@ -181,21 +188,22 @@ msgid ""
 "processing](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bounce-"
 "single-region-with-processing.png){.hdimage}"
 msgstr ""
+"![带处理并轨单个区域](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bounce-single-region-with-processing.png){.hdimage}"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:77
 msgid "Bouncing a single region withprocessing"
-msgstr ""
+msgstr "带处理并轨单个区域"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:80
 msgid "Any amount of tracks and regions per track"
-msgstr ""
+msgstr "任意数量的音轨及每轨区域"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:82
 msgid ""
 "In this scenario, Ardour will use an optional user-defined prefix to prepend"
 " original region names with it when creating audio files. There also is an "
 "option to bounce to the Clips folder."
-msgstr ""
+msgstr "在此场景中，Ardour 会在创建音频文件时使用用户定义的可选前缀附加到原始区域名称之前，同时也提供并轨到 Clips 文件夹的选项。"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:86
 #, python-brace-format
@@ -204,7 +212,8 @@ msgid ""
 "processing](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bounce-"
 "multiple-regions-with-processing.png){.hdimage}"
 msgstr ""
+"![带处理并轨多个区域](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bounce-multiple-regions-with-processing.png){.hdimage}"
 
 #: ../../../docs/source/exporting/bouncing-regions.md:86
 msgid "Bouncing multiple regions withprocessing"
-msgstr ""
+msgstr "带处理并轨多个区域"

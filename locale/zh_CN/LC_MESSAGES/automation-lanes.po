@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/automation-lanes.md:1
 msgid "Automation Lanes"
-msgstr ""
+msgstr "自动化通道"
 
 #: ../../../docs/source/automation-lanes.md:2
 #, python-brace-format
@@ -33,6 +33,7 @@ msgid ""
 "also contain zero to one [automation curves]{.dfn}. Each lane controls one "
 "and only one parameter of the track it is attached to."
 msgstr ""
+"[自动化通道]{.dfn}在某种程度上与音轨相似，因为它可以保存可供播放的数据。但与音轨不同，它不是独立实体——它始终附属在其所控制的音轨上。自动化通道包含零条或一条[自动化曲线]{.dfn}。每条通道有且仅控制所附属音轨的一个参数。"
 
 #: ../../../docs/source/automation-lanes.md:9
 msgid ""
@@ -42,23 +43,24 @@ msgid ""
 "All these lanes are automatically attached to the track but hidden, and "
 "initially they are all empty (have no automation curves in them)."
 msgstr ""
+"每条音轨至少关联五条自动化通道：微调（trim）、推子（fader）、静音（mute）和声像（pan，由 L/R 和 Width 两条通道组成）；如果音轨上关联了处理器，还可能有很多条。所有这些通道都会自动附属到音轨但默认隐藏，且最初均为空（不包含任何自动化曲线）。"
 
 #: ../../../docs/source/automation-lanes.md:22
 msgid "Automation lanes typically have the following controls:"
-msgstr ""
+msgstr "自动化通道通常具有以下控件："
 
 #: ../../../docs/source/automation-lanes.md:24
 msgid "A hide button (square button with an \\\"X\\\" inside)"
-msgstr ""
+msgstr "隐藏按钮（内部带“X”的方形按钮）"
 
 #: ../../../docs/source/automation-lanes.md:25
 msgid "A horizontal fader"
-msgstr ""
+msgstr "水平推子"
 
 #: ../../../docs/source/automation-lanes.md:26
 #, python-brace-format
 msgid "An [automation mode]{.dfn} selector"
-msgstr ""
+msgstr "[自动化模式]{.dfn}选择器"
 
 #: ../../../docs/source/automation-lanes.md:28
 #, python-brace-format
@@ -70,10 +72,11 @@ msgid ""
 "automation mode selector selects which mode the lane is in ([Manual]{.kbd "
 ".menu}, [Play]{.kbd .menu}, [Write]{.kbd .menu}, or [Touch]{.kbd .menu})."
 msgstr ""
+"顾名思义，隐藏按钮用于隐藏自动化通道。水平推子用于控制该通道所对应参数的电平；在播放期间于 [Write]{.kbd .menu} 或 [Touch]{.kbd .menu} 模式下操作此推子会更改通道的自动化曲线。自动化模式选择器用于选择通道所处的模式（[Manual]{.kbd .menu}、[Play]{.kbd .menu}、[Write]{.kbd .menu} 或 [Touch]{.kbd .menu}）。"
 
 #: ../../../docs/source/automation-lanes.md:36
 msgid ""
 "The hide button will only hide the lane; it does not remove it from the "
 "track. The automation lane never really goes away---the closest one can get "
 "to that is to clear the automation curve and hide the lane."
-msgstr ""
+msgstr "隐藏按钮只会隐藏通道，不会将其从音轨中移除。自动化通道永远不会被真正删除——最接近的做法是清除其中的自动化曲线并隐藏该通道。"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/navigating-the-editor.md:1
 msgid "Navigating the Editor"
-msgstr ""
+msgstr "浏览编辑器"
 
 #: ../../../docs/source/navigating-the-editor.md:2
 msgid ""
@@ -32,101 +32,102 @@ msgid ""
 "time to learn most of the keyboard and mouse shortcuts in order for these to"
 " become fast and natural."
 msgstr ""
+"浏览编辑器窗口显然是非常高频的操作。Ardour 在这方面遵循许多常见惯例，以便快速上手。由于这些操作极为常用，值得花时间记住大部分键盘和鼠标快捷键，使操作变得快捷而自然。"
 
 #: ../../../docs/source/navigating-the-editor.md:8
 msgid ""
 "The keyboard shortcuts can, as always, be edited, so the defaults are shown "
 "here."
-msgstr ""
+msgstr "与往常一样，键盘快捷键均可编辑，此处列出的是默认快捷键。"
 
 #: ../../../docs/source/navigating-the-editor.md:11
 msgid "Scrolling"
-msgstr ""
+msgstr "滚动"
 
 #: ../../../docs/source/navigating-the-editor.md:13
 msgid "Scrolling can be done on-canvas, or with the [Summary](@@summary)."
-msgstr ""
+msgstr "可以在画布上滚动，也可以通过[概览](@@summary)滚动。"
 
 #: ../../../docs/source/navigating-the-editor.md:15
 #: ../../../docs/source/navigating-the-editor.md:48
 msgid "On Canvas"
-msgstr ""
+msgstr "在画布上"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 msgid "Action"
-msgstr ""
+msgstr "操作"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 msgid "Mouse"
-msgstr ""
+msgstr "鼠标"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 msgid "Keyboard"
-msgstr ""
+msgstr "键盘"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 msgid "Scrolling up"
-msgstr ""
+msgstr "向上滚动"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 #, python-brace-format
 msgid "[⇑]{.kbd .mouse}"
-msgstr ""
+msgstr "[⇑]{.kbd .mouse}"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 #, python-brace-format
 msgid "[↑]{.kbd}"
-msgstr ""
+msgstr "[↑]{.kbd}"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 msgid "Scrolling down"
-msgstr ""
+msgstr "向下滚动"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 #, python-brace-format
 msgid "[⇓]{.kbd .mouse}"
-msgstr ""
+msgstr "[⇓]{.kbd .mouse}"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 #, python-brace-format
 msgid "[↓]{.kbd}"
-msgstr ""
+msgstr "[↓]{.kbd}"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 msgid "Scrolling up one page"
-msgstr ""
+msgstr "向上翻一页"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 #, python-brace-format
 msgid "[⇞]{.kbd}"
-msgstr ""
+msgstr "[⇞]{.kbd}"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 msgid "Scrolling down one page"
-msgstr ""
+msgstr "向下翻一页"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 #, python-brace-format
 msgid "[⇟]{.kbd}"
-msgstr ""
+msgstr "[⇟]{.kbd}"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 msgid "Scrolling left"
-msgstr ""
+msgstr "向左滚动"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 #, python-brace-format
 msgid "[⇑]{.kbd .mod3 .mouse}"
-msgstr ""
+msgstr "[⇑]{.kbd .mod3 .mouse}"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 msgid "Scrolling right"
-msgstr ""
+msgstr "向右滚动"
 
 #: ../../../docs/source/navigating-the-editor.md:17
 #, python-brace-format
 msgid "[⇓]{.kbd .mod3 .mouse}"
-msgstr ""
+msgstr "[⇓]{.kbd .mod3 .mouse}"
 
 #: ../../../docs/source/navigating-the-editor.md:26
 #, python-brace-format
@@ -137,19 +138,20 @@ msgid ""
 "checked. This is also true with the [Navigation Timeline](@@mini-timeline), "
 "and anything that moves the Playhead."
 msgstr ""
+"将播放头移到当前视图之外可能会带动屏幕滚动；因此，如果勾选了 [Transport \\> Follow playhead]{.kbd .option}，使用 [←]{.kbd .mod2} 或 [→]{.kbd .mod2} 虽然本身不是*滚动*命令，但也会导致视图滚动。[迷你时间线](@@mini-timeline)以及任何移动播放头的操作亦是如此。"
 
 #: ../../../docs/source/navigating-the-editor.md:32
 #: ../../../docs/source/navigating-the-editor.md:55
 #: ../../../docs/source/navigating-the-editor.md:86
 msgid "In the Summary"
-msgstr ""
+msgstr "在概览中"
 
 #: ../../../docs/source/navigating-the-editor.md:34
 msgid ""
 "Clicking and dragging in the Summary will scroll the view left and right. If"
 " the screen view is clicked (the white rectangle) and dragged, the view can "
 "also be scrolled vertically."
-msgstr ""
+msgstr "在概览（Summary）中单击并拖动可左右滚动视图。如果单击并拖动屏幕视图框（白色矩形），还可以上下滚动视图。"
 
 #: ../../../docs/source/navigating-the-editor.md:38
 #, python-brace-format
@@ -157,47 +159,47 @@ msgid ""
 "Additionally, on the left and the right of the Summary, the two [\\<]{.kbd "
 ".menu} and [\\>]{.kbd .menu} arrows buttons allow to scroll one screen "
 "either left or right."
-msgstr ""
+msgstr "此外，概览左右两侧的两个 [\\<]{.kbd .menu} 和 [\\>]{.kbd .menu} 箭头按钮可以分别向左或向右滚动一屏。"
 
 #: ../../../docs/source/navigating-the-editor.md:42
 msgid "Zooming"
-msgstr ""
+msgstr "缩放"
 
 #: ../../../docs/source/navigating-the-editor.md:44
 msgid ""
 "Zooming (on time) can be done on-canvas (which will always be centered "
 "around the mouse cursor), with the Summary, or with the [Zoom "
 "Controls](@@zoom-controls)."
-msgstr ""
+msgstr "可以在画布上进行时间缩放（始终以鼠标光标为中心），也可以通过概览或[缩放控件](@@zoom-controls)进行缩放。"
 
 #: ../../../docs/source/navigating-the-editor.md:50
 msgid "Zooming in"
-msgstr ""
+msgstr "放大"
 
 #: ../../../docs/source/navigating-the-editor.md:50
 #, python-brace-format
 msgid "[⇑]{.kbd .mod1 .mouse}"
-msgstr ""
+msgstr "[⇑]{.kbd .mod1 .mouse}"
 
 #: ../../../docs/source/navigating-the-editor.md:50
 msgid "Zooming out"
-msgstr ""
+msgstr "缩小"
 
 #: ../../../docs/source/navigating-the-editor.md:50
 #, python-brace-format
 msgid "[⇓]{.kbd .mod1 .mouse}"
-msgstr ""
+msgstr "[⇓]{.kbd .mod1 .mouse}"
 
 #: ../../../docs/source/navigating-the-editor.md:57
 msgid ""
 "Resizing the screen view in the Summary (the white rectangle) changes the "
 "zoom accordingly."
-msgstr ""
+msgstr "在概览中调整屏幕视图框（白色矩形）的大小也会相应改变缩放比例。"
 
 #: ../../../docs/source/navigating-the-editor.md:60
 #: ../../../docs/source/navigating-the-editor.md:92
 msgid "With the Zoom Controls"
-msgstr ""
+msgstr "使用缩放控件"
 
 #: ../../../docs/source/navigating-the-editor.md:62
 #, python-brace-format
@@ -206,27 +208,28 @@ msgid ""
 "or in around this focus. The [\\[ \\]]{.kbd} button zooms to the whole "
 "session as defined by the start and end markers."
 msgstr ""
+"设定缩放焦点后，[−]{.kbd} 和 [+]{.kbd} 按钮会围绕该焦点缩小或放大。[\\[ \\]]{.kbd} 按钮会缩放到由起点和终点标记定义的整个会话。"
 
 #: ../../../docs/source/navigating-the-editor.md:66
 #, python-brace-format
 msgid ""
 "These controls are bound to the keyboard [−]{.kbd} and [=]{.kbd} "
 "respectively by default."
-msgstr ""
+msgstr "这些控件默认分别绑定到键盘上的 [−]{.kbd} 和 [=]{.kbd} 键。"
 
 #: ../../../docs/source/navigating-the-editor.md:69
 msgid "Height of the tracks"
-msgstr ""
+msgstr "音轨高度"
 
 #: ../../../docs/source/navigating-the-editor.md:71
 msgid ""
 "Changing the height of the tracks results in more or less tracks on screen. "
 "This can be done on canvas, with the Summary or with the Zoom Controls."
-msgstr ""
+msgstr "更改音轨高度会改变屏幕上显示的音轨数量。这可以在画布上、概览中或使用缩放控件完成。"
 
 #: ../../../docs/source/navigating-the-editor.md:75
 msgid "On canvas"
-msgstr ""
+msgstr "在画布上"
 
 #: ../../../docs/source/navigating-the-editor.md:77
 #, python-brace-format
@@ -235,6 +238,7 @@ msgid ""
 " track reduces or enhances its height, i.e. zooms on the hovered track, "
 "regardless of the selection."
 msgstr ""
+"将鼠标悬停在音轨上时使用 [⇓]{.kbd .mod2 .mouse} 或 [⇑]{.kbd .mod2 .mouse} 会减小或增大该音轨的高度（即缩放悬停音轨），无论其是否被选中。"
 
 #: ../../../docs/source/navigating-the-editor.md:81
 #, python-brace-format
@@ -243,34 +247,35 @@ msgid ""
 "displayed. If some unselected tracks are in-between those selected tracks, "
 "their [visibility](@@the-tracks-and-busses-list) will be toggled off."
 msgstr ""
+"[F]{.kbd} 键会调整音轨高度，使屏幕上仅显示所选音轨。如果所选音轨之间夹有未选中的音轨，这些未选中音轨的[可见性](@@the-tracks-and-busses-list)会被关闭。"
 
 #: ../../../docs/source/navigating-the-editor.md:88
 msgid ""
 "Resizing the screen view in the Summary (the white rectangle) changes the "
 "number of tracks displayed (hence their heights) accordingly. It behaves "
 "more like a zoom as the relative height of the tracks are kept."
-msgstr ""
+msgstr "在概览中调整屏幕视图框（白色矩形）的大小也会相应改变显示的音轨数量（及其高度）。它保留各音轨的相对高度，行为更像缩放。"
 
 #: ../../../docs/source/navigating-the-editor.md:94
 msgid ""
 "The three rightmost buttons of the Zoom Control bar, while not zoom buttons,"
 " act upon the height of the tracks:"
-msgstr ""
+msgstr "缩放控件栏最右侧的三个按钮虽然不是缩放按钮，但用于控制音轨高度："
 
 #: ../../../docs/source/navigating-the-editor.md:97
 msgid ""
 "The first selector directly selects how many tracks are currently on screen."
-msgstr ""
+msgstr "第一个选择器直接选择屏幕上当前显示的音轨数量。"
 
 #: ../../../docs/source/navigating-the-editor.md:99
 msgid ""
 "The second one reduces the height of the selected track(s). If none are "
 "selected, all the tracks are affected, while maintaining (as long as it is "
 "possible) their relative heights."
-msgstr ""
+msgstr "第二个按钮减小所选音轨的高度。如果没有选中音轨，则影响所有音轨，同时尽量保持它们的相对高度。"
 
 #: ../../../docs/source/navigating-the-editor.md:102
 msgid ""
 "The third one enlarges the tracks, and is the counterpart of the previous "
 "one."
-msgstr ""
+msgstr "第三个按钮增大音轨高度，与前一个按钮功能相反。"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/meterbridge.md:1
 msgid "Meterbridge"
-msgstr ""
+msgstr "电平表桥"
 
 #: ../../../docs/source/meterbridge.md:2
 #, python-brace-format
@@ -32,6 +32,7 @@ msgid ""
 "amount of mics is too large to get a good overview of the entire session in "
 "either the [Mixer]{.kbd .window} or the [Recorder]{.kbd .window} window."
 msgstr ""
+"电平表桥是会话中所有电平表的紧凑视图。它旨在辅助大型录音会话，尤其是在现场录音中麦克风数量众多、难以在[混音器]{.kbd .window}或[录音器]{.kbd .window}窗口中总览整个会话的情况。"
 
 #: ../../../docs/source/meterbridge.md:8
 #, python-brace-format
@@ -39,17 +40,18 @@ msgid ""
 "![Meterbridge "
 "window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/meterbridge.png){style=\"width:50%;\"}"
 msgstr ""
+"![电平表桥窗口](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/meterbridge.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/meterbridge.md:8
 msgid "Meterbridge window"
-msgstr ""
+msgstr "电平表桥窗口"
 
 #: ../../../docs/source/meterbridge.md:10
 msgid ""
 "By default, the Meterbridge window displays a meter per each track with the "
 "track\\'s name at the bottom and allows resetting the meter\\'s peak as well"
 " as arm a track for recording."
-msgstr ""
+msgstr "默认情况下，电平表桥窗口为每条音轨显示一个电平表并在底部标注音轨名称，支持重置电平表峰值以及预备录音。"
 
 #: ../../../docs/source/meterbridge.md:14
 #, python-brace-format
@@ -60,13 +62,14 @@ msgid ""
 ".option}. It\\'s also possible to set the same meter type to all same-type "
 "tracks."
 msgstr ""
+"每个电平表都有右键菜单用于选择电平表类型。与混音器声道条视图一样，音轨和常规音频总线默认为 [Peak (+6 dBFS)]{.kbd .option}，主总线默认为 [K14 (RMS)]{.kbd .option}。也可以为所有同类型音轨设置相同的电平表类型。"
 
 #: ../../../docs/source/meterbridge.md:20
 msgid ""
 "Additionally, it\\'s possible to select the height of the track name panel "
 "by right-clicking above it and selecting one of the options going from Short"
 " to Venti (which is a coffee cup size reference)."
-msgstr ""
+msgstr "此外，在音轨名称面板上方右键单击，还可以选择面板高度（从 Short 到 Venti，名称借用自咖啡杯尺寸）。"
 
 #: ../../../docs/source/meterbridge.md:24
 #, python-brace-format
@@ -75,6 +78,7 @@ msgid ""
 ".button} button has a right-click menu to enable rec-safe mode to avoid "
 "accidental recording to a track of choice."
 msgstr ""
+"与常规混音器声道条视图一样，[Arm for Recording]{.kbd .button} 按钮的右键菜单中可启用录音保护（rec-safe）模式，防止误录到指定音轨。"
 
 #: ../../../docs/source/meterbridge.md:28
 #, python-brace-format
@@ -83,29 +87,30 @@ msgid ""
 "the [Meterbridge]{.kbd .window} page of the [Session Properties]{.kbd "
 ".window} dialog."
 msgstr ""
+"可以在 [Session Properties]{.kbd .window} 对话框的 [Meterbridge]{.kbd .window} 页面中按会话自定义显示的控件。"
 
 #: ../../../docs/source/meterbridge.md:32
 msgid "Additional controls include:"
-msgstr ""
+msgstr "附加控件包括："
 
 #: ../../../docs/source/meterbridge.md:34
 msgid "Mute button"
-msgstr ""
+msgstr "静音按钮"
 
 #: ../../../docs/source/meterbridge.md:35
 msgid "Solo button"
-msgstr ""
+msgstr "独奏按钮"
 
 #: ../../../docs/source/meterbridge.md:36
 msgid "Monitor buttons"
-msgstr ""
+msgstr "监听按钮"
 
 #: ../../../docs/source/meterbridge.md:37
 msgid "Fader as a gain knob"
-msgstr ""
+msgstr "作为增益旋钮的推子"
 
 #: ../../../docs/source/meterbridge.md:39
 msgid ""
 "It\\'s also possible to toggle visibility of MIDI tracks, busses, and the "
 "master bus."
-msgstr ""
+msgstr "还可以切换 MIDI 音轨、总线和主总线的可见性。"

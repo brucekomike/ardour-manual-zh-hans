@@ -22,21 +22,21 @@ msgstr ""
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:1
 msgid "Applying effects to regions separately"
-msgstr ""
+msgstr "为区域单独应用效果"
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:6
 msgid ""
 "With Ardour, it\\'s possible to apply effects to separate regions rather "
 "than entire tracks. The effect and its automation remain with the region, "
 "even when it is moved around on the timeline."
-msgstr ""
+msgstr "在 Ardour 中，可以为单个区域而不是整条音轨应用效果。即使在时间线上移动区域，效果及其自动化也会始终随区域保留。"
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:10
 msgid ""
 "Applying effects directly to regions on the timeline is convenient for many "
 "workflows. The given effect is rendered into memory and does not add any "
 "additional DSP load during playback."
-msgstr ""
+msgstr "直接为时间线上的区域应用效果对许多工作流程都很方便。指定的效果会被渲染到内存中，在播放期间不会增加额外的 DSP 负载。"
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:14
 #, python-brace-format
@@ -44,18 +44,18 @@ msgid ""
 "The controls for region FX are available in the bottom pane when it\\'s "
 "enabled and the region properties dialog ([Region \\> Properties]{.kbd "
 ".menu} in the menu)."
-msgstr ""
+msgstr "区域效果的控件位于底部面板（启用后）以及区域属性对话框（菜单中的 [Region \\> Properties]{.kbd .menu}）中。"
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:18
 msgid "Adding a region effect"
-msgstr ""
+msgstr "添加区域效果"
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:20
 msgid ""
 "To add a new region effect, right-click in the processor box of the Region "
 "Properties dialog or bottom pane, then select an effect from the list or use"
 " Plugin Selector."
-msgstr ""
+msgstr "要添加新的区域效果，在区域属性对话框或底部面板的处理器框中右键单击，然后从列表中选择效果或使用插件选择器。"
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:24
 #, python-brace-format
@@ -63,10 +63,11 @@ msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/region-"
 "fx-add.png){alt=\"Adding region effects\" width=\"75%\"}"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/region-fx-add.png){alt=\"Adding region effects\" width=\"75%\"}"
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:26
 msgid "The selected effect will be added to the processor box:"
-msgstr ""
+msgstr "所选效果将被添加到处理器框中："
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:28
 #, python-brace-format
@@ -74,40 +75,41 @@ msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/region-"
 "fx-added-fx.png){alt=\"Added region effect\" width=\"50%\"}"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/region-fx-added-fx.png){alt=\"Added region effect\" width=\"50%\"}"
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:31
 msgid "Editing a region effect"
-msgstr ""
+msgstr "编辑区域效果"
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:33
 msgid ""
 "To edit the effect parameters, double-click its name in the processor box."
-msgstr ""
+msgstr "要编辑效果参数，在处理器框中双击其名称。"
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:36
 msgid "Reordering region effects"
-msgstr ""
+msgstr "重新排序区域效果"
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:38
 msgid ""
 "To reorder region effects, pick and effect in the processor box, then drag "
 "and drop it to the desired position."
-msgstr ""
+msgstr "要重新排序区域效果，在处理器框中按住某个效果，拖放到目标位置即可。"
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:41
 msgid "Removing a region effect"
-msgstr ""
+msgstr "移除区域效果"
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:43
 #, python-brace-format
 msgid ""
 "To remove a region effect, right-click on its name in the processor box and "
 "select [Delete]{.kbd .menu} in the menu."
-msgstr ""
+msgstr "要移除区域效果，在处理器框中右键单击其名称并在菜单中选择 [Delete]{.kbd .menu}。"
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:46
 msgid "Selecting region line"
-msgstr ""
+msgstr "选择区域曲线"
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:48
 msgid ""
@@ -116,6 +118,7 @@ msgid ""
 "down list in the Region Properties dialog, select an effect, then a "
 "parameter."
 msgstr ""
+"Ardour 在内部编辑（Internal Edit）模式下默认显示增益自动化曲线。要改选某个效果参数，单击区域属性对话框中的 Region Line 下拉列表，先选择效果，再选择参数。"
 
 #: ../../../docs/source/applying-effects-to-regions-separately.md:53
 #, python-brace-format
@@ -123,3 +126,4 @@ msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/region-"
 "fx-region-line.png){alt=\"Region line\" width=\"50%\"}"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/region-fx-region-line.png){alt=\"Region line\" width=\"50%\"}"

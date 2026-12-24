@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:1
 msgid "Basic GUI Operations"
-msgstr ""
+msgstr "基本 GUI 操作"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:2
 #, python-brace-format
@@ -33,6 +33,7 @@ msgid ""
 "little pop-up messages can be a good way to discover the purpose of many "
 "aspects of the GUI."
 msgstr ""
+"默认情况下，当鼠标指针停留在某个 [GUI]{.abbr title=\"Graphical User Interface\"} 元素上方并悬停片刻时，Ardour 会显示有关其用途和用法的[工具提示]{.dfn}。这些小巧的弹窗消息是了解 GUI 各部分功能的好方法。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:8
 #, python-brace-format
@@ -41,10 +42,11 @@ msgid ""
 "disable them via [Edit \\> Preferences \\> GUI \\> Show tooltip if mouse "
 "hovers over a control]{.kbd .optoff}."
 msgstr ""
+"对于经验丰富的用户，弹窗可能会造成干扰；可以通过 [Edit \\> Preferences \\> GUI \\> Show tooltip if mouse hovers over a control]{.kbd .optoff} 将其禁用。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:12
 msgid "Selection Techniques"
-msgstr ""
+msgstr "选择技巧"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:14
 #, python-brace-format
@@ -53,25 +55,26 @@ msgid ""
 "(including other DAWs) for [selecting objects]{.dfn} in the [GUI]{.abbr "
 "title=\"Graphical User Interface\"}."
 msgstr ""
+"Ardour 遵循大多数其他计算机软件（包括其他 DAW）在 [GUI]{.abbr title=\"Graphical User Interface\"} 中[选择对象]{.dfn}的惯例。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:18
 msgid "Selecting individual objects"
-msgstr ""
+msgstr "选择单个对象"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:20
 msgid ""
 "Clicking on an object (sometimes on a particular part of its on-screen "
 "representation) will select the object, and deselect other similar objects."
-msgstr ""
+msgstr "单击某个对象（有时需要单击其屏幕表示中的特定部分）即可选中该对象，并取消选择其他同类对象。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:24
 msgid "Selecting multiple (similar) objects"
-msgstr ""
+msgstr "选择多个（同类）对象"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:25
 #, python-brace-format
 msgid "{#selecting-multiple-objects}"
-msgstr ""
+msgstr "{#selecting-multiple-objects}"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:27
 #, python-brace-format
@@ -81,15 +84,16 @@ msgid ""
 "deselect) each one of them. A completely arbitrary set of selections can be "
 "constructed with this technique."
 msgstr ""
+"使用 [left]{.kbd .mod1 .mouse} 单击某个对象可切换其选中状态，因此对一系列对象依次使用 [left]{.kbd .mod1 .mouse} 单击即可分别选中（或取消选中）它们。借助这一技巧，可以构建任意的对象集合。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:32
 msgid "Selecting a range of objects"
-msgstr ""
+msgstr "选择对象范围"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:33
 #, python-brace-format
 msgid "{#selecting-range-of-objects}"
-msgstr ""
+msgstr "{#selecting-range-of-objects}"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:35
 #, python-brace-format
@@ -99,10 +103,11 @@ msgid ""
 ".mouse}-click on another to select both of them as well as all objects in "
 "between."
 msgstr ""
+"在“选择此对象与彼对象之间所有对象”的语境下，先选中一个对象，再对另一个对象执行 [left]{.kbd .mod3 .mouse} 单击，即可同时选中这两个对象及其之间的所有对象。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:40
 msgid "Time range selection"
-msgstr ""
+msgstr "时间范围选择"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:42
 #, python-brace-format
@@ -112,10 +117,11 @@ msgid ""
 "ranges and a [left]{.kbd .mod3 .mouse}-click extends a range to cover a "
 "wider area."
 msgstr ""
+"要在编辑器中选择一个时间[范围]{.dfn}，请用 [Left]{.kbd .mouse} 单击并拖动鼠标。使用 [Left]{.kbd .mod1 .mouse} 拖动可以创建其他范围，使用 [left]{.kbd .mod3 .mouse} 单击则可扩展范围以覆盖更宽的区域。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:47
 msgid "Selection Undo"
-msgstr ""
+msgstr "撤销选择"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:49
 msgid ""
@@ -124,6 +130,7 @@ msgid ""
 "the new selection is stored in an undo/redo stack. This stack is cleared "
 "each time the content of the timeline changes."
 msgstr ""
+"任意时刻所选中的对象集合（包括时间范围）统称为“选择”。每次选中或取消选中对象时，新的选择都会存入撤销/重做栈。每当时间线内容发生变化时，该栈都会被清空。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:54
 #, python-brace-format
@@ -135,15 +142,16 @@ msgid ""
 ".menu} will take the selection back to where it was before [Edit \\> Undo "
 "Selection Change]{.kbd .menu} was chosen."
 msgstr ""
+"如果精心构建的复杂选择被意外清除，可以选择 [Edit \\> Undo Selection Change]{.kbd .menu} 恢复上一次的选择。如果撤销了某次选择又想回到撤销前的状态，可以选择 [Edit \\> Redo Selection Change]{.kbd .menu}，将其恢复到执行 [Edit \\> Undo Selection Change]{.kbd .menu} 之前的状态。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:61
 msgid "Cut and Paste Operations"
-msgstr ""
+msgstr "剪切与粘贴操作"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:62
 #, python-brace-format
 msgid "{#cut-and-paste}"
-msgstr ""
+msgstr "{#cut-and-paste}"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:64
 #, python-brace-format
@@ -151,11 +159,11 @@ msgid ""
 "The [clipboard]{.dfn} is a holder for various kinds of objects (regions, "
 "control events, plugins) that is used during [cut-and-paste "
 "operations]{.dfn}."
-msgstr ""
+msgstr "[剪贴板]{.dfn}用于存放各类对象（区域、控制事件、插件），供[剪切与粘贴操作]{.dfn}使用。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:68
 msgid "Cut"
-msgstr ""
+msgstr "剪切"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:70
 #, python-brace-format
@@ -163,11 +171,11 @@ msgid ""
 "A [cut]{.dfn} operation removes selected objects and places them in the "
 "clipboard. The existing contents of the clipboard are overwritten. The "
 "default key binding is [x]{.kbd .mod1}."
-msgstr ""
+msgstr "[剪切]{.dfn}操作会移除所选对象并将其放入剪贴板，同时覆盖剪贴板中的原有内容。默认快捷键为 [x]{.kbd .mod1}。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:74
 msgid "Copy"
-msgstr ""
+msgstr "复制"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:76
 #, python-brace-format
@@ -175,11 +183,11 @@ msgid ""
 "A [copy]{.dfn} of the selected objects are placed in clipboard. There is no "
 "effect on the selected objects themselves. The existing contents of the "
 "clipboard are overwritten. The default key binding is [c]{.kbd .mod1}."
-msgstr ""
+msgstr "[复制]{.dfn}操作会将所选对象的副本放入剪贴板，不会影响所选对象本身，同时覆盖剪贴板中的原有内容。默认快捷键为 [c]{.kbd .mod1}。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:81
 msgid "Paste"
-msgstr ""
+msgstr "粘贴"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:83
 #, python-brace-format
@@ -189,15 +197,16 @@ msgid ""
 "contents of the clipboard remain unchanged---the same item can be pasted "
 "multiple times. The default key binding is [v]{.kbd .mod1}."
 msgstr ""
+"[粘贴]{.dfn}操作会将剪贴板的当前内容插入会话中，目标位置为当前的[编辑点]{.dfn}。剪贴板内容保持不变——同一内容可以多次粘贴。默认快捷键为 [v]{.kbd .mod1}。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:88
 msgid "Deleting Objects"
-msgstr ""
+msgstr "删除对象"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:89
 #, python-brace-format
 msgid "{#delete-objects}"
-msgstr ""
+msgstr "{#delete-objects}"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:91
 #, python-brace-format
@@ -205,16 +214,16 @@ msgid ""
 "Within the Editor window (and to some extent within the Mixer window too), "
 "there are several techniques for [deleting]{.dfn} objects (regions, control "
 "points, and more)."
-msgstr ""
+msgstr "在编辑器窗口中（以及某种程度上在混音器窗口中），有多种[删除]{.dfn}对象（区域、控制点等）的方法。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:95
 msgid "Using the mouse and keyboard"
-msgstr ""
+msgstr "使用鼠标和键盘"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:96
 #, python-brace-format
 msgid "{#using-mouse-keyboard}"
-msgstr ""
+msgstr "{#using-mouse-keyboard}"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:98
 #, python-brace-format
@@ -222,32 +231,32 @@ msgid ""
 "Select the object(s) to be deleted and then press the [Del]{.kbd} key. This "
 "does **not** put the deleted object(s) in the clipboard, so they cannot be "
 "pasted elsewhere."
-msgstr ""
+msgstr "选中要删除的对象，然后按 [Del]{.kbd} 键。此操作**不会**将已删除的对象放入剪贴板，因此无法在其他位置粘贴。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:102
 msgid "Using normal cut and paste shortcuts"
-msgstr ""
+msgstr "使用常规剪切和粘贴快捷键"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:103
 #, python-brace-format
 msgid "{#using-cut-paste-shortcuts}"
-msgstr ""
+msgstr "{#using-cut-paste-shortcuts}"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:105
 #, python-brace-format
 msgid ""
 "Select the object(s) and then press [x]{.kbd .mod1}. This puts the deleted "
 "object(s) in the clipboard so that they can be pasted elsewhere."
-msgstr ""
+msgstr "选中对象，然后按 [x]{.kbd .mod1}。此操作会将已删除的对象放入剪贴板，以便在其他位置粘贴。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:108
 msgid "Using just the mouse"
-msgstr ""
+msgstr "仅使用鼠标"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:109
 #, python-brace-format
 msgid "{#using-just-mouse}"
-msgstr ""
+msgstr "{#using-just-mouse}"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:111
 #, python-brace-format
@@ -256,6 +265,7 @@ msgid ""
 "Like the [Del]{.kbd} key, this does **not** put the deleted object(s) in the"
 " clipboard."
 msgstr ""
+"默认情况下，[Shift Right]{.kbd .mouse} 会删除单击到的对象。与 [Del]{.kbd} 键一样，此操作**不会**将已删除的对象放入剪贴板。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:115
 #, python-brace-format
@@ -264,15 +274,16 @@ msgid ""
 "Preferences \\> User Interaction \\> Delete using ...]{.kbd .menu}. Any "
 "modifier and mouse button combination can be used."
 msgstr ""
+"用于此操作的修饰键和鼠标按钮可以通过 [Edit \\> Preferences \\> User Interaction \\> Delete using ...]{.kbd .menu} 进行设置，可使用任意修饰键与鼠标按钮组合。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:119
 msgid "Undo/Redo for Editing"
-msgstr ""
+msgstr "编辑时的撤销/重做"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:120
 #, python-brace-format
 msgid "{#undo-redo-editing}"
-msgstr ""
+msgstr "{#undo-redo-editing}"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:122
 #, python-brace-format
@@ -282,6 +293,7 @@ msgid ""
 "arrangement of session components (regions, control points) along the "
 "timeline can be [undone]{.dfn} (and [redone]{.dfn} if necessary)."
 msgstr ""
+"编辑过程中有时会误改内容，或者后来发现某个决定不合适。所有对时间线上会话组件（区域、控制点）编排的更改都可以[撤销]{.dfn}（必要时也可[重做]{.dfn}）。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:127
 #, python-brace-format
@@ -289,7 +301,7 @@ msgid ""
 "The default keybindings are [Z]{.kbd .mod1} for Undo and [R]{.kbd .mod1} for"
 " Redo. These match the conventions of most other applications that provide "
 "undo/redo."
-msgstr ""
+msgstr "默认快捷键为 [Z]{.kbd .mod1}（撤销）和 [R]{.kbd .mod1}（重做），这与大多数提供撤销/重做功能的应用程序惯例一致。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:131
 #, python-brace-format
@@ -297,7 +309,7 @@ msgid ""
 "Changes are also saved to the [session history]{.dfn} file, so that "
 "undo/redo is possible even if the session is closed and reopened later, even"
 " if Ardour is exited in between."
-msgstr ""
+msgstr "更改还会保存到[会话历史]{.dfn}文件中，因此即使关闭并重新打开会话（甚至期间退出 Ardour），仍然可以进行撤销/重做。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:135
 #, python-brace-format
@@ -307,6 +319,7 @@ msgid ""
 "changes stored in the history file is a separate parameter, and can also be "
 "set in the same place."
 msgstr ""
+"可撤销的最大更改次数可在 [Edit \\> Preferences \\> Misc \\> Undo]{.kbd .menu} 中配置。历史文件中保存的最大更改次数是一个独立参数，也在同一位置设置。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations.md:140
 #, python-brace-format
@@ -316,3 +329,4 @@ msgid ""
 " affects the display of the editor window. Its shortcut is [Z]{.kbd .mod3}. "
 "There is also an undo for selection; see \\\"Selection Techniques\\\" above."
 msgstr ""
+"除了仅作用于时间线更改的常规撤销之外，还有一种[视图撤销]{.dfn}，它可以还原任何影响编辑器窗口显示的命令，其快捷键为 [Z]{.kbd .mod3}。此外还有选择撤销，详见上文“选择技巧”。"

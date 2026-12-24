@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/create-midi-regions.md:1
 msgid "Creating MIDI Regions"
-msgstr ""
+msgstr "创建 MIDI 区域"
 
 #: ../../../docs/source/working-with-midi/create-midi-regions.md:2
 msgid ""
@@ -30,6 +29,7 @@ msgid ""
 " way to create new MIDI regions, it is often desirable to create new MIDI "
 "regions as part of the editing and/or arranging process."
 msgstr ""
+"虽然在现有音轨上[录制 MIDI](@@midi-recording) 是创建新 MIDI 区域的常见方式，但在编辑和/或编曲过程中，也常常需要直接创建新的 MIDI 区域。"
 
 #: ../../../docs/source/working-with-midi/create-midi-regions.md:6
 #, python-brace-format
@@ -42,6 +42,7 @@ msgid ""
 "anywhere in an existing MIDI track and dragging the mouse until the region "
 "is the desired length."
 msgstr ""
+"使用鼠标创建：进入[绘制模式](@@toolbox)（按 [d]{.kbd} 键或单击绘制工具），然后在现有 MIDI 音轨的任意位置[左键]{.kbd .mouse}单击即可创建 1 小节长的区域；若需更长的区域，按住[左键]{.kbd .mouse}并拖动至所需长度。"
 
 #: ../../../docs/source/working-with-midi/create-midi-regions.md:14
 msgid ""
@@ -49,3 +50,4 @@ msgid ""
 " same as they do for MIDI regions. See [Editing Regions and "
 "Selections](@@editing-regions-and-selections) for more details."
 msgstr ""
+"创建后，所有编辑音频区域的常用方法同样适用于 MIDI 区域。详情请参阅[编辑区域与选区](@@editing-regions-and-selections)。"

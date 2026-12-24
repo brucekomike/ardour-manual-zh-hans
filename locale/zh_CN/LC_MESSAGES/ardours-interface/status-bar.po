@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,155 +21,155 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/status-bar.md:1
 msgid "Status Bar"
-msgstr ""
+msgstr "状态栏"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:2
 msgid ""
 "![The Status "
 "Bar](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/status-"
 "bar.png)"
-msgstr ""
+msgstr "![状态栏](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/status-bar.png)"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:2
 msgid "The Status Bar"
-msgstr ""
+msgstr "状态栏"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:4
 msgid ""
 "The status bar is an informative bar at the top of the window. Right "
 "clicking anywhere on the Status Bar allows to choose which of this "
 "information is displayed, through a checkbox menu, among:"
-msgstr ""
+msgstr "状态栏是窗口顶部用于显示状态信息的栏位。在状态栏任意位置右键单击，可通过复选框菜单选择显示以下哪些信息："
 
 #: ../../../docs/source/ardours-interface/status-bar.md:8
 msgid "Path to Session:"
-msgstr ""
+msgstr "Path to Session:"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:8
 msgid "the folder where the session files are"
-msgstr ""
+msgstr "会话文件所在的文件夹"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:8
 msgid "Snapshot Name and Modified Indicator:"
-msgstr ""
+msgstr "Snapshot Name and Modified Indicator:"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:8
 msgid ""
 "the name of the snapshot being worked on. If the session has been modified "
 "since last save, the name is prefixed with an asterisk (\\*)."
-msgstr ""
+msgstr "当前正在编辑的快照名称。如果会话自上次保存后有修改，名称前会加上星号（\\*）。"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:8
 msgid "Active Peak-file work:"
-msgstr ""
+msgstr "Active Peak-file work:"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:8
 msgid ""
 "*(only shows up while creating peaks)* displays the number of peak files "
 "left to create"
-msgstr ""
+msgstr "*（仅在创建峰值文件时显示）*显示剩余待创建的峰值文件数量"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:12
 #: ../../../docs/source/ardours-interface/status-bar.md:24
 msgid "File Format:"
-msgstr ""
+msgstr "File Format:"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:12
 msgid "the file format used in the session, including when recording"
-msgstr ""
+msgstr "会话（包括录音时）使用的文件格式"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:12
 #: ../../../docs/source/ardours-interface/status-bar.md:27
 msgid "Timecode Format:"
-msgstr ""
+msgstr "Timecode Format:"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:12
 msgid ""
 "is the timecode, i.e. the number of frames per second used by the session "
 "(for videos)"
-msgstr ""
+msgstr "时间码，即会话使用的每秒帧数（用于视频）"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:12
 #: ../../../docs/source/ardours-interface/status-bar.md:28
 msgid "Audio:"
-msgstr ""
+msgstr "Audio:"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:12
 msgid ""
 "gives the sample rate used in the session, and the latency computed from the"
 " buffer size"
-msgstr ""
+msgstr "显示会话使用的采样率，以及根据缓冲区大小计算出的延迟"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:12
 msgid "Disk Space:"
-msgstr ""
+msgstr "Disk Space:"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:12
 msgid ""
 "reports the remaining hard disk space as the time that can be recorded with "
 "the current session setting"
-msgstr ""
+msgstr "根据当前会话设置，将剩余硬盘空间折算为可继续录制的时长"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:12
 msgid "DSP:"
-msgstr ""
+msgstr "DSP:"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:12
 msgid ""
 "for *D*igital *S*ound *P*rocessing, shows worst case system load used by "
 "Ardour and plugins for realtime processing. The value is the percentage of "
 "*time required to process* vs. *time available to process*."
-msgstr ""
+msgstr "表示 Ardour 和插件在实时处理时的最坏情况系统负载。数值为*处理所需时间*占*可用于处理的时间*的百分比。"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:17
 msgid "Wall Clock"
-msgstr ""
+msgstr "Wall Clock"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:17
 msgid "showing the system time (especially useful in full screen mode)"
-msgstr ""
+msgstr "显示系统实际时间（在全屏模式下尤其有用）"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:17
 #: ../../../docs/source/ardours-interface/status-bar.md:29
 msgid "Log button"
-msgstr ""
+msgstr "Log button"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:17
 msgid "that indicates if Ardour has encountered any warning or error."
-msgstr ""
+msgstr "指示 Ardour 是否遇到了任何警告或错误。"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:21
 msgid ""
 "Some of these indicators also double as a shortcut to a relevant action, "
 "triggered by double clicking the info field:"
-msgstr ""
+msgstr "其中一些指示器同时也是相关操作的快捷方式，双击信息字段即可触发："
 
 #: ../../../docs/source/ardours-interface/status-bar.md:24
 msgid "Path to Session / Snapshot Name and Modified Indicator"
-msgstr ""
+msgstr "Path to Session / Snapshot Name and Modified Indicator"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:24
 msgid "opens the session path in the file explorer"
-msgstr ""
+msgstr "在文件管理器中打开会话路径"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:24
 msgid ""
 "opens the *Media* section of the [Session Properties](@@session-"
 "properties#properties-media)"
-msgstr ""
+msgstr "打开[会话属性](@@session-properties#properties-media)的 *Media* 部分"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:27
 msgid ""
 "opens the *Timecode* section of the [Session Properties](@@session-"
 "properties#properties-timecode)"
-msgstr ""
+msgstr "打开[会话属性](@@session-properties#properties-timecode)的 *Timecode* 部分"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:28
 msgid "opens the [Audio MIDI Setup](@@audio-midi-setup) window."
-msgstr ""
+msgstr "打开[音频 MIDI 设置](@@audio-midi-setup)窗口。"
 
 #: ../../../docs/source/ardours-interface/status-bar.md:29
 msgid ""
 "The log button turns yellow when a warning is shown, and red when an error "
 "occurs. Clicking the log button gives access to the log."
-msgstr ""
+msgstr "出现警告时日志按钮变为黄色，发生错误时变为红色。单击日志按钮可查看日志。"

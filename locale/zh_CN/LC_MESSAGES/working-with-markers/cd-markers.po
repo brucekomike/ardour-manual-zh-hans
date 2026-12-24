@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:1
 msgid "CD Track Markers"
-msgstr ""
+msgstr "CD 音轨标记"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:2
 #, python-brace-format
@@ -30,7 +29,7 @@ msgid ""
 "[CD Markers]{.dfn} are helpful for producing Cue sheets and TOC files that "
 "describe how tracks are laid out on a CD Audio media and how these tracks "
 "are named. These markers are displayed on the Location Markers ruler."
-msgstr ""
+msgstr "[CD 标记]{.dfn}可用于生成 CUE 表和 TOC 文件，以描述 CD 音频介质上各音轨的排列方式和命名。这些标记显示在位置标记标尺上。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:7
 #, python-brace-format
@@ -38,32 +37,32 @@ msgid ""
 "![CD "
 "markers](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cd-"
 "markers.png){alt=\"CD Markers ruler\" style=\"width:75%;\"}"
-msgstr ""
+msgstr "![CD 标记](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cd-markers.png){alt=\"CD Markers ruler\" style=\"width:75%;\"}"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:7
 msgid "CD markers"
-msgstr ""
+msgstr "CD 标记"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:10
 msgid "Creating CD Markers"
-msgstr ""
+msgstr "创建 CD 标记"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:12
 msgid ""
 "Ardour supports two types of CD markers: single and paired. Each one of them"
 " works best in a particular scenario (more on that below)."
-msgstr ""
+msgstr "Ardour 支持两种 CD 标记：单个标记和成对标记。它们各自适用于特定场景（详见下文）。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:15
 msgid "There are several ways to create a single CD marker:"
-msgstr ""
+msgstr "有多种方式可以创建单个 CD 标记："
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:17
 #, python-brace-format
 msgid ""
 "[Right]{.kbd .mouse}-clicking on the Location Markers ruler and selecting "
 "[Add \\> CD Track Marker]{.kbd .menu}."
-msgstr ""
+msgstr "在位置标记标尺上[Right]{.kbd .mouse}击并选择 [Add \\> CD Track Marker]{.kbd .menu}。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:19
 #, python-brace-format
@@ -72,11 +71,11 @@ msgid ""
 "clicking the [New Marker]{.kbd} button at the bottom of the [Ranges & "
 "Marks]{.kbd .window} sidebar, then enabling the [CD]{.kbd .option} checkbox "
 "for the newly created marker will effectively create a new CD marker."
-msgstr ""
+msgstr "任何已有的位置标记都可以转换为 CD 标记。因此，单击 [Ranges & Marks]{.kbd .window} 侧边栏底部的 [New Marker]{.kbd} 按钮，然后为新建标记勾选 [CD]{.kbd .option} 复选框，即可创建一个新的 CD 标记。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:25
 msgid "There are also several ways to create paired CD markers:"
-msgstr ""
+msgstr "也有多种方式可以创建成对 CD 标记："
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:27
 #, python-brace-format
@@ -86,7 +85,7 @@ msgid ""
 "range. Releasing the mouse button will create a pair of CD markers named "
 "\\'CD*N*\\' where N is a number that starts at 1 and is incremented by 1 "
 "(e.g. CD2, CD3 etc.) for every next pair of CD marker ranges."
-msgstr ""
+msgstr "在 CD 标记标尺上按住 [Left]{.kbd .mouse .mod1} 并拖动，会显示一个红色填充的预览区域，表示将要创建的 CD 标记范围。松开鼠标按钮后，将创建一对名为 \\'CD*N*\\' 的 CD 标记，其中 N 从 1 开始，每新建一对 CD 标记范围递增 1（例如 CD2、CD3 等）。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:33
 #, python-brace-format
@@ -94,23 +93,23 @@ msgid ""
 "Creating a new pair of [range markers](@@creating-range-markers) in any "
 "supported way, then enabling the [CD]{.kbd .option} checkbox for the newly "
 "created range markers."
-msgstr ""
+msgstr "使用任意支持的方式创建一对新的[范围标记](@@creating-range-markers)，然后为新创建的范围标记勾选 [CD]{.kbd .option} 复选框。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:37
 msgid "Choosing Between Single and Paired Markers"
-msgstr ""
+msgstr "选择单个标记还是成对标记"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:38
 #, python-brace-format
 msgid "{#single-vs-paired-markers}"
-msgstr ""
+msgstr "{#single-vs-paired-markers}"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:40
 msgid ""
 "Single and paired CD markers both target dedicated use cases, which has a "
 "lot to do with how tracks are laid in the Ardour session and how cue sheets "
 "work."
-msgstr ""
+msgstr "单个 CD 标记和成对 CD 标记各有其适用场景，这与 Ardour 会话中音轨的排列方式以及 CUE 表的工作方式密切相关。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:44
 msgid ""
@@ -119,7 +118,7 @@ msgid ""
 "of each song (the \\'INDEX 01\\' section), and the TOC file will contain "
 "ranges that last from the beginning of one song to the beginning of the next"
 " song."
-msgstr ""
+msgstr "当每首歌曲紧接上一首结束立即开始时，最适合使用单个标记。此时 CUE 表只引用每首歌曲的起始位置（即 \\'INDEX 01\\' 部分），而 TOC 文件包含从一首歌曲开始到下一首歌曲开始之间的范围。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:50
 msgid ""
@@ -130,16 +129,16 @@ msgid ""
 "tell CD authoring software which parts of the audio file to exclude from "
 "burning to a CD. The TOC file will create ranges exactly as defined by "
 "paired CD markers."
-msgstr ""
+msgstr "成对标记定义一个包含整首歌曲的*范围*。当会话中歌曲之间存在间隔时，这种方式最为适用。此时，对于每首歌曲，CUE 表还会包含 \\'INDEX 00\\' 部分，用于引用前导间隔 ——即歌曲之间的静音间隔——的起始位置。这会告知 CD 制作软件在刻录时应排除音频文件中的哪些部分。TOC 文件将完全按照成对 CD 标记所定义的范围生成条目。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:58
 msgid "Editing CD Markers"
-msgstr ""
+msgstr "编辑 CD 标记"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:60
 msgid ""
 "There are several ways to rename CD markers (both single and paired ones):"
-msgstr ""
+msgstr "有多种方式可以重命名 CD 标记（单个和成对均可）："
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:63
 #, python-brace-format
@@ -148,14 +147,14 @@ msgid ""
 "[Rename...]{.kbd .menu} (single markers) or the [Rename Range]{.kbd .menu} "
 "(paired markers) menu item brings up the dialog where the name can be "
 "changed."
-msgstr ""
+msgstr "双击标记，或右键单击标记并选择 [Rename...]{.kbd .menu}（单个标记）或 [Rename Range]{.kbd .menu}（成对标记）菜单项，都会弹出用于更改名称的对话框。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:67
 #, python-brace-format
 msgid ""
 "The name can also be changed in the [Ranges & Marks]{.kbd .window} sidebar "
 "by replacing the existing one and pressing the [Enter]{.kbd} key."
-msgstr ""
+msgstr "也可以在 [Ranges & Marks]{.kbd .window} 侧边栏中替换现有名称并按 [Enter]{.kbd} 键进行修改。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:71
 msgid ""
@@ -163,7 +162,7 @@ msgid ""
 "equipment capable of displaying individual track names. Other disc metadata,"
 " such as band name, year, total count of tracks etc. is defined in the [Edit"
 " Session Metadata](@@metadata) dialog."
-msgstr ""
+msgstr "CD 标记名称主要用于在支持显示各音轨名称的软件和设备中显示音轨名。其他光盘元数据（如乐队名称、年份、总音轨数等）在[编辑会话元数据](@@metadata)对话框中定义。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:76
 #, python-brace-format
@@ -171,39 +170,39 @@ msgid ""
 "There are additional fields for CD markers only available for editing in the"
 " [Ranges & Marks]{.kbd .window} sidebar. All this extra information is "
 "written only into CUE and TOC files for CD authoring software."
-msgstr ""
+msgstr "CD 标记还有一些附加字段只能在 [Ranges & Marks]{.kbd .window} 侧边栏中编辑。这些附加信息仅写入供 CD 制作软件使用的 CUE 和 TOC 文件中。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:80
 msgid "ISRC"
-msgstr ""
+msgstr "ISRC"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:80
 msgid ""
 "The International Standard Recording Code, or [ISRC](https://usisrc.org/), "
 "is a unique recording ID issued by Recording Industry Association of "
 "America, Inc. for each track separately."
-msgstr ""
+msgstr "国际标准录音制品编码（[ISRC](https://usisrc.org/)）是由美国唱片业协会（RIAA）为每条音轨单独分配的唯一录音标识。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:82
 msgid "Performer"
-msgstr ""
+msgstr "表演者"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:82
 msgid ""
 "A band, an orchestra, or an individual musician who performed on the track."
-msgstr ""
+msgstr "演奏该音轨的乐队、管弦乐队或音乐家个人。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:82
 msgid "Composer"
-msgstr ""
+msgstr "作曲者"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:82
 msgid "The composer who has authorship over the music in the track."
-msgstr ""
+msgstr "该音轨音乐作品的作曲者。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:82
 msgid "SCMS"
-msgstr ""
+msgstr "SCMS"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:82
 msgid ""
@@ -211,11 +210,11 @@ msgid ""
 "protection scheme that targets the use of digital audio tape (DAT) and "
 "allows the first generation of copies of the original track while preventing"
 " the second generation of copies (copies of copies)."
-msgstr ""
+msgstr "启用串行复制管理系统（SCMS），这是一种针对数字音频磁带（DAT）的复制保护机制，允许对原始音轨进行第一代复制，但阻止第二代复制（即复制副本）。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:82
 msgid "Pre-Emphasis"
-msgstr ""
+msgstr "预加重"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:82
 msgid ""
@@ -228,37 +227,37 @@ msgid ""
 "\\\"weaker\\\" frequencies, as well as write a pre-emphasis flag to the "
 "subcode stored alongside audio data so that playback software or equipment "
 "capable of de-emphasizing would process the data accordingly."
-msgstr ""
+msgstr "用于兼容较老的 CD 播放设备，这类设备使用 14 位转换器（处理 16 位数据）和噪声较大的滤波器来滤除高于 22050 Hz（奈奎斯特频率）的频率。如果不作专门处理，使用此类设备会产生在高频段尤为明显的噪声。预加重标志会告知 CD 制作软件执行两项操作：应用均衡曲线来提升较高、较“弱”的频率，并将预加重标志写入随音频数据存储的子码中，以便支持去加重的播放软件或设备对数据进行相应处理。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:88
 msgid "Removing CD Markers"
-msgstr ""
+msgstr "移除 CD 标记"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:90
 msgid "CD markers can be deleted in several ways:"
-msgstr ""
+msgstr "有多种方式可以删除 CD 标记："
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:92
 #, python-brace-format
 msgid "By clicking a marker and pressing the [Del]{.kbd} key."
-msgstr ""
+msgstr "单击标记并按 [Del]{.kbd} 键。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:93
 #, python-brace-format
 msgid ""
 "By right-clicking on a markers and selecting [Remove]{.kbd .menu} (single "
 "marker) or [Remove Range]{.kbd .menu} (paired marker)."
-msgstr ""
+msgstr "右键单击标记并选择 [Remove]{.kbd .menu}（单个标记）或 [Remove Range]{.kbd .menu}（成对标记）。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:95
 #, python-brace-format
 msgid ""
 "By clicking the markers\\' [x]{.kbd} button in the *Ranges & Marks* sidebar."
-msgstr ""
+msgstr "在*范围与标记*侧边栏中单击标记对应的 [x]{.kbd} 按钮。"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:98
 msgid "More Options"
-msgstr ""
+msgstr "更多选项"
 
 #: ../../../docs/source/working-with-markers/cd-markers.md:100
 #, python-brace-format
@@ -266,4 +265,4 @@ msgid ""
 "The [right]{.kbd .mouse}-click menu for single and paired CD markers "
 "replicates that of [location markers](@@creating-location-markers) and "
 "[range markers](@@creating-range-markers) respectively."
-msgstr ""
+msgstr "单个和成对 CD 标记的 [right]{.kbd .mouse} 键菜单分别与[位置标记](@@creating-location-markers)和[范围标记](@@creating-range-markers)相同。"

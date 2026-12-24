@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,24 +21,24 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:1
 msgid "Transport Clocks"
-msgstr ""
+msgstr "走带时钟"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:2
 msgid ""
 "![The transport clocks in "
 "Ardour](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/new_main_clocks.png)"
-msgstr ""
+msgstr "![Ardour 中的走带时钟](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/new_main_clocks.png)"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:2
 msgid "The transport clocks in Ardour"
-msgstr ""
+msgstr "Ardour 中的走带时钟"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:4
 #, python-brace-format
 msgid ""
 "[Clocks]{.dfn} in Ardour are used to display time values precisely. In many "
 "cases, they are also one way to edit (change) time values."
-msgstr ""
+msgstr "Ardour 中的[时钟]{.dfn}用于精确显示时间值。在许多情况下，它们也是编辑（修改）时间值的一种方式。"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:7
 #, python-brace-format
@@ -50,7 +49,7 @@ msgid ""
 "[transport clocks]{.dfn}; the left one is the [primary transport "
 "clock]{.dfn} (always showing the playhead position) and the right one is the"
 " [secondary transport clock]{.dfn}."
-msgstr ""
+msgstr "编辑器窗口的走带栏默认有两个时钟，用于显示播放头的当前位置以及与走带控制和时间线相关的附加信息。它们被称为[走带时钟]{.dfn}：左侧为[主走带时钟]{.dfn}（始终显示播放头位置），右侧为[副走带时钟]{.dfn}。"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:14
 #, python-brace-format
@@ -61,7 +60,7 @@ msgid ""
 "secondary transport clock can nevertheless be hidden in the "
 "[Preferences](@@preferences#preferences-appearance-toolbar), at [Appearance "
 "\\> Toolbar \\> Display Secondary Clock]{.kbd .menu}."
-msgstr ""
+msgstr "拥有两个走带时钟可以无需更改设置就能同时以两种时间单位查看播放头位置。例如，可以同时以时间码单位和 BBT 时间查看播放头位置。不过也可以在[首选项](@@preferences#preferences-appearance-toolbar)中的 [Appearance \\> Toolbar \\> Display Secondary Clock]{.kbd .menu} 处隐藏副走带时钟。"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:21
 msgid ""
@@ -69,117 +68,117 @@ msgid ""
 "to [Editing Clocks](@@editing-clocks) to learn how. Editing the time in the "
 "transport clocks will reposition the playhead in the same way that various "
 "other editing operations will."
-msgstr ""
+msgstr "Ardour 中的所有时钟都共享同样强大的时间编辑方式。请参阅[编辑时钟](@@editing-clocks)了解具体方法。编辑走带时钟中的时间会重新定位播放头，效果与各种其他编辑操作相同。"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:26
 msgid "The transport clocks have special attributes due to their function:"
-msgstr ""
+msgstr "由于功能定位，走带时钟具有一些特殊属性："
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:28
 msgid "Information panel"
-msgstr ""
+msgstr "信息面板"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:30
 msgid ""
 "Under each clock is an information panel, that offers information about the "
 "current [clock mode](@@editing-clocks#clock-modes):"
-msgstr ""
+msgstr "每个时钟下方都有一个信息面板，显示有关当前[时钟模式](@@editing-clocks#clock-modes)的信息："
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:33
 msgid "Mode"
-msgstr ""
+msgstr "模式"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:33
 msgid "Information"
-msgstr ""
+msgstr "信息"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:33
 msgid "Timecode / Minutes:Second / Seconds"
-msgstr ""
+msgstr "Timecode / Minutes:Second / Seconds"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:33
 #, python-brace-format
 msgid ""
 "Source of Timecode (`INT`{.sample} means that Ardour is its own timecode "
 "source)"
-msgstr ""
+msgstr "时间码来源（`INT`{.sample} 表示 Ardour 使用自身作为时间码来源）"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:35
 msgid "Bars:Beats"
-msgstr ""
+msgstr "Bars:Beats"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:35
 msgid ""
 "Current tempo and current time signature. Clicking one of this button allows"
 " changing the value."
-msgstr ""
+msgstr "当前速度和当前拍号。单击其中任一按钮可修改对应数值。"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:35
 msgid "Samples"
-msgstr ""
+msgstr "Samples"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:35
 #, python-brace-format
 msgid ""
 "Sample rate (`SR`{.sample}) and pull-up/down, as defined in the [session "
 "properties](@@session-properties#properties-timecode)."
-msgstr ""
+msgstr "采样率（`SR`{.sample}）及上拉/下拉（pull-up/down）设置，定义于[会话属性](@@session-properties#properties-timecode)中。"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:39
 msgid "Time origin"
-msgstr ""
+msgstr "时间原点"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:41
 #, python-brace-format
 msgid ""
 "In the [Right]{.kbd .mouse}-click menu, it is possible to change the time "
 "origin, i.e. the zero-point in time, amongst :"
-msgstr ""
+msgstr "在 [Right]{.kbd .mouse}击菜单中，可以更改时间原点（即时间的零点），可选："
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:44
 #, python-brace-format
 msgid "[Display absolute time]{.dfn}"
-msgstr ""
+msgstr "[Display absolute time]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:44
 msgid ""
 "The zero point is the absolute start of the timeline (ignoring the session "
 "start and any timecode offsets)."
-msgstr ""
+msgstr "零点为时间线的绝对起始位置（忽略会话开始标记和任何时间码偏移）。"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:44
 #, python-brace-format
 msgid "[Display delta to edit cursor]{.dfn}"
-msgstr ""
+msgstr "[Display delta to edit cursor]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:44
 msgid ""
 "The zero point is the Edit Point as chosen from the [Edit Point "
 "selector](@@edit-point-control), e.g. a selected marker."
-msgstr ""
+msgstr "零点为在[编辑点选择器](@@edit-point-control)中选定的编辑点，例如某个选中的标记。"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:47
 #, python-brace-format
 msgid "[Display delta to origin marker]{.dfn}"
-msgstr ""
+msgstr "[Display delta to origin marker]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:47
 msgid "The zero point is the *start* marker of the session."
-msgstr ""
+msgstr "零点为会话的 *start* 标记。"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:50
 msgid ""
 "The transport clock may display a positive or negative value depending on "
 "the temporal order of the chosen zero value and the playhead."
-msgstr ""
+msgstr "根据所选零点与播放头的时间先后顺序，走带时钟可能显示正值或负值。"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:52
 msgid ""
 "The clocks will use a different color when in *delta to edit* or *delta to "
 "origin* mode to avoid confusion."
-msgstr ""
+msgstr "处于 *delta to edit* 或 *delta to origin* 模式时，时钟会使用不同颜色以避免混淆。"
 
 #: ../../../docs/source/ardours-interface/using-ardour-clock-displays.md:54
 msgid ""
 "Also, when in the two later modes, the value of the clock can not be edited."
-msgstr ""
+msgstr "此外，处于后两种模式时，时钟数值无法编辑。"

@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,101 +21,101 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:1
 msgid "The Regions List"
-msgstr ""
+msgstr "区域列表"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:2
 msgid ""
 "The Regions list shows all the regions in the session, with infos about them"
 " in a tabular form. Any column caption can be clicked to sort the list "
 "according to the clicked value:"
-msgstr ""
+msgstr "区域列表以表格形式显示会话中的所有区域及其信息。单击任意列标题即可按该列值对列表排序："
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
 msgid "Name"
-msgstr ""
+msgstr "Name"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
 msgid "The name of the region, can be modified by double-clicking it"
-msgstr ""
+msgstr "区域的名称，双击即可修改"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
 msgid "\\# Ch"
-msgstr ""
+msgstr "\\# Ch"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
 msgid "Number of channels for an audio region (0 for MIDI)"
-msgstr ""
+msgstr "音频区域的声道数（MIDI 为 0）"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
 msgid "Tags"
-msgstr ""
+msgstr "Tags"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
 msgid "User-added tag text, can be modified by double clicking it"
-msgstr ""
+msgstr "用户添加的标签文本，双击即可修改"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
 msgid "Start"
-msgstr ""
+msgstr "Start"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
 msgid "position of the start of the region on the global timeline"
-msgstr ""
+msgstr "区域起始点在全局时间线上的位置"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
 msgid "Length"
-msgstr ""
+msgstr "Length"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:6
 msgid "duration of the region"
-msgstr ""
+msgstr "区域的时长"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:14
 msgid ""
 "The time format used for *Start* and *Length* follows the [Primary "
 "Clock](@@editing-clocks) one."
-msgstr ""
+msgstr "*Start* 和 *Length* 使用的时间格式遵循[主时钟](@@editing-clocks)的设置。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:17
 msgid ""
 "At the right of the list are three columns of flags that can be altered:"
-msgstr ""
+msgstr "列表右侧有三列可修改的标志："
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:19
 msgid "□ L"
-msgstr ""
+msgstr "□ L"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:19
 msgid "whether the region position is locked, so that it cannot be moved."
-msgstr ""
+msgstr "区域位置是否已锁定，锁定后无法移动。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:19
 msgid "□ M"
-msgstr ""
+msgstr "□ M"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:19
 msgid "whether the region is muted, so that it will not be heard."
-msgstr ""
+msgstr "区域是否已静音，静音后不会发声。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:19
 msgid "□ O"
-msgstr ""
+msgstr "□ O"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:19
 msgid ""
 "whether the region is opaque; opaque regions 'block' regions below them from"
 " being heard, whereas 'transparent' regions have their contents mixed with "
 "whatever is underneath."
-msgstr ""
+msgstr "区域是否不透明；不透明区域会“遮挡”其下方的区域使其无法被听到，而“透明”区域的内容会与下方的区域混合。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:25
 msgid ""
 "Hovering the mouse pointer over a column heading shows a tool-tip which can "
 "be handy to remember what the columns are for."
-msgstr ""
+msgstr "将鼠标指针悬停在列标题上会显示工具提示，便于记住各列的用途。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/region-list.md:28
 msgid ""
 "A handy feature of the region list is that its regions can be dragged and "
 "dropped into a suitable track in the session."
-msgstr ""
+msgstr "区域列表的一个实用功能是，可以直接将其中的区域拖放到会话中合适的音轨上。"

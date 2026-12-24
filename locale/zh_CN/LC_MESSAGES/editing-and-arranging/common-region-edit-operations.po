@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:1
 msgid "Common Region Edit Operations"
-msgstr ""
+msgstr "常用区域编辑操作"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:2
 #, python-brace-format
@@ -33,159 +33,161 @@ msgid ""
 "Workstation\"}s), some of these operations will be critical while others are"
 " used only rarely."
 msgstr ""
+"本节介绍一组在会话工作中经常会用到的[区域编辑操作]{.dfn}。根据工作习惯（以及使用其他 [DAW]{.abbr title=\"Digital Audio Workstation\"} 的经验），其中某些操作会至关重要，而另一些可能很少用到。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:8
 msgid ""
 "All of these operations can be carried out from the keyboard (see [Default "
 "Keyboard Shortcuts](@@default-shortcuts) for a list). Equivalent operations "
 "can be performed with the mouse in most cases."
-msgstr ""
+msgstr "所有这些操作都可以通过键盘执行（列表见[默认键盘快捷键](@@default-shortcuts)）。大多数情况下也可以用鼠标完成等效操作。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:12
 msgid ""
 "Some of these operations make use of [the edit point/range](@@edit-point-"
 "control) and [affect specific regions](@@which-regions-are-affected)."
 msgstr ""
+"其中部分操作会使用[编辑点/范围](@@edit-point-control)，并[作用于特定区域](@@which-regions-are-affected)。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 #, python-brace-format
 msgid "[Spot (Align)]{.kbd .menu}"
-msgstr ""
+msgstr "[Spot (Align)]{.kbd .menu}"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 msgid "Move selected regions to the edit point."
-msgstr ""
+msgstr "将所选区域移动到编辑点。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 #, python-brace-format
 msgid "[Split]{.kbd .menu}"
-msgstr ""
+msgstr "[Split]{.kbd .menu}"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 msgid "Split selected regions at the edit point."
-msgstr ""
+msgstr "在编辑点处分割所选区域。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 #, python-brace-format
 msgid "[Trim Start]{.kbd .menu}"
-msgstr ""
+msgstr "[Trim Start]{.kbd .menu}"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 msgid ""
 "Adjust the start of selected regions to the edit point (or as close as "
 "possible)."
-msgstr ""
+msgstr "将所选区域的起点调整到编辑点（或尽量靠近编辑点）。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 #, python-brace-format
 msgid "[Trim End]{.kbd .menu}"
-msgstr ""
+msgstr "[Trim End]{.kbd .menu}"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 msgid ""
 "Adjust the end of selected regions to the edit point (or as close as "
 "possible)."
-msgstr ""
+msgstr "将所选区域的终点调整到编辑点（或尽量靠近编辑点）。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 #, python-brace-format
 msgid "[Duplicate]{.kbd .menu}"
-msgstr ""
+msgstr "[Duplicate]{.kbd .menu}"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 msgid ""
 "Make a copy of each selected region and position it immediately after the "
 "original."
-msgstr ""
+msgstr "为每个所选区域创建一个副本，并将其紧接在原区域之后放置。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 #, python-brace-format
 msgid "[Crop]{.kbd .menu}"
-msgstr ""
+msgstr "[Crop]{.kbd .menu}"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 msgid "Truncate selected regions to the edit range."
-msgstr ""
+msgstr "将所选区域截断至编辑范围。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 #, python-brace-format
 msgid "[Separate]{.kbd .menu}"
-msgstr ""
+msgstr "[Separate]{.kbd .menu}"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 msgid "Split selected regions at both ends of the edit range."
-msgstr ""
+msgstr "在编辑范围的两端分割所选区域。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 #, python-brace-format
 msgid "[Set Fade In]{.kbd .menu}"
-msgstr ""
+msgstr "[Set Fade In]{.kbd .menu}"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 msgid "Adjust selected audio regions\\' fade in to end at the edit point."
-msgstr ""
+msgstr "将所选音频区域的淡入终点调整至编辑点。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 #, python-brace-format
 msgid "[Set Fade Out]{.kbd .menu}"
-msgstr ""
+msgstr "[Set Fade Out]{.kbd .menu}"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 msgid "Adjust selected audio regions\\' fade out to end at the edit point."
-msgstr ""
+msgstr "将所选音频区域的淡出终点调整至编辑点。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 #, python-brace-format
 msgid "[Toggle Fade In]{.kbd .menu}"
-msgstr ""
+msgstr "[Toggle Fade In]{.kbd .menu}"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 msgid "Turn selected audio regions\\' fade in on or off."
-msgstr ""
+msgstr "开关所选音频区域的淡入。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 #, python-brace-format
 msgid "[Toggle Fade Out]{.kbd .menu}"
-msgstr ""
+msgstr "[Toggle Fade Out]{.kbd .menu}"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 msgid "Turn selected audio regions\\' fade out on or off."
-msgstr ""
+msgstr "开关所选音频区域的淡出。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 #, python-brace-format
 msgid "[Play Region]{.kbd .menu}"
-msgstr ""
+msgstr "[Play Region]{.kbd .menu}"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 msgid "Play session from the start of the earliest selected region."
-msgstr ""
+msgstr "从最早的所选区域起点开始播放会话。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 #, python-brace-format
 msgid "[Zoom To Region]{.kbd .menu}"
-msgstr ""
+msgstr "[Zoom To Region]{.kbd .menu}"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 msgid ""
 "Zoom horizontally so that the selected regions span the editor track view."
-msgstr ""
+msgstr "水平缩放，使所选区域刚好跨越编辑器音轨视图。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 #, python-brace-format
 msgid "[Set Sync Point]{.kbd .menu}"
-msgstr ""
+msgstr "[Set Sync Point]{.kbd .menu}"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 msgid "Set the sync point of all selected regions to the edit point."
-msgstr ""
+msgstr "将所有所选区域的同步点设为编辑点。"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 #, python-brace-format
 msgid "[Insert]{.kbd .menu}"
-msgstr ""
+msgstr "[Insert]{.kbd .menu}"
 
 #: ../../../docs/source/editing-and-arranging/common-region-edit-operations.md:16
 msgid ""
 "Inserts the currently selected regions in the Region List at the edit point."
-msgstr ""
+msgstr "将区域列表中当前选中的区域插入到编辑点处。"

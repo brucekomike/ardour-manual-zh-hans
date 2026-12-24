@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:1
 msgid "Plugin Manager"
-msgstr ""
+msgstr "插件管理器"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:2
 #, python-brace-format
@@ -31,11 +30,11 @@ msgid ""
 "operations on plugins and is the primary troubleshooting tool when something"
 " goes wrong with plugins. It works on both plugin files and the plugins "
 "index."
-msgstr ""
+msgstr "[插件管理器]{.dfn}为各种插件操作提供了便捷界面，也是插件出现问题时的主要排障工具。它同时作用于插件文件和插件索引。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:13
 msgid "What is a plugins index?"
-msgstr ""
+msgstr "什么是插件索引？"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:15
 msgid ""
@@ -46,6 +45,7 @@ msgid ""
 "Ardour reads the list of available plugins from that index and displays them"
 " for you to pick."
 msgstr ""
+"每种插件类型（如 VST3 或 AU）都有预配置的存放路径。每次启动 Ardour 时，它会重新扫描这些路径中的插件并重建索引——即一份可用插件清单。每当打开[插件选择器](@@plugin-selector)对话框时，Ardour 都会从该索引中读取可用插件列表供你选择。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:22
 msgid ""
@@ -56,6 +56,7 @@ msgid ""
 "and the Plugin Manager helps reviewing the general state of affairs with "
 "plugins."
 msgstr ""
+"重新扫描路径非常重要，因为磁盘上的插件经常会发生变化（例如安装了新版本）或被移除（不再需要某插件），有时也可能因硬件故障而损坏。建立索引有助于及早发现问题，而插件管理器则便于查看所有插件的整体状态。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:29
 #, python-brace-format
@@ -64,167 +65,168 @@ msgid ""
 "startup unconditionally. You can disable the scanning of VST2, VST3, and AU "
 "plugins entirely in the [Preferences]{.kbd .menu} dialog."
 msgstr ""
+"Ardour 对 LV2 插件的处理略有不同：启动时会无条件扫描它们。你可以在[首选项](@@preferences)对话框中完全禁用 VST2、VST3 和 AU 插件的扫描。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:33
 msgid "Plugins info"
-msgstr ""
+msgstr "插件信息"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:35
 msgid ""
 "The main part of the Plugin Manager window is the table where all plugins "
 "known to Ardour are listed. You can use it to both view information about a "
 "plugin and control some of its aspects:"
-msgstr ""
+msgstr "插件管理器窗口的主体是一张列出 Ardour 已知全部插件的表格，既可用于查看插件信息，也可控制其部分属性："
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid "Status"
-msgstr ""
+msgstr "状态"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid ""
 "Ardour will displays the status of every plug-in file. See below for more "
 "information"
-msgstr ""
+msgstr "Ardour 会显示每个插件文件的状态。详情见下文。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid "Ign"
-msgstr ""
+msgstr "忽略"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid "Do not load this plugin file at all"
-msgstr ""
+msgstr "完全不载入此插件文件"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid "Fav"
-msgstr ""
+msgstr "收藏"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid "Set or unset the Favorite status for a plugin"
-msgstr ""
+msgstr "设置或取消插件的收藏状态"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid "Hide"
-msgstr ""
+msgstr "隐藏"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid "Load this plugin file, but do not show it in the Plugin Selector"
-msgstr ""
+msgstr "载入此插件文件，但不在插件选择器中显示"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid "Type"
-msgstr ""
+msgstr "类型"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid ""
 "The name of the API this plugin has been built with: VST2, VST3, AU, LADSPA,"
 " LV2"
-msgstr ""
+msgstr "该插件所采用的 API 名称：VST2、VST3、AU、LADSPA、LV2"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid "File/ID"
-msgstr ""
+msgstr "文件/ID"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid ""
 "Displays the file name for LADSPA, VST2, and VST3, as well as the ID for LV2"
 " and AU"
-msgstr ""
+msgstr "对于 LADSPA、VST2 和 VST3 显示文件名，对于 LV2 和 AU 显示 ID"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid "Name"
-msgstr ""
+msgstr "名称"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid "User-visible name of the plugin"
-msgstr ""
+msgstr "面向用户显示的插件名称"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid "Creator"
-msgstr ""
+msgstr "创建者"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid "Developer of team of developers who created the plugin"
-msgstr ""
+msgstr "创建该插件的开发者或开发团队"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid "Tags"
-msgstr ""
+msgstr "标签"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:39
 msgid ""
 "Metadata that classifies the plugin by type, e.g. \\'instrument|synth\\' or "
 "\\'analyzer\\'"
-msgstr ""
+msgstr "按类型对插件进行分类的元数据，例如 \\'instrument|synth\\' 或 \\'analyzer\\'"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:51
 msgid "The Status field specifically has the following options:"
-msgstr ""
+msgstr "Status（状态）字段具体包含以下取值："
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:53
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:53
 msgid ""
 "The plugin file has loaded without any issues and the information in the "
 "cache about it is up to date"
-msgstr ""
+msgstr "插件文件已正常载入，且缓存中的信息已是最新。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:53
 msgid "New"
-msgstr ""
+msgstr "新增"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:53
 msgid ""
 "The plugin file has just been discovered and successfully loaded for the "
 "first time"
-msgstr ""
+msgstr "插件文件刚被发现并首次成功载入。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:53
 msgid "Updated"
-msgstr ""
+msgstr "已更新"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:53
 msgid ""
 "The plugin file changed on the disk, the plugin cache has been updated "
 "accordingly, the plugin file loaded successfully"
-msgstr ""
+msgstr "磁盘上的插件文件已变更，缓存已相应更新，插件文件已成功载入。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:53
 msgid "Concealed"
-msgstr ""
+msgstr "已隐藏（Concealed）"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:53
 msgid ""
 "A VST2 plugin will be hidden from Plugin Selector, if a corresponding VST3 "
 "plugin exists. The same applies to LV1 (LADSPA) and LV2"
-msgstr ""
+msgstr "如果存在对应的 VST3 插件，VST2 插件会在插件选择器中自动隐藏；LV1（LADSPA）和 LV2 之间也是如此。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:53
 msgid "Error"
-msgstr ""
+msgstr "错误"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:53
 msgid "There was a problem loading the plugin file"
-msgstr ""
+msgstr "载入插件文件时出现问题。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:53
 msgid "Stale"
-msgstr ""
+msgstr "过期"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:53
 msgid "A plugin changed on the disk but hasn\\'t been re-scanned by Ardour yet"
-msgstr ""
+msgstr "磁盘上的插件已变更，但 Ardour 尚未重新扫描。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:53
 msgid "Incompatible"
-msgstr ""
+msgstr "不兼容"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:53
 msgid ""
 "Scan the plugin failed. Typical reasons are 32/64-bit mismatch, attempt to "
 "load a .dll on Linux or a .dylib on Windows"
-msgstr ""
+msgstr "插件扫描失败。常见原因包括 32/64 位不匹配、在 Linux 上尝试载入 .dll 或在 Windows 上尝试载入 .dylib。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:63
 #, python-brace-format
@@ -234,89 +236,90 @@ msgid ""
 "are available through Ardour in total, how many failed to load, and how many"
 " are missing."
 msgstr ""
+"侧边栏中的 [Plugin Count]{.kbd .menu} 区域提供了可用插件的基本统计信息：每种受支持类型的可用插件总数、载入失败的数量以及缺失的数量。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:68
 msgid "Searching"
-msgstr ""
+msgstr "搜索"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:70
 msgid ""
 "You can search for a specific plugin or a group of plugins. Simply place the"
 " cursor inside the input text box in the upper left corner and type. Ardour "
 "will search in the index"
-msgstr ""
+msgstr "你可以搜索特定插件或一组插件：只需将光标放入左上角的文本框并输入关键词，Ardour 就会在索引中搜索。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:74
 msgid ""
 "By default, Ardour will search through plugin names, makers, and file names."
 " Additionally, you can search through Type, Tags, and Paths."
-msgstr ""
+msgstr "默认情况下，Ardour 会搜索插件名称、厂商和文件名；此外还可以搜索 Type（类型）、Tags（标签）和 Paths（路径）。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:77
 msgid "Scan actions"
-msgstr ""
+msgstr "扫描操作"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:79
 msgid ""
 "This section of the sidebar contains commands that operate on the plugins "
 "index."
-msgstr ""
+msgstr "侧边栏的此区域包含用于操作插件索引的命令。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:82
 msgid "Discover New/Updated"
-msgstr ""
+msgstr "发现新增/已更新插件"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:82
 msgid ""
 "This will run a full scan on all known paths to plugin of all supported "
 "types"
-msgstr ""
+msgstr "对所有受支持插件类型的全部已知路径执行完整扫描。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:82
 msgid "Update Index Only"
-msgstr ""
+msgstr "仅更新索引"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:82
 msgid "This will check which plugins were updated without scanning them"
-msgstr ""
+msgstr "仅检查哪些插件已更新，而不重新扫描它们。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:82
 msgid "Re-scan Selected"
-msgstr ""
+msgstr "重新扫描所选插件"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:82
 msgid "This will re-scan plugin files selected in the main part of the window"
-msgstr ""
+msgstr "重新扫描在窗口主列表中选中的插件文件。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:82
 msgid "Re-scan Faulty"
-msgstr ""
+msgstr "重新扫描出错插件"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:82
 msgid "This will only re-scan plugins that previously failed to load"
-msgstr ""
+msgstr "仅重新扫描之前载入失败的插件。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:82
 msgid "Re-scan All"
-msgstr ""
+msgstr "重新扫描全部插件"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:82
 msgid "This will re-scan all currently known plugins"
-msgstr ""
+msgstr "重新扫描当前已知的全部插件。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:82
 msgid "Clear Staled Scan Log"
-msgstr ""
+msgstr "清除过期扫描日志"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:82
 msgid ""
 "This will remove all entries from the index on plugins that changed on the "
 "disk but haven\\'t been re-scanned"
-msgstr ""
+msgstr "从索引中移除磁盘上已变更但尚未重新扫描的所有插件条目。"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:91
 msgid "Preferences"
-msgstr ""
+msgstr "首选项"
 
 #: ../../../docs/source/working-with-plugins/plugin-manager.md:93
 #, python-brace-format
@@ -326,3 +329,4 @@ msgid ""
 "[Plugins]{.kbd .menu} page where you can set various options for scanning "
 "plugins and controlling their default behavior."
 msgstr ""
+"侧边栏的此区域允许设置 VST2 和 VST3 插件的路径，以及快速打开[首选项](@@preferences)对话框的 [Plugins]{.kbd .menu} 页面，用于配置扫描插件和控制其默认行为的各项选项。"

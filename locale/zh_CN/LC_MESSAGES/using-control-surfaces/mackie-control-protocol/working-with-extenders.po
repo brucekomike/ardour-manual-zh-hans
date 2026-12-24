@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/working-with-extenders.md:1
 msgid "Working With Extenders"
-msgstr ""
+msgstr "使用扩展器"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/working-with-extenders.md:2
 msgid ""
@@ -40,32 +40,39 @@ msgid ""
 "are expected to be used in as the position of the master device is specified"
 " in this file."
 msgstr ""
+"目前预配置了 5 种支持扩展器的设备：其中两种用于一台主机加一台扩展器（主机在右或主机在左），三种用于一台主机加两台扩展器（主机在左、居中或在右）。虽然"
+"这些文件可满足多数场景，但有时自定义设备配置文件会更合适。最好的做法是从 [源码树](https://github.com/Ardour/ardour/"
+"tree/master/mcp) 中找到与主机匹配的 \\*.device 文件，将其复制到 [用户配置](@@files-and-directories"
+"-ardour-knows-about) 的 `mcp` 子目录并重命名（如 xt+mc.device），然后编辑该文件。建议按设备的预计摆放顺序来命名"
+"文件，因为主机位置是在该文件中指定的。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/working-with-extenders.md:16
 msgid "The three lines of interest are:"
-msgstr ""
+msgstr "需要关注的三行配置是："
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/working-with-extenders.md:18
 msgid ""
 "\\<Name value=\\\"Device name\\\"/\\>  \\<Extenders value=\\\"0\\\"/\\> "
 " \\<MasterPosition value=\\\"0\\\"/\\>"
 msgstr ""
+"\\<Name value=\\\"Device name\\\"/\\>  \\<Extenders value=\\\"0\\\"/\\>  \\<MasterPositio"
+"n value=\\\"0\\\"/\\>"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/working-with-extenders.md:22
 msgid "Add any lines that are not present."
-msgstr ""
+msgstr "如果其中某行不存在，请手动添加。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/working-with-extenders.md:24
 msgid ""
 "The `Name` value should be a unique name so it is obvious in the list of "
 "devices (so change it)."
-msgstr ""
+msgstr "`Name` 值应设为唯一名称，以便在设备列表中清晰区分（因此请修改它）。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/working-with-extenders.md:27
 msgid ""
 "The `Extenders` value is the number of extenders used and should not include"
 " the master in that number."
-msgstr ""
+msgstr "`Extenders` 值是所用扩展器的数量，不应把主机计入其中。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/working-with-extenders.md:30
 msgid ""
@@ -77,13 +84,17 @@ msgid ""
 " ports from left to right will be mackie control in/out ext #1, mackie "
 "control in/out and mackie control in/out ext #3."
 msgstr ""
+"当 `Extenders` 值大于 0 时，会出现用于连接扩展器的额外 MIDI 端口。控制器的 MIDI 端口命名为主机 `mackie contro"
+"l in/out`，扩展器 `mackie control in/out ext #*`，其中 \\* 是扩展器从左到右的位置。因此，对于主机居中、两侧各"
+"有一台扩展器的配置，从左到右的端口依次为 mackie control in/out ext #1、mackie control in/out 和 ma"
+"ckie control in/out ext #3。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/working-with-extenders.md:38
 msgid ""
 "If using the MCP GUI to connect surfaces the top surface is the leftmost and"
 " the bottom is the rightmost. The GUI shows explicitly the position of the "
 "main or master surface within the group of surfaces."
-msgstr ""
+msgstr "如果使用 MCP GUI 连接控制面，最上方为最左侧设备，最下方为最右侧设备。GUI 会明确显示主控面在控制面组中的位置。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/working-with-extenders.md:42
 msgid ""
@@ -91,10 +102,12 @@ msgid ""
 "Dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/mcp-"
 "extender-position.png)"
 msgstr ""
+"![Mackie Control 设备对话框](https://raw.githubusercontent.com/Ardour/manual/refs"
+"/heads/master/source/images/mcp-extender-position.png)"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/working-with-extenders.md:42
 msgid "The Mackie Control Device Dialog"
-msgstr ""
+msgstr "Mackie Control 设备对话框"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/working-with-extenders.md:44
 msgid ""
@@ -105,16 +118,20 @@ msgid ""
 "`<MasterPosition value=\"2\"/>` would be master in the middle and "
 "`<MasterPosition value=\"3\"/>` would be master on the right."
 msgstr ""
+"`MasterPosition` 值表示主机（带主推子）在控制面组中的位置。控制面从左侧 1 开始编号。因此，如果有三台设备，`<MasterPosit"
+"ion value=\"1\"/>` 表示主机在左，`<MasterPosition value=\"2\"/>` 表示主机居中，`<MasterPositio"
+"n value=\"3\"/>` 表示主机在右。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/working-with-extenders.md:51
 msgid ""
 "The default value of `<MasterPosition value=\"0\"/>` has the same effect as "
 "`<MasterPosition value=\"1\"/>`."
 msgstr ""
+"默认值 `<MasterPosition value=\"0\"/>` 的效果与 `<MasterPosition value=\"1\"/>` 相同。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/working-with-extenders.md:54
 msgid ""
 "If the `MasterPosition` value does not properly match the physical position "
 "and MIDI port, the master fader and global controls will not work. The "
 "master unit will act like an extender."
-msgstr ""
+msgstr "如果 `MasterPosition` 值与物理位置和 MIDI 端口不匹配，主推子和全局控制将无法正常工作，主机会表现得像扩展器。"

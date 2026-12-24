@@ -23,7 +23,7 @@ msgstr ""
 #: ../../../docs/source/working-with-sessions/metadata.md:1
 #: ../../../docs/source/working-with-sessions/metadata.md:2
 msgid "Session Metadata"
-msgstr ""
+msgstr "会话元数据"
 
 #: ../../../docs/source/working-with-sessions/metadata.md:10
 #, python-brace-format
@@ -32,6 +32,7 @@ msgid ""
 "the session file. These metadata are filled by the user via [Session \\> "
 "Metadata \\> Edit Metadata...]{.kbd .menu}."
 msgstr ""
+"会话可以附加各种元数据并保存在会话文件中。用户可通过 [Session \\> Metadata \\> Edit Metadata...]{.kbd .menu} 填写这些元数据。"
 
 #: ../../../docs/source/working-with-sessions/metadata.md:14
 #, python-brace-format
@@ -44,6 +45,7 @@ msgid ""
 "(tagged) and FLAC (tagged) audio format will be exported with the metadata "
 "(as Vorbis comment)."
 msgstr ""
+"只要在[导出](@@export-dialog)阶段选择了正确选项，这些元数据就会作为标签导出到支持它们的音频和视频文件中。如果在[导出视频](@@workflow-amp-operations#export)窗口中勾选了 [Include Session Metadata]{.kbd .option}，所有视频格式都可以保留一部分元数据；而在音频格式中，只有 Ogg-Vorbis（tagged）和 FLAC（tagged）会携带元数据导出（作为 Vorbis comment）。"
 
 #: ../../../docs/source/working-with-sessions/metadata.md:22
 #, python-brace-format
@@ -55,3 +57,4 @@ msgid ""
 "information (Author, Artist Name, etc...) or working on multiple tracks of "
 "the same media."
 msgstr ""
+"Ardour 还可以通过 [Session \\> Metadata \\> Import Metadata...]{.kbd .menu} 在当前会话中复用另一个会话文件的元数据。该菜单会弹出文件选择器，让你选择要提取数据的源 Ardour 会话文件。这在需要复用大量信息（作者、艺人名称等）或制作同一媒体的多条音轨时非常方便。"

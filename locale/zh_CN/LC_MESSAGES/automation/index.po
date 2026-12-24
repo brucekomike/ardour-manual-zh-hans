@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/automation/index.md:1
 msgid "Automation"
-msgstr ""
+msgstr "自动化"
 
 #: ../../../docs/source/automation/index.md:7
 #, python-brace-format
@@ -31,34 +31,34 @@ msgid ""
 "a track\\'s innate attributes and the attributes of any processors attached "
 "to it. In Ardour, automation can be used to make dynamic changes to a "
 "track\\'s:"
-msgstr ""
+msgstr "[自动化]{.dfn}是指动态控制音轨自身属性以及挂载其上的任意处理器属性的能力。在 Ardour 中，自动化可用于动态改变音轨的以下参数："
 
 #: ../../../docs/source/automation/index.md:17
 msgid "Fader (Volume)"
-msgstr ""
+msgstr "推子（音量）"
 
 #: ../../../docs/source/automation/index.md:18
 msgid "Trim"
-msgstr ""
+msgstr "增益微调"
 
 #: ../../../docs/source/automation/index.md:19
 msgid "Muting"
-msgstr ""
+msgstr "静音"
 
 #: ../../../docs/source/automation/index.md:20
 msgid "Panning"
-msgstr ""
+msgstr "声像"
 
 #: ../../../docs/source/automation/index.md:21
 msgid "Any attached processor\\'s parameters"
-msgstr ""
+msgstr "任意挂载处理器的参数"
 
 #: ../../../docs/source/automation/index.md:23
 msgid ""
 "Any combination of these can be enabled on a single track; as such, it "
 "offers a lot of power and flexibility over how a track will ultimately sound"
 " when played back."
-msgstr ""
+msgstr "可以在单条音轨上同时启用以上任意组合，从而为音轨回放时的最终声音表现提供极强的掌控力和灵活性。"
 
 #: ../../../docs/source/automation/index.md:27
 #, python-brace-format
@@ -70,6 +70,7 @@ msgid ""
 "value of the parameter can be edited : the x axis is the time, and the y "
 "axis is the value of the parameter."
 msgstr ""
+"要为音轨激活自动化，请点击[音轨头](@@audio-track-controls)上的 [A]{.kbd .menu} 图标并勾选所需的自动化类型。此时会出现一条在背景中显示波形的“伪音轨”，称为“自动化通道”，你可以在其中编辑参数值：横轴表示时间，纵轴表示参数值。"
 
 #: ../../../docs/source/automation/index.md:34
 #, python-brace-format
@@ -79,3 +80,4 @@ msgid ""
 "will result in this parameter\\'s automation lane being temporarily shown, "
 "and clicking another parameter will hide this lane to show the new one."
 msgstr ""
+"如果勾选了 [Edit \\> Show Automation Lane on Touch]{.kbd .option}，点击插件窗口、硬件控制器等上面的任意参数时，都会临时显示该参数的自动化通道；点击另一个参数时，会隐藏当前通道并显示新参数的自动化通道。"

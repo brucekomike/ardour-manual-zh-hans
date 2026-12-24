@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-tracks/track-templates.md:1
 msgid "Track Templates"
-msgstr ""
+msgstr "音轨模板"
 
 #: ../../../docs/source/working-with-tracks/track-templates.md:8
 #, python-brace-format
@@ -32,27 +32,28 @@ msgid ""
 "Track/Bus/VCA]{.kbd .menu} dialog below regular options such as audio and "
 "tracks, busses, and VCAs."
 msgstr ""
+"音轨模板通过复用经过验证的 I/O 和处理设置来简化新素材的录音准备。它们列在 [Add Track/Bus/VCA]{.kbd .menu} 对话框中常规选项（如音频/MIDI 音轨、总线和 VCA）的下方。"
 
 #: ../../../docs/source/working-with-tracks/track-templates.md:13
 msgid ""
 "Each track templates stores the entire state of a track it was created from:"
-msgstr ""
+msgstr "每个音轨模板都保存了创建时源音轨的完整状态："
 
 #: ../../../docs/source/working-with-tracks/track-templates.md:16
 msgid "I/O configuration including sends and inserts"
-msgstr ""
+msgstr "包含发送和插入在内的 I/O 配置"
 
 #: ../../../docs/source/working-with-tracks/track-templates.md:17
 msgid "State of mixer controls (mute, solo, solo iso/lock etc.)"
-msgstr ""
+msgstr "混音器控件状态（静音、独奏、独奏隔离/锁定等）"
 
 #: ../../../docs/source/working-with-tracks/track-templates.md:18
 msgid "All the processors and their settings"
-msgstr ""
+msgstr "所有处理器及其设置"
 
 #: ../../../docs/source/working-with-tracks/track-templates.md:20
 msgid "Creating track templates"
-msgstr ""
+msgstr "创建音轨模板"
 
 #: ../../../docs/source/working-with-tracks/track-templates.md:28
 #, python-brace-format
@@ -60,6 +61,7 @@ msgid ""
 "To create a new track template, [right]{.kbd .mouse}-click the name of the "
 "track in its mixer channel and select [Save Track Template...]{.kbd .menu}"
 msgstr ""
+"要创建新音轨模板，请在混音器通道中对音轨名称执行 [right]{.kbd .mouse} 单击，然后选择 [Save Track Template...]{.kbd .menu}"
 
 #: ../../../docs/source/working-with-tracks/track-templates.md:32
 #, python-brace-format
@@ -68,29 +70,30 @@ msgid ""
 " a name that will be displayed in the [Add Track/Bus/VCA]{.kbd .menu} "
 "dialog, click [Save]{.kbd}."
 msgstr ""
+"在新打开的对话框中，为模板添加说明，输入将显示在 [Add Track/Bus/VCA]{.kbd .menu} 对话框中的名称，然后点击 [Save]{.kbd}。"
 
 #: ../../../docs/source/working-with-tracks/track-templates.md:36
 msgid ""
 "A slightly verbose description of a template will be helpful when there are "
 "multiple similar templates available."
-msgstr ""
+msgstr "当存在多个相似模板时，稍微详细一点的模板说明会很有帮助。"
 
 #: ../../../docs/source/working-with-tracks/track-templates.md:39
 msgid "Managing track templates"
-msgstr ""
+msgstr "管理音轨模板"
 
 #: ../../../docs/source/working-with-tracks/track-templates.md:47
 msgid "Track templates are managed in the same dialog as session templates."
-msgstr ""
+msgstr "音轨模板与会话模板在同一个对话框中进行管理。"
 
 #: ../../../docs/source/working-with-tracks/track-templates.md:49
 msgid ""
 "You can rename existing templates to help differentiate between similar "
 "options, change the description, or remove an existing template."
-msgstr ""
+msgstr "你可以重命名现有模板以区分相似选项、修改说明或删除现有模板。"
 
 #: ../../../docs/source/working-with-tracks/track-templates.md:52
 msgid ""
 "Additionally, you can export all track templates to an archive for sharing, "
 "or import track templates from an archive that someone shared with you."
-msgstr ""
+msgstr "此外，还可以将所有音轨模板导出为归档包用于共享，或从他人共享的归档包中导入音轨模板。"

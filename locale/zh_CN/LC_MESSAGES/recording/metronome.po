@@ -22,20 +22,20 @@ msgstr ""
 
 #: ../../../docs/source/recording/metronome.md:1
 msgid "Metronome"
-msgstr ""
+msgstr "节拍器"
 
 #: ../../../docs/source/recording/metronome.md:2
 msgid ""
 "The metronome helps performing in correct tempo and time signature when "
 "recording. Musicians hear the metronome clicking with an optional emphasis "
 "on the first beat."
-msgstr ""
+msgstr "节拍器可在录音时帮助演奏者保持正确的速度和拍号。乐手会听到节拍器的滴答声，并可选择是否强调第一拍。"
 
 #: ../../../docs/source/recording/metronome.md:6
 msgid ""
 "The button switching the metronome on and off is located to the left from "
 "the transport panel:"
-msgstr ""
+msgstr "用于开关节拍器的按钮位于走带面板左侧："
 
 #: ../../../docs/source/recording/metronome.md:9
 #, python-brace-format
@@ -44,32 +44,33 @@ msgid ""
 "toggle](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/metronome-"
 "toggle.png){width=\"250px\"}"
 msgstr ""
+"![节拍器开关](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/metronome-toggle.png){width=\"250px\"}"
 
 #: ../../../docs/source/recording/metronome.md:9
 msgid "Metronome toggle"
-msgstr ""
+msgstr "节拍器开关"
 
 #: ../../../docs/source/recording/metronome.md:11
 msgid "Launching and stopping the metronome"
-msgstr ""
+msgstr "启动与停止节拍器"
 
 #: ../../../docs/source/recording/metronome.md:12
 #, python-brace-format
 msgid "{#launching-and-stopping}"
-msgstr ""
+msgstr "{#launching-and-stopping}"
 
 #: ../../../docs/source/recording/metronome.md:14
 msgid "There are several ways to toggle the metronome:"
-msgstr ""
+msgstr "有以下几种方式可以开关节拍器："
 
 #: ../../../docs/source/recording/metronome.md:16
 msgid "Clicking the button to the left of the transport panel."
-msgstr ""
+msgstr "单击走带面板左侧的节拍器按钮。"
 
 #: ../../../docs/source/recording/metronome.md:17
 #, python-brace-format
 msgid "Pressing the [\\`]{.kbd} keyboard shortcut."
-msgstr ""
+msgstr "按下 [\\`]{.kbd} 键盘快捷键。"
 
 #: ../../../docs/source/recording/metronome.md:18
 msgid ""
@@ -77,27 +78,28 @@ msgid ""
 " that is mapped to the metronome in a [MIDI map](/using-control-"
 "surfaces/generic-midi/midi-binding-maps/)."
 msgstr ""
+"按下 MIDI 键盘上在 [MIDI 映射](/using-control-surfaces/generic-midi/midi-binding-maps/)中分配给节拍器的指定按键或其他任意按键。"
 
 #: ../../../docs/source/recording/metronome.md:22
 msgid "Setting up the metronome"
-msgstr ""
+msgstr "设置节拍器"
 
 #: ../../../docs/source/recording/metronome.md:23
 #, python-brace-format
 msgid "{#setting-up}"
-msgstr ""
+msgstr "{#setting-up}"
 
 #: ../../../docs/source/recording/metronome.md:25
 msgid ""
 "Right-click the metronome icon in the toolbar to open the **Preferences** "
 "dialog on the **Metronome** page. The page has several options:"
-msgstr ""
+msgstr "右键单击工具栏上的节拍器图标，即可打开 **Preferences** 对话框的 **Metronome** 页面。该页面提供以下选项："
 
 #: ../../../docs/source/recording/metronome.md:29
 msgid ""
 "**Emphasis on the first beat**: when enabled, the metronome will make a "
 "louder click on the first beat to help musicians with the time signature."
-msgstr ""
+msgstr "**Emphasis on the first beat**（强调第一拍）：启用后，节拍器会在第一拍发出更响的滴答声，以帮助乐手辨认拍号。"
 
 #: ../../../docs/source/recording/metronome.md:32
 msgid ""
@@ -105,6 +107,7 @@ msgid ""
 "your preferred audio files for the metronome. Otherwise, Ardour will use "
 "built-in audio files."
 msgstr ""
+"**Use built-in default sounds**（使用内置默认声音）：禁用此选项后，可以为节拍器载入自定义音频文件；否则 Ardour 将使用内置音频文件。"
 
 #: ../../../docs/source/recording/metronome.md:35
 msgid ""
@@ -113,6 +116,7 @@ msgid ""
 "the main window and scrolling the mouse wheel up or down. As you change the "
 "value, the tooltip will update to show the new gain level."
 msgstr ""
+"**Gain level**（增益电平）：可在此设置节拍器滴答声的音量。也可以将鼠标悬停在主窗口的节拍器开关按钮上，通过上下滚动滚轮来调整该值，工具提示会同步更新显示新的增益电平。"
 
 #: ../../../docs/source/recording/metronome.md:40
 msgid ""
@@ -120,15 +124,16 @@ msgid ""
 "metronome clicks while recording; there will be no metronome clicks while "
 "playing back the takes."
 msgstr ""
+"**Enable metronome only while recording**（仅在录音时启用节拍器）：启用后，仅在录音时能听到节拍器滴答声；回放录音条时不会播放节拍器。"
 
 #: ../../../docs/source/recording/metronome.md:44
 msgid "Routing metronome clicks"
-msgstr ""
+msgstr "路由节拍器滴答声"
 
 #: ../../../docs/source/recording/metronome.md:45
 #, python-brace-format
 msgid "{#routing-metronome}"
-msgstr ""
+msgstr "{#routing-metronome}"
 
 #: ../../../docs/source/recording/metronome.md:47
 #, python-brace-format
@@ -138,12 +143,13 @@ msgid ""
 ".menu}) however you like, e.g. to a [foldback bus](/ardours-"
 "interface/foldback-strip/) for each performer in the studio or on stage."
 msgstr ""
+"节拍器在 Ardour 中拥有独立输出，因此可以在 **Audio Connections** 对话框（[Window \\> Audio Connections]{.kbd .menu}）中将其自由路由，例如发送给录音棚或舞台上各位乐手的[监听总线](/ardours-interface/foldback-strip/)。"
 
 #: ../../../docs/source/recording/metronome.md:53
 msgid ""
 "The **Click Out** port with **L** and **R** channels is located on the "
 "**Ardour Misc** tab on the left:"
-msgstr ""
+msgstr "带有 **L** 和 **R** 声道的 **Click Out** 端口位于左侧的 **Ardour Misc** 选项卡中："
 
 #: ../../../docs/source/recording/metronome.md:56
 #, python-brace-format
@@ -152,10 +158,11 @@ msgid ""
 "ports](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/metronome-"
 "click-out-ports.png){width=\"350px\"}"
 msgstr ""
+"![Click out 端口](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/metronome-click-out-ports.png){width=\"350px\"}"
 
 #: ../../../docs/source/recording/metronome.md:56
 msgid "Click out ports"
-msgstr ""
+msgstr "Click out 端口"
 
 #: ../../../docs/source/recording/metronome.md:58
 msgid ""
@@ -163,4 +170,4 @@ msgid ""
 "directly to the first pair of hardware outputs in the output device you "
 "selected. This way the clicks don\\'t get processed in the master bus and "
 "don\\'t show up in the exported mix."
-msgstr ""
+msgstr "默认情况下，节拍器完全绕过主总线，直接连接到所选输出设备的第一对硬件输出。这样节拍器声音既不会经过主总线处理，也不会混入导出的音频中。"

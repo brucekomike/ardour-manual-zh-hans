@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/editing-and-arranging/move-regions/align-spotting-regions.md:1
 msgid "Align (Spot) Regions"
-msgstr ""
+msgstr "对齐（定位）区域"
 
 #: ../../../docs/source/editing-and-arranging/move-regions/align-spotting-regions.md:2
 msgid ""
@@ -32,48 +32,49 @@ msgid ""
 "region(s) so that some part of the region is positioned at the edit point. "
 "Available alignment commands include:"
 msgstr ""
+"对齐区域（有时也称“定位/spotting”）是指基于某个定义好的位置移动一个或多个区域，在 Ardour 中该位置始终是[编辑点](@@edit-point-control)。对齐操作会移动区域，使其某个部分精准位于编辑点处。可用的对齐命令包括："
 
 #: ../../../docs/source/editing-and-arranging/move-regions/align-spotting-regions.md:8
 #, python-brace-format
 msgid "Align Region starts [a]{.kbd .mod14}"
-msgstr ""
+msgstr "Align Region starts（对齐区域起点）[a]{.kbd .mod14}"
 
 #: ../../../docs/source/editing-and-arranging/move-regions/align-spotting-regions.md:8
 msgid ""
 "Selected region(s) are moved so that their start is located at the current "
 "edit point"
-msgstr ""
+msgstr "移动所选区域，使其起点位于当前编辑点"
 
 #: ../../../docs/source/editing-and-arranging/move-regions/align-spotting-regions.md:8
 #, python-brace-format
 msgid "Align Region ends [a]{.kbd .mod2}"
-msgstr ""
+msgstr "Align Region ends（对齐区域终点）[a]{.kbd .mod2}"
 
 #: ../../../docs/source/editing-and-arranging/move-regions/align-spotting-regions.md:8
 msgid ""
 "Selected region(s) are moved so that the end is located at the current edit "
 "point"
-msgstr ""
+msgstr "移动所选区域，使其终点位于当前编辑点"
 
 #: ../../../docs/source/editing-and-arranging/move-regions/align-spotting-regions.md:8
 #, python-brace-format
 msgid "Align Region sync points [a]{.kbd .mod3}"
-msgstr ""
+msgstr "Align Region sync points（对齐区域同步点）[a]{.kbd .mod3}"
 
 #: ../../../docs/source/editing-and-arranging/move-regions/align-spotting-regions.md:8
 msgid ""
 "Selected region(s) are moved so that their sync point is located at the "
 "current edit point"
-msgstr ""
+msgstr "移动所选区域，使其同步点位于当前编辑点"
 
 #: ../../../docs/source/editing-and-arranging/move-regions/align-spotting-regions.md:8
 #, python-brace-format
 msgid "Align Region starts relative [a]{.kbd .key}"
-msgstr ""
+msgstr "Align Region starts relative（相对对齐区域起点）[a]{.kbd .key}"
 
 #: ../../../docs/source/editing-and-arranging/move-regions/align-spotting-regions.md:8
 msgid ""
 "Selected region(s) are moved so that the start of the earliest region is "
 "located at the current edit point, and all others maintain their relative "
 "position relative to that region"
-msgstr ""
+msgstr "移动所选区域，使最早区域的起点位于当前编辑点，其余区域保持相对于该区域的位置关系"

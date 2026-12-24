@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,14 +21,14 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/about.md:1
 msgid "Ardour's Interface Overview"
-msgstr ""
+msgstr "Ardour 界面概览"
 
 #: ../../../docs/source/ardours-interface/about.md:2
 #, python-brace-format
 msgid ""
 "In Ardour, work is done in one of four windows: the [Editor]{.dfn}, the "
 "[Mixer]{.dfn}, the [Recorder]{.dfn}, or the [Cue Grid]{.dfn}."
-msgstr ""
+msgstr "在 Ardour 中，工作在四个窗口之一中完成：[编辑器]{.dfn}、[混音器]{.dfn}、[录音器]{.dfn} 或 [乐段网格]{.dfn}。"
 
 #: ../../../docs/source/ardours-interface/about.md:213
 #, python-brace-format
@@ -38,31 +37,31 @@ msgid ""
 "top of the window). The sections displayed in this toolbar can be customized"
 " to the user\\'s workflow, by checking options in [Preferences \\> "
 "Appearance \\> Toolbar]{.kbd .menu}."
-msgstr ""
+msgstr "编辑器、混音器、录音器和剪辑启动器共享同一个工具栏（位于窗口顶部）。可在 [Preferences \\> Appearance \\> Toolbar]{.kbd .menu} 中勾选选项，根据工作流程自定义工具栏中显示的部分。"
 
 #: ../../../docs/source/ardours-interface/about.md:218
 msgid "Switching between these 4 different modes is done:"
-msgstr ""
+msgstr "在这 4 种不同模式之间切换的方法："
 
 #: ../../../docs/source/ardours-interface/about.md:220
 msgid ""
 "with the [Mode Selector buttons](@@other-toolbar-items#mode_selector) in the"
 " upper right"
-msgstr ""
+msgstr "使用右上角的[模式选择按钮](@@other-toolbar-items#mode_selector)"
 
 #: ../../../docs/source/ardours-interface/about.md:222
 #, python-brace-format
 msgid ""
 "with the menu [Window \\> Editor *(or Mixer / Recorder / Cue Grid)* \\> "
 "Show]{.kbd .menu}."
-msgstr ""
+msgstr "使用菜单 [Window \\> Editor *(or Mixer / Recorder / Cue Grid)* \\> Show]{.kbd .menu}。"
 
 #: ../../../docs/source/ardours-interface/about.md:225
 #, python-brace-format
 msgid ""
 "Additionally, the [M]{.kbd .mod2} shortcut allows switching between the "
 "Editor and Mixer."
-msgstr ""
+msgstr "此外，快捷键 [M]{.kbd .mod2} 可在编辑器与混音器之间切换。"
 
 #: ../../../docs/source/ardours-interface/about.md:228
 #, python-brace-format
@@ -70,11 +69,11 @@ msgid ""
 "Multiple windows can be visible at the same time (e.g. for a multi-monitor "
 "setup) using [Window \\> Editor *(or Mixer / Recorder / Cue Grid)* \\> "
 "Detach]{.kbd .menu} option in the same submenu."
-msgstr ""
+msgstr "使用同一子菜单中的 [Window \\> Editor *(or Mixer / Recorder / Cue Grid)* \\> Detach]{.kbd .menu} 选项，可以同时显示多个窗口（例如在多显示器环境中）。"
 
 #: ../../../docs/source/ardours-interface/about.md:232
 msgid "The Editor"
-msgstr ""
+msgstr "编辑器"
 
 #: ../../../docs/source/ardours-interface/about.md:234
 #, python-brace-format
@@ -85,7 +84,7 @@ msgid ""
 "\\\"horizontal\\\" sense to it: the timeline flows from left to right, the "
 "playhead showing the current position in the session moves from left to "
 "right---the window really represents [time]{.dfn} in a fairly literal way."
-msgstr ""
+msgstr "[编辑器]{.dfn}窗口包含编辑器音轨[画布]{.dfn}，可在时间线上编排音频和 MIDI 数据。项目的编辑与编排都在此窗口中完成。该窗口整体呈“水平”布局：时间线从左向右流动，显示当前会话位置的播放头也从左向右移动——该窗口以相当直观的方式呈现[时间]{.dfn}。"
 
 #: ../../../docs/source/ardours-interface/about.md:242
 msgid ""
@@ -93,11 +92,11 @@ msgid ""
 " people find this enough to work on mixing without actually opening the "
 "mixer window. Most of the time though, both of these windows will be needed "
 "at various stages of a session\\'s lifetime."
-msgstr ""
+msgstr "在编辑器窗口中可以显示单个声道条，有些人认为这样无需真正打开混音器窗口也足以进行混音。不过大多数情况下，在会话的不同阶段仍会同时用到这两个窗口。"
 
 #: ../../../docs/source/ardours-interface/about.md:247
 msgid "The Mixer"
-msgstr ""
+msgstr "混音器"
 
 #: ../../../docs/source/ardours-interface/about.md:249
 #, python-brace-format
@@ -108,16 +107,16 @@ msgid ""
 "\\\"vertical\\\" sense to it: signals flow from the top of each channel "
 "strip through the processing elements in the strip to reach the output "
 "listed at the bottom."
-msgstr ""
+msgstr "[混音器]{.dfn}窗口呈现信号流程，很可能是对会话进行混音时最常用的窗口。它包含会话中每条音轨和每条总线的[声道条]{.dfn}。该窗口整体呈“垂直”布局：信号从每个声道条的顶部流经其中的处理元素，最终到达底部列出的输出。"
 
 #: ../../../docs/source/ardours-interface/about.md:256
 msgid ""
 "To learn more about the process of mixing, see [Mixing](@@basic-mixing)."
-msgstr ""
+msgstr "要进一步了解混音过程，请参阅[混音](@@basic-mixing)。"
 
 #: ../../../docs/source/ardours-interface/about.md:258
 msgid "The Recorder"
-msgstr ""
+msgstr "录音器"
 
 #: ../../../docs/source/ardours-interface/about.md:260
 #, python-brace-format
@@ -128,15 +127,15 @@ msgid ""
 " is shown in this mode is already available in Mixer or Editor mode, but the"
 " Recorder aims at having everything in sight and under control while "
 "tracking a performance."
-msgstr ""
+msgstr "[录音器]{.dfn}窗口是一个高度专门化的视图，可紧凑地显示所有音轨的录音和监听状态，并提供简化的时间线以便一眼掌握全局。该模式显示的大部分信息在混音器或编辑器模式中也已提供，但录音器的目标是在录制演奏时将一切尽收眼底、尽在掌控。"
 
 #: ../../../docs/source/ardours-interface/about.md:267
 msgid "The Recorder is covered in great detail in [its own page](@@recorder)."
-msgstr ""
+msgstr "录音器的详细介绍请参阅[其专属页面](@@recorder)。"
 
 #: ../../../docs/source/ardours-interface/about.md:269
 msgid "The Cue Grid"
-msgstr ""
+msgstr "乐段网格"
 
 #: ../../../docs/source/ardours-interface/about.md:271
 #, python-brace-format
@@ -144,15 +143,15 @@ msgid ""
 "The [Cue Grid]{.dfn} window, unlike the rest of Ardour, allows for a non-"
 "linear workflow. It is a clip launcher, that allows to chain and combine "
 "various loops and samples, and program events."
-msgstr ""
+msgstr "与 Ardour 的其他窗口不同，[乐段网格]{.dfn}窗口支持非线性工作流程。它是一个剪辑启动器，可将各种循环与采样串联、组合，并编排事件。"
 
 #: ../../../docs/source/ardours-interface/about.md:275
 msgid ""
 "Instead of anchoring these samples or loops on a timeline, the Cue Grid "
 "gives them instruction on when they are triggered, how they are played, what"
 " happens at the end of the clip, etc..."
-msgstr ""
+msgstr "乐段网格不会将这些采样或循环锚定在时间线上，而是为它们指定何时触发、如何播放、剪辑结束后的行为等指令。"
 
 #: ../../../docs/source/ardours-interface/about.md:279
 msgid "The [Cue](@@cue) section of this manual describes this worfkow."
-msgstr ""
+msgstr "本手册的[乐段](@@cue)章节详细介绍了这一工作流程。"

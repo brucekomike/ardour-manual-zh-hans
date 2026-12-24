@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,30 +21,30 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:1
 msgid "Key, scale, and tuning system"
-msgstr ""
+msgstr "调性、音阶与律制"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:2
 msgid ""
 "Ardour allows setting session-level and track-level key/scale, visualizing "
 "out-of-scale notes, and choosing whether out-of-scale notes should be "
 "automatically corrected."
-msgstr ""
+msgstr "Ardour 允许设置会话级和音轨级的调性/音阶，可视化显示音阶外音符，并可选择是否自动校正音阶外音符。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:6
 msgid "Tuning system, root note, and scale"
-msgstr ""
+msgstr "律制、根音与音阶"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:7
 #, python-brace-format
 msgid "{#tuning-system-root-note-scale}"
-msgstr ""
+msgstr "{#tuning-system-root-note-scale}"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:9
 msgid ""
 "The three ingredients of a key are a tuning system, a root note, and a "
 "scale. The interface for selecting them is largely the same for both "
 "sessions and tracks."
-msgstr ""
+msgstr "调性由三个要素组成：律制、根音和音阶。会话和音轨中用于选择这些要素的界面基本相同。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:13
 #, python-brace-format
@@ -53,6 +52,8 @@ msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/session-"
 "properties-scale-and-tuning.png){style=\"width:75%\"}"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/session-"
+"properties-scale-and-tuning.png){style=\"width:75%\"}"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:15
 msgid ""
@@ -62,12 +63,14 @@ msgid ""
 "sound relative to one another. As of v9.8, Ardour only supports a 12-tone "
 "tuning system (not the same as 12-TET)."
 msgstr ""
+"**律制**（或音律）是用于定义音乐中各音符具体频率的音高与音程框架。它决定了八度的划分方式，以及不同音程之间相对听起来有多纯净或协和。截至 "
+"v9.8，Ardour 仅支持 12 音律制（不等同于 12-TET）。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:20
 msgid ""
 "**Root note**, or tonic, is the starting pitch or central note chosen from "
 "that tuning system. For a 12-tone tuning system, it goes from A to G#/Ab."
-msgstr ""
+msgstr "**根音**（或主音）是从该律制中选定的起始音高或中心音。在 12 音律制中，其范围从 A 到 G#/Ab。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:23
 msgid ""
@@ -75,22 +78,24 @@ msgid ""
 "system. For example, the Major scale uses Whole-Whole-Half-Whole-Whole-"
 "Whole-Half steps. As of v9.8, Ardour supports 34 commonly used scales."
 msgstr ""
+"**音阶**是从律制中选定的特定音程级进模式。例如，大调音阶采用“全-全-半-全-全-全-半”的音程结构。截至 v9.8，Ardour 支持 34 "
+"种常用音阶。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:28
 msgid ""
 "The bracelet-like diagram below represents how the selected scale maps to "
 "the selected tuning system. In-scale notes are rendered with a dark fill, "
 "and out-of-scale notes are rendered in the background color."
-msgstr ""
+msgstr "下方的圆环图展示了所选音阶如何映射到所选律制。音阶内音符以深色填充显示，音阶外音符以背景色显示。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:32
 msgid "Key/scale hierarchy"
-msgstr ""
+msgstr "调性/音阶层级"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:33
 #, python-brace-format
 msgid "{#key-hierarchy}"
-msgstr ""
+msgstr "{#key-hierarchy}"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:35
 msgid ""
@@ -98,36 +103,36 @@ msgid ""
 " Key.scale as a session property is at the top level. Key/scale as an "
 "individual track\\'s property is at a lower level and inherits session\\'s "
 "key by default."
-msgstr ""
+msgstr "截至 v9.8，Ardour 中会话层级的两个级别都可以设置调性/音阶。作为会话属性的调性/音阶位于顶层；作为单个音轨属性的调性/音阶位于下层，默认继承会话的调性。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:40
 msgid ""
 "Selecting a new session-level key/scale does not modify key/scale selection "
 "of existing tracks, it only affects newly created tracks."
-msgstr ""
+msgstr "选择新的会话级调性/音阶不会修改现有音轨的调性/音阶设置，只会影响新创建的音轨。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:43
 msgid ""
 "You can override session\\'s key/scale by right-clicking on a MIDI track\\'s"
 " header, selecting Scale, and changing the root note and the scale."
-msgstr ""
+msgstr "要覆盖会话的调性/音阶，可右键单击 MIDI 音轨头部，选择 Scale，然后更改根音和音阶。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:47
 msgid "Key enforcement options"
-msgstr ""
+msgstr "调性约束选项"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:49
 msgid ""
 "Ardour offers several key enforcement options available through the right-"
 "click menu of MIDI tracks."
-msgstr ""
+msgstr "Ardour 通过 MIDI 音轨的右键菜单提供了多个调性约束选项。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:52
 msgid ""
 "**Show notes-in-scale in MIDI backgrounds**: Adjusts the rendering of "
 "background notes on the timeline so that it\\'s possible to see where notes "
 "in regions are in-scale and where they are out-of-scale."
-msgstr ""
+msgstr "**Show notes-in-scale in MIDI backgrounds**：调整时间线上背景音符的渲染方式，以便看出区域内的哪些音符位于音阶内、哪些位于音阶外。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:56
 #, python-brace-format
@@ -135,27 +140,29 @@ msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/key-"
 "viz-on-off.gif){alt=\"Key vizualization on and off\" width=\"75%\"}"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/key-"
+"viz-on-off.gif){alt=\"Key vizualization on and off\" width=\"75%\"}"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:59
 msgid ""
 "Instead of rendering light notes for white keys and dark notes for black "
 "keys (the traditional piano keyboard notes), Ardour uses a three-color "
 "palette:"
-msgstr ""
+msgstr "Ardour 不再以浅色表示白键、深色表示黑键（传统的钢琴键盘配色），而是使用三色方案："
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:63
 msgid "Light color is for in-scale white keys."
-msgstr ""
+msgstr "浅色表示音阶内的白键。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:64
 msgid "Dark color is for in-scale black keys."
-msgstr ""
+msgstr "深色表示音阶内的黑键。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:65
 msgid ""
 "Medium gray color is for non-scale notes whether they are white keys or "
 "black keys."
-msgstr ""
+msgstr "中灰色表示音阶外音符，无论是白键还是黑键。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:68
 msgid ""
@@ -164,6 +171,8 @@ msgid ""
 " Internal Edit mode. As of v9.8, you need to start editing for this option "
 "to take effect."
 msgstr ""
+"**Don\\'t show non-scale ghost notes while drawing/editing**：在绘制模式或内部编辑模式下，将所有现有的音阶外音符显示为淡色的幽灵音符。截至 "
+"v9.8，需要开始编辑后该选项才会生效。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:73
 #, python-brace-format
@@ -171,36 +180,38 @@ msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/non-"
 "scale-ghost-notes-viz.gif){alt=\"Non-scale ghost notes\" width=\"75%\"}"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/non-"
+"scale-ghost-notes-viz.gif){alt=\"Non-scale ghost notes\" width=\"75%\"}"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:76
 msgid ""
 "**Don\\'t allow mouse edits to create non-scale notes**: Forbids creating "
 "non-scale notes with a mouse (as opposed to recording from a MIDI device)."
-msgstr ""
+msgstr "**Don\\'t allow mouse edits to create non-scale notes**：禁止使用鼠标创建音阶外音符（不影响从 MIDI 设备录制）。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:80
 msgid ""
 "The next group of options controls how Ardour responds to non-scale notes "
 "coming from MIDI input:"
-msgstr ""
+msgstr "下一组选项控制 Ardour 如何处理来自 MIDI 输入的音阶外音符："
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:83
 msgid ""
 "**No scale-based editing**: Ardour will capture all notes as they are "
 "whether they are in-scale or out-of-scale. This is the default mode."
-msgstr ""
+msgstr "**No scale-based editing**：Ardour 将按原样捕获所有音符，无论是否在音阶内。这是默认模式。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:85
 msgid ""
 "**Force edits of non-scale notes to next lower note**: Snaps any non-scale "
 "note down to the nearest lower scale degree in the active scale."
-msgstr ""
+msgstr "**Force edits of non-scale notes to next lower note**：将任意音阶外音符向下吸附到当前音阶中最近的较低音级。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:88
 msgid ""
 "**Force edits of non-scale notes to next higher note**: Snaps any non-scale "
 "note up to the nearest higher scale degree in the active scale."
-msgstr ""
+msgstr "**Force edits of non-scale notes to next higher note**：将任意音阶外音符向上吸附到当前音阶中最近的较高音级。"
 
 #: ../../../docs/source/working-with-midi/key-scale-tuning-system.md:91
 msgid ""
@@ -208,4 +219,4 @@ msgid ""
 "to whichever in-scale pitch is closest (up or down). If a non-scale note "
 "sits exactly halfway between two scale degrees, it defaults to standard "
 "rounding rules."
-msgstr ""
+msgstr "**Force edits of non-scale notes to nearest note**：将音阶外音符吸附到最近的音阶内音高（向上或向下）。如果音阶外音符恰好位于两个音级正中间，则默认按标准四舍五入规则处理。"

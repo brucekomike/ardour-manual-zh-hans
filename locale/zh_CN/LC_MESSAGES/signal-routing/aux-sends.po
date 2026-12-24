@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/signal-routing/aux-sends.md:1
 msgid "Aux Sends"
-msgstr ""
+msgstr "辅助发送"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:2
 #, python-brace-format
@@ -33,6 +32,7 @@ msgid ""
 "and send a copy of that signal to a bus, without affecting the normal signal"
 " flow downwards to the channel fader."
 msgstr ""
+"[辅助发送]{.dfn}是总线或音轨声道条中的简单[处理器](@@processor-box)。它们在信号流中的特定位置（推子前、推子后、EQ 及其他插件之前或之后等）提取信号，并将该信号的副本发送至一条总线，而不会影响正常流向声道推子的信号流。"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:8
 #, python-brace-format
@@ -44,6 +44,7 @@ msgid ""
 "routed to separate hardware outputs (in the case of headphone or monitor "
 "wedge mixes), or returned to the main mix (in the case of an effect)."
 msgstr ""
+"来自多条音轨的辅助发送会集中发送到 Ardour 中的一条[总线]{.dfn}，用于为乐手制作监听混音，或馈送给效果器。以这种方式使用的总线通常称为辅助总线或 [Aux 总线]{.dfn}，尽管它与任何其他总线没有本质区别。这类总线的输出既可以路由到独立的硬件输出（例如耳机或监听音箱混音），也可以返回到主混音（例如效果器）。"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:16
 msgid ""
@@ -52,16 +53,18 @@ msgid ""
 "to the audio device or Jack ports. External Sends can send the tapped signal"
 " somewhere else directly, which is not usually possible on hardware mixers."
 msgstr ""
+"辅助发送不会在 Ardour 外部的音频设备或 JACK 端口中显示；若要将音频发送到音频设备或 JACK 端口，应使用[外部发送](@@external-sends)。外部发送可以直接将提取的信号发送到其他地方，这在硬件混音器上通常无法实现。"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:22
 msgid ""
 "It may be useful to [compare and contrast](@@comparing-aux-sends-and-"
 "subgroups) the use of aux sends with [subgrouping](@@subgrouping)."
 msgstr ""
+"将辅助发送与[编组](@@subgrouping)的使用方式进行[对比](@@comparing-aux-sends-and-subgroups)可能会有所帮助。"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:26
 msgid "Adding a new aux bus"
-msgstr ""
+msgstr "添加新的辅助总线"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:28
 #, python-brace-format
@@ -71,10 +74,11 @@ msgid ""
 "Template/Type selector on the left of the [Add Track/Bus/VCA]{.kbd .menu} "
 "dialog."
 msgstr ""
+"可以通过 [Session \\> Add Track, Bus or VCA...]{.kbd .menu} 菜单创建新总线，在 [Add Track/Bus/VCA]{.kbd .menu} 对话框左侧的 Template/Type 选择器中选择 [Audio Busses]{.kbd .menu}。"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:33
 msgid "Adding a send to an aux bus"
-msgstr ""
+msgstr "添加到辅助总线的发送"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:35
 #, python-brace-format
@@ -85,17 +89,18 @@ msgid ""
 "box). Note that if the only existing bus is the Master Bus, the menu will be"
 " grayed out."
 msgstr ""
+"右键单击要发送到该总线的音轨处理器框，选择 [New Aux Send ...]{.kbd .menu} 会打开列出各总线的子菜单。选择某条总线即可添加一个发送（会在处理器框中显示）。注意，如果当前仅存在主总线，该菜单会呈灰色不可用状态。"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:41
 msgid "Pre-fader and Post-fader Aux Sends"
-msgstr ""
+msgstr "推子前和推子后辅助发送"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:43
 msgid ""
 "Depending on whether the context-click happened above or below the fader in "
 "the processor box, the new aux send can be placed before or after the fader "
 "in the channel strip."
-msgstr ""
+msgstr "根据在处理器框中右键单击的位置是在推子上方还是下方，新的辅助发送会被放置在声道条的推子前或推子后。"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:47
 #, python-brace-format
@@ -103,7 +108,7 @@ msgid ""
 "[Post-fader]{.dfn} aux sends are typically used when using an aux for shared"
 " signal processing (FX), so that the amount of effect is always proportional"
 " to the main mix fader."
-msgstr ""
+msgstr "[推子后]{.dfn}辅助发送通常用于将辅助总线作为共享信号处理（FX），使效果量始终与主混音推子成正比。"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:50
 #, python-brace-format
@@ -111,7 +116,7 @@ msgid ""
 "[Pre-fader]{.dfn} sends ensure that the level sent to the bus is controlled "
 "*only* by the send, not the main fader---this is typical when constructing "
 "headphone and monitor wedge mixes."
-msgstr ""
+msgstr "[推子前]{.dfn}发送确保发送到总线的电平*仅*由该发送控制，而不受主推子影响——这在构建耳机和监听音箱混音时非常典型。"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:54
 #, python-brace-format
@@ -121,10 +126,11 @@ msgid ""
 "send inside the processor box before or after the Fader processor changes "
 "the type of fader accordingly."
 msgstr ""
+"处理器的颜色会反映这一推子前/推子后位置（红色表示[推子前]{.for-red}，绿色表示[推子后]{.for-green}）。在处理器框内将发送拖放到推子处理器之前或之后，会相应改变其类型。"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:59
 msgid "Adding a new aux bus and sending a Track Group to it"
-msgstr ""
+msgstr "添加新的辅助总线并将音轨组发送到该总线"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:61
 #, python-brace-format
@@ -136,31 +142,32 @@ msgid ""
 "fader)]{.kbd .menu}. A new aux bus will be created, and a new aux send added"
 " to every member of the track group that connects to this aux bus."
 msgstr ""
+"可以一键将组内的所有成员同时发送到新的辅助总线。创建[音轨组](@@track-and-bus-groups)（并添加音轨）后，右键单击组标签可选择 [Add New Aux Bus (pre-fader)]{.kbd .menu} 或 [Add New Aux Bus (post-fader)]{.kbd .menu}。Ardour 会创建一条新的辅助总线，并为音轨组中的每个成员添加连接到该辅助总线的新辅助发送。"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:69
 msgid "Altering Send Levels"
-msgstr ""
+msgstr "调整发送电平"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:71
 msgid ""
 "The amount of the signal received by a send that it delivers to the bus it "
 "connects to can be altered in two ways:"
-msgstr ""
+msgstr "可以通过两种方式调整发送向所连接总线传递的信号量："
 
 #: ../../../docs/source/signal-routing/aux-sends.md:74
 msgid "Using the Send Fader"
-msgstr ""
+msgstr "使用发送推子"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:76
 msgid ""
 "Every send processor has a small horizontal fader that can be adjusted in "
 "the usual way. It is not very big and so this can be a little unsatisfactory"
 " if a very fine control over the send level is required."
-msgstr ""
+msgstr "每个发送处理器都有一个小型水平推子，可以按常规方式调整。由于尺寸较小，如果需要非常精细地控制发送电平，使用起来可能会不太方便。"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:80
 msgid "Map Aux Sends To Main Faders"
-msgstr ""
+msgstr "将辅助发送映射到主推子"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:82
 #, python-brace-format
@@ -174,10 +181,11 @@ msgid ""
 "[Show Sends]{.kbd .menu} button of the aux bus again reverts the channel "
 "strips to their normal use."
 msgstr ""
+"在混音器模式下，按下辅助总线上标有 [Show Sends]{.kbd .menu} 的按钮，会改变所有馈送该辅助总线的音轨或总线的声道条。声道条上的许多元素会变为不可操作状态和/或改变外观；更重要的是，受影响声道条的主推子此时会控制发送电平，而**不是**音轨增益，从而提供更大、更易配置的电平控制。再次单击辅助总线的 [Show Sends]{.kbd .menu} 按钮即可将声道条恢复为正常用途。"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:91
 msgid "Disabling Sends"
-msgstr ""
+msgstr "禁用发送"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:93
 msgid ""
@@ -185,15 +193,15 @@ msgid ""
 "channel strip will enable/disable the send. When disabled, only silence will"
 " be delivered to the aux bus by this track. When enabled, the signal "
 "arriving at the send will be delivered to the aux bus."
-msgstr ""
+msgstr "单击声道条处理器框中发送显示区域的小型 LED 即可启用/禁用该发送。禁用后，该音轨只会向辅助总线输送静音；启用后，到达该发送的信号会被输送到辅助总线。"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:98
 msgid "Send Panning"
-msgstr ""
+msgstr "发送声像"
 
 #: ../../../docs/source/signal-routing/aux-sends.md:100
 msgid ""
 "Send panners can be configured to either be independent of the main panner, "
 "or to follow it. The latter could be useful for Reverb effects, or for in-"
 "ear monitor mixes delivered in stereo."
-msgstr ""
+msgstr "发送声像器可配置为独立于主声像器，或跟随主声像器。后者对混响效果或立体声入耳式监听混音非常有用。"

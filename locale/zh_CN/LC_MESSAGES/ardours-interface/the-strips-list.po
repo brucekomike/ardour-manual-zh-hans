@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,14 +21,14 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/the-strips-list.md:1
 msgid "Strips list"
-msgstr ""
+msgstr "声道条列表"
 
 #: ../../../docs/source/ardours-interface/the-strips-list.md:2
 #, python-brace-format
 msgid ""
 "The [Strips List]{.dfn} is a quick way to manage big sessions, with lots of "
 "tracks, where the mixer would otherwise be too crowded."
-msgstr ""
+msgstr "对于音轨众多的大型会话，混音器界面可能会显得过于拥挤，[声道条列表]{.dfn}提供了一种快速管理的方法。"
 
 #: ../../../docs/source/ardours-interface/the-strips-list.md:5
 #, python-brace-format
@@ -39,53 +38,53 @@ msgid ""
 " Editor view, and is exactly the same as toggling the [V]{.kbd .option} "
 "checkbox in the [Tracks and Busses](@@the-tracks-and-busses-list) panel of "
 "the Editor List."
-msgstr ""
+msgstr "它列出会话中的所有音轨、总线和 VCA，并提供勾选框用于隐藏或显示它们。此可见性状态同样会影响编辑器视图，与在编辑器列表的[音轨与总线](@@the-tracks-and-busses-list)面板中切换 [V]{.kbd .option} 复选框效果完全相同。"
 
 #: ../../../docs/source/ardours-interface/the-strips-list.md:11
 msgid ""
 "Dragging and dropping tracks inside the Strips List allows to reorganise the"
 " tracks in the session, both in the Mixer and the Editor. Clicking a track "
 "scrolls the Mixer to show this track."
-msgstr ""
+msgstr "在声道条列表内拖放音轨，可同时在混音器和编辑器中重新排列会话里的音轨顺序。单击某条音轨会使混音器滚动以显示该音轨。"
 
 #: ../../../docs/source/ardours-interface/the-strips-list.md:15
 #, python-brace-format
 msgid ""
 "It is possible, by [right]{.kbd .mouse} clicking, to act on multiple tracks "
 "at once:"
-msgstr ""
+msgstr "通过[right]{.kbd .mouse}击可以同时对多条音轨执行操作："
 
 #: ../../../docs/source/ardours-interface/the-strips-list.md:18
 msgid "Show All"
-msgstr ""
+msgstr "Show All"
 
 #: ../../../docs/source/ardours-interface/the-strips-list.md:19
 msgid "Hide All"
-msgstr ""
+msgstr "Hide All"
 
 #: ../../../docs/source/ardours-interface/the-strips-list.md:20
 msgid "Show All Audio Tracks"
-msgstr ""
+msgstr "Show All Audio Tracks"
 
 #: ../../../docs/source/ardours-interface/the-strips-list.md:21
 msgid "Hide All Audio Tracks"
-msgstr ""
+msgstr "Hide All Audio Tracks"
 
 #: ../../../docs/source/ardours-interface/the-strips-list.md:22
 msgid "Show All Audio Busses"
-msgstr ""
+msgstr "Show All Audio Busses"
 
 #: ../../../docs/source/ardours-interface/the-strips-list.md:23
 msgid "Hide All Audio Busses"
-msgstr ""
+msgstr "Hide All Audio Busses"
 
 #: ../../../docs/source/ardours-interface/the-strips-list.md:24
 msgid "Show All MIDI Tracks"
-msgstr ""
+msgstr "Show All MIDI Tracks"
 
 #: ../../../docs/source/ardours-interface/the-strips-list.md:25
 msgid "Hide All MIDI Tracks"
-msgstr ""
+msgstr "Hide All MIDI Tracks"
 
 #: ../../../docs/source/ardours-interface/the-strips-list.md:27
 #, python-brace-format
@@ -93,4 +92,4 @@ msgid ""
 "The [+]{.kbd .menu} button under the list is a shortcut to create a new "
 "track, bus or VCA, as in clicking [Track \\> Add Track, Bus or VCA...]{.kbd "
 ".menu}."
-msgstr ""
+msgstr "列表下方的 [+]{.kbd .menu} 按钮是创建新音轨、总线或 VCA 的快捷方式，等同于单击 [Track \\> Add Track, Bus or VCA...]{.kbd .menu}。"

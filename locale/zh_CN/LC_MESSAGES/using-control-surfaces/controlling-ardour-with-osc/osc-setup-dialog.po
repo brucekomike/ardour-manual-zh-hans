@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:1
 msgid "Using the setup dialog"
-msgstr ""
+msgstr "使用设置对话框"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:2
 msgid ""
@@ -30,12 +30,14 @@ msgid ""
 "accessed from Preferences-\\>Control Surfaces. Select OSC and click on the "
 "Show Protocol Settings."
 msgstr ""
+"从 Ardour 5.1 开始，OSC 提供了图形化设置对话框。可从 Preferences-\\>Control Surfaces 打开，选中 OSC "
+"后点击 Show Protocol Settings。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:6
 msgid ""
 "The Ardour OSC dialog has three tabs. The main tab, the Strip Types tab and "
 "the Feedback tab."
-msgstr ""
+msgstr "Ardour OSC 对话框有三个标签页：主标签页、Strip Types 标签页和 Feedback 标签页。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:9
 msgid ""
@@ -48,14 +50,18 @@ msgid ""
 " must use either the set manual port or send OSC messages from the same port"
 " they expect to receive feedback on."
 msgstr ""
+"许多 OSC 设备通过 DHCP 获取 IP 地址，因此难以在 Ardour 的 OSC 设置中固定配置 IP。所以大部分设置都是*默认*设置：设置好数"
+"值后，下一个向 Ardour 发送 OSC 消息的控制面就会采用这些设置。任何设置变更都会重置所有设备设置。使用 */set_surface* 会覆盖除"
+" *Port Mode* 以外的所有设置。*Port Mode* 影响所有已连接的控制面，因此所有控制面必须统一使用手动设置的端口，或者从预期接收反馈的"
+"同一端口发送 OSC 消息。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:18
 msgid "Dialog settings"
-msgstr ""
+msgstr "对话框设置"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:20
 msgid "OSC setup tab"
-msgstr ""
+msgstr "OSC 设置标签页"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:22
 msgid ""
@@ -63,14 +69,16 @@ msgid ""
 "dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/osc-"
 "dialog.png)"
 msgstr ""
+"![OSC 配置对话框](https://raw.githubusercontent.com/Ardour/manual/refs/heads/mast"
+"er/source/images/osc-dialog.png)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:22
 msgid "The OSC configuration dialog"
-msgstr ""
+msgstr "OSC 配置对话框"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:24
 msgid "Connection:"
-msgstr ""
+msgstr "Connection:"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:26
 msgid ""
@@ -80,10 +88,12 @@ msgid ""
 "server is already using this port, Ardour will try to use the next port up "
 "and will keep trying up to 10 ports up."
 msgstr ""
+"此栏仅作信息显示，表明 Ardour 在何处接收 OSC 消息。系统名称（Name）和端口（Port）是最重要的部分。正常情况下 Ardour 使用 3"
+"819 作为服务器端口；如果该端口已被其他服务占用，Ardour 会依次尝试后续端口，最多向上尝试 10 个端口。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:32
 msgid "Port Mode:"
-msgstr ""
+msgstr "Port Mode:"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:34
 msgid ""
@@ -91,10 +101,12 @@ msgid ""
 "Dropdown](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/osc-"
 "portmode.png)"
 msgstr ""
+"![Port Mode 下拉框](https://raw.githubusercontent.com/Ardour/manual/refs/heads/"
+"master/source/images/osc-portmode.png)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:34
 msgid "Port Mode Dropdown"
-msgstr ""
+msgstr "Port Mode 下拉框"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:36
 msgid ""
@@ -109,19 +121,23 @@ msgid ""
 "controllers like touchOSC or Control need Manual port mode. More than one "
 "controller can be used so long as each has it\\'s own IP."
 msgstr ""
+"此下拉框可选择 Auto 或 Manual 出站端口模式。Auto 端口模式会将 OSC 消息发回收到该控制面消息的同一端口，这允许同一 IP 上的两个"
+"控制面独立运行。不过，不少 OSC 控制面并不监听自己发送消息的端口，甚至可能随时更改发送端口。Manual 模式允许手动设置出站端口（即控制面接收反馈"
+"的端口）。在 Manual 模式下，每个 IP 只能运行一个控制面。大多数手机或平板 OSC 控制器（如 touchOSC 或 Control）都需要使"
+"用 Manual 端口模式。只要每台控制器拥有独立的 IP，就可以同时使用多个控制器。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:48
 msgid "Manual Port:"
-msgstr ""
+msgstr "Manual Port:"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:50
 msgid ""
 "This is an Entry box for setting the outgoing port when in Manual port mode."
-msgstr ""
+msgstr "用于在 Manual 端口模式下设置出站端口的输入框。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:53
 msgid "Bank Size:"
-msgstr ""
+msgstr "Bank Size:"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:55
 msgid ""
@@ -131,21 +147,23 @@ msgid ""
 " area will be bright blue for a port that is not valid (ports below 1024 or "
 "3819)."
 msgstr ""
+"为下一个发送 */set_surface/\\** OSC 消息的控制面设置默认库大小。库大小 0（默认）表示不分页切库，允许同时控制 `strip_ty"
+"pes` 包含的所有声道条。对于无效端口（低于 1024 或 3819），输入区域会显示为亮蓝色。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:61
 msgid "Send Page Size:"
-msgstr ""
+msgstr "Send Page Size:"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:63
 msgid ""
 "This allows setting the size of pages for sends. In the case there are more "
 "sends than controls. A size of 0 is the same as no paging and all sends are "
 "directly controllable."
-msgstr ""
+msgstr "当发送数量超过控件数量时，用于设置发送分页的大小。设为 0 表示不分页，所有发送都可直接控制。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:67
 msgid "Plugin Page Size:"
-msgstr ""
+msgstr "Plugin Page Size:"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:69
 msgid ""
@@ -154,10 +172,11 @@ msgid ""
 " to a limited number of physical controls. A size of 0 is the same as no "
 "paging and all plugin controls are directly controllable."
 msgstr ""
+"用于设置插件控件分页的大小。有些插件包含数百个参数，因此可能需要将插件控件分页映射到有限的物理控件上。设为 0 表示不分页，所有插件控件都可直接控制。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:74
 msgid "Gain Mode:"
-msgstr ""
+msgstr "Gain Mode:"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:76
 msgid ""
@@ -165,10 +184,12 @@ msgid ""
 "Dropdown](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/osc-"
 "gainmode.png)"
 msgstr ""
+"![Gain Mode 下拉框](https://raw.githubusercontent.com/Ardour/manual/refs/heads/"
+"master/source/images/osc-gainmode.png)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:76
 msgid "Gain Mode Dropdown"
-msgstr ""
+msgstr "Gain Mode 下拉框"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:78
 msgid ""
@@ -181,10 +202,13 @@ msgid ""
 "then return the name text. It can also be set to send both position and gain"
 " or just position."
 msgstr ""
+"设置推子（及发送推子）反馈值的计算方式：position 用 0 到 1 之间的值表示与混音器 GUI 推子相同的位置；dB 将推子移动的反馈以 dB "
+"值返回。当 Gain Mode 设为 position 时，还可以选择将增益 dB 值发送到声道名称（调整推子时 /\\*/name 反馈会临时显示 dB"
+" 文本，之后恢复名称），也可选择同时发送位置和增益，或仅发送位置。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:87
 msgid "Debug:"
-msgstr ""
+msgstr "Debug:"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:89
 msgid ""
@@ -192,10 +216,12 @@ msgid ""
 "Dropdown](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/osc-"
 "debug.png)"
 msgstr ""
+"![Debug Mode 下拉框](https://raw.githubusercontent.com/Ardour/manual/refs/heads"
+"/master/source/images/osc-debug.png)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:89
 msgid "Debug Mode Dropdown"
-msgstr ""
+msgstr "Debug Mode 下拉框"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:91
 #, python-brace-format
@@ -206,10 +232,12 @@ msgid ""
 "information that Ardour uses to create feedback for all surfaces Ardour "
 "knows about."
 msgstr ""
+"用于调试，可选择记录 Ardour 收到的所有 OSC 消息、仅记录无效消息，或不记录。最后一个选项 [Print surface informatio"
+"n to Log window]{.kbd .menu} 会将 Ardour 用于生成所有已知控制面反馈的内部信息打印到日志窗口。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:97
 msgid "Preset:"
-msgstr ""
+msgstr "Preset:"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:99
 msgid ""
@@ -217,10 +245,12 @@ msgid ""
 "Loader](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/osc-"
 "preset.png)"
 msgstr ""
+"![Preset Loader](https://raw.githubusercontent.com/Ardour/manual/refs/heads/"
+"master/source/images/osc-preset.png)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:99
 msgid "Preset Loader"
-msgstr ""
+msgstr "Preset 载入器"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:101
 msgid ""
@@ -234,16 +264,20 @@ msgid ""
 "confusion in the preset listing. Ardour will ship with some of it\\'s own "
 "presets that go with some popular OSC control and map combinations."
 msgstr ""
+"Ardour 支持使用预设设置。默认设置取自上一个会话的设置；首次启用 OSC 时则使用出厂默认设置。一旦修改任何设置，Preset 会变为\\\"User"
+"\\\"，新设置将保存到 [Ardour 配置目录](@@files-and-directories-ardour-knows-about) 下的 osc "
+"目录中，文件名为 *user.preset*。可以重命名此预设文件以备将来使用，建议同时修改文件内的 name 字段以免在预设列表中混淆。Ardour "
+"也自带一些适用于常见 OSC 控制器和映射组合的预设。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:112
 msgid "Clear OSC Devices"
-msgstr ""
+msgstr "Clear OSC Devices"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:114
 msgid ""
 "This button has been removed after Ardour 5.10. Instead this action is "
 "triggered by any change in the settings."
-msgstr ""
+msgstr "此按钮在 Ardour 5.10 之后已移除，改为在任何设置更改时自动触发该操作。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:117
 msgid ""
@@ -254,10 +288,12 @@ msgid ""
 "not able to send more than one parameter at a time and so having correct "
 "defaults allows one \\\"Connect\\\" button rather than 4."
 msgstr ""
+"此按钮用于清除运行中的设备配置文件，使 Ardour 重置所有设备设置以应用新的默认值。设备仍可通过 /set_surface 命令覆盖这些新设置。之所"
+"以需要设置默认值，是因为部分 OSC 控制器无法一次发送多个参数，配置好合适的默认值后只需一个\\\"Connect\\\"按钮，而无需 4 个。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:124
 msgid "Default Strip Types tab"
-msgstr ""
+msgstr "Default Strip Types 标签页"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:126
 msgid ""
@@ -265,10 +301,12 @@ msgid ""
 "tab](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/osc-"
 "strip-types.png)"
 msgstr ""
+"![Default Strip Types 标签页](https://raw.githubusercontent.com/Ardour/manual/r"
+"efs/heads/master/source/images/osc-strip-types.png)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:126
 msgid "The Default Strip Types tab"
-msgstr ""
+msgstr "Default Strip Types 标签页"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:128
 msgid ""
@@ -282,10 +320,13 @@ msgid ""
 "groups of tracks that grouped to a bus or controlled by a VCA are hidden, "
 "but one of those tracks needs a tweak."
 msgstr ""
+"用于选择哪些 Ardour 混音器声道条可供控制。出厂默认为除主总线、监听和隐藏声道条外的所有声道条。如果只想看到输入音轨，可以取消勾选其他类型。也可以"
+"从控制面更改这些设置，例如设置一组按钮切换仅显示输入或仅显示总线。如果在 GUI 中选择了编组，仅显示选中声道条即可只显示该组。显示隐藏音轨也很实用——"
+"比如一组路由到总线或受 VCA 控制的音轨被隐藏了，但其中某条需要微调时。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:138
 msgid "Default Feedback tab"
-msgstr ""
+msgstr "Default Feedback 标签页"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:140
 msgid ""
@@ -293,10 +334,12 @@ msgid ""
 "tab](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/osc-"
 "feedbackdefault.png)"
 msgstr ""
+"![Default Feedback 标签页](https://raw.githubusercontent.com/Ardour/manual/refs"
+"/heads/master/source/images/osc-feedbackdefault.png)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:140
 msgid "The Default Feedback tab"
-msgstr ""
+msgstr "Default Feedback 标签页"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-setup-dialog.md:142
 msgid ""
@@ -305,3 +348,5 @@ msgid ""
 "left blank. In the case of metering, Metering as a LED strip only works if "
 "Metering as a Float is disabled."
 msgstr ""
+"用于设置哪些控件提供反馈。出厂默认为无反馈。如果控制器无法接收反馈，应保持为空。电平表方面，只有禁用“以浮点数发送电平表”（Metering as a "
+"Float）时，“以 LED 灯条发送电平表”（Metering as a LED strip）才会生效。"

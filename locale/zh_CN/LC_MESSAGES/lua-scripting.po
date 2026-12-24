@@ -22,33 +22,33 @@ msgstr ""
 
 #: ../../../docs/source/lua-scripting.md:1
 msgid "Lua Scripting"
-msgstr ""
+msgstr "Lua 脚本"
 
 #: ../../../docs/source/lua-scripting.md:2
 msgid "Starting with version 4.7.213, Ardour supports Lua scripts."
-msgstr ""
+msgstr "自 4.7.213 版本起，Ardour 支持 Lua 脚本。"
 
 #: ../../../docs/source/lua-scripting.md:4
 msgid ""
 "This Documentation is Work in Progress and far from complete. Also the "
 "documented API may be subject to change."
-msgstr ""
+msgstr "本文档仍在编写中，远未完成。此外，文档中的 API 也可能随时变更。"
 
 #: ../../../docs/source/lua-scripting.md:7
 msgid "Preface"
-msgstr ""
+msgstr "前言"
 
 #: ../../../docs/source/lua-scripting.md:8
 #, python-brace-format
 msgid "{#Preface}"
-msgstr ""
+msgstr "{#Preface}"
 
 #: ../../../docs/source/lua-scripting.md:10
 msgid ""
 "There are cases that Ardour cannot reasonably cater to with core "
 "functionality alone, either because they\\'re session-specific or user-"
 "specific edge cases."
-msgstr ""
+msgstr "有些需求仅靠 Ardour 核心功能难以合理覆盖，因为它们属于特定会话或特定用户的边缘场景。"
 
 #: ../../../docs/source/lua-scripting.md:14
 msgid ""
@@ -58,18 +58,19 @@ msgid ""
 "soloed, generate automation curves or simply provide a quick shortcut for a "
 "custom batch operation."
 msgstr ""
+"例如：声控触发（根据信号电平预备录音指定音轨并启动走带）、将某个时间码之后的所有区域重命名、在某条音轨独奏时启动外部程序、生成自动化曲线，或仅为自定义批量操作提供一个快捷键。"
 
 #: ../../../docs/source/lua-scripting.md:20
 msgid ""
 "Handling cases like these requires extending the DAW without actually "
 "changing the DAW itself. This is where scripting comes in."
-msgstr ""
+msgstr "处理此类场景需要在不修改 DAW 本身的情况下扩展 DAW，这正是脚本的用武之地。"
 
 #: ../../../docs/source/lua-scripting.md:23
 msgid ""
 "\\\"Scripting\\\" refers to automating tasks that would normally be done "
 "interactively by a human operator."
-msgstr ""
+msgstr "“脚本化”是指将通常由人工交互执行的任务自动化。"
 
 #: ../../../docs/source/lua-scripting.md:26
 msgid ""
@@ -78,6 +79,7 @@ msgid ""
 "together in unprecedented ways, and most importantly Lua is one of the few "
 "scripting languages which can be safely used in a real-time environment."
 msgstr ""
+"Lua 是一门小巧简洁、易于学习的语言，却能构建完整的解决方案。Lua 还可以以前所未有的方式将 Ardour 现有组件串联起来；最重要的是，Lua 是少数可以安全用于实时环境的脚本语言之一。"
 
 #: ../../../docs/source/lua-scripting.md:32
 msgid ""
@@ -87,15 +89,16 @@ msgid ""
 " helps support the Lua project and provides a much nicer reading and "
 "learning experience."
 msgstr ""
+"学习 Lua 的优秀入门书是 [Programming in Lua](http://www.lua.org/pil/)。第一版可在线免费阅读；但若条件允许，建议购买正版书籍——这既支持了 Lua 项目，也能带来更好的阅读和学习体验。"
 
 #: ../../../docs/source/lua-scripting.md:38
 msgid "Overview"
-msgstr ""
+msgstr "概览"
 
 #: ../../../docs/source/lua-scripting.md:39
 #, python-brace-format
 msgid "{#Overview}"
-msgstr ""
+msgstr "{#Overview}"
 
 #: ../../../docs/source/lua-scripting.md:41
 msgid ""
@@ -105,23 +108,24 @@ msgid ""
 "user uses the Editor/Mixer GUI to modify the state or parameters of the "
 "session."
 msgstr ""
+"Ardour 的核心是一个运行并处理音频的实时音频引擎。程序通过向引擎发送命令与之交互。脚本可以用来与当前活动的 Ardour 会话交互或对其进行修改，就像用户通过编辑器/混音器 GUI 修改会话状态或参数一样。"
 
 #: ../../../docs/source/lua-scripting.md:47
 msgid ""
 "Doing this programmatically requires some knowledge about the objects used "
 "internally. Most Ardour C++ objects and their methods are directly exposed "
 "to Lua and one can call functions or modify variables:"
-msgstr ""
+msgstr "以编程方式执行此操作需要对内部使用的对象有一定了解。Ardour 的大多数 C++ 对象及其方法都直接暴露给 Lua，可以直接调用函数或修改变量："
 
 #: ../../../docs/source/lua-scripting.md:53
 #, python-brace-format
 msgid "C++ ` session->set_transport_speed (1.0); `{.cxx}"
-msgstr ""
+msgstr "C++ ` session->set_transport_speed (1.0); `{.cxx}"
 
 #: ../../../docs/source/lua-scripting.md:58
 #, python-brace-format
 msgid "Lua ` Session:set_transport_speed (1.0) `{.lua}"
-msgstr ""
+msgstr "Lua ` Session:set_transport_speed (1.0) `{.lua}"
 
 #: ../../../docs/source/lua-scripting.md:66
 msgid ""
@@ -131,112 +135,114 @@ msgid ""
 "also abstracts away many of the C++ complexities such as object lifetime, "
 "type conversion and null-pointer checks."
 msgstr ""
+"你会注意到，此处语法差异很小。C++ 每次修改都需要重新编译整个应用程序，而 Lua 脚本可以在程序运行时载入、编写或修改。Lua 还抽象掉了许多 C++ 复杂性，例如对象生命周期、类型转换和空指针检查。"
 
 #: ../../../docs/source/lua-scripting.md:72
 msgid ""
 "Close ties with the underlying C++ components is where the power of "
 "scripting comes from. A script can orchestrate interaction of lower-level "
 "components which take the bulk of the CPU time of the final program."
-msgstr ""
+msgstr "与底层 C++ 组件的紧密结合正是脚本强大之处：脚本可以编排那些承担了程序绝大部分 CPU 运算的底层组件之间的协作。"
 
 #: ../../../docs/source/lua-scripting.md:77
 msgid ""
 "At the time of writing Ardour integrates Lua 5.3.5: [Lua 5.3 reference "
 "manual](http://www.lua.org/manual/5.3/manual.html)."
 msgstr ""
+"编写本文时，Ardour 集成的是 Lua 5.3.5：[Lua 5.3 参考手册](http://www.lua.org/manual/5.3/manual.html)。"
 
 #: ../../../docs/source/lua-scripting.md:80
 msgid "Integration"
-msgstr ""
+msgstr "集成方式"
 
 #: ../../../docs/source/lua-scripting.md:81
 #, python-brace-format
 msgid "{#Integration}"
-msgstr ""
+msgstr "{#Integration}"
 
 #: ../../../docs/source/lua-scripting.md:83
 msgid ""
 "Like Control surfaces and the GUI, Lua Scripts are confined to certain "
 "aspects of the program. Ardour provides the framework and runs Lua (not the "
 "other way around)."
-msgstr ""
+msgstr "与控制界面和 GUI 一样，Lua 脚本被限制在程序的特定环节中。由 Ardour 提供框架并运行 Lua（而非反过来）。"
 
 #: ../../../docs/source/lua-scripting.md:87
 msgid "In Ardour\\'s case Lua is available:"
-msgstr ""
+msgstr "在 Ardour 中，Lua 可用于以下场景："
 
 #: ../../../docs/source/lua-scripting.md:89
 #: ../../../docs/source/lua-scripting.md:127
 msgid "Editor Action Scripts"
-msgstr ""
+msgstr "编辑器动作脚本（Editor Action Scripts）"
 
 #: ../../../docs/source/lua-scripting.md:89
 msgid "User initiated actions (menu, shortcuts) for batch processing"
-msgstr ""
+msgstr "由用户主动触发的操作（菜单、快捷键），用于批处理"
 
 #: ../../../docs/source/lua-scripting.md:89
 #: ../../../docs/source/lua-scripting.md:127
 msgid "Editor Hooks/Callbacks"
-msgstr ""
+msgstr "编辑器钩子/回调（Editor Hooks/Callbacks）"
 
 #: ../../../docs/source/lua-scripting.md:89
 msgid "Event triggered actions for the Editor/Mixer GUI"
-msgstr ""
+msgstr "用于编辑器/混音器 GUI 的事件触发动作"
 
 #: ../../../docs/source/lua-scripting.md:89
 #: ../../../docs/source/lua-scripting.md:127
 #: ../../../docs/source/lua-scripting.md:192
 msgid "Session Scripts"
-msgstr ""
+msgstr "会话脚本（Session Scripts）"
 
 #: ../../../docs/source/lua-scripting.md:89
 msgid "Scripts called at the start of every audio cycle (session, real-time)"
-msgstr ""
+msgstr "在每个音频周期开始时调用的脚本（会话级，实时）"
 
 #: ../../../docs/source/lua-scripting.md:89
 #: ../../../docs/source/lua-scripting.md:127
 #: ../../../docs/source/lua-scripting.md:291
 msgid "DSP Scripts"
-msgstr ""
+msgstr "DSP 脚本（DSP Scripts）"
 
 #: ../../../docs/source/lua-scripting.md:89
 msgid ""
 "Audio/Midi processor - plugins with access to the Ardour session (per "
 "track/bus, real-time)"
-msgstr ""
+msgstr "音频/MIDI 处理器——可访问 Ardour 会话的插件（按音轨/总线，实时）"
 
 #: ../../../docs/source/lua-scripting.md:89
 #: ../../../docs/source/lua-scripting.md:127
 msgid "Script Console"
-msgstr ""
+msgstr "脚本控制台（Script Console）"
 
 #: ../../../docs/source/lua-scripting.md:89
 msgid "Action Script commandline"
-msgstr ""
+msgstr "动作脚本命令行"
 
 #: ../../../docs/source/lua-scripting.md:97
 msgid "There are is also a special mode:"
-msgstr ""
+msgstr "此外还有一种特殊模式："
 
 #: ../../../docs/source/lua-scripting.md:101
 msgid "Commandline Tool"
-msgstr ""
+msgstr "命令行工具（Commandline Tool）"
 
 #: ../../../docs/source/lua-scripting.md:101
 msgid ""
 "Replaces the complete Editor GUI, direct access to libardour (no GUI) from "
 "the commandline. *Be aware that the vast majority of complex functionality "
 "is provided by the Editor UI.*"
-msgstr ""
+msgstr "完全替代编辑器 GUI，直接从命令行访问 libardour（无 GUI）。*请注意，绝大部分复杂功能均由编辑器 UI 提供。*"
 
 #: ../../../docs/source/lua-scripting.md:110
 msgid "Managing Scripts"
-msgstr ""
+msgstr "管理脚本"
 
 #: ../../../docs/source/lua-scripting.md:111
 #, python-brace-format
 msgid "{#Managing Scripts}"
-msgstr ""
+msgstr "{#Managing Scripts}"
 
 #: ../../../docs/source/lua-scripting.md:113
 msgid ""
@@ -244,146 +250,147 @@ msgid ""
 "`$ARDOUR_DATA_PATH`, Apart from scripts included directly with Ardour, this "
 "includes"
 msgstr ""
+"Ardour 会在 `$ARDOUR_DATA_PATH` 下的 `scripts` 文件夹中搜索 Lua 脚本。除随 Ardour 直接附带的脚本外，还包括："
 
 #: ../../../docs/source/lua-scripting.md:117
 msgid "GNU/Linux"
-msgstr ""
+msgstr "GNU/Linux"
 
 #: ../../../docs/source/lua-scripting.md:117
 msgid "`$HOME/.config/ardour8/scripts`"
-msgstr ""
+msgstr "`$HOME/.config/ardour8/scripts`"
 
 #: ../../../docs/source/lua-scripting.md:119
 msgid "Mac OS X"
-msgstr ""
+msgstr "Mac OS X"
 
 #: ../../../docs/source/lua-scripting.md:119
 msgid "`$HOME/Library/Preferences/Ardour8/scripts`"
-msgstr ""
+msgstr "`$HOME/Library/Preferences/Ardour8/scripts`"
 
 #: ../../../docs/source/lua-scripting.md:120
 msgid "Windows"
-msgstr ""
+msgstr "Windows"
 
 #: ../../../docs/source/lua-scripting.md:120
 #, python-format
 msgid "`%localappdata%\\ardour8\\scripts`"
-msgstr ""
+msgstr "`%localappdata%\\ardour8\\scripts`"
 
 #: ../../../docs/source/lua-scripting.md:123
 msgid "Files must end with `.lua` file extension."
-msgstr ""
+msgstr "文件必须以 `.lua` 扩展名结尾。"
 
 #: ../../../docs/source/lua-scripting.md:125
 msgid "Scripts are managed via the GUI"
-msgstr ""
+msgstr "脚本通过 GUI 进行管理"
 
 #: ../../../docs/source/lua-scripting.md:127
 msgid ""
 "Menu → Edit → Scripted Actions → Manage ; or alternatively right-click on an"
 " action-script button top-right in the toolbar"
-msgstr ""
+msgstr "菜单 → Edit → Scripted Actions → Manage；或右键单击工具栏右上角的动作脚本按钮"
 
 #: ../../../docs/source/lua-scripting.md:127
 msgid "Menu → Edit → Scripted Actions → Manage"
-msgstr ""
+msgstr "菜单 → Edit → Scripted Actions → Manage"
 
 #: ../../../docs/source/lua-scripting.md:127
 msgid "Menu → Session → Scripting → Add/Remove Script"
-msgstr ""
+msgstr "菜单 → Session → Scripting → Add/Remove Script"
 
 #: ../../../docs/source/lua-scripting.md:127
 msgid "Are added like other plugins to a mixer-strip\\'s processor box"
-msgstr ""
+msgstr "像其他插件一样添加到混音器声道条的处理器框中"
 
 #: ../../../docs/source/lua-scripting.md:127
 msgid "Menu → Window → Scripting"
-msgstr ""
+msgstr "菜单 → Window → Scripting"
 
 #: ../../../docs/source/lua-scripting.md:135
 msgid "Script Layout"
-msgstr ""
+msgstr "脚本结构"
 
 #: ../../../docs/source/lua-scripting.md:136
 #, python-brace-format
 msgid "{#Script Layout}"
-msgstr ""
+msgstr "{#Script Layout}"
 
 #: ../../../docs/source/lua-scripting.md:138
 msgid ""
 "Every script must include an `ardour` descriptor table. Required fields are "
 "\\\"Name\\\" and \\\"Type\\\"."
-msgstr ""
+msgstr "每个脚本都必须包含一个 `ardour` 描述表（descriptor table）。必填字段为“Name”和“Type”。"
 
 #: ../../../docs/source/lua-scripting.md:140
 msgid ""
 "A script must provide a *Factory method*: A function with optional "
 "instantiation parameters which returns the actual script."
-msgstr ""
+msgstr "脚本必须提供一个 *Factory 方法*：一个带可选实例化参数并返回实际脚本的函数。"
 
 #: ../../../docs/source/lua-scripting.md:142
 msgid "\\[optional\\]: list of parameters for the \\\"factory\\\"."
-msgstr ""
+msgstr "\\[可选\\]：“factory”的参数列表。"
 
 #: ../../../docs/source/lua-scripting.md:143
 msgid ""
 "in case of DSP scripts, an optional list of automatable parameters and "
 "possible audio/midi port configurations, and a `dsp_run` function, more on "
 "that later."
-msgstr ""
+msgstr "对于 DSP 脚本，还可提供可选的可自动化参数列表、可能的音频/MIDI 端口配置，以及 `dsp_run` 函数，下文详述。"
 
 #: ../../../docs/source/lua-scripting.md:147
 msgid "A minimal example script looks like:"
-msgstr ""
+msgstr "一个最简示例脚本如下所示："
 
 #: ../../../docs/source/lua-scripting.md:165
 msgid ""
 "The common part for all scripts is the \\\"Descriptor\\\". It\\'s a Lua "
 "function which returns a table (key/values) with the following keys (the "
 "keys are case-sensitive):"
-msgstr ""
+msgstr "所有脚本的公共部分是“Descriptor”（描述符）。它是一个 Lua 函数，返回一个包含以下键（区分大小写）的键值对表："
 
 #: ../../../docs/source/lua-scripting.md:169
 msgid "type \\[required\\]"
-msgstr ""
+msgstr "type \\[必填\\]"
 
 #: ../../../docs/source/lua-scripting.md:169
 msgid ""
 "one of \\\"`DSP`\\\", \\\"`Session`\\\", \\\"`EditorHook`\\\", "
 "\\\"`EditorAction`\\\" (the type is not case-sensitive)"
-msgstr ""
+msgstr "“ `DSP`”、“`Session`”、“`EditorHook`”、“`EditorAction`”之一（type 值不区分大小写）"
 
 #: ../../../docs/source/lua-scripting.md:171
 msgid "name \\[required\\]"
-msgstr ""
+msgstr "name \\[必填\\]"
 
 #: ../../../docs/source/lua-scripting.md:171
 msgid "Name/Title of the script"
-msgstr ""
+msgstr "脚本的名称/标题"
 
 #: ../../../docs/source/lua-scripting.md:171
 msgid "author"
-msgstr ""
+msgstr "author"
 
 #: ../../../docs/source/lua-scripting.md:171
 msgid "Your Name"
-msgstr ""
+msgstr "你的名字"
 
 #: ../../../docs/source/lua-scripting.md:171
 msgid "license"
-msgstr ""
+msgstr "license"
 
 #: ../../../docs/source/lua-scripting.md:171
 msgid "The license of the script (e.g. \\\"GPL\\\" or \\\"MIT\\\")"
-msgstr ""
+msgstr "脚本许可证（例如“GPL”或“MIT”）"
 
 #: ../../../docs/source/lua-scripting.md:171
 msgid "description"
-msgstr ""
+msgstr "description"
 
 #: ../../../docs/source/lua-scripting.md:171
 msgid "A longer text explaining to the user what the script does"
-msgstr ""
+msgstr "向用户说明脚本功能的较长文本"
 
 #: ../../../docs/source/lua-scripting.md:177
 msgid ""
@@ -391,33 +398,34 @@ msgid ""
 "the [Source "
 "Tree](https://github.com/Ardour/ardour/tree/master/share/scripts)."
 msgstr ""
+"随 Ardour 附带的脚本（目前多为示例）可在[源码树](https://github.com/Ardour/ardour/tree/master/share/scripts)中找到。"
 
 #: ../../../docs/source/lua-scripting.md:181
 msgid "Action Scripts"
-msgstr ""
+msgstr "动作脚本"
 
 #: ../../../docs/source/lua-scripting.md:182
 #, python-brace-format
 msgid "{#Action Scripts}"
-msgstr ""
+msgstr "{#Action Scripts}"
 
 #: ../../../docs/source/lua-scripting.md:184
 msgid ""
 "Action scripts are the simplest form. An anonymous Lua function is called "
 "whenever the action is triggered. A simple action script is shown above."
-msgstr ""
+msgstr "动作脚本是最简单的形式。每当触发该动作时，都会调用一个匿名 Lua 函数。上文已展示了一个简单动作脚本。"
 
 #: ../../../docs/source/lua-scripting.md:188
 msgid ""
 "There are 10 action script slots available, each of which is a standard GUI "
 "action available from the menu and hence can be bound to a keyboard "
 "shortcut."
-msgstr ""
+msgstr "共提供 10 个动作脚本槽位，每个槽位都是菜单中可用的标准 GUI 动作，因此都可以绑定到键盘快捷键。"
 
 #: ../../../docs/source/lua-scripting.md:193
 #, python-brace-format
 msgid "{#Session Scripts}"
-msgstr ""
+msgstr "{#Session Scripts}"
 
 #: ../../../docs/source/lua-scripting.md:195
 msgid ""
@@ -425,66 +433,66 @@ msgid ""
 " called periodically every process cycle. The function receives a single "
 "parameter - the number of audio samples which are processed in the given "
 "cycle"
-msgstr ""
+msgstr "会话脚本与动作脚本类似，但匿名函数会在每个处理周期定期被调用。该函数接收一个参数——当前周期处理的音频采样数。"
 
 #: ../../../docs/source/lua-scripting.md:240
 msgid "Action Hooks"
-msgstr ""
+msgstr "动作钩子"
 
 #: ../../../docs/source/lua-scripting.md:241
 #, python-brace-format
 msgid "{#Action Hooks}"
-msgstr ""
+msgstr "{#Action Hooks}"
 
 #: ../../../docs/source/lua-scripting.md:243
 msgid ""
 "Action hook scripts must define an additional function which returns a *Set*"
 " of Signal that which trigger the callback (documenting available slots and "
 "their parameters remains to be done)."
-msgstr ""
+msgstr "动作钩子脚本必须定义一个额外函数，用于返回触发回调的 Signal *Set*（可用槽位及其参数的文档尚待补充）。"
 
 #: ../../../docs/source/lua-scripting.md:292
 #, python-brace-format
 msgid "{#DSP Scripts}"
-msgstr ""
+msgstr "{#DSP Scripts}"
 
 #: ../../../docs/source/lua-scripting.md:294
 msgid "See the scripts folder for examples for now."
-msgstr ""
+msgstr "目前请参阅 scripts 文件夹中的示例。"
 
 #: ../../../docs/source/lua-scripting.md:296
 msgid "Some notes for further doc:"
-msgstr ""
+msgstr "供后续补充文档的一些笔记："
 
 #: ../../../docs/source/lua-scripting.md:298
 msgid ""
 "required function: `dsp_ioconfig ()`: return a list of possible audio I/O "
 "configurations - follows Audio Unit conventions."
-msgstr ""
+msgstr "必需函数：`dsp_ioconfig ()`：返回可能的音频 I/O 配置列表——遵循 Audio Unit 惯例。"
 
 #: ../../../docs/source/lua-scripting.md:300
 msgid ""
 "optional function: `dsp_dsp_midi_input ()`: return true if the plugin can "
 "receive midi input"
-msgstr ""
+msgstr "可选函数：`dsp_dsp_midi_input ()`：如果插件可以接收 MIDI 输入则返回 true。"
 
 #: ../../../docs/source/lua-scripting.md:302
 msgid ""
 "optional function: `dsp_params ()`: return a table of possible parameters "
 "(automatable)"
-msgstr ""
+msgstr "可选函数：`dsp_params ()`：返回可能的参数表（可自动化）。"
 
 #: ../../../docs/source/lua-scripting.md:304
 msgid ""
 "optional function: `dsp_init (samplerate)`: called when instantiation the "
 "plugin with given samplerate."
-msgstr ""
+msgstr "可选函数：`dsp_init (samplerate)`：在以指定采样率实例化插件时调用。"
 
 #: ../../../docs/source/lua-scripting.md:306
 msgid ""
 "optional function: `dsp_configure (in, out)`: called after instantiation "
 "with configured plugin i/o."
-msgstr ""
+msgstr "可选函数：`dsp_configure (in, out)`：在实例化并配置好插件 I/O 后调用。"
 
 #: ../../../docs/source/lua-scripting.md:308
 msgid ""
@@ -494,10 +502,11 @@ msgid ""
 "a direct pass-through matching Ardour\\'s internal `::connect_and_run()` "
 "API, which requires the caller to map and offset raw buffers."
 msgstr ""
+"必需函数：`dsp_run (ins, outs, n_samples)` 或 `dsp_runmap (bufs, in_map, out_map, n_samples, offset)`：DSP 处理回调。前者是便捷抽象，以表的形式传入已映射缓冲区；后者是直接透传，对应 Ardour 内部 `::connect_and_run()` API，要求调用者自行映射和偏移原始缓冲区。"
 
 #: ../../../docs/source/lua-scripting.md:314
 msgid "plugin parameters are handled via the global variable `CtrlPorts`."
-msgstr ""
+msgstr "插件参数通过全局变量 `CtrlPorts` 处理。"
 
 #: ../../../docs/source/lua-scripting.md:315
 msgid ""
@@ -505,22 +514,23 @@ msgid ""
 " `dsp_run` only. (dsp_runmap requires the script to pass raw data from the "
 "buffers according to in_map)"
 msgstr ""
+"MIDI 数据通过全局变量 `mididata` 传递，仅在 `dsp_run` 期间有效。（`dsp_runmap` 要求脚本根据 `in_map` 直接从缓冲区传递原始数据）"
 
 #: ../../../docs/source/lua-scripting.md:318
 msgid ""
 "The script has access to the current session via the global variable "
 "Session, but access to the session methods are limited to realtime safe "
 "functions"
-msgstr ""
+msgstr "脚本可通过全局变量 `Session` 访问当前会话，但对会话方法的访问仅限于实时安全函数。"
 
 #: ../../../docs/source/lua-scripting.md:322
 msgid "Accessing Ardour Objects"
-msgstr ""
+msgstr "访问 Ardour 对象"
 
 #: ../../../docs/source/lua-scripting.md:323
 #, python-brace-format
 msgid "{#Accessing Ardour Objects}"
-msgstr ""
+msgstr "{#Accessing Ardour Objects}"
 
 #: ../../../docs/source/lua-scripting.md:325
 msgid ""
@@ -529,10 +539,11 @@ msgid ""
 "Sources (Audio/Midi), Regions, Playlists, Locations, Tempo map, Undo/Redo "
 "history, Ports, Transport state and controls, etc."
 msgstr ""
+"Ardour 中最顶层的对象是 `ARDOUR::Session`。从根本上说，Session 就是其他对象的集合：Routes（音轨、总线）、Sources（音频/MIDI 源）、Regions（区域）、Playlists（播放列表）、Locations（位置）、Tempo map（速度映射）、Undo/Redo 历史、Ports（端口）、走带状态与控制等。"
 
 #: ../../../docs/source/lua-scripting.md:330
 msgid "Every Lua interpreter can access it via the global variable `Session`."
-msgstr ""
+msgstr "每个 Lua 解释器都可以通过全局变量 `Session` 访问它。"
 
 #: ../../../docs/source/lua-scripting.md:332
 msgid ""
@@ -547,6 +558,7 @@ msgid ""
 "region onto the Track all the while displaying a progress information to the"
 " user."
 msgstr ""
+"GUI 上下文中的解释器在全局环境中还额外拥有一个对象：Ardour 的 `Editor`。Editor 提供了通常通过 GUI 交互触发的高级功能，例如撤销/重做、打开/关闭窗口、选择对象、拖动/移动区域，同时也保存当前 UI 状态（吸附模式、缩放范围等）。Editor 还提供了复杂操作，例如“导入音频”——在底层会创建新音轨、为每个声道添加新的 Source 对象（可选重采样）、创建播放列表和区域并将区域载入音轨，同时向用户显示进度信息。"
 
 #: ../../../docs/source/lua-scripting.md:343
 msgid ""
@@ -555,41 +567,42 @@ msgid ""
 "[luabindings.cc](https://github.com/Ardour/ardour/blob/master/libs/ardour/luabindings.cc)"
 " is the best we can offer."
 msgstr ""
+"为绑定的 C++ 方法和类层次结构编写文档仍在待办列表中。在此期间，[luabindings.cc](https://github.com/Ardour/ardour/blob/master/libs/ardour/luabindings.cc) 是目前最好的参考。"
 
 #: ../../../docs/source/lua-scripting.md:348
 msgid "Concepts"
-msgstr ""
+msgstr "核心概念"
 
 #: ../../../docs/source/lua-scripting.md:349
 #, python-brace-format
 msgid "{#Concepts}"
-msgstr ""
+msgstr "{#Concepts}"
 
 #: ../../../docs/source/lua-scripting.md:351
 msgid ""
 "There are no bound constructors: Lua asks Ardour to create objects (e.g. add"
 " a new track), then receives a reference to the object to modify it."
-msgstr ""
+msgstr "没有绑定的构造函数：Lua 请求 Ardour 创建对象（例如添加新音轨），然后接收该对象的引用进行修改。"
 
 #: ../../../docs/source/lua-scripting.md:354
 msgid ""
 "Scripts, once loaded, are saved with the Session (no reference to external "
 "files). This provides for portable Sessions."
-msgstr ""
+msgstr "脚本一旦载入，就会随会话一同保存（不引用外部文件），从而确保会话的可移植性。"
 
 #: ../../../docs/source/lua-scripting.md:356
 msgid ""
 "Lua Scripts are never executed directly. They provide a \\\"factory\\\" "
 "method which can have optional instantiation parameters, which returns a Lua"
 " closure."
-msgstr ""
+msgstr "Lua 脚本从不直接执行。它们提供一个“factory”方法（可带可选实例化参数），并返回一个 Lua 闭包。"
 
 #: ../../../docs/source/lua-scripting.md:359
 msgid ""
 "No external Lua modules/libraries can be used, scripts need to be self "
 "contained (portable across different systems (libs written in Lua can be "
 "used, and important c-libs/functions can be included with Ardour if needed)."
-msgstr ""
+msgstr "不能使用外部 Lua 模块/库，脚本必须自包含以便跨系统移植（可以使用纯 Lua 编写的库，必要时也可以将重要的 C 库/函数内置到 Ardour 中）。"
 
 #: ../../../docs/source/lua-scripting.md:364
 msgid ""
@@ -598,99 +611,100 @@ msgid ""
 "care. This part has been abstracted away by providing separate Lua "
 "interpreters in different contexts and restricting available interaction:"
 msgstr ""
+"Ardour 是一个高度多线程的应用程序，不同线程之间（尤其是实时线程）的交互必须非常谨慎。通过在不同的上下文中提供独立的 Lua 解释器并限制可用交互，这部分复杂性已被抽象掉："
 
 #: ../../../docs/source/lua-scripting.md:370
 msgid "Editor Actions run in a single instance interpreter in the GUI thread."
-msgstr ""
+msgstr "编辑器动作脚本在 GUI 线程的单例解释器中运行。"
 
 #: ../../../docs/source/lua-scripting.md:371
 msgid ""
 "Editor Hooks connect to libardour signals. Every Callback uses a dedicated "
 "Lua interpreter which is in the GUI thread context."
-msgstr ""
+msgstr "编辑器钩子连接到 libardour 信号。每个回调使用一个位于 GUI 线程上下文中的专用 Lua 解释器。"
 
 #: ../../../docs/source/lua-scripting.md:373
 msgid ""
 "All Session scripts run in a single instance in the main real-time thread "
 "(audio callback)"
-msgstr ""
+msgstr "所有会话脚本在主实时线程（音频回调）中的单个实例里运行。"
 
 #: ../../../docs/source/lua-scripting.md:375
 msgid ""
 "DSP scripts have a separate instance per script and run in one of the DSP "
 "threads."
-msgstr ""
+msgstr "DSP 脚本每个脚本拥有独立实例，并在某个 DSP 线程中运行。"
 
 #: ../../../docs/source/lua-scripting.md:378
 msgid ""
 "The available interfaces differ between contexts. For example, it is not "
 "possible to create new tracks or import audio from real-time context; while "
 "it is not possible to modify audio buffers from the GUI thread."
-msgstr ""
+msgstr "不同上下文可用的接口各不相同。例如，无法在实时上下文中创建新音轨或导入音频，也无法在 GUI 线程中修改音频缓冲区。"
 
 #: ../../../docs/source/lua-scripting.md:382
 msgid "Current State"
-msgstr ""
+msgstr "当前状态"
 
 #: ../../../docs/source/lua-scripting.md:383
 #, python-brace-format
 msgid "{#Current State}"
-msgstr ""
+msgstr "{#Current State}"
 
 #: ../../../docs/source/lua-scripting.md:385
 msgid "Fully functional, yet still in a prototyping stage:"
-msgstr ""
+msgstr "功能完整，但仍处于原型阶段："
 
 #: ../../../docs/source/lua-scripting.md:387
 msgid "The GUI to add/configure scripts is rather minimalistic."
-msgstr ""
+msgstr "用于添加/配置脚本的 GUI 相当精简。"
 
 #: ../../../docs/source/lua-scripting.md:388
 msgid ""
 "The interfaces may change (particularly DSP, and Session script `run()`."
-msgstr ""
+msgstr "接口可能会发生变化（尤其是 DSP 脚本和会话脚本的 `run()`）。"
 
 #: ../../../docs/source/lua-scripting.md:390
 msgid "Further planned work includes:"
-msgstr ""
+msgstr "后续计划工作包括："
 
 #: ../../../docs/source/lua-scripting.md:391
 msgid "Built-in Script editor (customize/modify Scripts in-place)"
-msgstr ""
+msgstr "内置脚本编辑器（就地自定义/修改脚本）"
 
 #: ../../../docs/source/lua-scripting.md:392
 msgid ""
 "convenience methods (wrap more complex Ardour actions into a library). e.g "
 "set plugin parameters, write automation lists from a Lua table"
-msgstr ""
+msgstr "便捷方法（将更复杂的 Ardour 操作封装为库），例如设置插件参数、从 Lua 表写入自动化列表"
 
 #: ../../../docs/source/lua-scripting.md:395
 msgid "Add some useful scripts and more examples"
-msgstr ""
+msgstr "添加更多实用脚本和示例"
 
 #: ../../../docs/source/lua-scripting.md:396
 msgid ""
 "Documentation (Ardour API), also usable for tab-expansion, syntax "
 "highlighting"
-msgstr ""
+msgstr "完善 Ardour API 文档（也可用于 Tab 补全、语法高亮）"
 
 #: ../../../docs/source/lua-scripting.md:398
 msgid "bindings for GUI Widgets (plugin UIs, message boxes, etc)"
-msgstr ""
+msgstr "GUI 组件绑定（插件 UI、消息框等）"
 
 #: ../../../docs/source/lua-scripting.md:401
 #: ../../../docs/source/lua-scripting.md:406
 msgid "\\-"
-msgstr ""
+msgstr "\\-"
 
 #: ../../../docs/source/lua-scripting.md:403
 msgid "Examples"
-msgstr ""
+msgstr "示例"
 
 #: ../../../docs/source/lua-scripting.md:404
 #, python-brace-format
 msgid "{#Examples}"
-msgstr ""
+msgstr "{#Examples}"
 
 #: ../../../docs/source/lua-scripting.md:408
 msgid ""
@@ -699,15 +713,16 @@ msgid ""
 "files that start with a leading underscore are not included with releases, "
 "but are intended as example snippets."
 msgstr ""
+"请参阅[随源码附带的示例脚本](https://github.com/Ardour/ardour/tree/master/share/scripts)。所有以下划线开头的文件不包含在发行版中，仅供示例片段参考。"
 
 #: ../../../docs/source/lua-scripting.md:413
 msgid "Commandline Session"
-msgstr ""
+msgstr "命令行会话"
 
 #: ../../../docs/source/lua-scripting.md:414
 #, python-brace-format
 msgid "{#Commandline Session}"
-msgstr ""
+msgstr "{#Commandline Session}"
 
 #: ../../../docs/source/lua-scripting.md:416
 msgid ""
@@ -716,9 +731,11 @@ msgid ""
 "scripted sessions. Interaction is limited by the fact that most actions in "
 "Ardour are provided by the Editor GUI."
 msgstr ""
+"独立工具 `luasession` 允许从命令行直接访问 Ardour 会话，也可用作脚本化会话的 `#!` 解释器。受限于 Ardour 中大多数操作由编辑器 GUI 提供，其交互能力有限。"
 
 #: ../../../docs/source/lua-scripting.md:421
 msgid ""
 "`luasession` provides only two special functions `load_session` and "
 "`close_session` and exposes the `AudioEngine` instance as global variable."
 msgstr ""
+"`luasession` 仅提供两个专用函数 `load_session` 和 `close_session`，并将 `AudioEngine` 实例暴露为全局变量。"

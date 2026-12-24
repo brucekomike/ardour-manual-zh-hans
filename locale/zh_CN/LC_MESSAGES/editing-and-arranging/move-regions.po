@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/editing-and-arranging/move-regions.md:1
 msgid "Move Regions With the Mouse"
-msgstr ""
+msgstr "使用鼠标移动区域"
 
 #: ../../../docs/source/editing-and-arranging/move-regions.md:2
 msgid ""
@@ -30,6 +30,7 @@ msgid ""
 "or the Smart mode with the pointer in the lower half of the region to begin "
 "a move or [copy](@@copy-regions) operation."
 msgstr ""
+"移动或复制区域可使用[抓取鼠标模式](@@toolbox)，或在智能（Smart）模式下将指针放在区域的下半部分开始移动或[复制](@@copy-regions)操作。"
 
 #: ../../../docs/source/editing-and-arranging/move-regions.md:6
 #, python-brace-format
@@ -37,14 +38,14 @@ msgid ""
 "With the pointer in the region, using a [Left]{.kbd .mouse}-drag will make "
 "the region follow the pointer as it is moved around. By default, the region "
 "can move freely along the timeline."
-msgstr ""
+msgstr "将指针放在区域内，使用 [Left]{.kbd .mouse} 拖动即可让区域跟随指针移动。默认情况下，区域可以沿时间线自由移动。"
 
 #: ../../../docs/source/editing-and-arranging/move-regions.md:10
 msgid ""
 "To move a region from one track to another, the move must be started as "
 "described above, but the pointer should end in the desired track. The region"
 " will follow the pointer."
-msgstr ""
+msgstr "要将区域从一条音轨移动到另一条音轨，按上述方式开始移动后，将指针拖到目标音轨并松开即可，区域会跟随指针移动。"
 
 #: ../../../docs/source/editing-and-arranging/move-regions.md:14
 msgid ""
@@ -52,11 +53,11 @@ msgid ""
 "is as the pointer moves across them, and will then jump to the new track. "
 "This serves as a visual reminder that an audio region cannot be dragged into"
 " an automation track or a bus, for example."
-msgstr ""
+msgstr "如果中间经过其他类型的音轨，区域在指针越过它们时会停留在原位，直到进入兼容音轨才跳过去。这直观地提示了音频区域无法拖入自动化音轨或总线等限制。"
 
 #: ../../../docs/source/editing-and-arranging/move-regions.md:19
 msgid "Move Multiple Regions"
-msgstr ""
+msgstr "移动多个区域"
 
 #: ../../../docs/source/editing-and-arranging/move-regions.md:21
 #, python-brace-format
@@ -65,10 +66,11 @@ msgid ""
 "Then [Left]{.kbd .mouse}-dragging one of the selected regions will move all "
 "the regions, keeping their positions relative to each other."
 msgstr ""
+"要移动多个区域，必须先将它们全部选中。然后对其中任意一个选中区域执行 [Left]{.kbd .mouse} 拖动，即可一并移动所有选中的区域，并保持它们之间的相对位置。"
 
 #: ../../../docs/source/editing-and-arranging/move-regions.md:26
 msgid "Fixed-Time Motion"
-msgstr ""
+msgstr "固定时间移动"
 
 #: ../../../docs/source/editing-and-arranging/move-regions.md:28
 #, python-brace-format
@@ -76,11 +78,11 @@ msgid ""
 "Moving region(s) to other track(s) while keeping them at the same exact "
 "position on the timeline is done by simply using a [Middle]{.kbd "
 ".mouse}-drag instead."
-msgstr ""
+msgstr "要将区域移动到其他音轨，同时保持它们在时间线上的位置完全不变，只需改用 [Middle]{.kbd .mouse} 拖动即可。"
 
 #: ../../../docs/source/editing-and-arranging/move-regions.md:32
 msgid ""
 "On macOS, where the middle click might not be available, the same effect can"
 " be achieved by switching to the [Lock mode](@@toolbox) (as opposed to Slide"
 " or Ripple) in the top-left area of the screen."
-msgstr ""
+msgstr "在可能没有中键单击的 macOS 上，可以在屏幕左上角切换到[锁定模式](@@toolbox)（相对于滑动或波纹模式）来达到同样的效果。"

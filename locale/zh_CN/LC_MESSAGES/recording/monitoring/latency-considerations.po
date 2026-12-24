@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/recording/monitoring/latency-considerations.md:1
 msgid "Latency Considerations"
-msgstr ""
+msgstr "延迟考量"
 
 #: ../../../docs/source/recording/monitoring/latency-considerations.md:2
 #, python-brace-format
@@ -33,6 +33,7 @@ msgid ""
 "[[latency]{.dfn}](@@latency-and-latency-compensation) (delay) between the "
 "time a noise is made and the time that it will come back from the recorder."
 msgstr ""
+"在模拟磁带录音时代，监听信号的路由是通过继电器和其他模拟音频切换设备完成的。数字录音器也具备同样的功能，但从发出声音到从录音器听到返回声音之间，可能会产生一定的[[延迟]{.dfn}](@@latency-and-latency-compensation)。"
 
 #: ../../../docs/source/recording/monitoring/latency-considerations.md:9
 #, python-brace-format
@@ -50,6 +51,7 @@ msgid ""
 "system-for-digital-audio) are able to work reliably at such low buffer "
 "sizes."
 msgstr ""
+"*任何*从模拟到数字再回到模拟的转换延迟约为 1.5--2 ms。有些乐手认为即使是基本的 [A/D/A]{.abbr title=\"Analog to Digital to Analog\"} 转换时间也难以接受；但实际上，就连钢琴等原声乐器，由于声音从乐器传到乐手耳朵也需要时间，本身就带有约 3 ms 的延迟。对于专业录音环境而言，低于 5 ms 的延迟通常是可以满足要求的。由于 A/D/A 过程已经占用了 2 ms，因此在工作站的 [I/O]{.abbr title=\"Input/Output\"} 设置中必须使用极小的[缓冲区大小]{.dfn}，才能将总延迟控制在 5 ms 以下。并非所有[计算机音频系统](@@the-right-computer-system-for-digital-audio)都能在如此低的缓冲区大小下稳定运行。"
 
 #: ../../../docs/source/recording/monitoring/latency-considerations.md:22
 msgid ""
@@ -59,9 +61,10 @@ msgid ""
 "hardware mixer built in which can route the monitor signal \\\"around\\\" "
 "the computer, avoiding the system latency."
 msgstr ""
+"因此，录音时有时最好通过外部混音台来路由监听信号，大多数（甚至全部）专业录音棚都采用这种做法。许多计算机 I/O 设备也内置了硬件混音器，能够让监听信号“绕开”计算机进行路由，从而避免系统延迟。"
 
 #: ../../../docs/source/recording/monitoring/latency-considerations.md:28
 msgid ""
 "In either case, the monitoring hardware may be digital or analog. And in the"
 " digital case there will still be the A-D-A conversion latency of 1--2 ms."
-msgstr ""
+msgstr "无论采用哪种方式，监听硬件都可能是数字或模拟的；而在数字情况下，仍然会有 1--2 ms 的 A-D-A 转换延迟。"

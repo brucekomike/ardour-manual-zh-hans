@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,14 +21,14 @@ msgstr ""
 
 #: ../../../docs/source/signal-routing/comparing-aux-sends-and-subgroups.md:1
 msgid "Comparing Aux Sends and Subgroups"
-msgstr ""
+msgstr "辅助发送与编组对比"
 
 #: ../../../docs/source/signal-routing/comparing-aux-sends-and-subgroups.md:2
 msgid ""
 "Auxes and Subgroups share a common concept---they both provide a way for one"
 " or more tracks (or busses) to send their signal to a single bus so that "
 "common signal processing can be applied to the mix of their signals."
-msgstr ""
+msgstr "辅助发送和编组有一个共同理念——它们都允许将一条或多条音轨（或总线）的信号发送到同一条总线，从而对混合后的信号施加统一处理。"
 
 #: ../../../docs/source/signal-routing/comparing-aux-sends-and-subgroups.md:7
 #, python-brace-format
@@ -37,7 +36,7 @@ msgid ""
 "[Aux sends]{.dfn} leave the existing signal routing to the main mix in "
 "place, and are typically used to create a separate mix to send to (for "
 "example) monitors or headphones (for performer monitor mixes):"
-msgstr ""
+msgstr "[辅助发送]{.dfn}会保留原有的到主混音的信号路由，通常用于创建一个独立的混音以发送到（例如）监听音箱或耳机（供乐手监听）："
 
 #: ../../../docs/source/signal-routing/comparing-aux-sends-and-subgroups.md:11
 #, python-brace-format
@@ -46,10 +45,11 @@ msgid ""
 "routing](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/aux_routing.png){.invert-"
 "in-dark width=\"300px\"}"
 msgstr ""
+"![辅助信号路由](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/aux_routing.png){.invert-in-dark width=\"300px\"}"
 
 #: ../../../docs/source/signal-routing/comparing-aux-sends-and-subgroups.md:11
 msgid "Aux signal routing"
-msgstr ""
+msgstr "辅助信号路由"
 
 #: ../../../docs/source/signal-routing/comparing-aux-sends-and-subgroups.md:14
 #, python-brace-format
@@ -57,7 +57,7 @@ msgid ""
 "[Subgroups]{.dfn} usually remove the original signal routing to the main mix"
 " and replace it with a new one that delivers the output of the subgroup bus "
 "to the main mix instead."
-msgstr ""
+msgstr "[编组]{.dfn}通常会移除原有的到主混音的信号路由，改为由编组总线的输出送往主混音。"
 
 #: ../../../docs/source/signal-routing/comparing-aux-sends-and-subgroups.md:18
 #, python-brace-format
@@ -66,7 +66,8 @@ msgid ""
 "routing](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/subgroup_routes.png){.invert-"
 "in-dark alt=\"sub group signal routing\" width=\"300px\"}"
 msgstr ""
+"![编组信号路由](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/subgroup_routes.png){.invert-in-dark alt=\"sub group signal routing\" width=\"300px\"}"
 
 #: ../../../docs/source/signal-routing/comparing-aux-sends-and-subgroups.md:18
 msgid "Sub group signal routing"
-msgstr ""
+msgstr "编组信号路由"

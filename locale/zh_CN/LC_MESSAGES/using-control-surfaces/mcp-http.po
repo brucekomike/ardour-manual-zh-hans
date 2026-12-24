@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:1
 msgid "Using the MCP HTTP Surface"
-msgstr ""
+msgstr "使用 MCP HTTP 控制面"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:2
 #, python-brace-format
@@ -31,6 +31,8 @@ msgid ""
 "surface is an experimental server that lets an MCP-capable assistant inspect"
 " and control a running Ardour session."
 msgstr ""
+"[[MCP]{.dfn}]{.abbr title=\"Model Context Protocol\"} HTTP 控制面是一个实验性服务器，允许支持 M"
+"CP 的助手检查和控制正在运行的 Ardour 会话。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:6
 msgid ""
@@ -39,6 +41,8 @@ msgid ""
 "is a way for applications to expose tools and data to AI assistants and "
 "other compatible clients."
 msgstr ""
+"在此语境下，MCP 指的是 *Model Context Protocol*，并非硬件控制面使用的 Mackie Control Protocol。Mo"
+"del Context Protocol 是一种让应用程序向 AI 助手及其他兼容客户端暴露工具与数据的协议。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:11
 msgid ""
@@ -47,6 +51,8 @@ msgid ""
 "range editing, and MIDI region editing. The surface exposes these operations"
 " as MCP tools over a local HTTP endpoint."
 msgstr ""
+"它面向实用的辅助工作流，例如会话设置、走带控制、音轨与总线管理、插件调整、标记与范围编辑，以及 MIDI 区域编辑。该控制面通过本地 HTTP 端点将这"
+"些操作暴露为 MCP 工具。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:16
 msgid ""
@@ -54,95 +60,96 @@ msgid ""
 "the session before asking an assistant to perform destructive edits such as "
 "deleting markers, moving regions, normalizing audio, or changing many plugin"
 " parameters."
-msgstr ""
+msgstr "MCP 客户端可以修改当前会话。在要求助手执行删除标记、移动区域、归一化音频或批量修改插件参数等破坏性编辑前，请先创建快照或保存会话。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:21
 msgid "Enabling the MCP HTTP Surface"
-msgstr ""
+msgstr "启用 MCP HTTP 控制面"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:23
 msgid ""
 "To enable the surface, open the *Preferences* dialog and go to the *Control "
 "Surfaces* page. Enable *MCPHttp*, then open its settings dialog."
-msgstr ""
+msgstr "要启用该控制面，请打开*首选项*对话框并转到 *Control Surfaces* 页面。启用 *MCPHttp*，然后打开其设置对话框。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:27
 msgid ""
 "The settings dialog provides the MCP endpoint information and these options:"
-msgstr ""
+msgstr "设置对话框提供 MCP 端点信息及以下选项："
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:30
 msgid "The HTTP listen port. The default port is `4820`."
-msgstr ""
+msgstr "HTTP 监听端口。默认端口为 `4820`。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:31
 msgid "A debug level for logging MCP requests in Ardour\\'s log window."
-msgstr ""
+msgstr "用于在 Ardour 日志窗口记录 MCP 请求的调试级别。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:32
 msgid "An option to listen on all network interfaces."
-msgstr ""
+msgstr "在所有网络接口上监听的选项。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:34
 msgid ""
 "By default, the server listens on all interfaces of the local machine, "
 "including but not limited to localhost:"
-msgstr ""
+msgstr "默认情况下，服务器监听本机所有接口，包括但不限于 localhost："
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:37
 msgid "http://127.0.0.1:4820/mcp"
-msgstr ""
+msgstr "http://127.0.0.1:4820/mcp"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:39
 msgid ""
 "Listening on all network interfaces can expose Ardour control to other "
 "devices on the network. Only enable this on trusted networks and only when a"
 " remote MCP client needs to connect to Ardour."
-msgstr ""
+msgstr "在所有网络接口上监听会将 Ardour 控制暴露给网络上的其他设备。仅在受信任的网络中且确有远程 MCP 客户端需要连接时才启用此选项。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:43
 msgid "Client Setup"
-msgstr ""
+msgstr "客户端设置"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:45
 msgid ""
 "Use the endpoint shown in the MCPHttp settings dialog when configuring an "
 "MCP client. The transport is HTTP. Server-Sent Events transport is not used."
 msgstr ""
+"配置 MCP 客户端时请使用 MCPHttp 设置对话框中显示的端点。传输方式为 HTTP，不使用 Server-Sent Events 传输。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:49
 msgid "Codex CLI"
-msgstr ""
+msgstr "Codex CLI"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:51
 msgid "codex mcp add ardour_http \\--url http://127.0.0.1:4820/mcp"
-msgstr ""
+msgstr "codex mcp add ardour_http \\--url http://127.0.0.1:4820/mcp"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:53
 msgid "The equivalent entry in `~/.codex/config.toml` is:"
-msgstr ""
+msgstr "`~/.codex/config.toml` 中的等效条目为："
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:55
 msgid "\\[mcp_servers.ardour_http\\] url = \\\"http://127.0.0.1:4820/mcp\\\""
-msgstr ""
+msgstr "\\[mcp_servers.ardour_http\\] url = \\\"http://127.0.0.1:4820/mcp\\\""
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:58
 msgid "Gemini CLI"
-msgstr ""
+msgstr "Gemini CLI"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:60
 msgid "gemini mcp add ardour-http http://127.0.0.1:4820/mcp \\--type http"
-msgstr ""
+msgstr "gemini mcp add ardour-http http://127.0.0.1:4820/mcp \\--type http"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:62
 msgid "Claude Desktop"
-msgstr ""
+msgstr "Claude Desktop"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:64
 msgid ""
 "Claude Desktop can connect through `mcp-remote`. In *Settings \\> "
 "Developer*, add:"
-msgstr ""
+msgstr "Claude Desktop 可通过 `mcp-remote` 连接。在 *Settings \\> Developer* 中添加："
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:67
 #, python-brace-format
@@ -152,165 +159,170 @@ msgid ""
 "remote@latest\\\",         \\\"http://127.0.0.1:4820/mcp\\\"       \\]     }"
 "   } }"
 msgstr ""
+"{   \\\"mcpServers\\\": {     \\\"ardour-http\\\": {       \\\"command\\\": \\\"npx\\\",    "
+"   \\\"args\\\": \\[         \\\"mcp-remote@latest\\\",         \\\"http://127.0.0.1:48"
+"20/mcp\\\"       \\]     }   } }"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:79
 msgid "Copilot CLI"
-msgstr ""
+msgstr "Copilot CLI"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:81
 msgid ""
 "In Copilot CLI, run `/mcp add` and fill in the form with an HTTP MCP server "
 "named `ardour-http` using the URL `http://127.0.0.1:4820/mcp`."
 msgstr ""
+"在 Copilot CLI 中运行 `/mcp add`，填入名为 `ardour-http`、URL 为 `http://127.0.0.1:4820"
+"/mcp` 的 HTTP MCP 服务器。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:84
 msgid "Available Tool Areas"
-msgstr ""
+msgstr "可用工具领域"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:86
 msgid ""
 "Exact tool names can be inspected through the MCP client\\'s tool listing. "
 "The MCP HTTP surface currently exposes tools in these areas:"
-msgstr ""
+msgstr "具体工具名称可通过 MCP 客户端的工具列表查看。MCP HTTP 控制面目前暴露以下领域的工具："
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:89
 msgid ""
 "Session information, saving, undo, redo, renaming, snapshots, and mixer "
 "scenes."
-msgstr ""
+msgstr "会话信息、保存、撤销、重做、重命名、快照和混音器场景。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:91
 msgid ""
 "Transport state, locate, play, stop, loop, punch, record enable, and marker "
 "navigation."
-msgstr ""
+msgstr "走带状态、定位、播放、停止、循环、插录、预备录音和标记导航。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:93
 msgid ""
 "Track and bus listing, creation, selection, renaming, fader, pan, mute, "
 "solo, record enable, and record safe."
-msgstr ""
+msgstr "音轨与总线的列出、创建、选择、重命名、推子、声像、静音、独奏、预备录音和录音保护。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:95
 msgid ""
 "Sends, including adding sends, removing sends, level control, and pre-fader "
 "or post-fader placement."
-msgstr ""
+msgstr "发送，包括添加发送、移除发送、电平控制以及推子前/推子后位置设置。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:97
 msgid ""
 "Plugin discovery, insertion, removal, order, position, bypass, and parameter"
 " control."
-msgstr ""
+msgstr "插件发现、插入、移除、排序、位置、旁通和参数控制。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:99
 msgid "Markers, ranges, loop ranges, punch ranges, and arrangement markers."
-msgstr ""
+msgstr "标记、范围、循环范围、插录范围和编排标记。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:100
 msgid "Region inspection, move, copy, resize, split, gain, and normalization."
-msgstr ""
+msgstr "区域检查、移动、复制、调整大小、分割、增益和归一化。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:101
 msgid ""
 "MIDI region creation, note insertion, note listing, note editing, and bulk "
 "JSON import or export."
-msgstr ""
+msgstr "MIDI 区域创建、音符插入、音符列出、音符编辑以及批量 JSON 导入或导出。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:104
 msgid "Example Tool Names"
-msgstr ""
+msgstr "示例工具名称"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:106
 msgid ""
 "Some tools use explicit names to avoid ambiguous argument combinations. For "
 "example, locating by bars and beats uses a different tool from locating by "
 "sample."
-msgstr ""
+msgstr "部分工具使用显式命名以避免参数组合歧义。例如，按小节/拍定位与按采样定位使用不同的工具。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:110
 msgid "`transport_get_state`"
-msgstr ""
+msgstr "`transport_get_state`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:111
 msgid "`transport_locate_bbt`"
-msgstr ""
+msgstr "`transport_locate_bbt`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:112
 msgid "`transport_locate_sample`"
-msgstr ""
+msgstr "`transport_locate_sample`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:113
 msgid "`tracks_list`"
-msgstr ""
+msgstr "`tracks_list`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:114
 msgid "`tracks_add`"
-msgstr ""
+msgstr "`tracks_add`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:115
 msgid "`buses_add`"
-msgstr ""
+msgstr "`buses_add`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:116
 msgid "`track_get_info`"
-msgstr ""
+msgstr "`track_get_info`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:117
 msgid "`track_set_fader_db`"
-msgstr ""
+msgstr "`track_set_fader_db`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:118
 msgid "`track_set_fader_position`"
-msgstr ""
+msgstr "`track_set_fader_position`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:119
 msgid "`track_set_send_level_db`"
-msgstr ""
+msgstr "`track_set_send_level_db`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:120
 msgid "`plugin_list_available`"
-msgstr ""
+msgstr "`plugin_list_available`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:121
 msgid "`plugin_add_by_plugin_id`"
-msgstr ""
+msgstr "`plugin_add_by_plugin_id`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:122
 msgid "`plugin_set_parameter_by_index_value`"
-msgstr ""
+msgstr "`plugin_set_parameter_by_index_value`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:123
 msgid "`markers_list`"
-msgstr ""
+msgstr "`markers_list`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:124
 msgid "`markers_add`"
-msgstr ""
+msgstr "`markers_add`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:125
 msgid "`markers_add_range_bbt`"
-msgstr ""
+msgstr "`markers_add_range_bbt`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:126
 msgid "`region_move_by_beats`"
-msgstr ""
+msgstr "`region_move_by_beats`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:127
 msgid "`region_copy_to_bbt`"
-msgstr ""
+msgstr "`region_copy_to_bbt`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:128
 msgid "`midi_region_add_bbt`"
-msgstr ""
+msgstr "`midi_region_add_bbt`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:129
 msgid "`midi_note_import_json_into_region`"
-msgstr ""
+msgstr "`midi_note_import_json_into_region`"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:131
 msgid "Working With MIDI JSON"
-msgstr ""
+msgstr "使用 MIDI JSON"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:133
 msgid ""
@@ -318,6 +330,7 @@ msgid ""
 "one note at a time. They allow an assistant to create or edit a complete "
 "phrase, drum groove, or chord pattern in one tool call."
 msgstr ""
+"创建较多音符时，建议优先使用 MIDI JSON 工具而非逐个添加音符。它们允许助手在一次工具调用中创建或编辑完整的乐句、鼓组律动或和弦进行。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:137
 msgid ""
@@ -325,6 +338,7 @@ msgid ""
 "format, `bar: 1` and `b: 1` mean the first beat of the region, regardless of"
 " where that region starts in the session timeline."
 msgstr ""
+"MIDI JSON 的时间位置相对于目标区域起点。此格式中，`bar: 1`、`b: 1` 表示区域的第 1 拍，无论该区域位于会话时间线的何处。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:141
 msgid ""
@@ -333,6 +347,8 @@ msgid ""
 "The `t` value is an additional tick offset within the beat, using the JSON "
 "file\\'s `ticks_per_quarter` value."
 msgstr ""
+"`b` 值是小节内的拍数，可以是小数。例如在常见 4/4 拍中，`b: 1.5` 表示反拍八分音符位置。`t` 值是拍内的额外 tick 偏移，使用 J"
+"SON 文件中的 `ticks_per_quarter` 值。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:146
 msgid ""
@@ -341,117 +357,119 @@ msgid ""
 "and note-off at the same timestamp. For non-drum material, use note-on and "
 "note-off timing pairs for sustained notes and chords."
 msgstr ""
+"在鼓模式下，note-off 事件是可选的。打击乐击打可以仅提供 note-on 事件；Ardour 会将其写入为零长度音符（note-on 与 not"
+"e-off 时间戳相同）。对于非鼓素材，请使用 note-on 和 note-off 成对时间来表示延音和和弦。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:151
 msgid "Prompt Examples"
-msgstr ""
+msgstr "提示词示例"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:153
 msgid ""
 "Some MCP clients allow a system message, startup message, project "
 "instruction, or reusable chat preamble. The following text can help an "
 "assistant use Ardour MCP tools more reliably:"
-msgstr ""
+msgstr "部分 MCP 客户端支持系统消息、启动消息、项目指令或可复用对话前导语。以下内容有助于助手更可靠地使用 Ardour MCP 工具："
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:190
 msgid ""
 "The following examples show the kind of requests an MCP-capable assistant "
 "can translate into Ardour operations:"
-msgstr ""
+msgstr "以下示例展示了支持 MCP 的助手可将哪些请求转换为 Ardour 操作："
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:193
 msgid "Show the transport state and list all markers."
-msgstr ""
+msgstr "显示走带状态并列出所有标记。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:194
 msgid "Set the loop range from bar 32 for 8 bars and enable loop playback."
-msgstr ""
+msgstr "将循环范围设为从第 32 小节起 8 个小节，并启用循环播放。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:195
 msgid ""
 "Create tracks for a live band: lead vocal, two backing vocals, two guitars, "
 "bass, stereo drums, and stereo keys."
-msgstr ""
+msgstr "为现场乐队创建音轨：主唱、两轨和声、两轨吉他、贝斯、立体声鼓组和立体声键盘。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:197
 msgid ""
 "Create a bus called Vocal Verb and add post-fader sends from the vocal "
 "tracks to it."
-msgstr ""
+msgstr "创建一条名为 Vocal Verb 的总线，并从人声音轨向其添加推子后发送。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:199
 msgid "List available EQ plugins and add one to the Rose track."
-msgstr ""
+msgstr "列出可用的 EQ 插件，并在 Rose 音轨上添加一个。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:200
 msgid "Set the send level from Frank to Vocal Verb to -12 dB."
-msgstr ""
+msgstr "将 Frank 到 Vocal Verb 的发送电平设为 -12 dB。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:201
 msgid "Add marker Frank at bar 7 beat 3.5."
-msgstr ""
+msgstr "在第 7 小节第 3.5 拍添加标记 Frank。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:202
 msgid "Add arrangement section Solo 2 at bar 40."
-msgstr ""
+msgstr "在第 40 小节添加编排段落 Solo 2。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:203
 msgid "Create a MIDI region on MCP MIDI Test from bar 3 for 2 bars."
-msgstr ""
+msgstr "在 MCP MIDI Test 上从第 3 小节起创建一个 2 小节的 MIDI 区域。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:204
 msgid ""
 "Insert a C major up-and-down scale using eighth notes with velocity around "
 "80."
-msgstr ""
+msgstr "使用力度约 80 的八分音符插入 C 大调上下行音阶。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:206
 msgid "Add 4 bars of steady drum groove in the existing drum MIDI region."
-msgstr ""
+msgstr "在现有鼓 MIDI 区域中添加 4 小节稳定的鼓组律动。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:207
 msgid "In bar 4, add solid quarter-note chords in the key of F on each beat."
-msgstr ""
+msgstr "在第 4 小节的每一拍上添加 F 调四分音符柱式和弦。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:208
 msgid "Move region Test Part A by 2.5 beats later on the same track."
-msgstr ""
+msgstr "将区域 Test Part A 在同一音轨上向后移动 2.5 拍。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:209
 msgid "Copy this region four times every two bars."
-msgstr ""
+msgstr "每隔两小节将该区域复制四次。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:211
 msgid "Client Compatibility"
-msgstr ""
+msgstr "客户端兼容性"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:213
 msgid ""
 "Tool responses include structured MCP data and a JSON text fallback. The "
 "text fallback is intentional because some MCP clients display only text "
 "content and do not expose structured result data to the assistant."
-msgstr ""
+msgstr "工具响应包含结构化 MCP 数据和 JSON 文本回退。保留文本回退是因为部分 MCP 客户端只显示文本内容，不会向助手暴露结构化返回数据。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:217
 msgid "Known Limitations"
-msgstr ""
+msgstr "已知限制"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:219
 msgid "The surface is experimental and may change based on user feedback."
-msgstr ""
+msgstr "该控制面仍处于实验阶段，可能会根据用户反馈调整。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:220
 msgid ""
 "Most edit operations identify tracks, plugins, regions, and markers by "
 "explicit IDs or names."
-msgstr ""
+msgstr "大多数编辑操作通过显式 ID 或名称来标识音轨、插件、区域和标记。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:222
 msgid "Selected-region targeting is not implemented."
-msgstr ""
+msgstr "尚未实现针对选中区域的编辑。"
 
 #: ../../../docs/source/using-control-surfaces/mcp-http.md:223
 msgid ""
 "MCP clients and models vary in how well they use tool descriptions and "
 "structured return data."
-msgstr ""
+msgstr "不同 MCP 客户端和模型对工具描述及结构化返回数据的利用能力有所差异。"

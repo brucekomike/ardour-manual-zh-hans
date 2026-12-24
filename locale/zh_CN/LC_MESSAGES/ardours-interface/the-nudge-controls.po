@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/the-nudge-controls.md:1
 msgid "Nudge Controls"
-msgstr ""
+msgstr "微移控制"
 
 #: ../../../docs/source/ardours-interface/the-nudge-controls.md:7
 #, python-brace-format
@@ -31,7 +30,7 @@ msgid ""
 " regions by a fixed amount of time. The left and right buttons move either "
 "backward or forward in time, and the small clock to the right of these "
 "buttons sets the amount of time to nudge by."
-msgstr ""
+msgstr "[微移控制]{.dfn}可将所选区域或 MIDI 区域中的音符按固定时间量移动。左右按钮分别在时间轴上向后或向前移动，按钮右侧的小时钟用于设置微移的时间量。"
 
 #: ../../../docs/source/ardours-interface/the-nudge-controls.md:12
 #, python-brace-format
@@ -39,36 +38,36 @@ msgid ""
 "The clock, as with all other clocks, can be [right]{.kbd .mouse}-clicked on "
 "to choose the desired [time representation](@@editing-clocks). The menu also"
 " allows :"
-msgstr ""
+msgstr "与其他时钟一样，可在该时钟上[right]{.kbd .mouse}击以选择所需的[时间表示格式](@@editing-clocks)。菜单还支持："
 
 #: ../../../docs/source/ardours-interface/the-nudge-controls.md:16
 #, python-brace-format
 msgid ""
 "[Set from Playhead]{.dfn} : the clock is the current position of the "
 "playhead"
-msgstr ""
+msgstr "[Set from Playhead]{.dfn}：将时钟设为当前播放头位置"
 
 #: ../../../docs/source/ardours-interface/the-nudge-controls.md:18
 #, python-brace-format
 msgid "[Locate to this time]{.dfn} : moves the playhead to the the clock time"
-msgstr ""
+msgstr "[Locate to this time]{.dfn}：将播放头移动至该时钟时间"
 
 #: ../../../docs/source/ardours-interface/the-nudge-controls.md:19
 #, python-brace-format
 msgid ""
 "[Copy to clipboard]{.dfn} : copies the clock (with formatting) to the "
 "clipboard."
-msgstr ""
+msgstr "[Copy to clipboard]{.dfn}：将时钟值（含格式）复制到剪贴板。"
 
 #: ../../../docs/source/ardours-interface/the-nudge-controls.md:22
 msgid ""
 "Combining these three options allow to e.g. memorize the current playhead "
 "position (*Set from playhead*) and reposition the playhead (*Locate to this "
 "time*) at that position after another edit."
-msgstr ""
+msgstr "结合这三个选项，例如可先记住当前播放头位置（*Set from playhead*），在进行其他编辑后再将播放头重新定位（*Locate to this time*）到该位置。"
 
 #: ../../../docs/source/ardours-interface/the-nudge-controls.md:26
 msgid ""
 "If there are no selected objects, the nudge controls can be used to move the"
 " playhead backward or forward by the amount shown on the clock."
-msgstr ""
+msgstr "如果没有选中任何对象，微移控制可用于按时钟显示的时间量向后或向前移动播放头。"

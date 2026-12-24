@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,13 +21,13 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:1
 msgid "The Arrangement List"
-msgstr ""
+msgstr "编排列表"
 
 #: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:2
 msgid ""
 "The Arrangement list shows all range sections in the session, with start and"
 " end time for each of them in the time domain of the first clock."
-msgstr ""
+msgstr "编排列表显示会话中的所有范围段落，并以第一个时钟的时间域显示每个段落的开始和结束时间。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:5
 #, python-brace-format
@@ -36,18 +35,18 @@ msgid ""
 "![Arrangement "
 "list](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/arrangement-"
 "list.png){style=\"width:50%;\"}"
-msgstr ""
+msgstr "![编排列表](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/arrangement-list.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:5
 msgid "Arrangement list"
-msgstr ""
+msgstr "编排列表"
 
 #: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:7
 msgid ""
 "Selecting a range section in the list opens a small window below that "
 "display range section timing: end, start, and duration. Its time domain can "
 "be selected in the right-click menu."
-msgstr ""
+msgstr "在列表中选择一个范围段落会在下方打开一个小窗口，显示该范围段落的时间信息：结束时间、开始时间和时长。其时间域可在右键菜单中选择。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:11
 #, python-brace-format
@@ -55,15 +54,15 @@ msgid ""
 "![Selected range section in the Arrangement "
 "list](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/arrangement-"
 "list-selected-section.png){style=\"width:50%;\"}"
-msgstr ""
+msgstr "![编排列表中选中的范围段落](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/arrangement-list-selected-section.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:11
 msgid "Selected range section in the Arrangementlist"
-msgstr ""
+msgstr "编排列表中选中的范围段落"
 
 #: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:14
 msgid "Copying and pasting range sections"
-msgstr ""
+msgstr "复制与粘贴范围段落"
 
 #: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:16
 msgid ""
@@ -71,11 +70,11 @@ msgid ""
 "editor. Simply pick a range section and drag it up or down to insert between"
 " two other existing sections, before the first section, or after the last "
 "section."
-msgstr ""
+msgstr "使用此列表编辑器可以轻松复制和粘贴现有范围段落。只需选中一个范围段落并上下拖动，即可将其插入到另外两个现有段落之间、第一个段落之前或最后一个段落之后。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:21
 msgid "Renaming range sections"
-msgstr ""
+msgstr "重命名范围段落"
 
 #: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:23
 #, python-brace-format
@@ -84,21 +83,21 @@ msgid ""
 "click it and select the [Rename the selected Section]{.kbd .menu} menu item,"
 " then input the new caption of the range section, and press [Enter]{.kbd} to"
 " confirm."
-msgstr ""
+msgstr "要重命名现有范围段落，可双击其名称，或右键单击它并选择 [Rename the selected Section]{.kbd .menu} 菜单项，然后输入范围段落的新名称，并按 [Enter]{.kbd} 确认。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:28
 #, python-brace-format
 msgid ""
 "To cancel the renaming before the confirmation, press the [Esc]{.kbd} key."
-msgstr ""
+msgstr "要在确认前取消重命名，请按 [Esc]{.kbd} 键。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:31
 msgid "Removing range sections"
-msgstr ""
+msgstr "移除范围段落"
 
 #: ../../../docs/source/ardours-interface/editor-lists/arrangement-list.md:33
 #, python-brace-format
 msgid ""
 "To remove an existing range section, either press the [Del]{.kbd} key or "
 "select the [Remove the selected Section]{.kbd .menu} menu item."
-msgstr ""
+msgstr "要移除现有范围段落，可按 [Del]{.kbd} 键，或选择 [Remove the selected Section]{.kbd .menu} 菜单项。"

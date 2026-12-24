@@ -22,16 +22,16 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/parameter-types-in-osc.md:1
 msgid "Parameter Types"
-msgstr ""
+msgstr "参数类型"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/parameter-types-in-osc.md:2
 msgid "An OSC message is laid out in this form:"
-msgstr ""
+msgstr "OSC 消息的格式如下："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/parameter-types-in-osc.md:4
 #, python-brace-format
 msgid "[ /path/of/command type parameter ]{.kbd}"
-msgstr ""
+msgstr "[ /path/of/command type parameter ]{.kbd}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/parameter-types-in-osc.md:6
 msgid ""
@@ -40,6 +40,8 @@ msgid ""
 " *\\\"i\\\"* then the controller had better send it. However, the checking "
 "of the parameter type is left to the receiving software."
 msgstr ""
+"其中的 type 用于指明参数类型。这看起来好像参数类型非常严格，如果命令要求整数 *\\\"i\\\"*，控制器就必须发送整数。但实际上，参数类型检查是由接收"
+"软件负责的。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/parameter-types-in-osc.md:11
 msgid ""
@@ -50,6 +52,8 @@ msgid ""
 "full scale and minimum value with nothing in between. This is not much use "
 "for a fader, though OK for a button."
 msgstr ""
+"在实际使用中，这意味着控制面即使发送了错误的参数类型通常也能正常工作。但在某些情况下这样做并不合理。例如，一个指定为范围 0 到 1 的浮点参数，如果以"
+"整数发送，就只会有最大值和最小值两个极端，没有中间值。这对推子几乎没有用处，但对按钮来说是可以接受的。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/parameter-types-in-osc.md:18
 msgid ""
@@ -58,3 +62,5 @@ msgid ""
 "have no problem sending bool or int values as floats. Ardour will interpret "
 "the values as required."
 msgstr ""
+"许多基于 iOS 和 Android 平板电脑的 OSC 控制器只能以浮点数或文本形式发送或接收参数。这些控制器以浮点数发送布尔值或整数值不会有任何问题"
+"，Ardour 会按需解释这些值。"

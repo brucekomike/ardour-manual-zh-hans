@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,22 +21,22 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:1
 msgid "Note Splitting and Joining"
-msgstr ""
+msgstr "音符拆分与合并"
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:2
 msgid ""
 "It is possible to evenly split (tuple) and join notes in both the **Draw** "
 "and the **Internal Edit** modes."
-msgstr ""
+msgstr "在 **Draw** 和 **Internal Edit** 两种模式下，都可以将音符均匀拆分（连音化）以及合并音符。"
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:5
 msgid "Splitting notes"
-msgstr ""
+msgstr "拆分音符"
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:7
 msgid ""
 "To split a note or a group of notes into tuplets, first select the notes."
-msgstr ""
+msgstr "要将一个或一组音符拆分为连音，请先选中这些音符。"
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:10
 #, python-brace-format
@@ -45,6 +44,7 @@ msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-"
 "split-select.gif){width=\"50%\"}"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-split-select.gif){width=\"50%\"}"
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:12
 #, python-brace-format
@@ -55,6 +55,7 @@ msgid ""
 "created note, Ardour will display its velocity inherited from the original "
 "notes."
 msgstr ""
+"按 [S]{.kbd .button} 将所选音符拆分为两个等分音符。在下例中，每个时值为两个全音符的音符会被拆分为两个全音符。对于每个新创建的音符，Ardour 都会保留并显示原音符的力度。"
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:18
 #, python-brace-format
@@ -62,6 +63,7 @@ msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-"
 "split-into-two.gif){alt=\"Split notes into two\" width=\"50%\"}"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-split-into-two.gif){alt=\"Split notes into two\" width=\"50%\"}"
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:21
 #, python-brace-format
@@ -72,6 +74,7 @@ msgid ""
 " a temporary message at the bottom of the MIDI region to tell how many "
 "subdivisions have been created."
 msgstr ""
+"重复按 [S]{.kbd .button} 会递增连音份数。例如，再按一次会将原音符分为 3 个各长 2 又 2/3 拍的音符，再按一次分为 4 个各长 2 拍的音符，依此类推。Ardour 会在 MIDI 区域底部临时提示当前创建的等分数量。"
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:27
 #, python-brace-format
@@ -79,24 +82,25 @@ msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-"
 "split-sequential.gif){width=\"50%\"}"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-split-sequential.gif){width=\"50%\"}"
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:29
 #, python-brace-format
 msgid ""
 "To stop incrementing the amount of subdivisions, deselect notes by clicking "
 "elsewhere in the MIDI region or by pressing [Esc]{.kbd .button}."
-msgstr ""
+msgstr "要停止增加等分数量，请单击 MIDI 区域的其他位置或按 [Esc]{.kbd .button} 取消选择音符。"
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:33
 msgid "Joining notes"
-msgstr ""
+msgstr "合并音符"
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:35
 #, python-brace-format
 msgid ""
 "To join several notes into one, select the notes, then press [J]{.kbd "
 ".button}:"
-msgstr ""
+msgstr "要将多个音符合并为一个，请选中这些音符，然后按 [J]{.kbd .button}："
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:38
 #, python-brace-format
@@ -104,13 +108,14 @@ msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-"
 "join-simple.gif){alt=\"Joining adjacent notes\" width=\"50%\"}"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-join-simple.gif){alt=\"Joining adjacent notes\" width=\"50%\"}"
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:41
 msgid ""
 "If non-adjacent notes are selected, and there is a blank space between them,"
 " the note will extend from the beginning of the earliest note to the end of "
 "the latest note and fill the blank spaces with itself:"
-msgstr ""
+msgstr "如果选中了不相邻的音符且它们之间存在空白，合并后的音符会从最早音符的起点延伸到最晚音符的终点，并填满中间空白："
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:45
 #, python-brace-format
@@ -118,12 +123,13 @@ msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-"
 "join-extend.gif){alt=\"Joining and extending notes\" width=\"50%\"}"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-join-extend.gif){alt=\"Joining and extending notes\" width=\"50%\"}"
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:48
 msgid ""
 "If non-adjacent notes are selected, and there is at least one note between "
 "them, newly created note will overlay the existing note:"
-msgstr ""
+msgstr "如果选中了不相邻的音符且它们之间至少存在一个其他音符，新创建的音符会覆盖在现有音符之上："
 
 #: ../../../docs/source/working-with-midi/note-splitting-joining.md:51
 #, python-brace-format
@@ -131,3 +137,4 @@ msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-"
 "join-overlap.gif){alt=\"Joining non-adjacent notes\" width=\"50%\"}"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/note-join-overlap.gif){alt=\"Joining non-adjacent notes\" width=\"50%\"}"

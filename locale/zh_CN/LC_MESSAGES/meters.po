@@ -22,11 +22,11 @@ msgstr ""
 
 #: ../../../docs/source/meters.md:1
 msgid "Metering in Ardour"
-msgstr ""
+msgstr "Ardour 中的电平表"
 
 #: ../../../docs/source/meters.md:2
 msgid "Introduction"
-msgstr ""
+msgstr "简介"
 
 #: ../../../docs/source/meters.md:4
 msgid ""
@@ -35,40 +35,40 @@ msgid ""
 "can\\'t read a single note, there are great sound-engineers who just go by "
 "their ears and produce great mixes and masters without ever looking at a "
 "single meter."
-msgstr ""
+msgstr "工程师阅读和使用音频电平表，好比音乐家识谱或记谱。正如有些出色的音乐家不识一个音符一样，也有优秀的音响师仅凭耳朵就能做出绝佳的混音和母带，从未看过电平表。"
 
 #: ../../../docs/source/meters.md:10
 msgid ""
 "Yet, in order to work in or with the broadcast industry, it is usually "
 "unavoidable to use meters."
-msgstr ""
+msgstr "但在广播行业工作或与广播行业协作时，通常离不开电平表。"
 
 #: ../../../docs/source/meters.md:13
 msgid ""
 "Audio level meters are very powerful tools that are useful in every part of "
 "the entire production chain:"
-msgstr ""
+msgstr "音频电平表是非常强大的工具，在整个制作链的每个环节都很有用："
 
 #: ../../../docs/source/meters.md:16
 #, python-brace-format
 msgid ""
 "When tracking, meters are used to ensure that the input signal does not "
 "[overload]{.dfn} and maintains reasonable [headroom]{.dfn}."
-msgstr ""
+msgstr "录音时，电平表用于确保输入信号不会[过载]{.dfn}，并保留合理的[余量]{.dfn}。"
 
 #: ../../../docs/source/meters.md:18
 #, python-brace-format
 msgid ""
 "Meters offer a [quick visual indication]{.dfn} of an activity when working "
 "with a large number of tracks."
-msgstr ""
+msgstr "处理大量音轨时，电平表提供活动状态的[快速视觉指示]{.dfn}。"
 
 #: ../../../docs/source/meters.md:20
 #, python-brace-format
 msgid ""
 "During mixing, meters provide an rough estimate of the [loudness]{.dfn} of "
 "each track."
-msgstr ""
+msgstr "混音时，电平表为每条音轨的[响度]{.dfn}提供粗略估计。"
 
 #: ../../../docs/source/meters.md:22
 #, python-brace-format
@@ -76,18 +76,18 @@ msgid ""
 "At the mastering stage, meters are used to check compliance with upstream "
 "[level]{.dfn} and [loudness standards]{.dfn} and to optimize the [loudness "
 "range]{.dfn} for a given medium."
-msgstr ""
+msgstr "母带阶段，电平表用于检查是否符合上游的[电平]{.dfn}和[响度标准]{.dfn}，并针对目标媒介优化[响度范围]{.dfn}。"
 
 #: ../../../docs/source/meters.md:26
 msgid "Meter Types"
-msgstr ""
+msgstr "电平表类型"
 
 #: ../../../docs/source/meters.md:28
 msgid ""
 "A general treatise on metering is beyond the scope of this manual. It is a "
 "complex subject with a history... For background information and further "
 "reading we recommend:"
-msgstr ""
+msgstr "关于电平测量的全面论述超出了本手册范围。这是一门历史悠久的复杂学科……如需背景信息和延伸阅读，推荐："
 
 #: ../../../docs/source/meters.md:32
 msgid ""
@@ -96,6 +96,7 @@ msgid ""
 "to-make-better-recordings-part-2.html) by Bob Katz. Has a good historic "
 "overview of meters and motivates the K-meter"
 msgstr ""
+"Bob Katz 的 [How To Make Better Recordings in the 21st Century---An Integrated Approach to Metering, Monitoring, and Leveling Practices](http://www.digido.com/how-to-make-better-recordings-part-2.html)。该文很好地回顾了电平表历史并阐述了 K-meter 的动机"
 
 #: ../../../docs/source/meters.md:37
 msgid ""
@@ -103,26 +104,28 @@ msgid ""
 "meter](https://en.wikipedia.org/wiki/Peak_programme_meter#Table_of_characteristics)---overview"
 " of meter types."
 msgstr ""
+"[Wikipedia: Peak programme meter](https://en.wikipedia.org/wiki/Peak_programme_meter#Table_of_characteristics)——电平表类型概览。"
 
 #: ../../../docs/source/meters.md:40
 msgid ""
 "\\\"Audio Metering: Measurements, Standards and Practice\\\", by Eddy "
 "Brixen. ISBN: 0240814673"
 msgstr ""
+"Eddy Brixen 著《Audio Metering: Measurements, Standards and Practice》，ISBN: 0240814673"
 
 #: ../../../docs/source/meters.md:42
 msgid "\\\"Art of Digital Audio\\\", by John Watkinson. ISBN: 0240515870"
-msgstr ""
+msgstr "John Watkinson 著《Art of Digital Audio》，ISBN: 0240515870"
 
 #: ../../../docs/source/meters.md:44
 msgid ""
 "There are different metering standards, most of which are available in "
 "Ardour. In short:"
-msgstr ""
+msgstr "业界存在多种电平测量标准，Ardour 支持其中绝大多数。简而言之："
 
 #: ../../../docs/source/meters.md:49
 msgid "Digital peak-meter"
-msgstr ""
+msgstr "数字峰值电平表"
 
 #: ../../../docs/source/meters.md:49
 msgid ""
@@ -131,10 +134,11 @@ msgid ""
 "make sure the recorded audio never clips. To that end, DPMs are always "
 "calibrated to 0 [dBFS]{.abbr title=\"DeciBel Full"
 msgstr ""
+"[数字峰值电平表]{.dfn}显示原始 PCM 音频信号（在给定时间内）的绝对最大值。它常用于录音时确保所录音频绝不削波。为此，数字峰值电平表始终校准到 0 [dBFS]{.abbr title=\"DeciBel Full"
 
 #: ../../../docs/source/meters.md:54
 msgid "Scale\"}, or the maximum level that can be represented"
-msgstr ""
+msgstr "Scale\"}，即特定系统中可数字表示"
 
 #: ../../../docs/source/meters.md:55
 #, python-brace-format
@@ -143,18 +147,18 @@ msgid ""
 " depends only on the properties of the signal chain or target medium. There "
 "are conventions for [fall-off-time]{.dfn} and [peak-hold]{.dfn}, but no "
 "exact specifications."
-msgstr ""
+msgstr "的最大电平。该数值本身没有音乐含义，仅取决于信号链或目标媒介的特性。[回落时间]{.dfn}和[峰值保持]{.dfn}有常见惯例，但没有严格统一规格。"
 
 #: ../../../docs/source/meters.md:61
 #, python-brace-format
 msgid ""
 "Various conventions for DPM fall-off times and dBFS line-up level can be "
 "chosen in [Edit \\> Preferences \\> Metering]{.kbd .menu}."
-msgstr ""
+msgstr "可在 [Edit \\> Preferences \\> Metering]{.kbd .menu} 中选择不同的 DPM 回落时间与 dBFS 对齐电平惯例。"
 
 #: ../../../docs/source/meters.md:65
 msgid "RMS meters"
-msgstr ""
+msgstr "RMS 电平表"
 
 #: ../../../docs/source/meters.md:65
 #, python-brace-format
@@ -164,24 +168,25 @@ msgid ""
 "general indication of loudness as perceived by humans. Ardour features three"
 " RMS meters, all of which offer additional peak indication."
 msgstr ""
+"[[RMS]{.abbr title=\"Root Mean Square\"} 型电平表]{.dfn}是考察信号能量的平均型电平表，能大致反映人耳感知的响度。Ardour 提供三种 RMS 电平表，均附带峰值指示。"
 
 #: ../../../docs/source/meters.md:72
 #, python-brace-format
 msgid ""
 "[K20]{.dfn}: A meter according to the K-system introduced by Bob Katz, scale"
 " aligned to -20 dBFS, rise/fall times and color schema according to spec."
-msgstr ""
+msgstr "[K20]{.dfn}：符合 Bob Katz 提出的 K-system 电平表，刻度对齐至 -20 dBFS，上升/回落时间与配色方案遵循规范。"
 
 #: ../../../docs/source/meters.md:75
 #, python-brace-format
 msgid "[K14]{.dfn}: Same as K20 with scale aligned to -14 dBFS."
-msgstr ""
+msgstr "[K14]{.dfn}：与 K20 相同，但刻度对齐至 -14 dBFS。"
 
 #: ../../../docs/source/meters.md:77
 #, python-brace-format
 msgid ""
 "[K12]{.dfn}: Same as K20 with scale aligned to -12 dBFS (since 3.5.143)."
-msgstr ""
+msgstr "[K12]{.dfn}：与 K20 相同，但刻度对齐至 -12 dBFS（自 3.5.143 起）。"
 
 #: ../../../docs/source/meters.md:79
 #, python-brace-format
@@ -189,10 +194,11 @@ msgid ""
 "[Peak + RMS]{.dfn}: standard RMS, customizable via [Edit \\> Preferences \\>"
 " Metering]{.kbd .menu}"
 msgstr ""
+"[Peak + RMS]{.dfn}：标准 RMS，可通过 [Edit \\> Preferences \\> Metering]{.kbd .menu} 自定义"
 
 #: ../../../docs/source/meters.md:82
 msgid "IEC PPMs"
-msgstr ""
+msgstr "IEC PPM"
 
 #: ../../../docs/source/meters.md:82
 msgid ""
@@ -202,14 +208,15 @@ msgid ""
 "national and institutional varieties exist ([EBU]{.abbr title=\"European "
 "Broadcasting Union\"}, [BBC]{.abbr title=\"British Broadcasting"
 msgstr ""
+"[[IEC]{.abbr title=\"International Electrontechnical Commission\"} 型 [PPM]{.abbr title=\"Peak Programme Meters\"}]{.dfn} 介于 DPM 与 RMS 电平表之间，主要用于互操作性。各国和各机构有多种变体（[EBU]{.abbr title=\"European Broadcasting Union\"}、[BBC]{.abbr title=\"British Broadcasting"
 
 #: ../../../docs/source/meters.md:90
 msgid "Corporation\"}, [DIN]{.abbr"
-msgstr ""
+msgstr "Corporation\"}、[DIN]{.abbr"
 
 #: ../../../docs/source/meters.md:91
 msgid "title=\"Deutsche Industrie-Norm\"})."
-msgstr ""
+msgstr "title=\"Deutsche Industrie-Norm\"}）。"
 
 #: ../../../docs/source/meters.md:93
 msgid ""
@@ -217,7 +224,7 @@ msgid ""
 "which is used by broadcasters in particular so that the interchange of "
 "material is uniform across their sphere of influence, regardless of the "
 "equipment used to play it back."
-msgstr ""
+msgstr "这些响度和电平测量标准提供了共同的参考基准，广播机构尤为依赖它们，以便素材在各自范围内流转时无论使用何种播放设备都能保持一致。"
 
 #: ../../../docs/source/meters.md:99
 msgid ""
@@ -227,19 +234,20 @@ msgid ""
 "characteristics (rise-time, ballistics) that make them useful outside the "
 "context of broadcast."
 msgstr ""
+"家庭录音通常不需要这种级别的互操作性，仅在广播行业工作或与之协作时才严格要求使用这些电平表。不过，IEC 型电平表的某些特性（上升时间、阻尼弹道）在广播以外的场景中也很实用。"
 
 #: ../../../docs/source/meters.md:106
 msgid ""
 "Their specification is very exact, and consequently, there are no "
 "customizable parameters."
-msgstr ""
+msgstr "其规范非常精确，因此没有可自定义的参数。"
 
 #: ../../../docs/source/meters.md:109
 msgid "VU meters"
-msgstr ""
+msgstr "VU 电平表"
 
 #: ../../../docs/source/meters.md:109
-#, python-brace-format, python-format
+#, python-brace-format, no-python-format
 msgid ""
 "[[VU]{.abbr title=\"Volume Unit\"} meters]{.dfn} are the dinosaurs (1939) "
 "amongst the meters. They react very slowly, averaging out peaks. Their "
@@ -248,47 +256,48 @@ msgid ""
 "visual consistency it is displayed as a bar-graph rather than needle-style "
 "(more below)."
 msgstr ""
+"[[VU]{.abbr title=\"Volume Unit\"} 电平表]{.dfn}是电平表中的“老古董”（1939 年）。它响应非常缓慢，会对峰值进行平均。其规范非常严格（300ms 上升时间、1–1.5% 过冲、平坦频率响应）。Ardour 的 VU 电平表严格遵循该规范，但为视觉一致采用条形图而非指针式显示（详见下文）。"
 
 #: ../../../docs/source/meters.md:119
 msgid "Ardour Specifics"
-msgstr ""
+msgstr "Ardour 的具体特性"
 
 #: ../../../docs/source/meters.md:127
 msgid "Meters are available in various places in Ardour:"
-msgstr ""
+msgstr "Ardour 中多个位置都提供电平表："
 
 #: ../../../docs/source/meters.md:129
 #, python-brace-format
 msgid ""
 "The mixer window features fixed height meters for each [channel "
 "strip]{.dfn}."
-msgstr ""
+msgstr "混音器窗口中每个[声道条]{.dfn}都有固定高度的电平表。"
 
 #: ../../../docs/source/meters.md:131
 #, python-brace-format
 msgid ""
 "There are small (narrow) meters on each [track-header]{.dfn} in the editor "
 "window."
-msgstr ""
+msgstr "编辑器窗口中每条[音轨标题栏]{.dfn}上都有小巧（窄条）电平表。"
 
 #: ../../../docs/source/meters.md:133
 #, python-brace-format
 msgid "There are variable height meters in the [meterbridge window]{.dfn}."
-msgstr ""
+msgstr "[电平表桥窗口]{.dfn}中有高度可调的电平表。"
 
 #: ../../../docs/source/meters.md:134
 #, python-brace-format
 msgid ""
 "Optionally, a fixed-size [master meter]{.dfn} can be displayed in the main "
 "toolbar."
-msgstr ""
+msgstr "主工具栏中可选择显示固定大小的[主电平表]{.dfn}。"
 
 #: ../../../docs/source/meters.md:136
 #, python-brace-format
 msgid ""
 "Various other locations ([file import]{.dfn}, [sends]{.dfn}) have level-"
 "meters."
-msgstr ""
+msgstr "其他多处位置（[文件导入]{.dfn}、[发送]{.dfn}）也设有电平表。"
 
 #: ../../../docs/source/meters.md:139
 #, python-brace-format
@@ -298,6 +307,7 @@ msgid ""
 " as well as VU meter standards are found in [Edit \\> Preferences \\> "
 "Metering]{.kbd .menu}."
 msgstr ""
+"它们共享同一套配置和配色方案，可在首选项和主题管理器中调整。Peak、RMS+Peak 电平表以及 VU 电平表标准的设置位于 [Edit \\> Preferences \\> Metering]{.kbd .menu}。"
 
 #: ../../../docs/source/meters.md:144
 #, python-brace-format
@@ -308,12 +318,13 @@ msgid ""
 " settings, the metering point is also accessible via a button in each Mixer "
 "strip."
 msgstr ""
+"电平表类型以及[测表点]{.dfn}（信号链中电平表采样信号的位置）可在每个电平表的右键菜单中配置。根据 [Edit \\> Preferences \\> Mixer]{.kbd .menu} 设置，也可以通过每个混音器声道条上的按钮切换测表点。"
 
 #: ../../../docs/source/meters.md:150
 msgid ""
 "Regardless of meter type and standard the meter display will highlight red "
 "if the signal on the given channel exceeds the configured peak threshold."
-msgstr ""
+msgstr "无论采用何种电平表类型与标准，只要某声道信号超过配置的峰值阈值，电平表就会高亮为红色。"
 
 #: ../../../docs/source/meters.md:154
 #, python-brace-format
@@ -323,16 +334,17 @@ msgid ""
 "clicking resets a whole [group]{.dfn}, and [Left]{.kbd .mod13 .mouse} "
 "clicking resets all meters."
 msgstr ""
+"[左键]{.kbd .mouse}单击峰值指示按钮可重置单个声道的[峰值保持指示]{.dfn}。按住修饰键[左键]{.kbd .mod1 .mouse}单击可重置整个[编组]{.dfn}，按住 [Left]{.kbd .mod13 .mouse} 单击可重置所有电平表。"
 
 #: ../../../docs/source/meters.md:159
 msgid "Overview of meter types"
-msgstr ""
+msgstr "电平表类型概览"
 
 #: ../../../docs/source/meters.md:174
 msgid ""
 "The figure on the left shows all available meter-types in Ardour when fed "
 "with a -18 dBFS 1 kHz sine wave."
-msgstr ""
+msgstr "左图展示了输入 -18 dBFS 1 kHz 正弦波时 Ardour 中所有可用的电平表类型。"
 
 #: ../../../docs/source/meters.md:177
 msgid ""
@@ -341,3 +353,4 @@ msgid ""
 "---which take up more visual screen space---are available as LV2 plugins "
 "(see image on the right): [meters.lv2](https://github.com/x42/meters.lv2/)."
 msgstr ""
+"出于布局和外观一致性考虑，Ardour 内置的所有电平表均为条形图式。相应的指针式电平表（占用更多屏幕空间）可通过 LV2 插件获取（见右图）：[meters.lv2](https://github.com/x42/meters.lv2/)。"

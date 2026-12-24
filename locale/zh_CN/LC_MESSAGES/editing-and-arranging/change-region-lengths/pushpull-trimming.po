@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths/pushpull-trimming.md:1
 msgid "Push/Pull Trimming"
-msgstr ""
+msgstr "推拉裁剪"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths/pushpull-trimming.md:2
 #, python-brace-format
@@ -36,18 +36,19 @@ msgid ""
 "directions. [Push/Pull trim]{.dfn}, activated by pressing []{.kbd .mod3n} "
 "key before starting the drag, will do just that."
 msgstr ""
+"通常，使用鼠标拖动裁剪区域时，只会影响选中的区域，直接改变它们的长度，而不会影响其他任何内容。然而有时在裁剪与另一区域紧邻的区域时，我们希望移动两个区域之间的边界，而不是让它们重叠。这就需要沿相反方向同时裁剪接缝两侧的两个区域。在开始拖动前按下 []{.kbd .mod3n} 键所激活的[推拉裁剪]{.dfn}正是为此设计的。"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths/pushpull-trimming.md:11
 msgid ""
 "The following pictures show the difference in the results of a normal trim "
 "and a push/pull trim:"
-msgstr ""
+msgstr "以下图片展示了普通裁剪与推拉裁剪的效果差异："
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths/pushpull-trimming.md:24
 msgid ""
 "In the initial situation, before trimming, two adjacent regions are present,"
 " the rightmost-one being selected."
-msgstr ""
+msgstr "在裁剪前的初始状态下，有两个相邻区域，右侧的区域处于选中状态。"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths/pushpull-trimming.md:27
 msgid ""
@@ -55,7 +56,7 @@ msgid ""
 "position earlier, overlaps the earlier region. A crossfade has been manually"
 " created between them, so their sound will fade from the leftmost region to "
 "the rightmost one."
-msgstr ""
+msgstr "普通裁剪通过将选中区域的起点向左拖动来实现，此时会与左侧区域重叠。两者之间已手动创建了交叉淡化，因此声音会从左侧区域淡化过渡到右侧区域。"
 
 #: ../../../docs/source/editing-and-arranging/change-region-lengths/pushpull-trimming.md:32
 #, python-brace-format
@@ -67,3 +68,4 @@ msgid ""
 " doing a simple trim to reduce the leftmost region, then doing a simple trim"
 " to extend the rightmost one to fill the gap."
 msgstr ""
+"如果执行同样的裁剪，但改用 []{.kbd .mod3n}[Left]{.kbd .mouse} 拖动将其变为推拉裁剪，则不会产生重叠：左侧区域的终点会随着右侧区域的起点一起移动，使两者依然紧密相邻。实质上，这相当于先用普通裁剪缩短左侧区域，再用普通裁剪延长右侧区域以填补空隙。"

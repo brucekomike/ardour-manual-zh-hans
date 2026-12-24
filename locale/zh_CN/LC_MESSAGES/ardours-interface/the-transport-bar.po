@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,53 +21,53 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:1
 msgid "Transport Bar"
-msgstr ""
+msgstr "走带栏"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:2
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:7
 msgid "The transport controls"
-msgstr ""
+msgstr "走带控制"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:4
 #, python-brace-format
 msgid ""
 "The [Transport Bar]{.dfn} groups all the actions regarding the control of "
 "playback and recording."
-msgstr ""
+msgstr "[走带栏]{.dfn}汇总了与播放和录音控制相关的所有操作。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:7
 #, python-brace-format
 msgid ""
 "![The transport "
 "controls](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/transport.png){width=\"50%\"}"
-msgstr ""
+msgstr "![走带控制](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/transport.png){width=\"50%\"}"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:9
 msgid "Transport action buttons"
-msgstr ""
+msgstr "走带操作按钮"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:10
 #, python-brace-format
 msgid "{#transport_action_buttons}"
-msgstr ""
+msgstr "{#transport_action_buttons}"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:12
 msgid ""
 "The upper row contains transport actions, that are all bound to keyboard "
 "shortcuts, which allows for speedier use and more focused work:"
-msgstr ""
+msgstr "上一排包含走带操作按钮，全部绑定了键盘快捷键，以便更快速、更专注地操作："
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:15
 msgid "Midi Panic"
-msgstr ""
+msgstr "Midi Panic"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:15
 msgid "Immediately stops all midi output."
-msgstr ""
+msgstr "立即停止所有 MIDI 输出。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:15
 msgid "Enable/disable Audio Click"
-msgstr ""
+msgstr "Enable/disable Audio Click"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:15
 #, python-brace-format
@@ -76,31 +75,31 @@ msgid ""
 "Toggles (on/off) a click track (metronome) along the [tempo](@@tempo-and-"
 "meter). Right clicking brings up the [Click]{.kbd .menu} submenu from the "
 "Preferences. Scrolling with the mouse wheel adjusts the gain of the click."
-msgstr ""
+msgstr "按当前[速度](@@tempo-and-meter)开启或关闭节拍声轨（节拍器）。右键单击会弹出首选项中的 [Click]{.kbd .menu} 子菜单。滚动鼠标滚轮可调整节拍声增益。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:18
 msgid "Go to Start of the Session"
-msgstr ""
+msgstr "Go to Start of the Session"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:18
 msgid ""
 "Jumps back at the beginning of the session, as defined by the [start "
 "marker](@@working-with-markers)."
-msgstr ""
+msgstr "跳回会话开头，即[开始标记](@@working-with-markers)所在位置。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:19
 msgid "Go to End of the Session"
-msgstr ""
+msgstr "Go to End of the Session"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:19
 msgid ""
 "Jumps forward to the end of the session, as defined by the [end "
 "marker](@@working-with-markers)."
-msgstr ""
+msgstr "跳至会话结尾，即[结束标记](@@working-with-markers)所在位置。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:20
 msgid "Play Loop Range"
-msgstr ""
+msgstr "Play Loop Range"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:20
 msgid ""
@@ -109,41 +108,41 @@ msgid ""
 " Clicking the \\\"Play loop Range\\\" button while already active switches "
 "to normal Play mode, which exits the loop without stopping and restarting "
 "playback."
-msgstr ""
+msgstr "重复播放由[循环范围](@@the-loop-range)定义的[循环](@@controlling-playback)，直到按下“Stop playback”按钮。在循环播放进行中再次单击“Play loop Range”按钮会切换回普通播放模式，从而在不停止并重启播放的情况下退出循环。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:21
 msgid "Play Range/Selection"
-msgstr ""
+msgstr "Play Range/Selection"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:21
 msgid ""
 "If a range has been defined using the Range Mode button, plays the range, of"
 " if an audio or MIDI region is selected, plays this region. In both cases, "
 "the playback stops at the end of the range or selected region."
-msgstr ""
+msgstr "如果已使用范围模式按钮定义了范围，则播放该范围；如果选中了音频或 MIDI 区域，则播放该区域。两种情况下，播放都会在范围或所选区域末尾自动停止。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:21
 msgid "Play from playhead"
-msgstr ""
+msgstr "Play from playhead"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:21
 msgid "Starts the playback and optionally record (more below)."
-msgstr ""
+msgstr "开始播放，并可选择同时录音（详见下文）。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:21
 msgid "Stop"
-msgstr ""
+msgstr "Stop"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:21
 msgid ""
 "Whatever the playing mode (loop, range, ...) stops all playback. Depending "
 "on other settings, some effects (like chorus or reverb) might still be "
 "audible for a while."
-msgstr ""
+msgstr "无论处于何种播放模式（循环、范围……），都会停止所有播放。根据其他设置，部分效果（如合唱或混响）仍可能持续发声一小段时间。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:21
 msgid "Toggle Record"
-msgstr ""
+msgstr "Toggle Record"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:21
 msgid ""
@@ -151,7 +150,7 @@ msgid ""
 "button blinks red. The button doesn\\'t start recording by itself: if one or"
 " more tracks are marked as record-enabled, pressing the \\\"Play from "
 "Playhead\\\" starts recording on those tracks."
-msgstr ""
+msgstr "全局录音启用/禁用开关按钮。启用时按钮会闪烁红光。该按钮本身不会开始录音：若一条或多条音轨已预备录音，按下“Play from Playhead”就会在这些音轨上开始录音。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:27
 msgid ""
@@ -159,25 +158,25 @@ msgid ""
 "control methods may be unavailable---depending on the synchronization "
 "protocol, Ardour may respond only to commands sent from its master "
 "device(s)."
-msgstr ""
+msgstr "如果 Ardour 与其他设备同步，则部分或全部走带控制可能不可用——取决于同步协议，Ardour 可能只响应来自主控设备的命令。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:32
 msgid "The Transport modifiers"
-msgstr ""
+msgstr "走带修饰控件"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:33
 #, python-brace-format
 msgid "{#transport_modifiers}"
-msgstr ""
+msgstr "{#transport_modifiers}"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:35
 msgid "The Shuttle Speed Control"
-msgstr ""
+msgstr "穿梭速度控制"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:36
 #, python-brace-format
 msgid "{#transport_shuttle}"
-msgstr ""
+msgstr "{#transport_shuttle}"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:38
 #, python-brace-format
@@ -188,16 +187,16 @@ msgid ""
 "playback will scrub in both directions. The range of this acceleration can "
 "be set by [right]{.kbd .mouse}-clicking the control and setting the "
 "multiplier, either 1.5 (± 150%) or 2 (± 200%)."
-msgstr ""
+msgstr "按钮下方是[穿梭速度控制]{.dfn}，用于*临时*快速浏览音频。滑块决定播放速度：离中心越远，向前或向后浏览的速度越快。[right]{.kbd .mouse}击该控件可设置加速倍率范围，可选 1.5（±150%）或 2（±200%）。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:45
 msgid "VariSpeed"
-msgstr ""
+msgstr "VariSpeed"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:46
 #, python-brace-format
 msgid "{#transport_varispeed}"
-msgstr ""
+msgstr "{#transport_varispeed}"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:48
 #, python-brace-format
@@ -210,16 +209,16 @@ msgid ""
 "stopping/restarting transport depends on the [Reset default speed on "
 "stop]{.kbd .option} parameter in the "
 "[Preferences](@@preferences#preferences-transport) dialog."
-msgstr ""
+msgstr "[VS]{.kbd .menu}（*V*ari*S*peed）按钮用于设置*恒定*的播放/录音速度。可按半音（1 半音 = × 2 ^1⁄12^ ≈ 105.9%）、音分或百分比设置，单击按钮即可启用/禁用。启用 VariSpeed 时 [VS]{.kbd .menu} 按钮会闪烁。停止/重新启动走带后 VariSpeed 是否保持生效，取决于[首选项](@@preferences#preferences-transport)对话框中的 [Reset default speed on stop]{.kbd .option} 参数。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:57
 msgid "Transport Sync"
-msgstr ""
+msgstr "走带同步"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:58
 #, python-brace-format
 msgid "{#transport_sync}"
-msgstr ""
+msgstr "{#transport_sync}"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:60
 #, python-brace-format
@@ -230,91 +229,91 @@ msgid ""
 "Ardour, or by an external positional synchronization source, such as MIDI "
 "Time Code (MTC), Linear Time Code (LTC) or JACK (see [Timecode Generators "
 "and Slaves](@@timecode-generators-and-slaves))."
-msgstr ""
+msgstr "滑块左侧是位置同步按钮（可能显示 [Internal]{.dfn}、[MTC]{.dfn} 或其他值），用于控制走带位置和启动是由 Ardour 自身控制，还是由外部位置同步源控制，例如 MTC、LTC 或 JACK（请参阅[时间码发生器与从设备](@@timecode-generators-and-slaves)）。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:68
 msgid "Transport Status"
-msgstr ""
+msgstr "走带状态"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:69
 #, python-brace-format
 msgid "{#transport_status}"
-msgstr ""
+msgstr "{#transport_status}"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:71
 msgid ""
 "The current playback status (Stop, Play, or speed %) is shown on the right "
 "of the speed slider."
-msgstr ""
+msgstr "速度滑块右侧显示当前播放状态（Stop、Play 或速度百分比）。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:74
 msgid "Using Key Bindings"
-msgstr ""
+msgstr "使用快捷键"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:76
 msgid ""
 "Ardour has many available commands for playback control that can be bound to"
 " keys. Many of them have default bindings, some do not, so the list below "
 "shows both the default bindings and internal command names for some of them."
-msgstr ""
+msgstr "Ardour 提供许多可绑定到按键的播放控制命令。其中很多有默认快捷键，有些没有，因此下表同时列出了部分命令的默认绑定和内部名称。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:81
 #, python-brace-format
 msgid "[Space]{.kbd}"
-msgstr ""
+msgstr "[Space]{.kbd}"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:81
 msgid "Switch between playback and stop."
-msgstr ""
+msgstr "在播放与停止之间切换。"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:81
 #, python-brace-format
 msgid "[Home]{.kbd}"
-msgstr ""
+msgstr "[Home]{.kbd}"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:81
 msgid "Move playhead to session start marker"
-msgstr ""
+msgstr "将播放头移至会话开始标记"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:81
 #, python-brace-format
 msgid "[End]{.kbd}"
-msgstr ""
+msgstr "[End]{.kbd}"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:81
 msgid "Move playhead to session end marker"
-msgstr ""
+msgstr "将播放头移至会话结束标记"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:81
 #, python-brace-format
 msgid "[→]{.kbd}"
-msgstr ""
+msgstr "[→]{.kbd}"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:81
 msgid "Playhead to next region boundary"
-msgstr ""
+msgstr "将播放头移至下一个区域边界"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:81
 #, python-brace-format
 msgid "[←]{.kbd}"
-msgstr ""
+msgstr "[←]{.kbd}"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:81
 msgid "Playhead to previous region boundary"
-msgstr ""
+msgstr "将播放头移至上一个区域边界"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:81
 #, python-brace-format
 msgid "[0]{.kbd}"
-msgstr ""
+msgstr "[0]{.kbd}"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:81
 msgid "Move playhead to start of the timeline"
-msgstr ""
+msgstr "将播放头移至时间线起点"
 
 #: ../../../docs/source/ardours-interface/the-transport-bar.md:90
 #, python-brace-format
 msgid ""
 "The [Transport]{.kbd .menu} and [Transport \\> Playhead]{.kbd .menu} menus "
 "contain a lot more transport actions and their key bindings."
-msgstr ""
+msgstr "[Transport]{.kbd .menu} 和 [Transport \\> Playhead]{.kbd .menu} 菜单包含更多走带操作及其快捷键。"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:1
 msgid "Cleaning Up Sessions"
-msgstr ""
+msgstr "清理会话"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:2
 #, python-brace-format
@@ -32,15 +32,16 @@ msgid ""
 "clutter thanks to the tools located in the [Session \\> Clean-up]{.kbd "
 ".menu} menu."
 msgstr ""
+"任何认真的录音和编辑工作都会在会话中留下一些未使用或放置凌乱的文件。借助 [Session \\> Clean-up]{.kbd .menu} 菜单中的工具，Ardour 可以帮助你清理这些杂物。"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:7
 msgid "Bring all media into session folder"
-msgstr ""
+msgstr "Bring all media into session folder（将所有媒体移入会话文件夹）"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:8
 #, python-brace-format
 msgid "{#bring_all_media_into_session_folder}"
-msgstr ""
+msgstr "{#bring_all_media_into_session_folder}"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:10
 #, python-brace-format
@@ -53,6 +54,7 @@ msgid ""
 "those *external* files as they are not in the folder, as seen in [Backup and"
 " sharing of sessions](@@backup-and-sharing-of-sessions)."
 msgstr ""
+"[导入媒体文件](@@adding-pre-existing-material)时，如果未勾选 [Copy files to session]{.kbd .option}，Ardour 会直接使用原始路径下的源文件，这有助于避免文件重复。然而，当需要归档会话或将其转移到另一台计算机时，仅移动会话文件夹并不会带走这些*外部*文件（详见[备份与共享会话](@@backup-and-sharing-of-sessions)）。"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:18
 #, python-brace-format
@@ -61,15 +63,16 @@ msgid ""
 "that all media files used in the session are located inside the session\\'s "
 "folder, hence avoiding any missing files when copied."
 msgstr ""
+"使用 [Bring all media into session folder]{.kbd .menu} 菜单可以确保会话中使用的所有媒体文件都位于会话文件夹内部，从而避免复制后出现文件缺失。"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:22
 msgid "Reset Peak Files"
-msgstr ""
+msgstr "Reset Peak Files（重置峰值文件）"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:23
 #, python-brace-format
 msgid "{#reset_peak_files}"
-msgstr ""
+msgstr "{#reset_peak_files}"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:25
 msgid ""
@@ -82,6 +85,7 @@ msgid ""
 "USB disk (VFAT), Ardour can\\'t know the change happened, and will still use"
 " its deprecated peak files."
 msgstr ""
+"Ardour 使用峰值文件（由声音文件生成的图形图像）来显示音频波形。生成过程比较耗时耗 CPU，因此 Ardour 会缓存已生成的图像以加快显示速度。为了检测文件是否被修改，Ardour 依赖文件的修改时间戳。如果外部文件被链接进会话并在外部被修改，但系统时钟有偏差或文件位于外部 USB 磁盘（VFAT）上，Ardour 无法得知该变化，仍会继续使用过时的峰值文件。"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:34
 #, python-brace-format
@@ -91,15 +95,16 @@ msgid ""
 " in the session. It can prove useful if some waveforms are not used anymore,"
 " or if a graphical or time glitch happens."
 msgstr ""
+"使用 [Reset Peak Files]{.kbd .menu} 菜单可以重置该缓存，释放磁盘空间，并强制重新生成会话中使用的峰值文件。这在某些波形不再使用或出现显示/时间异常时很有用。"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:39
 msgid "Clean-up Unused Sources..."
-msgstr ""
+msgstr "Clean-up Unused Sources...（清理未使用的源…）"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:40
 #, python-brace-format
 msgid "{#clean_up_unused_sources}"
-msgstr ""
+msgstr "{#clean_up_unused_sources}"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:42
 msgid ""
@@ -109,6 +114,7 @@ msgid ""
 "possible while recording, when transferring or archiving the session, some "
 "clean up can help a lot in reducing the sessions clutter and size."
 msgstr ""
+"录音通常会留下大量未使用的录音条（无论是 MIDI 还是音频），它们既会使区域列表变得杂乱，又会占用大量硬盘空间。虽然在录音期间尽量保留一切是好习惯，但在转移或归档会话时，进行清理能显著减少杂乱并缩小会话体积。"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:48
 #, python-brace-format
@@ -119,15 +125,16 @@ msgid ""
 " At this stage, they are just copied in a particular place of the session "
 "path (namely, in the `dead sounds/` sub-folder)."
 msgstr ""
+"选择 [Clean-up Unused Sources...]{.kbd .menu} 后，Ardour 会通过检查未使用的区域（并通过提示检查未使用的播放列表）来检测这些未使用的波形。但在此阶段，媒体文件不会被销毁，而是仅被移动到会话路径下的特定位置（即 `dead sounds/` 子文件夹）。"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:54
 msgid "Flush Wastebasket"
-msgstr ""
+msgstr "Flush Wastebasket（清空废纸篓）"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:55
 #, python-brace-format
 msgid "{#flush_wastebasket}"
-msgstr ""
+msgstr "{#flush_wastebasket}"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:57
 #, python-brace-format
@@ -138,6 +145,7 @@ msgid ""
 " quarantined, the [Flush Wastebasket]{.kbd .menu} menu will allow for their "
 "physical destruction."
 msgstr ""
+"尽管 Ardour 是*非破坏性*音频编辑器，它仍提供了一种非常谨慎的机制来永久删除未使用的媒体素材。该功能与上一项紧密配合：当未使用的源已被清理并隔离后，[Flush Wastebasket]{.kbd .menu} 菜单可以将其物理删除。"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:63
 msgid ""
@@ -148,10 +156,11 @@ msgid ""
 "mistake (unlikely, but better safe than sorry), and that the user is "
 "absolutely sure of what he does."
 msgstr ""
+"作为一种安全保护机制，你无法在执行“清理未使用的源”的同一次会话中直接清空废纸篓：必须先关闭并重新载入会话，然后才能执行清空。这样可以先试听确认回放正常，确保 Ardour 没有误判（虽然不太可能，但谨慎为上），同时也确保用户完全清楚自己的操作。"
 
 #: ../../../docs/source/working-with-sessions/cleaning_up.md:70
 msgid ""
 "All media destroyed this way is not sent to the system\\'s *trash can* but "
 "permanently deleted. If a file is mistakenly destroyed this way, the user "
 "will have to rely on data recovery techniques to try getting it back."
-msgstr ""
+msgstr "通过此方式销毁的所有媒体都不会进入系统的*回收站*，而是被永久删除。如果误删了文件，只能借助数据恢复技术尝试找回。"

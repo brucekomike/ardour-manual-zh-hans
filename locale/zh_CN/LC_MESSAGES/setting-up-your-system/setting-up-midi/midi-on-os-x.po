@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:1
 msgid "MIDI on OS X"
-msgstr ""
+msgstr "OS X 上的 MIDI"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:2
 #, python-brace-format
@@ -31,14 +31,15 @@ msgid ""
 "[bridge]{.dfn} is required. This feature is available on versions equal to "
 "or greater than version 0.89 of JackOSX."
 msgstr ""
+"要让 CoreMIDI 与 Jack MIDI 协同工作，需要一个 CoreMIDI 到 JACK-MIDI 的[桥接器]{.dfn}。JackOSX 0.89 及更高版本已提供该功能。"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:6
 msgid "Routing MIDI"
-msgstr ""
+msgstr "路由 MIDI"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:8
 msgid "Inside Ardour"
-msgstr ""
+msgstr "在 Ardour 内部"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:10
 msgid ""
@@ -47,29 +48,31 @@ msgid ""
 "created by other software clients will show up under the \\\"Other\\\" tab. "
 "Bridged CoreMIDI hardware ports show up under the \\\"Hardware\\\" tab."
 msgstr ""
+"MIDI 端口会出现在 Ardour MIDI 连接矩阵的多个位置。桥接后的 CoreMIDI 端口以及由其他软件客户端创建的 JACK MIDI 端口会显示在“Other”选项卡下；桥接后的 CoreMIDI 硬件端口则显示在“Hardware”选项卡下。"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:15
 msgid "External Applications"
-msgstr ""
+msgstr "外部应用程序"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:16
 #, python-brace-format
 msgid "{#external-apps}"
-msgstr ""
+msgstr "{#external-apps}"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:18
 msgid ""
 "There are multiple options for connecting MIDI ports outside of Ardour."
-msgstr ""
+msgstr "在 Ardour 外部连接 MIDI 端口有多种选择。"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:20
 msgid ""
 "[MIDI Monitor](http://www.snoize.com/MIDIMonitor/) is a handy tool for doing"
 " various MIDI-related tasks."
 msgstr ""
+"[MIDI Monitor](http://www.snoize.com/MIDIMonitor/) 是一款用于处理各种 MIDI 相关任务的实用工具。"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/midi-on-os-x.md:22
 msgid ""
 "[MIDI Patchbay](http://notahat.com/midi_patchbay/) allows connection of "
 "ports and filters MIDI data."
-msgstr ""
+msgstr "[MIDI Patchbay](http://notahat.com/midi_patchbay/) 支持端口连接并可过滤 MIDI 数据。"

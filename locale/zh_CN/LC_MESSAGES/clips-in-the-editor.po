@@ -22,24 +22,24 @@ msgstr ""
 
 #: ../../../docs/source/clips-in-the-editor.md:1
 msgid "Clips in the Editor"
-msgstr ""
+msgstr "编辑器中的剪辑"
 
 #: ../../../docs/source/clips-in-the-editor.md:2
 msgid "There are two main uses for the Clips browser in the Editor window:"
-msgstr ""
+msgstr "在编辑器窗口中，剪辑浏览器有两个主要用途："
 
 #: ../../../docs/source/clips-in-the-editor.md:4
 #: ../../../docs/source/clips-in-the-editor.md:7
 msgid "Reusing existing clips"
-msgstr ""
+msgstr "复用现有剪辑"
 
 #: ../../../docs/source/clips-in-the-editor.md:5
 msgid "Creating new clips from content in the timeline"
-msgstr ""
+msgstr "基于时间线上的内容创建新剪辑"
 
 #: ../../../docs/source/clips-in-the-editor.md:9
 msgid "You have two options how to reuse a clip in the Editor."
-msgstr ""
+msgstr "在编辑器中有两种方式可以复用剪辑。"
 
 #: ../../../docs/source/clips-in-the-editor.md:11
 msgid ""
@@ -51,6 +51,7 @@ msgid ""
 "will create a clip where only one channel is filled with the content of the "
 "original clip, the rest of the channels will be silent."
 msgstr ""
+"添加到现有音轨。将剪辑从浏览器拖放到现有音轨上，会把该剪辑放到松开鼠标按钮处的时间线位置（吸附选项生效）。音频剪辑只能放到音频音轨上，MIDI 剪辑只能放到 MIDI 音轨上。此外，将单声道剪辑放到多声道音轨上时，只有一个声道会填入原剪辑的内容，其余声道保持静音。"
 
 #: ../../../docs/source/clips-in-the-editor.md:19
 msgid ""
@@ -61,13 +62,14 @@ msgid ""
 "will automatically add the \\\"preview\\\" virtual instrument of choice to "
 "the processor box."
 msgstr ""
+"创建新音轨。将剪辑拖放到最底部音轨下方，会根据该剪辑创建一条新音轨，并以剪辑文件名命名。Ardour 会根据剪辑属性自动做几项判断：新音轨的声道数与音频文件一致；对于 MIDI 剪辑，Ardour 会自动向处理器框添加所选的“预览”虚拟乐器。"
 
 #: ../../../docs/source/clips-in-the-editor.md:26
 msgid "Creating new clips"
-msgstr ""
+msgstr "创建新剪辑"
 
 #: ../../../docs/source/clips-in-the-editor.md:28
 msgid ""
 "You can create new clips for further reuse in the Editor window. Please see "
 "the [Managing Custom Clips](@@managing-custom-clips) page for more detail."
-msgstr ""
+msgstr "你可以在编辑器窗口中创建新剪辑以便后续复用。详情请参阅[管理自定义剪辑](@@managing-custom-clips)页面。"

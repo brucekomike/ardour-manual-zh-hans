@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,266 +21,266 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:1
 msgid "The Transport Menu"
-msgstr ""
+msgstr "Transport 菜单"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:2
 #, python-brace-format
 msgid ""
 "The [Transport]{.dfn} menu handles how Ardour handles the playback and "
 "playhead."
-msgstr ""
+msgstr "[Transport]{.dfn} 菜单控制 Ardour 的播放与播放头行为。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:7
 msgid "Start/Stop"
-msgstr ""
+msgstr "Start/Stop"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:7
 msgid "Starts or stops the playhead, and recording if it is armed"
-msgstr ""
+msgstr "启动或停止播放头；如果已预备录音，则同时启动或停止录音"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:10
 msgid "Play"
-msgstr ""
+msgstr "Play"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:12
 msgid "Play Selection"
-msgstr ""
+msgstr "Play Selection"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:12
 msgid ""
 "Only plays the selected duration of the session, based on the current range "
 "or selected region(s)"
-msgstr ""
+msgstr "仅播放会话中选定的时长（基于当前范围或所选区域）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:15
 msgid "Solo Selection"
-msgstr ""
+msgstr "Solo Selection"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:15
 msgid ""
 "Only plays the selected regions of the session. Regions that are not "
 "selected, even on a track with selected regions, wont be played"
-msgstr ""
+msgstr "仅播放会话中选定的区域。未选中的区域即使位于包含已选区域的音轨上也不会播放"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:19
 msgid "Play w/Preroll"
-msgstr ""
+msgstr "Play w/Preroll"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:19
 msgid ""
 "As the previous menu, except it starts the playback a few bars or seconds "
 "before the beginning of the selection (the amount of time can be set in the "
 "[Preferences](@@preferences#preferences-transport))"
-msgstr ""
+msgstr "与上一项相同，但会从选区开头之前数小节或数秒处开始播放（预卷时长可在[首选项](@@preferences#preferences-transport)中设置）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:24
 msgid "Start/Continue/Stop"
-msgstr ""
+msgstr "Start/Continue/Stop"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:24
 msgid "Leaves loop play or range play mode but without stopping the transport"
-msgstr ""
+msgstr "在不停止走带的情况下退出循环播放或范围播放模式"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:27
 msgid "Play from Edit Point and Return"
-msgstr ""
+msgstr "Play from Edit Point and Return"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:27
 msgid ""
 "Starts the playback at the [Edit point](@@edit-point-control), and when "
 "stopped, goes back to the original location"
-msgstr ""
+msgstr "从[编辑点](@@edit-point-control)开始播放，停止时返回原位置"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:31
 msgid "Play Loop Range"
-msgstr ""
+msgstr "Play Loop Range"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:31
 msgid ""
 "If a [Loop range](@@the-loop-range) is defined, play it and loop until "
 "stopped"
-msgstr ""
+msgstr "如果已定义[循环范围](@@the-loop-range)，则循环播放该范围直到停止"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:34
 msgid "Start Recording"
-msgstr ""
+msgstr "Start Recording"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:34
 msgid ""
 "This is a shortcut to trigger the global recording, and start playback at "
 "once"
-msgstr ""
+msgstr "同时触发全局录音并立即开始播放的快捷方式"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:37
 msgid "Stop and Forget Capture"
-msgstr ""
+msgstr "Stop and Forget Capture"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:37
 msgid ""
 "Stops the recording, removes the newly created material, and goes back to "
 "the original position"
-msgstr ""
+msgstr "停止录音、移除刚刚录制的内容，并返回原位置"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:40
 msgid "Enable Record"
-msgstr ""
+msgstr "Enable Record"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:40
 msgid ""
 "Triggers the global recording. Next time \\\"Play\\\" is pressed, it will "
 "record on the track(s) that are armed for recording"
-msgstr ""
+msgstr "触发全局录音。下次按下“Play”时，将在已预备录音的音轨上开始录音"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:44
 msgid "Record w/Preroll"
-msgstr ""
+msgstr "Record w/Preroll"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:44
 msgid ""
 "As the Start Recording menu, except it starts the recording a few bars or "
 "seconds before the playhead\\'s position (the amount of time can be set in "
 "the [Preferences](@@preferences#preferences-transport))"
-msgstr ""
+msgstr "与 Start Recording 相同，但会从播放头之前数小节或数秒处开始录音（预卷时长可在[首选项](@@preferences#preferences-transport)中设置）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:50
 msgid "Record w/Count-In"
-msgstr ""
+msgstr "Record w/Count-In"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:50
 msgid ""
 "As the Start Recording menu, except it waits for 2 bars before the "
 "playhead\\'s position. The Metronome will tick (even if disabled) during the"
 " count-in"
-msgstr ""
+msgstr "与 Start Recording 相同，但会在播放头前等待 2 小节预备拍。预备拍期间节拍器会发声（即使节拍器已禁用）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:54
 msgid "Forward"
-msgstr ""
+msgstr "Forward"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:54
 msgid ""
 "Plays the audio forwards from the playhead on. If the audio is already "
 "playing forwards, increment its speed by 50%."
-msgstr ""
+msgstr "从播放头位置向前播放音频。如果已经在向前播放，则将速度提高 50%。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:58
 msgid "Rewind"
-msgstr ""
+msgstr "Rewind"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:58
 msgid ""
 "Plays the audio backwards from the playhead on. If the audio is already "
 "playing backwards, increment its speed by 50%."
-msgstr ""
+msgstr "从播放头位置向后倒放音频。如果已经在向后播放，则将速度提高 50%。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:62
 msgid "Transition to Roll"
-msgstr ""
+msgstr "Transition to Roll"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:62
 msgid "Plays the audio forwards, with a speed of 1 (real time)"
-msgstr ""
+msgstr "以 1 倍速（实时）向前播放音频"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:65
 msgid "Transition to Reverse"
-msgstr ""
+msgstr "Transition to Reverse"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:65
 msgid "Plays the audio backwards, with a speed of 1 (real time)"
-msgstr ""
+msgstr "以 1 倍速（实时）向后播放音频"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:68
 msgid "Set Loop from Selection"
-msgstr ""
+msgstr "Set Loop from Selection"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:68
 msgid ""
 "Converts the selection into a [Loop range](@@the-loop-range) by placing loop"
 " markers at the start and end of the selected range"
-msgstr ""
+msgstr "在所选范围的起点和终点放置循环标记，将选区转换为[循环范围](@@the-loop-range)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:72
 msgid "Set Punch from Selection"
-msgstr ""
+msgstr "Set Punch from Selection"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:72
 msgid "Same thing, for [Punch](@@punch-range)"
-msgstr ""
+msgstr "同上，用于设置[插录范围](@@punch-range)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:74
 msgid "Set Session Start/End from Selection"
-msgstr ""
+msgstr "Set Session Start/End from Selection"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:74
 msgid ""
 "Same thing, for the start and end markers of the session, defining the "
 "session\\'s length"
-msgstr ""
+msgstr "同上，用于设置会话的开始和结束标记（定义会话长度）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:77
 msgid "Playhead"
-msgstr ""
+msgstr "Playhead"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:79
 msgid "Playhead to Mouse"
-msgstr ""
+msgstr "Playhead to Mouse"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:79
 msgid ""
 "Set the position of the playhead at the current position of the mouse cursor"
-msgstr ""
+msgstr "将播放头移至鼠标光标当前位置"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:82
 msgid "Playhead to Active Mark"
-msgstr ""
+msgstr "Playhead to Active Mark"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:82
 msgid ""
 "If a marker is selected, set the position of the playhead at the position of"
 " the marker"
-msgstr ""
+msgstr "如果选中了某个标记，将播放头移至该标记位置"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:85
 msgid "Center Playhead"
-msgstr ""
+msgstr "Center Playhead"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:85
 msgid ""
 "Centers the view on the playhead without changing the zoom level (putting "
 "the playhead in the middle of the screen)"
-msgstr ""
+msgstr "在不改变缩放级别的情况下将视图居中到播放头（使播放头位于屏幕中央）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:89
 msgid "Nudge Playhead Forward"
-msgstr ""
+msgstr "Nudge Playhead Forward"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:89
 msgid ""
 "Shifts the position of the playhead to the right by the amount shown in the "
 "[nudge timer](@@nudge-controls)"
-msgstr ""
+msgstr "将播放头向右移动[微移计时器](@@nudge-controls)中设定的时间量"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:93
 msgid "Nudge Playhead Backward"
-msgstr ""
+msgstr "Nudge Playhead Backward"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:93
 msgid "Same thing, to the left"
-msgstr ""
+msgstr "同上，向左移动"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:95
 msgid "Move to Next Transient"
-msgstr ""
+msgstr "Move to Next Transient"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:95
 msgid ""
 "When transient have been set, moves the playhead to the next one to the "
 "right"
-msgstr ""
+msgstr "如果已检测并设置了瞬态，将播放头移至右侧下一个瞬态"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:98
 msgid "Move to Previous Transient"
-msgstr ""
+msgstr "Move to Previous Transient"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:98
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:104
@@ -292,348 +291,348 @@ msgstr ""
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:153
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:159
 msgid "Same, to the left"
-msgstr ""
+msgstr "同上，移至左侧上一个瞬态"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:100
 msgid "Playhead to Next Grid"
-msgstr ""
+msgstr "Playhead to Next Grid"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:100
 msgid ""
 "Regardless of the state of the Grid Mode, goes to the next grid to the "
 "right, as set by the [Snap/Grid unit](@@grid-controls)"
-msgstr ""
+msgstr "无论网格模式状态如何，将播放头移至右侧下一个网格点（由[吸附/网格单位](@@grid-controls)决定）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:104
 msgid "Playhead to Previous Grid"
-msgstr ""
+msgstr "Playhead to Previous Grid"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:106
 msgid "Playhead to Next Region Boundary"
-msgstr ""
+msgstr "Playhead to Next Region Boundary"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:106
 msgid ""
 "Moves the playhead to the right to the next beginning or end of region on "
 "the selected track or, if no track is selected, on all tracks"
-msgstr ""
+msgstr "将播放头向右移至所选音轨上（若未选音轨则为所有音轨上）下一个区域的起点或终点"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:110
 msgid "Playhead to Previous Region Boundary"
-msgstr ""
+msgstr "Playhead to Previous Region Boundary"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:113
 msgid "Playhead to Next Region Boundary (No Track Selection)"
-msgstr ""
+msgstr "Playhead to Next Region Boundary (No Track Selection)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:113
 msgid ""
 "Moves the playhead to next beginning or end of region, be it on the selected"
 " track or any other"
-msgstr ""
+msgstr "将播放头移至下一个区域起点或终点，无论该区域位于所选音轨还是其他音轨"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:116
 msgid "Playhead to Previous Region Boundary (No Track Selection)"
-msgstr ""
+msgstr "Playhead to Previous Region Boundary (No Track Selection)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:119
 msgid "Playhead to Next Region Sync"
-msgstr ""
+msgstr "Playhead to Next Region Sync"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:119
 msgid ""
 "Moves the playhead to next Region Sync Point, that is by default the "
 "beginning of a region but [can be moved](@@grid-controls)"
-msgstr ""
+msgstr "将播放头移至下一个区域同步点（默认为区域起点，但[可以移动](@@grid-controls)）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:123
 msgid "Playhead to Previous Region Sync"
-msgstr ""
+msgstr "Playhead to Previous Region Sync"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:125
 msgid "Jump to Next Mark"
-msgstr ""
+msgstr "Jump to Next Mark"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:125
 msgid ""
 "moves the playhead to the next [marker](@@creating-location-markers) on the "
 "Ruler"
-msgstr ""
+msgstr "将播放头移至标尺上的下一个[标记](@@creating-location-markers)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:128
 msgid "Jump to Previous Mark"
-msgstr ""
+msgstr "Jump to Previous Mark"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:130
 msgid "Jump to Loop Start"
-msgstr ""
+msgstr "Jump to Loop Start"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:130
 msgid ""
 "moves the playhead to the [loop](@@the-loop-range) start marker if a loop "
 "exists"
-msgstr ""
+msgstr "如果存在循环范围，将播放头移至[循环](@@the-loop-range)起始标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:133
 msgid "Jump to Loop End"
-msgstr ""
+msgstr "Jump to Loop End"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:133
 msgid "Same, for the loop end marker"
-msgstr ""
+msgstr "同上，移至循环结束标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:135
 msgid "Go to Zero"
-msgstr ""
+msgstr "Go to Zero"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:135
 msgid ""
 "Sends the playhead to the 00:00:00:00 time, regardless of the sessions Start"
 " marker"
-msgstr ""
+msgstr "将播放头移至 00:00:00:00 位置，忽略会话开始标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:138
 msgid "Go to Start"
-msgstr ""
+msgstr "Go to Start"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:138
 msgid "Sends the playhead to the Start marker of the session"
-msgstr ""
+msgstr "将播放头移至会话的开始标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:141
 msgid "Go to End"
-msgstr ""
+msgstr "Go to End"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:141
 msgid "Sends the playhead to the End marker of the session"
-msgstr ""
+msgstr "将播放头移至会话的结束标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:143
 msgid "Go to Wall Clock"
-msgstr ""
+msgstr "Go to Wall Clock"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:143
 msgid ""
 "Sends the playhead to the current value of system time, as shown on the top "
 "right of the [Status bar](@@status-bar)"
-msgstr ""
+msgstr "将播放头移至当前系统实际时间（显示在[状态栏](@@status-bar)右上角）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:147
 msgid "Active Mark"
-msgstr ""
+msgstr "Active Mark"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:149
 msgid "To Next Region Boundary"
-msgstr ""
+msgstr "To Next Region Boundary"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:149
 msgid ""
 "Moves the currently selected [marker](@@working-with-markers) to the next "
 "region beginning or end"
-msgstr ""
+msgstr "将当前选中的[标记](@@working-with-markers)移至下一个区域起点或终点"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:153
 msgid "To Previous Region Boundary"
-msgstr ""
+msgstr "To Previous Region Boundary"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:155
 msgid "To Next Region Sync"
-msgstr ""
+msgstr "To Next Region Sync"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:155
 msgid ""
 "Moves the currently selected to the next region sync point (by default: "
 "beginning or end of the region)"
-msgstr ""
+msgstr "将当前选中的标记移至下一个区域同步点（默认为区域起点或终点）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:159
 msgid "To Previous Region Sync"
-msgstr ""
+msgstr "To Previous Region Sync"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:161
 msgid "Markers"
-msgstr ""
+msgstr "Markers"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:163
 msgid "Add Mark from Playhead"
-msgstr ""
+msgstr "Add Mark from Playhead"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:163
 msgid "Creates a Marker at the position of the playhead"
-msgstr ""
+msgstr "在播放头位置创建标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:165
 msgid "Remove Mark at Playhead"
-msgstr ""
+msgstr "Remove Mark at Playhead"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:165
 msgid "Removes any marker at the position of the playhead"
-msgstr ""
+msgstr "移除播放头位置处的任意标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:167
 msgid "Toggle Mark at Playhead"
-msgstr ""
+msgstr "Toggle Mark at Playhead"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:167
 msgid ""
 "Combine the 2 previous: if a marker exists, deletes it, otherwise create it"
-msgstr ""
+msgstr "结合前两项：若播放头处存在标记则删除，否则创建"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:170
 msgid "Locate to Mark *n*"
-msgstr ""
+msgstr "Locate to Mark *n*"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:170
 msgid "If it exists, goes to the *n-th* marker"
-msgstr ""
+msgstr "如果存在，跳转至第 *n* 个标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:172
 msgid "Set Session Start from Playhead"
-msgstr ""
+msgstr "Set Session Start from Playhead"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:172
 msgid "Puts the Start of the session marker at the playhead\\'s position"
-msgstr ""
+msgstr "将会话开始标记放置于播放头位置"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:175
 msgid "Set Session End from Playhead"
-msgstr ""
+msgstr "Set Session End from Playhead"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:175
 msgid "Puts the End of the session marker at the playhead\\'s position"
-msgstr ""
+msgstr "将会话结束标记放置于播放头位置"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:178
 msgid "Cues"
-msgstr ""
+msgstr "Cues"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:180
 msgid "Trigger Cue *A → H*"
-msgstr ""
+msgstr "Trigger Cue *A → H*"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:180
 msgid ""
 "Starts the playback and triggers the *A → H* line of the [Cue grid](@@cue-"
 "window-elements#cue_window_grid)"
-msgstr ""
+msgstr "开始播放并触发[乐段网格](@@cue-window-elements#cue_window_grid)的第 *A → H* 行"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:184
 msgid "□ Time Master"
-msgstr ""
+msgstr "□ Time Master"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:184
 msgid ""
 "Sets Ardour as the Time master, i.e. Ardour sends the time information to "
 "the audio system"
-msgstr ""
+msgstr "将 Ardour 设为时间主控，即由 Ardour 向音频系统发送时间信息"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:187
 msgid "□ Punch In/Out"
-msgstr ""
+msgstr "□ Punch In/Out"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:187
 msgid ""
 "Based on the Punch in and Punch out markers if they exist, tells Ardour to "
 "record only between those two points"
-msgstr ""
+msgstr "基于已有的插录开始/结束标记，仅在这两点之间进行录音"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:191
 msgid "□ Punch In"
-msgstr ""
+msgstr "□ Punch In"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:191
 msgid "Based on the Punch in marker, only allow to record from this point on"
-msgstr ""
+msgstr "基于插录开始标记，仅允许从该点开始录音"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:194
 msgid "□ Punch Out"
-msgstr ""
+msgstr "□ Punch Out"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:194
 msgid "Based on the Punch out marker, forbids recording before this point"
-msgstr ""
+msgstr "基于插录结束标记，仅允许在该点之前录音"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:197
 msgid "□ Auto Input"
-msgstr ""
+msgstr "□ Auto Input"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:197
 msgid ""
 "If checked, automatically switch the [monitor](@@monitor-setup-in-ardour) "
 "from *input* to *playback*mode when playing"
-msgstr ""
+msgstr "勾选后，播放时自动将[监听](@@monitor-setup-in-ardour)从*输入*模式切换为*播放*模式"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:201
 msgid "□ Follow Range"
-msgstr ""
+msgstr "□ Follow Range"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:201
 msgid "If checked, selecting a range moves the playhead to its beginning"
-msgstr ""
+msgstr "勾选后，选择范围会自动将播放头移至范围起点"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:204
 msgid "□ Auto Play"
-msgstr ""
+msgstr "□ Auto Play"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:204
 msgid "If checked, moving the playhead in the ruler starts the playback"
-msgstr ""
+msgstr "勾选后，在标尺上移动播放头即自动开始播放"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:207
 msgid "□ Auto Return"
-msgstr ""
+msgstr "□ Auto Return"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:207
 msgid ""
 "If checked, when the playback is stopped, go back to the previous position "
 "of the playhead. If not, the playhead stays where it is when the playback is"
 " stopped"
-msgstr ""
+msgstr "勾选后，停止播放时播放头会返回先前的起始位置；未勾选则停留在停止处"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:212
 msgid "□ Click"
-msgstr ""
+msgstr "□ Click"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:212
 msgid "Activates/deactivates the click track (metronome)"
-msgstr ""
+msgstr "启用/禁用节拍声轨（节拍器）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:214
 msgid "□ Follow Playhead"
-msgstr ""
+msgstr "□ Follow Playhead"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:214
 msgid ""
 "If checked, while playing, when the playhead reaches the right of the "
 "screen, Ardour scrolls one screen to the right to keep the playhead visible "
 "at all times"
-msgstr ""
+msgstr "勾选后，播放时当播放头到达屏幕右侧，Ardour 会向右滚动一屏以始终保持播放头可见"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:219
 msgid "□ Stationary Playhead"
-msgstr ""
+msgstr "□ Stationary Playhead"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:219
 #, python-brace-format
 msgid ""
 "If checked *and* if [Follow playhead]{.kbd .menu} is checked, on playback, "
 "the playhead stays at the center of the screen, and the session scrolls"
-msgstr ""
+msgstr "勾选此项*且*勾选了 [Follow playhead]{.kbd .menu} 时，播放期间播放头固定在屏幕中央，改为会话内容滚动"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:223
 msgid "□ Use External Positional Sync Source"
-msgstr ""
+msgstr "□ Use External Positional Sync Source"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:223
 msgid "If checked, allows Ardour to be controlled by external program"
-msgstr ""
+msgstr "勾选后允许由外部程序控制 Ardour"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:226
 msgid "Panic (Send MIDI all-notes-off)"
-msgstr ""
+msgstr "Panic (Send MIDI all-notes-off)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Transport-menu.md:226
 msgid ""
 "Immediately stops all MIDI playback (useful e.g. when a MIDI bug in "
 "encountered)"
-msgstr ""
+msgstr "立即停止所有 MIDI 播放（例如遇到 MIDI 故障或卡音时非常有用）"

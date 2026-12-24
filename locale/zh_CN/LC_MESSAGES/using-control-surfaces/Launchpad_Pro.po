@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:1
 msgid "Using the Novation Launchpad Pro Mk3"
-msgstr ""
+msgstr "使用 Novation Launchpad Pro Mk3"
 
 #: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:2
 #, python-brace-format
@@ -31,10 +31,13 @@ msgid ""
 "Pro](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/lppro.png){alt=\"The"
 " Novation Launchpad Pro Mk3\"}"
 msgstr ""
+"![Novation Launchpad Pro](https://raw.githubusercontent.com/Ardour/manual/re"
+"fs/heads/master/source/images/lppro.png){alt=\"The Novation Launchpad Pro Mk3"
+"\"}"
 
 #: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:2
 msgid "The Novation LaunchpadPro"
-msgstr ""
+msgstr "Novation LaunchpadPro"
 
 #: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:5
 msgid ""
@@ -43,23 +46,25 @@ msgid ""
 "some similar has its own internal capabilities in addition to those provided"
 " by DAW interactions."
 msgstr ""
+"自 8.0 版本起，Ardour 就对 Novation Launchpad Pro Mk3 提供了广泛支持。它是一款价格相对实惠的网格/打击垫控制器，"
+"与某些同类产品不同，除了与 DAW 交互提供的功能外，它还具有自身的内部功能。"
 
 #: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:10
 msgid "Connecting the Launchpad Pro"
-msgstr ""
+msgstr "连接 Launchpad Pro"
 
 #: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:12
 msgid ""
 "Plug the USB cable from the Launchpad Pro into a USB2 or USB3 port on your "
 "computer."
-msgstr ""
+msgstr "将 Launchpad Pro 的 USB 线缆插入计算机上的 USB2 或 USB3 端口。"
 
 #: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:15
 msgid ""
 "The Launchpad Pro will be automatically recognized by your operating system,"
 " and will appear in any of the lists of possible MIDI ports in both Ardour "
 "and other similar software."
-msgstr ""
+msgstr "操作系统会自动识别 Launchpad Pro，它也会出现在 Ardour 和其他类似软件的可用 MIDI 端口列表中。"
 
 #: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:19
 msgid ""
@@ -69,6 +74,8 @@ msgid ""
 " line that says \\\"Launchpad Pro\\\" in order to activate Ardour\\'s "
 "Launchpad Pro support."
 msgstr ""
+"通常，Ardour 能够自动检测到已连接的 Launchpad Pro 设备。如果未检测到，请打开“首选项”对话框，点击\\\"Control Surfac"
+"es\\\"，然后勾选\\\"Launchpad Pro\\\"所在行的\\\"Enable\\\"复选框以启用 Ardour 的 Launchpad Pro 支持。"
 
 #: ../../../docs/source/using-control-surfaces/Launchpad_Pro.md:25
 msgid ""
@@ -77,3 +84,5 @@ msgid ""
 "these ports are connected and your session has been saved, the connections "
 "will be made automatically in this and other future sessions."
 msgstr ""
+"选择输入和输出端口后，Ardour 会初始化 Launchpad Pro，随后即可开始使用。此操作只需执行一次：连接好这些端口并保存会话后，在当前及以后"
+"的会话中都会自动建立连接。"

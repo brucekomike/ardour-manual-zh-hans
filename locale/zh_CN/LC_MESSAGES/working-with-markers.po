@@ -22,22 +22,22 @@ msgstr ""
 
 #: ../../../docs/source/working-with-markers.md:1
 msgid "Markers Basics"
-msgstr ""
+msgstr "标记基础"
 
 #: ../../../docs/source/working-with-markers.md:2
 msgid ""
 "Ardour supports multiple types of markers, all designed for particular "
 "tasks: single markers that define a location, single markers that change a "
 "value, paired markers that define a range on a timeline etc."
-msgstr ""
+msgstr "Ardour 支持多种类型的标记，分别用于不同任务：定义位置的单个标记、更改数值的单个标记、定义时间线范围的成对标记等。"
 
 #: ../../../docs/source/working-with-markers.md:6
 msgid "Creating New Markers"
-msgstr ""
+msgstr "创建新标记"
 
 #: ../../../docs/source/working-with-markers.md:8
 msgid "There are several ways to create markers in Ardour."
-msgstr ""
+msgstr "在 Ardour 中有多种创建标记的方式。"
 
 #: ../../../docs/source/working-with-markers.md:10
 #, python-brace-format
@@ -47,6 +47,7 @@ msgid ""
 ".title} ruler) or [Add New Tempo]{.kbd .menu} (for the [Tempo]{.kbd .title} "
 "ruler)."
 msgstr ""
+"最常见的方式是在标尺上右键单击，并选择类似 [Add \\> Loop Range]{.kbd .menu}（针对 [Range Markers]{.kbd .title} 标尺）或 [Add New Tempo]{.kbd .menu}（针对 [Tempo]{.kbd .title} 标尺）的菜单项。"
 
 #: ../../../docs/source/working-with-markers.md:15
 #, python-brace-format
@@ -55,10 +56,11 @@ msgid ""
 "Marker](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/new-"
 "range-markers.gif){style=\"width:50%;\"}"
 msgstr ""
+"![添加新范围标记](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/new-range-markers.gif){style=\"width:50%;\"}"
 
 #: ../../../docs/source/working-with-markers.md:15
 msgid "Adding a New RangeMarker"
-msgstr ""
+msgstr "添加新范围标记"
 
 #: ../../../docs/source/working-with-markers.md:18
 #, python-brace-format
@@ -67,6 +69,7 @@ msgid ""
 "range markers can be created by creating a range, opening the context "
 "(right-click) menu and choosing [Add Range Markers]{.kbd .menu}."
 msgstr ""
+"部分标记也可以从画布的右键菜单创建。例如，可以先选定一个范围，打开右键菜单并选择 [Add Range Markers]{.kbd .menu} 来创建范围标记。"
 
 #: ../../../docs/source/working-with-markers.md:22
 #, python-brace-format
@@ -74,48 +77,48 @@ msgid ""
 "Additionally, location markers and range markers can be created from the "
 "[Ranges & Marks]{.kbd .title} sidebar by clicking [Ranges & Marks]{.kbd "
 ".title} or [Ranges & Marks]{.kbd .title} respectively."
-msgstr ""
+msgstr "此外，也可以在 [Ranges & Marks]{.kbd .title} 侧边栏中分别单击相应按钮来创建位置标记和范围标记。"
 
 #: ../../../docs/source/working-with-markers.md:26
 msgid "Moving Markers"
-msgstr ""
+msgstr "移动标记"
 
 #: ../../../docs/source/working-with-markers.md:28
 msgid ""
 "Once a single or a paired marker has been added, it can be moved around."
-msgstr ""
+msgstr "添加单个标记或成对标记后，都可以移动其位置。"
 
 #: ../../../docs/source/working-with-markers.md:30
 msgid "Single marker"
-msgstr ""
+msgstr "单个标记"
 
 #: ../../../docs/source/working-with-markers.md:31
 #, python-brace-format
 msgid "{#moving-single-marker}"
-msgstr ""
+msgstr "{#moving-single-marker}"
 
 #: ../../../docs/source/working-with-markers.md:33
 #, python-brace-format
 msgid ""
 "[Left]{.kbd .mouse}-clicking and dragging moves a single marker to a new "
 "location on the timeline."
-msgstr ""
+msgstr "[左键]{.kbd .mouse}单击并拖动可将单个标记移至时间线上的新位置。"
 
 #: ../../../docs/source/working-with-markers.md:36
 #, python-brace-format
 msgid ""
 "Additionally, markers can be moved to playhead position by right-clicking "
 "and choosing the [Move Mark to Playhead]{.kbd .menu} menu item."
-msgstr ""
+msgstr "此外，右键单击标记并选择 [Move Mark to Playhead]{.kbd .menu}，可将标记移至播放头位置。"
 
 #: ../../../docs/source/working-with-markers.md:40
 msgid "Multiple markers"
-msgstr ""
+msgstr "多个标记"
 
 #: ../../../docs/source/working-with-markers.md:41
 #, python-brace-format
 msgid "{#moving-multiple-marker}"
-msgstr ""
+msgstr "{#moving-multiple-marker}"
 
 #: ../../../docs/source/working-with-markers.md:43
 #, python-brace-format
@@ -126,40 +129,41 @@ msgid ""
 "them, then dragging one to a new location will move all selected markers "
 "together."
 msgstr ""
+"可以将多个标记同时移动相同的距离。按住修饰键[左键]{.kbd .mouse .mod1}单击各个分散标记，或按住修饰键[左键]{.kbd .mouse .mod3}单击连续范围的首尾标记将其选中，然后拖动其中一个即可一并移动所有选中的标记。"
 
 #: ../../../docs/source/working-with-markers.md:49
 msgid ""
 "The markers are bounded by the zero point on the timeline. In other words, "
 "the first marker in the selection cannot move to the left of zero on the "
 "timeline."
-msgstr ""
+msgstr "标记受时间线零点限制。换句话说，选区中的第一个标记不能移到时间线零点以左。"
 
 #: ../../../docs/source/working-with-markers.md:53
 msgid "Both ends of a range marker"
-msgstr ""
+msgstr "范围标记的两端"
 
 #: ../../../docs/source/working-with-markers.md:54
 #, python-brace-format
 msgid "{#moving-entire-range-marker}"
-msgstr ""
+msgstr "{#moving-entire-range-marker}"
 
 #: ../../../docs/source/working-with-markers.md:56
 #, python-brace-format
 msgid ""
 "By [left]{.kbd .mod1 .mouse}-dragging either end of the range marker, the "
 "other end will move by the same distance."
-msgstr ""
+msgstr "按住修饰键[左键]{.kbd .mod1 .mouse}拖动范围标记的任一端时，另一端会移动相同的距离。"
 
 #: ../../../docs/source/working-with-markers.md:59
 msgid "Renaming Markers"
-msgstr ""
+msgstr "重命名标记"
 
 #: ../../../docs/source/working-with-markers.md:61
 msgid ""
 "Some markers on the ruler can have unique names: location markers, CD "
 "markers, range markers. Double-clicking on them opens a dialog where a "
 "different name can be submitted."
-msgstr ""
+msgstr "标尺上的部分标记可以拥有唯一名称：位置标记、CD 标记、范围标记。双击这些标记会打开对话框，可在其中输入新名称。"
 
 #: ../../../docs/source/working-with-markers.md:65
 #, python-brace-format
@@ -168,10 +172,11 @@ msgid ""
 "Marker](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/renaming-"
 "a-marker.gif){.hdimage}"
 msgstr ""
+"![重命名标记](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/renaming-a-marker.gif){.hdimage}"
 
 #: ../../../docs/source/working-with-markers.md:65
 msgid "Renaming a Marker"
-msgstr ""
+msgstr "重命名标记"
 
 #: ../../../docs/source/working-with-markers.md:67
 #, python-brace-format
@@ -181,15 +186,16 @@ msgid ""
 ".title}, depending on the type of the marker. The same dialog for submitting"
 " a new name will appear."
 msgstr ""
+"或者，右键单击标记会打开右键菜单，其中包含 [Rename\\...]{.kbd .title} 或 [Rename Range\\...]{.kbd .title}（取决于标记类型），点击后会弹出同样的重命名对话框。"
 
 #: ../../../docs/source/working-with-markers.md:72
 msgid "Editing Marker\\'s Properties"
-msgstr ""
+msgstr "编辑标记属性"
 
 #: ../../../docs/source/working-with-markers.md:73
 #, python-brace-format
 msgid "{#editing-marker-properties}"
-msgstr ""
+msgstr "{#editing-marker-properties}"
 
 #: ../../../docs/source/working-with-markers.md:75
 #, python-brace-format
@@ -200,11 +206,12 @@ msgid ""
 "clicking on a marker or right-clicking and choosing the [Edit\\...]{.kbd "
 ".title} menu item."
 msgstr ""
+"[Time Signature]{.kbd .title} 或 [Tempo]{.kbd .title} 等标尺上的标记没有唯一名称，但它们有其他可编辑的属性。操作方式与重命名相同：双击标记，或右键单击并选择 [Edit\\...]{.kbd .title} 菜单项。"
 
 #: ../../../docs/source/working-with-markers.md:81
 #: ../../../docs/source/working-with-markers.md:88
 msgid "Hiding Markers"
-msgstr ""
+msgstr "隐藏标记"
 
 #: ../../../docs/source/working-with-markers.md:83
 #, python-brace-format
@@ -214,6 +221,7 @@ msgid ""
 "Marks]{.kbd .title} sidebar: it is a simple [Hide]{.kbd .title} checkbox for"
 " each marker."
 msgstr ""
+"大多数标记类型都可以按需临时从标尺上隐藏。相关界面位于 [Ranges & Marks]{.kbd .title} 侧边栏中：每个标记旁都有一个简单的 [Hide]{.kbd .title} 复选框。"
 
 #: ../../../docs/source/working-with-markers.md:88
 #, python-brace-format
@@ -222,17 +230,18 @@ msgid ""
 "Markers](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/regions-"
 "and-marks.png){.hdimage}"
 msgstr ""
+"![隐藏标记](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/regions-and-marks.png){.hdimage}"
 
 #: ../../../docs/source/working-with-markers.md:90
 #, python-brace-format
 msgid ""
 "Clicking the respective [Hide]{.kbd .title} checkbox again will reveal the "
 "marker on the ruler again."
-msgstr ""
+msgstr "再次单击相应的 [Hide]{.kbd .title} 复选框即可在标尺上重新显示该标记。"
 
 #: ../../../docs/source/working-with-markers.md:93
 msgid "Removing Markers"
-msgstr ""
+msgstr "移除标记"
 
 #: ../../../docs/source/working-with-markers.md:95
 #, python-brace-format
@@ -240,7 +249,7 @@ msgid ""
 "There are three ways to permanently delete a marker. The first one is to "
 "right-click the marker of choice, then select [Remove]{.kbd .menu} in the "
 "menu."
-msgstr ""
+msgstr "有三种方式可以永久删除标记。第一种是右键单击目标标记，然后在菜单中选择 [Remove]{.kbd .menu}。"
 
 #: ../../../docs/source/working-with-markers.md:99
 #, python-brace-format
@@ -249,28 +258,29 @@ msgid ""
 "Marker](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/remove-"
 "a-marker.png){.hdimage}"
 msgstr ""
+"![移除位置标记](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/remove-a-marker.png){.hdimage}"
 
 #: ../../../docs/source/working-with-markers.md:99
 msgid "Removing a Location Marker"
-msgstr ""
+msgstr "移除位置标记"
 
 #: ../../../docs/source/working-with-markers.md:101
 #, python-brace-format
 msgid ""
 "The second one is to click a marker to select it, keep hovering the mouse "
 "pointer, then press [Del]{.kbd .key}."
-msgstr ""
+msgstr "第二种是单击标记将其选中，保持鼠标指针悬停在标记上，然后按 [Del]{.kbd .key}。"
 
 #: ../../../docs/source/working-with-markers.md:104
 #, python-brace-format
 msgid ""
 "The third way is to click the markers\\' [x]{.kbd .button} button in the "
 "*Ranges & Marks* sidebar."
-msgstr ""
+msgstr "第三种是在 *Ranges & Marks* 侧边栏中单击该标记的 [x]{.kbd .button} 按钮。"
 
 #: ../../../docs/source/working-with-markers.md:107
 msgid "Controlling markers visibility"
-msgstr ""
+msgstr "控制标记可见性"
 
 #: ../../../docs/source/working-with-markers.md:109
 #, python-brace-format
@@ -279,15 +289,16 @@ msgid ""
 ".menu} and [Show Ranges]{.kbd .menu}. You can select to display all types of"
 " location or range markers, or just one particular type."
 msgstr ""
+"在标尺上右键单击会显示两个子菜单：[Show Locations]{.kbd .menu} 和 [Show Ranges]{.kbd .menu}。你可以选择显示全部类型的位置标记或范围标记，或仅显示其中某一种类型。"
 
 #: ../../../docs/source/working-with-markers.md:113
 msgid "Additional Actions"
-msgstr ""
+msgstr "其他操作"
 
 #: ../../../docs/source/working-with-markers.md:114
 #, python-brace-format
 msgid "{#additional actions}"
-msgstr ""
+msgstr "{#additional actions}"
 
 #: ../../../docs/source/working-with-markers.md:116
 msgid ""
@@ -295,4 +306,4 @@ msgid ""
 "moving the playhead to a location marker\\'s position or zooming to a range "
 "saved with range markers. This is covered in dedicated subchapters for "
 "respective ruler/marker types."
-msgstr ""
+msgstr "根据标记类型的不同，还可执行其他操作，例如将播放头移至位置标记处，或缩放到范围标记保存的范围。这些内容将在各自标尺/标记类型的专属子章节中介绍。"

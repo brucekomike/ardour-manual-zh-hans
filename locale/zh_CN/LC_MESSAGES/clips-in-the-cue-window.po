@@ -22,19 +22,19 @@ msgstr ""
 
 #: ../../../docs/source/clips-in-the-cue-window.md:1
 msgid "Clips in the Cue Window"
-msgstr ""
+msgstr "乐段窗口中的剪辑"
 
 #: ../../../docs/source/clips-in-the-cue-window.md:2
 msgid ""
 "The Clips browser is an integral part of the non-linear workflow and thus is"
 " always visible in the Cue window."
-msgstr ""
+msgstr "剪辑浏览器是非线性工作流程中不可或缺的一部分，因此在乐段窗口中始终可见。"
 
 #: ../../../docs/source/clips-in-the-cue-window.md:5
 msgid ""
 "You can freely drag and drop clips between triggers slots and the Clips "
 "browser."
-msgstr ""
+msgstr "你可以在触发槽与剪辑浏览器之间自由拖放剪辑。"
 
 #: ../../../docs/source/clips-in-the-cue-window.md:8
 msgid ""
@@ -42,7 +42,7 @@ msgid ""
 "drag it towards the matrix view and drop to any slot. Please note that "
 "dropping a clip onto a slot that already has a clip will replace that clip "
 "with the new one."
-msgstr ""
+msgstr "在剪辑库中选择一个剪辑，试听确认是否合意，然后将其拖向矩阵视图并放到任意槽位中。请注意，将剪辑拖放到已有剪辑的槽位上时，新剪辑会替换原有剪辑。"
 
 #: ../../../docs/source/clips-in-the-cue-window.md:13
 msgid ""
@@ -52,3 +52,4 @@ msgid ""
 "towards the Clips library and drop it there. The file will be copied to the "
 "custom library folder and become available for other sessions."
 msgstr ""
+"如果你通过将区域或范围直接并轨到场景的方式向触发槽添加了剪辑，并且喜欢它的声音，你可能想将该剪辑添加到剪辑库。只需从触发槽中拖出该剪辑，放到剪辑库中即可。该文件会被复制到自定义剪辑库文件夹，并可用于其他会话。"

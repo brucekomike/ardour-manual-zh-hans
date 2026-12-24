@@ -22,14 +22,14 @@ msgstr ""
 
 #: ../../../docs/source/move-region-contents.md:1
 msgid "Move Region Contents"
-msgstr ""
+msgstr "移动区域内容"
 
 #: ../../../docs/source/move-region-contents.md:2
 msgid ""
 "It\\'s possible to move the contents of regions in time, without moving the "
 "regions\\' start or end points. This is sometimes known as \\\"slip "
 "editing\\\"."
-msgstr ""
+msgstr "可以在不移动区域起点或终点的情况下，在时间轴上移动区域的内容。这种操作有时被称为“滑动编辑”。"
 
 #: ../../../docs/source/move-region-contents.md:6
 #, python-brace-format
@@ -39,6 +39,7 @@ msgid ""
 "headed arrow, and when you start dragging, the time from the start of the "
 "underlying content to the start of the clicked region is displayed."
 msgstr ""
+"执行此操作时，按住 []{.kbd .mod1} 和 []{.kbd .mod3} 键并拖动一个或多个区域。单击时，光标会变为双向箭头；开始拖动时，会显示底层内容起点到被单击区域起点之间的时间差。"
 
 #: ../../../docs/source/move-region-contents.md:12
 msgid ""
@@ -48,7 +49,8 @@ msgid ""
 "but the audio or MIDI content of the region will move, as long as the "
 "underlying source extends beyond the region bounds."
 msgstr ""
+"![区域滑动拖动](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/slip-drag.png) 拖动时，区域的起点和终点保持固定，只要底层源文件超出区域边界，区域内的音频或 MIDI 内容就会随之移动。"
 
 #: ../../../docs/source/move-region-contents.md:12
 msgid "region slip-drag"
-msgstr ""
+msgstr "区域滑动拖动"

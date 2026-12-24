@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/Countour_Design.md:1
 msgid "Using the Contour Design Shuttle Devices"
-msgstr ""
+msgstr "使用 Contour Design Shuttle 设备"
 
 #: ../../../docs/source/using-control-surfaces/Countour_Design.md:2
 msgid ""
@@ -30,6 +30,8 @@ msgid ""
 "Contour Design, designed for user of digital audio workstations and non-"
 "linear video editors."
 msgstr ""
+"ShuttlePRO 和 ShuttleXpress 是 Contour Design 推出的以穿梭轮为核心的简易控制设备，专为数字音频工作站和非线性视"
+"频编辑用户设计。"
 
 #: ../../../docs/source/using-control-surfaces/Countour_Design.md:6
 #, python-brace-format
@@ -40,16 +42,20 @@ msgid ""
 "shuttle.svg){.invert-in-dark alt=\"ContourDesign ShuttlePRO v2 and "
 "ShuttleXpress\" style=\"width:75%;\"}"
 msgstr ""
+"![Contour Design ShuttlePRO v1（左）、ShuttlePRO v2（中）和 ShuttleXpress（右）](https:"
+"//raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/co"
+"untourdesign-shuttle.svg){.invert-in-dark alt=\"ContourDesign ShuttlePRO v2 a"
+"nd ShuttleXpress\" style=\"width:75%;\"}"
 
 #: ../../../docs/source/using-control-surfaces/Countour_Design.md:6
 msgid ""
 "Contour Design ShuttlePRO v1 (left), ShuttlePRO v2 (middle), "
 "andShuttleXpress(right)"
-msgstr ""
+msgstr "Contour Design ShuttlePRO v1（左）、ShuttlePRO v2（中）和 ShuttleXpress（右）"
 
 #: ../../../docs/source/using-control-surfaces/Countour_Design.md:11
 msgid "Connecting the Contour Design Shuttle"
-msgstr ""
+msgstr "连接 Contour Design Shuttle"
 
 #: ../../../docs/source/using-control-surfaces/Countour_Design.md:13
 msgid ""
@@ -57,6 +63,8 @@ msgid ""
 "computer. The device will be automatically recognized by your operating "
 "system and will appear in any of the lists of possible MIDI ports in Ardour."
 msgstr ""
+"将穿梭设备的 USB 线缆插入计算机上的 USB2 或 USB3 端口。操作系统会自动识别该设备，它也会出现在 Ardour 的可用 MIDI 端口列表"
+"中。"
 
 #: ../../../docs/source/using-control-surfaces/Countour_Design.md:18
 #, python-brace-format
@@ -68,36 +76,39 @@ msgid ""
 "\\\"Contour Design\\\" to activate Ardour\\'s Contour Design shuttles "
 "support."
 msgstr ""
+"通常，Ardour 能够自动检测已连接的 Contour Design Shuttle 设备并启用它。如果失败，请连接设备后打开 [Preference"
+"s]{.kbd .window} 对话框，点击 [Control Surfaces]{.kbd}，然后勾选\\\"Contour Design\\\"对应的 ["
+"Enable]{.kbd .option} 复选框以启用 Ardour 对 Contour Design Shuttle 的支持。"
 
 #: ../../../docs/source/using-control-surfaces/Countour_Design.md:25
 #, python-brace-format
 msgid ""
 "Once the device is activated, click [Show Protocol Settings]{.kbd} and in "
 "the newly opened window configure the device."
-msgstr ""
+msgstr "启用设备后，点击 [Show Protocol Settings]{.kbd}，在新打开的窗口中配置设备。"
 
 #: ../../../docs/source/using-control-surfaces/Countour_Design.md:28
 msgid "Contour Design Configuration"
-msgstr ""
+msgstr "Contour Design 配置"
 
 #: ../../../docs/source/using-control-surfaces/Countour_Design.md:30
 msgid ""
 "The configuration dialog allows setting up various settings for supported "
 "models of Contour Design shuttles:"
-msgstr ""
+msgstr "配置对话框允许为受支持的 Contour Design Shuttle 型号调整以下设置："
 
 #: ../../../docs/source/using-control-surfaces/Countour_Design.md:33
 msgid "Transport speeds for shuttle positions"
-msgstr ""
+msgstr "穿梭轮各档位的走带速度"
 
 #: ../../../docs/source/using-control-surfaces/Countour_Design.md:34
 msgid "Jump distance for jog wheel (in seconds, beats, or bars)"
-msgstr ""
+msgstr "微调轮的跳转距离（以秒、拍或小节为单位）"
 
 #: ../../../docs/source/using-control-surfaces/Countour_Design.md:35
 msgid "Actions in Ardour for available on-device buttons"
-msgstr ""
+msgstr "设备上各可用按钮对应的 Ardour 动作"
 
 #: ../../../docs/source/using-control-surfaces/Countour_Design.md:37
 msgid "Ardour ships with some sensible defaults for shuttle buttons."
-msgstr ""
+msgstr "Ardour 为穿梭设备按钮提供了一些合理的默认映射。"

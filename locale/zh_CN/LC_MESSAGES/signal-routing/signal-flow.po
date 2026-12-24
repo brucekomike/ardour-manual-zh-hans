@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,23 +21,23 @@ msgstr ""
 
 #: ../../../docs/source/signal-routing/signal-flow.md:1
 msgid "Track/Bus Signal Flow"
-msgstr ""
+msgstr "音轨/总线信号流"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:2
 msgid "Overview"
-msgstr ""
+msgstr "概述"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:10
 msgid ""
 "In each individual Track or Bus the signal flow is top to bottom, as shown "
 "in the diagram on the right."
-msgstr ""
+msgstr "在每条独立的音轨或总线中，信号流都是自上而下进行的，如右图所示。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:13
 msgid ""
 "Trim, Fader and Panner are provided by Ardour. The Processor Box can hold "
 "third party plugins or host-provided redirects (insert, aux-send, etc.)."
-msgstr ""
+msgstr "微调、推子和声像器由 Ardour 提供。处理器框可以容纳第三方插件或宿主提供的重定向组件（插入、辅助发送等）。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:17
 msgid ""
@@ -46,6 +45,7 @@ msgid ""
 "throughout the track. For example, a track can have a mono input, a mono to "
 "stereo plugin (e.g. reverb) flowing into a surround panner with 6 outputs."
 msgstr ""
+"一个重要特点是信号流是多声道的，且在整条音轨中并非固定不变。例如，一条音轨可以具有单声道输入，经过一个单声道转立体声插件（如混响），再流入一个具有 6 个输出的环绕声声像器。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:22
 msgid ""
@@ -57,13 +57,14 @@ msgid ""
 "schema is called *Flexible I/O*. It is very powerful and a distinctive "
 "feature of Ardour."
 msgstr ""
+"Ardour 的设计是：信号流的声道宽度由处理器框中依次经过的插件以及随后的声像器共同决定。声像器的输入数量由链中最后一个插件的输出数量决定；声像器的输出数量等于音轨的输出端口数量，这些端口可动态添加和移除。此方案称为*灵活 I/O*（Flexible I/O），功能非常强大，是 Ardour 的一大特色。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:30
 msgid ""
 "The golden rule of processor signal flow: The number of outputs of one link "
 "of the process chain defines the number of inputs of the next, until the "
 "panner."
-msgstr ""
+msgstr "处理器信号流的黄金法则：处理链中上一环节的输出数量决定下一环节的输入数量，直至声像器。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:34
 msgid ""
@@ -71,17 +72,18 @@ msgid ""
 "keeping a mono track mono. With *Flexible I/O*, if a stereo plugin is added "
 "on a mono track, the signal flow after that plugin becomes stereo."
 msgstr ""
+"由于这一规则，有一个非常常见的需求反而难以直接实现：让单声道音轨始终保持单声道。在*灵活 I/O* 下，如果在单声道音轨上添加了一个立体声插件，该插件之后的信号流就会变为立体声。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:38
 msgid "Strict I/O"
-msgstr ""
+msgstr "严格 I/O"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:40
 msgid ""
 "Strict I/O enforces a simple rule: plugins have the same number of inputs as"
 " they have outputs. By induction the track will have as many output ports as"
 " there are input ports."
-msgstr ""
+msgstr "严格 I/O 强制执行一条简单规则：插件的输出数量与其输入数量相同。依此递推，音轨的输出端口数量将与输入端口数量相同。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:44
 msgid ""
@@ -90,6 +92,7 @@ msgid ""
 " If a plugin pin is missing, it is ignored. If a plugin pin is not "
 "connected, it is fed with silence. Non-connected plugin outputs are ignored."
 msgstr ""
+"添加插件不会改变信号流宽度。插件的输出数量会被强制等于插入位置处的输入数量。如果插件缺少引脚，则会被忽略；如果插件引脚未连接，则输入静音；未连接的插件输出会被忽略。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:50
 msgid ""
@@ -98,16 +101,17 @@ msgid ""
 "panner). Required ports are automatically added, excess ports are removed. "
 "The user cannot manually add or remove output ports."
 msgstr ""
+"严格 I/O 会强制控制输出端口数量。声像器的输入数量（即最后一个插件的输出数量）决定音轨的输出数量（声像器之后）。所需端口会自动添加，多余端口会被移除，用户不能手动添加或移除输出端口。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:55
 msgid ""
 "Strict I/O is set when creating the track and can later be enabled or "
 "disabled dynamically in the context menu of every mixer strip."
-msgstr ""
+msgstr "严格 I/O 在创建音轨时设置，之后也可以在每个混音器声道条的右键菜单中动态启用或禁用。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:63
 msgid "There are two exceptions to the above rule:"
-msgstr ""
+msgstr "上述规则有两个例外："
 
 #: ../../../docs/source/signal-routing/signal-flow.md:65
 msgid ""
@@ -116,14 +120,15 @@ msgid ""
 "processor chain to all follow up plugins as inputs and in turn force their "
 "outputs to match"
 msgstr ""
+"MIDI 合成器。如果在只有 MIDI 端口的位置添加合成器，该合成器插件会添加音频输出端口，并沿处理链向下传递为后续所有插件的输入，从而强制它们的输出与之匹配。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:69
 msgid "Side chain inputs are not affected by Strict I/O"
-msgstr ""
+msgstr "侧链输入不受严格 I/O 影响。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:71
 msgid "Customizing the Signal Flow: The Pin Connection window"
-msgstr ""
+msgstr "自定义信号流：引脚连接窗口"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:73
 #, python-brace-format
@@ -133,22 +138,23 @@ msgid ""
 "User customization overrides all automatic (Flexible and Strict I/O mode) "
 "inferred output port settings."
 msgstr ""
+"混音器中的信号流可以在每个处理器节点通过其右键菜单中的 [Pin Configuration]{.kbd .menu} 进行自定义。用户自定义设置会覆盖所有自动推断（灵活和严格 I/O 模式）的输出端口设置。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:78
 msgid "The Pin Connection window is made of three vertical sections:"
-msgstr ""
+msgstr "引脚连接窗口由三个垂直区域组成："
 
 #: ../../../docs/source/signal-routing/signal-flow.md:80
 msgid "an I/O config column"
-msgstr ""
+msgstr "I/O 配置列"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:81
 msgid "an interactive diagram"
-msgstr ""
+msgstr "交互式图示"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:82
 msgid "a sidechain column"
-msgstr ""
+msgstr "侧链列"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:84
 #, python-brace-format
@@ -159,6 +165,7 @@ msgid ""
 " (inputs & outputs) is equal to the number of pins on the plugin, and a one-"
 "to-one connection is automatically created."
 msgstr ""
+"默认情况下，I/O 配置设为*自动*，即 [Manual Config]{.kbd .menu} LED 指示灯处于关闭状态。在此模式下，图示会显示该插件的标准输入/输出，即端口数量（输入与输出）等于插件引脚数量，并自动建立一对一连接。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:90
 msgid ""
@@ -168,28 +175,29 @@ msgid ""
 "input channels (i.e. ports). This happens automatically when adding, e.g., a"
 " mono effect to a stereo track:"
 msgstr ""
+"添加插件的新实例可以将该插件应用到更多输入或输出上。例如，通过添加与输入声道（即端口）数量相同的插件实例，可将单声道效果器应用到 *n* 声道音轨的每个声道。当把单声道效果器添加到立体声音轨时，这一过程会自动完成："
 
 #: ../../../docs/source/signal-routing/signal-flow.md:96
 msgid "Ardour creates two instances of the plugin"
-msgstr ""
+msgstr "Ardour 创建该插件的两个实例"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:97
 msgid "the plugin gets a (2x1) label in the processor box"
-msgstr ""
+msgstr "插件在处理器框中获得 (2x1) 标签"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:98
 msgid "its two input ports are each connected to one pin of an instance"
-msgstr ""
+msgstr "它的两个输入端口各连接到一个实例的一个引脚"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:99
 msgid "each mono output pin of the plugin is connected to one output port"
-msgstr ""
+msgstr "插件的每个单声道输出引脚各连接到一个输出端口"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:101
 msgid ""
 "Output channels can also, in Manual Config mode, be added or removed, "
 "whether they are audio or MIDI."
-msgstr ""
+msgstr "在手动配置模式下，也可以添加或移除输出声道，无论是音频还是 MIDI。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:104
 msgid ""
@@ -201,6 +209,7 @@ msgid ""
 "the output and result in the addition of an output port. This is useful for "
 "example in case of a mono to stereo reverb."
 msgstr ""
+"使用引脚连接会覆盖 I/O 配置设置（灵活或严格）。即使在严格 I/O 模式下，处理器*也*可以拥有与输入数量不同的输出数量。下游未自定义的插件会根据所选路由模式随之调整。例如，在设为严格 I/O 的音轨上为某插件添加额外输出，该变化会沿处理链向下传递至输出端，并导致增加一个输出端口。这在单声道转立体声混响等场景下非常有用。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:113
 msgid ""
@@ -213,19 +222,20 @@ msgid ""
 "with respect to those being affected by the plugin, in order to avoid "
 "phasing issues."
 msgstr ""
+"该窗口允许在兼容（MIDI 与音频）的前提下，直接将端点连接器互相拖放来把 I/O 端口连接到插件引脚或其他 I/O 端口。虚线连接表示“*thru*”（直通）线，它将输入直接连接到输出而不经过插件引脚——因此不会修改音频。为避免相位问题，这些直通连接相对于经过插件处理的信号会进行延迟补偿。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:122
 msgid ""
 "An example of using \\\"thru\\\" connections, shown below, is separate "
 "left/right channel equalization using two mono plugins on a stereo track:"
-msgstr ""
+msgstr "下图展示了使用直通连接的示例：在立体声音轨上使用两个单声道插件分别进行左/右声道均衡："
 
 #: ../../../docs/source/signal-routing/signal-flow.md:132
 msgid ""
 "The only way to add inputs to a processor is via "
 "[Sidechaining](@@sidechaining) from another signal. This is done by "
 "\\\"tapping\\\" the signal from another track or bus at any point."
-msgstr ""
+msgstr "为处理器添加输入的唯一方式是通过来自另一信号的[侧链](@@sidechaining)。这通过在另一条音轨或总线的任意位置“提取”信号来实现。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:136
 #, python-brace-format
@@ -239,9 +249,10 @@ msgid ""
 "[Routing Grid](@@patchbay) (also accessible with a [Right]{.kbd "
 ".mouse}-click on the drop-down menu)."
 msgstr ""
+"在 Ardour 中添加侧链信号非常简单：在引脚配置窗口中启用 [Side Chain]{.kbd .menu} 按钮，并在右下方的 [Add Sidechain Input]{.kbd .menu} 区域中选择 [Audio]{.kbd .menu} 或 [MIDI]{.kbd .menu} 侧链。此时会出现一个新的下拉菜单，列出可供侧链的音轨/总线；对于更复杂的设置（如直接从硬件进行侧链），则可选择 [Routing Grid](@@patchbay)（在下拉菜单上[右键]{.kbd .mouse}单击也可访问）。"
 
 #: ../../../docs/source/signal-routing/signal-flow.md:145
 msgid ""
 "The sidechain ports can then be connected, as other inputs, to a pin of the "
 "plugin, or an output port as a \\\"thru\\\"."
-msgstr ""
+msgstr "侧链端口随后可像其他输入一样，连接到插件的引脚，或作为“thru”连接到输出端口。"

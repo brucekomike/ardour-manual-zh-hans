@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/midi-tracer.md:1
 msgid "MIDI Tracer"
-msgstr ""
+msgstr "MIDI 追踪器"
 
 #: ../../../docs/source/midi-tracer.md:8
 #, python-brace-format
@@ -33,6 +33,7 @@ msgid ""
 "text, and has a vertical flow (i.e. the events follow a top to bottom time-"
 "oriented order)."
 msgstr ""
+"通过主菜单 [Window \\> MIDI Tracer]{.kbd .menu} 打开的 [MIDI 追踪器]{.dfn}窗口与 [MIDI 列表编辑器](@@midi-list-editor)类似，都以表格文本显示 MIDI 信息，且采用纵向时间流（事件按时间从上到下排列）。"
 
 #: ../../../docs/source/midi-tracer.md:14
 msgid ""
@@ -42,6 +43,7 @@ msgid ""
 "monitor MIDI traffic, whether it is an external controller or device or the "
 "input or output of any track."
 msgstr ""
+"但它的用途有所不同：它*不*绑定到特定区域或音轨，MIDI 追踪器中显示的是 Ardour 向系统暴露的任意全局输入或输出。因此，它非常适合用于监视 MIDI 流量，无论是外部控制器/设备，还是任意音轨的输入或输出。"
 
 #: ../../../docs/source/midi-tracer.md:20
 msgid ""
@@ -49,131 +51,132 @@ msgid ""
 "[scene automation](@@midi-scene-automation) and [timecode](@@timecode-"
 "generators-and-slaves) events as well."
 msgstr ""
+"MIDI 追踪器可以列出所有类型的 MIDI 和“音频”事件，以及[场景自动化](@@midi-scene-automation)和[时间码](@@timecode-generators-and-slaves)事件。"
 
 #: ../../../docs/source/midi-tracer.md:24
 msgid "The window consists of:"
-msgstr ""
+msgstr "窗口包含以下部分："
 
 #: ../../../docs/source/midi-tracer.md:26
 #, python-brace-format
 msgid "[Port]{.dfn}"
-msgstr ""
+msgstr "[Port]{.dfn}"
 
 #: ../../../docs/source/midi-tracer.md:26
 msgid ""
 "A list of all the MIDI ports Ardour presents to the system. They are both "
 "internal and external and are the same ports Ardour presents to JACK, if "
 "enabled"
-msgstr ""
+msgstr "Ardour 向系统暴露的所有 MIDI 端口列表。其中包括内部和外部端口；若启用了 JACK，这些端口也与 Ardour 向 JACK 暴露的端口一致"
 
 #: ../../../docs/source/midi-tracer.md:26
 msgid "The events list"
-msgstr ""
+msgstr "事件列表"
 
 #: ../../../docs/source/midi-tracer.md:26
 msgid "Where all the events for this port are listed, see below"
-msgstr ""
+msgstr "显示该端口的所有事件，见下文"
 
 #: ../../../docs/source/midi-tracer.md:26
 #, python-brace-format
 msgid "[Line history]{.dfn}"
-msgstr ""
+msgstr "[Line history]{.dfn}"
 
 #: ../../../docs/source/midi-tracer.md:26
 msgid ""
 "How many lines should be kept in the events list; once this limit is "
 "reached, older events will be removed from the list"
-msgstr ""
+msgstr "事件列表中保留的行数；达到此上限后，较旧的事件将从列表中移除"
 
 #: ../../../docs/source/midi-tracer.md:26
 #, python-brace-format
 msgid "[Delta times]{.dfn}"
-msgstr ""
+msgstr "[Delta times]{.dfn}"
 
 #: ../../../docs/source/midi-tracer.md:26
 msgid ""
 "If checked, shows the times as the duration since the last event, instead of"
 " [absolute times](@@on-clock-and-time)"
-msgstr ""
+msgstr "勾选后，显示自上一事件以来的间隔时长，而非[绝对时间](@@on-clock-and-time)"
 
 #: ../../../docs/source/midi-tracer.md:31
 #, python-brace-format
 msgid "[Decimal]{.dfn}"
-msgstr ""
+msgstr "[Decimal]{.dfn}"
 
 #: ../../../docs/source/midi-tracer.md:31
 msgid ""
 "If checked, shows the MIDI data as decimal values instead of hexadecimal"
-msgstr ""
+msgstr "勾选后，以十进制而非十六进制显示 MIDI 数据"
 
 #: ../../../docs/source/midi-tracer.md:31
 #, python-brace-format
 msgid "[Enabled]{.dfn}"
-msgstr ""
+msgstr "[Enabled]{.dfn}"
 
 #: ../../../docs/source/midi-tracer.md:31
 msgid ""
 "If checked, events are displayed in the events list as they occur, otherwise"
 " stops the logging"
-msgstr ""
+msgstr "勾选后，事件发生时即在事件列表中显示；取消勾选则停止记录"
 
 #: ../../../docs/source/midi-tracer.md:31
 #, python-brace-format
 msgid "[Auto-Scroll]{.dfn}"
-msgstr ""
+msgstr "[Auto-Scroll]{.dfn}"
 
 #: ../../../docs/source/midi-tracer.md:31
 msgid ""
 "If checked, the events list scrolls as new events are logged, keeping the "
 "newest events on screen"
-msgstr ""
+msgstr "勾选后，随着新事件记录自动滚动事件列表，始终在屏幕上显示最新事件"
 
 #: ../../../docs/source/midi-tracer.md:31
 #, python-brace-format
 msgid "[Scroll]{.dfn}"
-msgstr ""
+msgstr "[Scroll]{.dfn}"
 
 #: ../../../docs/source/midi-tracer.md:31
 msgid "When clicked, this deletes all previous recorded events from the list."
-msgstr ""
+msgstr "单击后清除列表中先前记录的所有事件。"
 
 #: ../../../docs/source/midi-tracer.md:37
 msgid "The events list displays the events as columns:"
-msgstr ""
+msgstr "事件列表按以下列显示事件："
 
 #: ../../../docs/source/midi-tracer.md:39
 msgid "Time of the event"
-msgstr ""
+msgstr "事件时间"
 
 #: ../../../docs/source/midi-tracer.md:39
 #, python-brace-format
 msgid ""
 "Either absolute or relative, based on the [Delta times]{.kbd .option} "
 "checkbox"
-msgstr ""
+msgstr "绝对时间或相对时间，取决于 [Delta times]{.kbd .option} 复选框"
 
 #: ../../../docs/source/midi-tracer.md:39
 msgid "MIDI status (event type)"
-msgstr ""
+msgstr "MIDI 状态（事件类型）"
 
 #: ../../../docs/source/midi-tracer.md:39
 msgid "What MIDI events happened (e.g. Note On, Note Off, Pitch Bend, etc.)"
-msgstr ""
+msgstr "发生了什么 MIDI 事件（例如 Note On、Note Off、Pitch Bend 等）"
 
 #: ../../../docs/source/midi-tracer.md:39
 msgid "MIDI channel"
-msgstr ""
+msgstr "MIDI 声道"
 
 #: ../../../docs/source/midi-tracer.md:39
 msgid "The MIDI channel the event happened in"
-msgstr ""
+msgstr "事件所在的 MIDI 声道"
 
 #: ../../../docs/source/midi-tracer.md:39
 msgid "MIDI data bytes (event parameters)"
-msgstr ""
+msgstr "MIDI 数据字节（事件参数）"
 
 #: ../../../docs/source/midi-tracer.md:39
 msgid ""
 "Parameters of the event, e.g. for a Note On: what the [note](@@midi-notes-"
 "ref) was, and its velocity"
-msgstr ""
+msgstr "事件参数，例如对于 Note On：对应的[音符](@@midi-notes-ref)及其力度"

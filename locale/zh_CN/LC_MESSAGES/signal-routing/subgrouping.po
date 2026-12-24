@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/signal-routing/subgrouping.md:1
 msgid "Subgrouping"
-msgstr ""
+msgstr "编组"
 
 #: ../../../docs/source/signal-routing/subgrouping.md:2
 #, python-brace-format
@@ -35,13 +34,14 @@ msgid ""
 "volume with a single fader, after their inner balance has been set using the"
 " track faders."
 msgstr ""
+"[编组]{.dfn}（有时也称为“分组”或“音频编组”）是在将相关信号发送到主混音之前，将它们汇总在一起以进行统一处理的方法。一个标准用途是将属于同一乐器或声部（例如鼓组或铜管声部）的多条音轨编为一组，在通过各音轨推子调整好内部平衡后，用单一推子统一调整它们的音量。"
 
 #: ../../../docs/source/signal-routing/subgrouping.md:10
 msgid ""
 "Ardour supports both audio and MIDI subgroup busses, so it\\'s possible to "
 "collect MIDI events from multiple tracks and send them to a multi-voice "
 "software synth or sampler."
-msgstr ""
+msgstr "Ardour 同时支持音频和 MIDI 编组总线，因此可以将多条音轨的 MIDI 事件汇总起来，发送到多复音软件合成器或采样器。"
 
 #: ../../../docs/source/signal-routing/subgrouping.md:14
 msgid ""
@@ -49,6 +49,7 @@ msgid ""
 "flexible way to adjust the volume of a group of tracks/busses when no "
 "additional processing is needed."
 msgstr ""
+"当不需要额外处理时，Ardour 还提供了 [VCA](@@control-masters-mixer-strips)，可非常灵活地调整一组音轨/总线的音量。"
 
 #: ../../../docs/source/signal-routing/subgrouping.md:18
 #, python-brace-format
@@ -62,6 +63,7 @@ msgid ""
 "have been selected in the session preferences. The bus will be named after "
 "the track group name."
 msgstr ""
+"要从现有的音轨/总线组创建编组，请[右键]{.kbd .mouse}单击相应的[组标签](@@the-track-and-bus-group-list)，选择 [Add New Subgroup Bus]{.kbd .menu}。系统会创建一条新总线，音轨组中每个成员的输出都会从其他目标断开并连接到该新总线的输入。除非在会话首选项中选择了手动连接，否则该总线的输出会馈送到主总线。总线名称将与音轨组名称相同。"
 
 #: ../../../docs/source/signal-routing/subgrouping.md:27
 msgid ""
@@ -71,6 +73,7 @@ msgid ""
 "instead. This can be done in the global audio patchbay or on a track by "
 "track basis via the output button of each track\\'s channel strip."
 msgstr ""
+"也可以手动创建编组：先添加一条新总线，然后对每条要送入该编组总线的音轨，断开其到主总线的输出并改接至编组总线的输入。这可以在全局音频跳线盘中完成，也可以通过各音轨声道条上的输出按钮逐轨完成。"
 
 #: ../../../docs/source/signal-routing/subgrouping.md:34
 #, python-brace-format
@@ -81,3 +84,4 @@ msgid ""
 "was before the addition of the subgroup bus ---tracks that had been "
 "subgrouped will be left with their main outputs disconnected."
 msgstr ""
+"要移除编组（总线），请[右键]{.kbd .mouse}单击音轨组标签，选择 [Remove subgroup bus]{.kbd .menu}。仅仅删除总线本身**不会**将信号路由恢复到添加编组总线之前的状态——原本已编组的音轨其主输出将保持断开状态。"

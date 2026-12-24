@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/step-entry.md:1
 msgid "Step Entry"
-msgstr ""
+msgstr "步进输入"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:2
 msgid ""
@@ -31,6 +30,8 @@ msgid ""
 "which provides for fine-grained control, precision and speed comes from "
 "using Ardour\\'s Step Entry dialog."
 msgstr ""
+"在 Ardour 中输入音符可以使用连接的 MIDI 设备（如 MIDI 键盘或打击垫控制器），也可以使用鼠标。第三种方式是使用 Ardour "
+"的步进输入对话框，它兼顾精细控制、精确度和速度。"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:7
 #, python-brace-format
@@ -39,10 +40,12 @@ msgid ""
 "dialog.](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/step_entry.png){.fit"
 " alt=\"Ardour's Step Entry dialog\"}"
 msgstr ""
+"![Ardour 的步进输入对话框。](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/step_entry.png){.fit"
+" alt=\"Ardour's Step Entry dialog\"}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:7
 msgid "Ardour's Step Entry dialog."
-msgstr ""
+msgstr "Ardour 的步进输入对话框。"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:10
 #, python-brace-format
@@ -52,84 +55,86 @@ msgid ""
 "track](@@midi-track-controls) to be edited and selecting [Step Entry]{.kbd "
 ".menu} from the menu that appears."
 msgstr ""
+"要打开步进输入对话框，请[右键]{.kbd .mouse}单击要编辑的 [MIDI 音轨](@@midi-track-controls)上的 "
+"[●]{.kbd .menu style=\"color:red;\"}（预备录音）按钮，然后从弹出的菜单中选择 [Step Entry]{.kbd .menu}。"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:15
 msgid ""
 "Step editing and recording MIDI via the track\\'s MIDI port cannot happen "
 "simultaneously."
-msgstr ""
+msgstr "步进编辑与通过音轨 MIDI 端口录制 MIDI 不能同时进行。"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:18
 msgid "The dialog (closely modelled on Logic\\'s) contains:"
-msgstr ""
+msgstr "该对话框（高度参照 Logic 的设计）包含："
 
 #: ../../../docs/source/working-with-midi/step-entry.md:20
 msgid ""
 "Chord entry switch (successive notes are stacked in a chord until it is "
 "released)"
-msgstr ""
+msgstr "和弦输入开关（释放前连续输入的音符会叠置为和弦）"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:22
 msgid "Note length selectors"
-msgstr ""
+msgstr "音符时值选择器"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:23
 msgid "Triplet toggle"
-msgstr ""
+msgstr "三连音开关"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:24
 msgid "Normal, single, double and triple dotted note selectors"
-msgstr ""
+msgstr "普通、单附点、复附点和三附点音符选择器"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:25
 msgid "Sustain button"
-msgstr ""
+msgstr "延音按钮"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:26
 msgid "Buttons to:"
-msgstr ""
+msgstr "用于以下操作的按钮："
 
 #: ../../../docs/source/working-with-midi/step-entry.md:27
 msgid "Insert a rest of the current selected note duration"
-msgstr ""
+msgstr "插入当前所选音符时值的休止符"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:28
 msgid "Insert a rest of the current grid step size"
-msgstr ""
+msgstr "插入当前网格步长大小的休止符"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:29
 msgid "Move back to the last inserted note"
-msgstr ""
+msgstr "退回至上一个插入的音符"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:30
 msgid "Move forward to the next beat, or bar"
-msgstr ""
+msgstr "前进至下一拍或下一小节"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:31
 msgid "Move to the edit point"
-msgstr ""
+msgstr "移动至编辑点"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:32
 msgid "Dynamics controls from pianississimo to fortississimo"
-msgstr ""
+msgstr "从极弱（ppp）到极强（fff）的力度记号控件"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:33
 msgid "Channel selector"
-msgstr ""
+msgstr "声道选择器"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:34
 msgid ""
 "Explicit numerical velocity selector, for more precise control than the "
 "dynamics selectors offer"
-msgstr ""
+msgstr "显式数值力度选择器，提供比力度记号选择器更精确的控制"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:36
 msgid "Octave selector"
-msgstr ""
+msgstr "八度选择器"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:37
 msgid "A full 10-octave virtual keyboard"
-msgstr ""
+msgstr "完整的 10 八度虚拟键盘"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:39
 msgid ""
@@ -137,346 +142,346 @@ msgid ""
 "keyboard, so that moving back and forth from the keyboard to the mouse is "
 "typically not necessary---even for complex data entry. The default key "
 "bindings are:"
-msgstr ""
+msgstr "步进输入对话框中的几乎所有操作都可以直接通过键盘完成，因此即使进行复杂的数据输入，通常也不必在键盘和鼠标之间来回切换。默认快捷键绑定如下："
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[\\`]{.kbd} (grave accent)"
-msgstr ""
+msgstr "[\\`]{.kbd}（反引号）"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set octave 0"
-msgstr ""
+msgstr "设为八度 0"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[1]{.kbd} to [9]{.kbd}"
-msgstr ""
+msgstr "[1]{.kbd} 至 [9]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set octave 1 to 9"
-msgstr ""
+msgstr "设为八度 1 至 9"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[0]{.kbd}"
-msgstr ""
+msgstr "[0]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set octave 10"
-msgstr ""
+msgstr "设为八度 10"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[f1]{.kbd}"
-msgstr ""
+msgstr "[f1]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set note length to whole"
-msgstr ""
+msgstr "将音符时值设为全音符"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[f2]{.kbd}"
-msgstr ""
+msgstr "[f2]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set note length to half"
-msgstr ""
+msgstr "将音符时值设为二分音符"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[f3]{.kbd}"
-msgstr ""
+msgstr "[f3]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set note length to third"
-msgstr ""
+msgstr "将音符时值设为三分音符"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[f4]{.kbd} to [f8]{.kbd}"
-msgstr ""
+msgstr "[f4]{.kbd} 至 [f8]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set note length to quarter to sixtyfourth"
-msgstr ""
+msgstr "将音符时值设为四分音符至六十四分音符"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[a]{.kbd}"
-msgstr ""
+msgstr "[a]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Insert C"
-msgstr ""
+msgstr "插入 C"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[w]{.kbd}"
-msgstr ""
+msgstr "[w]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Insert C♯"
-msgstr ""
+msgstr "插入 C♯"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[s]{.kbd}"
-msgstr ""
+msgstr "[s]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Insert D"
-msgstr ""
+msgstr "插入 D"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[e]{.kbd}"
-msgstr ""
+msgstr "[e]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Insert D♯"
-msgstr ""
+msgstr "插入 D♯"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[d]{.kbd}"
-msgstr ""
+msgstr "[d]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Insert E"
-msgstr ""
+msgstr "插入 E"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[f]{.kbd}"
-msgstr ""
+msgstr "[f]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Insert F"
-msgstr ""
+msgstr "插入 F"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[t]{.kbd}"
-msgstr ""
+msgstr "[t]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Insert F♯"
-msgstr ""
+msgstr "插入 F♯"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[g]{.kbd}"
-msgstr ""
+msgstr "[g]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Insert G"
-msgstr ""
+msgstr "插入 G"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[y]{.kbd}"
-msgstr ""
+msgstr "[y]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Insert G♯"
-msgstr ""
+msgstr "插入 G♯"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[h]{.kbd}"
-msgstr ""
+msgstr "[h]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Insert A"
-msgstr ""
+msgstr "插入 A"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[u]{.kbd}"
-msgstr ""
+msgstr "[u]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Insert A♯"
-msgstr ""
+msgstr "插入 A♯"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[j]{.kbd}"
-msgstr ""
+msgstr "[j]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Insert B"
-msgstr ""
+msgstr "插入 B"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[tab]{.kbd}"
-msgstr ""
+msgstr "[tab]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Insert a one note length rest"
-msgstr ""
+msgstr "插入一个音符时值的休止符"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[tab]{.kbd .mod1}"
-msgstr ""
+msgstr "[tab]{.kbd .mod1}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Insert a one grid unit rest"
-msgstr ""
+msgstr "插入一个网格单位的休止符"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[backspace]{.kbd}"
-msgstr ""
+msgstr "[backspace]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Moves the cursor back one note length"
-msgstr ""
+msgstr "将光标后退一个音符时值"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[z]{.kbd}"
-msgstr ""
+msgstr "[z]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set note velocity 𝆏𝆏𝆏"
-msgstr ""
+msgstr "将音符力度设为 𝆏𝆏𝆏"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[x]{.kbd}"
-msgstr ""
+msgstr "[x]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set note velocity 𝆏𝆏"
-msgstr ""
+msgstr "将音符力度设为 𝆏𝆏"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[c]{.kbd}"
-msgstr ""
+msgstr "[c]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set note velocity 𝆏"
-msgstr ""
+msgstr "将音符力度设为 𝆏"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[v]{.kbd}"
-msgstr ""
+msgstr "[v]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set note velocity 𝆐𝆏"
-msgstr ""
+msgstr "将音符力度设为 𝆐𝆏"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[b]{.kbd}"
-msgstr ""
+msgstr "[b]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set note velocity 𝆐𝆑"
-msgstr ""
+msgstr "将音符力度设为 𝆐𝆑"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[n]{.kbd}"
-msgstr ""
+msgstr "[n]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set note velocity 𝆑"
-msgstr ""
+msgstr "将音符力度设为 𝆑"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[m]{.kbd}"
-msgstr ""
+msgstr "[m]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set note velocity 𝆑𝆑"
-msgstr ""
+msgstr "将音符力度设为 𝆑𝆑"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[,]{.kbd} (comma)"
-msgstr ""
+msgstr "[,]{.kbd}（逗号）"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set note velocity 𝆑𝆑𝆑"
-msgstr ""
+msgstr "将音符力度设为 𝆑𝆑𝆑"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[↑]{.kbd}"
-msgstr ""
+msgstr "[↑]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set next note velocity"
-msgstr ""
+msgstr "设为下一个音符力度"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[↓]{.kbd}"
-msgstr ""
+msgstr "[↓]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set prev note velocity"
-msgstr ""
+msgstr "设为上一个音符力度"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[↑]{.kbd .mod1}"
-msgstr ""
+msgstr "[↑]{.kbd .mod1}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set next note length"
-msgstr ""
+msgstr "设为下一个音符时值"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[↓]{.kbd .mod1}"
-msgstr ""
+msgstr "[↓]{.kbd .mod1}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set prev note length"
-msgstr ""
+msgstr "设为上一个音符时值"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[\\']{.kbd}"
-msgstr ""
+msgstr "[\\']{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Toggle triplet"
-msgstr ""
+msgstr "切换三连音"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[.]{.kbd}"
-msgstr ""
+msgstr "[.]{.kbd}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Set single dotted"
-msgstr ""
+msgstr "设为单附点"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[.]{.kbd .mod1}"
-msgstr ""
+msgstr "[.]{.kbd .mod1}"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Clear dotted"
-msgstr ""
+msgstr "清除附点"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 #, python-brace-format
 msgid "[|]{.kbd} (bar)"
-msgstr ""
+msgstr "[|]{.kbd}（竖线）"
 
 #: ../../../docs/source/working-with-midi/step-entry.md:44
 msgid "Toggle chord"
-msgstr ""
+msgstr "切换和弦"

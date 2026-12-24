@@ -25,4 +25,4 @@ msgstr "MIDI 录音"
 
 #: ../../../docs/source/midi-recording/index.md:2
 msgid "ADD CONTENT PLEASE"
-msgstr ""
+msgstr "待补充内容"

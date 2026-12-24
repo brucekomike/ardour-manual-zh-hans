@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-tracks/track-types.md:1
 msgid "Track Types"
-msgstr ""
+msgstr "音轨类型"
 
 #: ../../../docs/source/working-with-tracks/track-types.md:2
 #, python-brace-format
@@ -30,11 +30,11 @@ msgid ""
 "Ardour offers three [track types]{.dfn} depending on the type of data they "
 "contain, and differentiates between three [track modes]{.dfn}, depending on "
 "their recording behaviour."
-msgstr ""
+msgstr "Ardour 根据音轨所包含的数据类型提供了三种[音轨类型]{.dfn}，并根据录音行为区分了三种[音轨模式]{.dfn}。"
 
 #: ../../../docs/source/working-with-tracks/track-types.md:6
 msgid "Track types"
-msgstr ""
+msgstr "音轨类型"
 
 #: ../../../docs/source/working-with-tracks/track-types.md:8
 #, python-brace-format
@@ -47,16 +47,17 @@ msgid ""
 "produce audio, since the instrument plugin would turn MIDI data into audio "
 "data."
 msgstr ""
+"根据主要录制和回放的[数据]{.dfn}类型，Ardour 音轨可分为[音频]{.dfn}或 [MIDI]{.dfn} 类型。*不过，任一类型的音轨都可以传输任一类型的数据。*例如，一条 MIDI 音轨上可以挂载乐器插件；该音轨从磁盘录制和回放的是 MIDI 数据，但由于乐器插件会将 MIDI 转换为音频，它实际输出的是音频。"
 
 #: ../../../docs/source/working-with-tracks/track-types.md:16
 msgid ""
 "Nevertheless, when adding tracks to a session, its content is typically "
 "known, and Ardour offers three choices:"
-msgstr ""
+msgstr "不过，在向会话添加音轨时，通常已经明确了它的内容类型，Ardour 提供以下三种选择："
 
 #: ../../../docs/source/working-with-tracks/track-types.md:21
 msgid "Audio"
-msgstr ""
+msgstr "Audio（音频）"
 
 #: ../../../docs/source/working-with-tracks/track-types.md:21
 #, python-brace-format
@@ -67,10 +68,11 @@ msgid ""
 "type of track to use when planning to work with existing or newly recorded "
 "audio."
 msgstr ""
+"[音频音轨]{.dfn}会按用户指定的数量创建输入；输出数量由主总线的声道数决定（详情参阅[声道配置](@@channel-configuration)）。计划处理现有或新录制的音频时应使用此类型。"
 
 #: ../../../docs/source/working-with-tracks/track-types.md:31
 msgid "MIDI"
-msgstr ""
+msgstr "MIDI"
 
 #: ../../../docs/source/working-with-tracks/track-types.md:31
 #, python-brace-format
@@ -81,16 +83,17 @@ msgid ""
 " an instrument plugin to the track, connect the track to a software "
 "synthesizer, or connect it to external MIDI hardware."
 msgstr ""
+"[MIDI 音轨]{.dfn}创建时带有一个 MIDI 输入和一个 MIDI 输出。计划录制和回放 MIDI 时应使用此类型。让 MIDI 音轨发声有多种方式：向音轨添加乐器插件、将音轨连接到软件合成器，或连接到外部 MIDI 硬件。"
 
 #: ../../../docs/source/working-with-tracks/track-types.md:41
 msgid ""
 "If an instrument plugin is added, the MIDI track outputs audio alongside "
 "MIDI data."
-msgstr ""
+msgstr "如果添加了乐器插件，MIDI 音轨会同时输出音频和 MIDI 数据。"
 
 #: ../../../docs/source/working-with-tracks/track-types.md:45
 msgid "Audio/MIDI"
-msgstr ""
+msgstr "Audio/MIDI（音频/MIDI）"
 
 #: ../../../docs/source/working-with-tracks/track-types.md:45
 #, python-brace-format
@@ -102,10 +105,11 @@ msgid ""
 "It is *not* generally the right choice when working normal MIDI tracks, and "
 "a dialog will warn of this."
 msgstr ""
+"有少数知名插件可以同时接收[音频和 MIDI]{.dfn} 数据（如 Reaktor 以及各类“auto-tune”修音插件）。手动配置此类音轨较为繁琐，因此 Ardour 专门提供了此类型供这类插件使用。处理普通 MIDI 音轨时通常*不应*选择此类型，对话框也会给出警告。"
 
 #: ../../../docs/source/working-with-tracks/track-types.md:57
 msgid "Audio or MIDI Bus"
-msgstr ""
+msgstr "音频或 MIDI 总线"
 
 #: ../../../docs/source/working-with-tracks/track-types.md:57
 msgid ""
@@ -121,10 +125,11 @@ msgid ""
 "plugin to be used for several MIDI tracks. A bus output can also be routed "
 "to another bus."
 msgstr ""
+"总线是一种伪音轨，用于将多条音轨混合在一起进行统一处理，然后再路由至主总线（主总线本身也是一条总线）。总线不包含任何区域或音频/MIDI 数据，它通过来自一条或多条音轨的[发送](@@aux-sends)，或通过将[音轨输出连接](@@audiomidi-busses-mixer-strips)到总线输入来接收信号。总线常用于在多条音轨上共享同一个效果，好处是参数统一，且由于仅运行一个插件实例，计算机处理开销更低。Ardour 区分音频总线和 MIDI 总线，因此例如可以让多条 MIDI 音轨共用同一个乐器插件。总线的输出也可以路由到另一条总线。"
 
 #: ../../../docs/source/working-with-tracks/track-types.md:80
 msgid "VCA"
-msgstr ""
+msgstr "VCA"
 
 #: ../../../docs/source/working-with-tracks/track-types.md:80
 #, python-brace-format
@@ -138,3 +143,4 @@ msgid ""
 "VCAs are fed audio by [assigning them](@@control-masters-mixer-strips) to "
 "one or more tracks or busses."
 msgstr ""
+"[VCA]{.abbr title=\"Voltage-Controlled Amplifier\"} 用于将多条音轨或总线编组在一起，以便统一控制增益、独奏和静音。与总线一样，它不包含区域；但与总线不同，它也不包含任何效果器。VCA 常用于将相关音轨（例如“鼓组”或“人声”）归为一组，以便在混音中同时调整这些音轨的整体增益并保持它们的相对比例。将 VCA [分配](@@control-masters-mixer-strips)给一条或多条音轨或总线后，即可对其进行控制。"

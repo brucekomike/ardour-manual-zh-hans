@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,727 +21,727 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:1
 msgid "The Edit Menu"
-msgstr ""
+msgstr "Edit 菜单"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:2
 #, python-brace-format
 msgid ""
 "The [Edit]{.dfn} menu groups together the actions related to the edition, "
 "and so will be mostly used while in Editor mode."
-msgstr ""
+msgstr "[Edit]{.dfn} 菜单汇总了与编辑相关的操作，因此主要在编辑器模式下使用。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:7
 msgid "Undo (*action*)"
-msgstr ""
+msgstr "Undo (*action*)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:7
 msgid "Reverts the last editing operation, namely *action*"
-msgstr ""
+msgstr "撤销上一次编辑操作，即 *action*"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:9
 msgid "Redo"
-msgstr ""
+msgstr "Redo"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:9
 msgid "Does the last editing operation again, after an Undo"
-msgstr ""
+msgstr "在撤销后重新执行上一次编辑操作"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:11
 msgid "Undo Selection Change"
-msgstr ""
+msgstr "Undo Selection Change"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:11
 msgid "Reverts the last selection operation"
-msgstr ""
+msgstr "撤销上一次选择操作"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:13
 msgid "Redo Selection Change"
-msgstr ""
+msgstr "Redo Selection Change"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:13
 msgid "Does the last selection operation again after an Undo Selection Change"
-msgstr ""
+msgstr "在撤销选择更改后重新执行上一次选择操作"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:16
 msgid "Cut"
-msgstr ""
+msgstr "Cut"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:16
 msgid ""
 "Deletes the current selection, but puts it in memory ready to be pasted"
-msgstr ""
+msgstr "删除当前选区，但将其放入剪贴板以便粘贴"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:19
 msgid "Copy"
-msgstr ""
+msgstr "Copy"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:19
 msgid "Copies the current selection to memory"
-msgstr ""
+msgstr "将当前选区复制到剪贴板"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:21
 msgid "Paste"
-msgstr ""
+msgstr "Paste"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:21
 msgid ""
 "Pastes the memory at the [edit point](@@edit-point-control), after a Cut or "
 "Copy operation"
-msgstr ""
+msgstr "在剪切或复制后，将剪贴板内容粘贴至[编辑点](@@edit-point-control)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:25
 msgid "Select"
-msgstr ""
+msgstr "Select"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:27
 msgid "Select All Objects"
-msgstr ""
+msgstr "Select All Objects"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:27
 msgid "Selects all the regions and automation points in the session"
-msgstr ""
+msgstr "选中会话中的所有区域和自动化控制点"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:30
 msgid "Select All Tracks"
-msgstr ""
+msgstr "Select All Tracks"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:30
 msgid "Selects all the tracks, busses and control masters in the session"
-msgstr ""
+msgstr "选中会话中的所有音轨、总线和控制主控"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:33
 msgid "Select All Visible Lanes"
-msgstr ""
+msgstr "Select All Visible Lanes"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:33
 #, python-brace-format
 msgid ""
 "Selects all the visible tracks, busses and control masters, i.e. those "
 "marked [v]{.kbd .check} in the [Editor List](@@editor-lists)"
-msgstr ""
+msgstr "选中所有可见的音轨、总线和控制主控，即在[编辑器列表](@@editor-lists)中勾选了 [v]{.kbd .check} 的条目"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:37
 msgid "Deselect All"
-msgstr ""
+msgstr "Deselect All"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:37
 msgid "Deselects all objects or tracks, nothing is selected"
-msgstr ""
+msgstr "取消选中所有对象或音轨"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:39
 msgid "Invert Note Selection"
-msgstr ""
+msgstr "Invert Note Selection"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:39
 msgid ""
 "Select the previously unselected regions, and deselect the previously "
 "selected ones"
-msgstr ""
+msgstr "反选：选中先前未选中的区域，取消选中先前已选中的区域"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:42
 msgid "Set Range to Loop Range"
-msgstr ""
+msgstr "Set Range to Loop Range"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:42
 msgid ""
 "Creates a range selection on the selected tracks, based on the selected loop"
 " markers, and switches to [Range Mode tool](@@toolbox)"
-msgstr ""
+msgstr "根据循环标记在所选音轨上创建范围选区，并切换至[范围模式工具](@@toolbox)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:46
 msgid "Set Range to Punch Range"
-msgstr ""
+msgstr "Set Range to Punch Range"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:46
 msgid "Same as above, based on the selected punch markers"
-msgstr ""
+msgstr "同上，基于插录标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:48
 msgid "Set Range to Selected Regions"
-msgstr ""
+msgstr "Set Range to Selected Regions"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:48
 msgid ""
 "Same as above, based on the selected regions (i.e. from the start of the "
 "earliest region to the end of the latest one)"
-msgstr ""
+msgstr "同上，基于所选区域（即从最早区域的起点到最晚区域的终点）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:52
 msgid "Select All After Edit Point"
-msgstr ""
+msgstr "Select All After Edit Point"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:52
 msgid ""
 "Select all the regions and automation points that exist after the Edit "
 "Point, even if the region starts before it. If some tracks are selected, "
 "only selects on these tracks."
-msgstr ""
+msgstr "选中编辑点之后的所有区域和自动化控制点（即使区域起点在编辑点之前）。如果已选中某些音轨，则仅在这些音轨上选择。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:57
 msgid "Select All Before Edit Point"
-msgstr ""
+msgstr "Select All Before Edit Point"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:57
 msgid "Same as above, but before the Edit point (i.e. to the left of it)"
-msgstr ""
+msgstr "同上，但选中编辑点之前（即左侧）的对象"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:60
 msgid "Select All Overlapping Edit Range"
-msgstr ""
+msgstr "Select All Overlapping Edit Range"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:60
 msgid ""
 "Select all the regions and automation points of which at least a part is in "
 "the current selection range"
-msgstr ""
+msgstr "选中至少有一部分位于当前选区范围内的所有区域和自动化控制点"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:63
 msgid "Select All Inside Edit Range"
-msgstr ""
+msgstr "Select All Inside Edit Range"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:63
 msgid ""
 "Selects all the regions that are completely inside the selection range, i.e."
 " their start and end are inside the range. If some tracks are selected, only"
 " selects on these tracks."
-msgstr ""
+msgstr "选中完全位于选区范围内的所有区域（起止点均在范围内）。如果已选中某些音轨，则仅在这些音轨上选择。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:68
 msgid "Select All in Punch Range"
-msgstr ""
+msgstr "Select All in Punch Range"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:68
 msgid ""
 "Selects all the regions of which a part in in the punch range. If some "
 "tracks are selected, only selects on these tracks."
-msgstr ""
+msgstr "选中至少有一部分位于插录范围内的所有区域。如果已选中某些音轨，则仅在这些音轨上选择。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:72
 msgid "Select All in Loop Range"
-msgstr ""
+msgstr "Select All in Loop Range"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:72
 msgid "Same as above, based on the loop range"
-msgstr ""
+msgstr "同上，基于循环范围"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:74
 msgid "Move Range Start to Previous Region Boundary"
-msgstr ""
+msgstr "Move Range Start to Previous Region Boundary"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:74
 msgid ""
 "Extends the left boundary of the range to the left to the next region start "
 "or end. The region must be in the range."
-msgstr ""
+msgstr "将范围左边界向左扩展至上一个区域起点或终点（该区域必须位于范围内）。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:78
 msgid "Move Range Start to Next Region Boundary"
-msgstr ""
+msgstr "Move Range Start to Next Region Boundary"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:78
 msgid "Same as above, to the right (reduces the selection)"
-msgstr ""
+msgstr "同上，向右移动（缩小选区）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:81
 msgid "Move Range End to Previous Region Boundary"
-msgstr ""
+msgstr "Move Range End to Previous Region Boundary"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:81
 msgid ""
 "Same as above, with the right edge of the range, to the left (reduces the "
 "selection)"
-msgstr ""
+msgstr "同上，将范围右边界向左移动（缩小选区）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:84
 msgid "Move Range End to Next Region Boundary"
-msgstr ""
+msgstr "Move Range End to Next Region Boundary"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:84
 msgid ""
 "Same as above, with the right edge, to the right (extends the selection)"
-msgstr ""
+msgstr "同上，将范围右边界向右移动（扩展选区）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:87
 msgid "Start Range"
-msgstr ""
+msgstr "Start Range"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:87
 msgid "Sets the left edge of the range to the Edit point"
-msgstr ""
+msgstr "将范围左边界设为当前编辑点"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:89
 msgid "Finish Range"
-msgstr ""
+msgstr "Finish Range"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:89
 msgid "Sets the right edge of the range to the Edit point"
-msgstr ""
+msgstr "将范围右边界设为当前编辑点"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:91
 msgid "Select Next Track or Bus"
-msgstr ""
+msgstr "Select Next Track or Bus"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:91
 msgid ""
 "Select the track or bus under the currently selected one. If multiple tracks"
 " are selected, only the first one is considered"
-msgstr ""
+msgstr "选中当前音轨或总线下方的一条。如果选中了多条音轨，则仅考虑第一条"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:95
 msgid "Select Previous Track or Bus"
-msgstr ""
+msgstr "Select Previous Track or Bus"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:95
 msgid "Same as above, with the track/bus above the first one selected."
-msgstr ""
+msgstr "同上，选中第一条已选音轨/总线上方的一条。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:98
 msgid "Delete"
-msgstr ""
+msgstr "Delete"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:98
 msgid "Deletes all that is currently selected"
-msgstr ""
+msgstr "删除当前选中的所有内容"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:100
 msgid "Crop"
-msgstr ""
+msgstr "Crop"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:100
 msgid ""
 "Cuts the parts of the regions that are outside the range boundaries. Only "
 "applies on the regions that belong at least in part to the range."
-msgstr ""
+msgstr "裁掉区域中位于范围边界之外的部分。仅作用于至少有一部分落在范围内的区域。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:104
 msgid "Split/Separate"
-msgstr ""
+msgstr "Split/Separate"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:104
 msgid ""
 "Cuts the selected regions at the Edit point, separating them in two regions"
-msgstr ""
+msgstr "在编辑点处切分所选区域，将其拆分为两个区域"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:107
 msgid "Separate"
-msgstr ""
+msgstr "Separate"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:109
 msgid "Separate Under"
-msgstr ""
+msgstr "Separate Under"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:109
 msgid ""
 "Removes all the parts of the regions that are under the selected one. Once "
 "done, the selected region is alone on its part of the track."
-msgstr ""
+msgstr "移除位于所选区域下方其他区域的所有重叠部分。完成后，所选区域会独占音轨上的该时段。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:113
 msgid "Separate Using Loop Range"
-msgstr ""
+msgstr "Separate Using Loop Range"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:113
 msgid ""
 "Cuts the selected regions or the regions on the selected tracks along the "
 "Loop range\\'s start and end markers. If nothing is selected, acts on all "
 "tracks at once."
-msgstr ""
+msgstr "按循环范围的起止标记切分所选区域或所选音轨上的区域。若未选中任何对象，则同时作用于所有音轨。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:118
 msgid "Separate Using Punch Range"
-msgstr ""
+msgstr "Separate Using Punch Range"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:118
 msgid "Same as above, with the Punch range markers"
-msgstr ""
+msgstr "同上，使用插录范围标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:120
 msgid "Consolidate"
-msgstr ""
+msgstr "Consolidate"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:122
 msgid "Consolidate Range"
-msgstr ""
+msgstr "Consolidate Range"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:122
 msgid ""
 "Group all parts of regions in the range and on the same track as one (Audio "
 "or MIDI but not both). Optionally, add it to the Cue Grid and/or to the Clip"
 " library."
-msgstr ""
+msgstr "将范围内同一音轨上的所有区域部分合并为一个区域（音频或 MIDI，不可混用）。可选择同时添加到乐段网格和/或剪辑库。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:127
 msgid "Consolidate Range (with processing)"
-msgstr ""
+msgstr "Consolidate Range (with processing)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:127
 msgid ""
 "Same as above, with processing (effects, plugins, gain&hellip) applied "
 "before grouping."
-msgstr ""
+msgstr "同上，在合并前应用处理（效果器、插件、增益&hellip）。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:130
 msgid "Combine"
-msgstr ""
+msgstr "Combine"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:130
 msgid ""
 "Group all the selected regions belonging to the same track as one (Audio or "
 "MIDI but not both)."
-msgstr ""
+msgstr "将属于同一音轨的所有已选区域合并为一个区域（音频或 MIDI，不可混用）。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:133
 msgid "Uncombine"
-msgstr ""
+msgstr "Uncombine"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:133
 msgid "(Audio only) splits back a compound into its original regions."
-msgstr ""
+msgstr "（仅限音频）将合并后的复合区域重新拆回原始区域。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:136
 msgid "Align"
-msgstr ""
+msgstr "Align"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:138
 msgid "Align Start"
-msgstr ""
+msgstr "Align Start"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:138
 msgid ""
 "Moves the selected regions to align the beginning of the regions to the Edit"
 " point"
-msgstr ""
+msgstr "移动所选区域，使其起点与编辑点对齐"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:141
 msgid "Align Start Relative"
-msgstr ""
+msgstr "Align Start Relative"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:141
 msgid ""
 "When multiple regions are selected, moves all the regions together as a "
 "block to align the beginning of the earliest one to the Edit point."
-msgstr ""
+msgstr "选中多个区域时，将它们作为整体一同移动，使最早区域的起点与编辑点对齐。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:145
 msgid "Align End"
-msgstr ""
+msgstr "Align End"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:145
 msgid ""
 "Moves the selected regions to align the end of the regions to the Edit point"
-msgstr ""
+msgstr "移动所选区域，使其终点与编辑点对齐"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:148
 msgid "Align End Relative"
-msgstr ""
+msgstr "Align End Relative"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:148
 msgid ""
 "When multiple regions are selected, moves all the regions together as a "
 "block to align the end of the latest one to the Edit point."
-msgstr ""
+msgstr "选中多个区域时，将它们作为整体一同移动，使最晚区域的终点与编辑点对齐。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:152
 msgid "Align Sync"
-msgstr ""
+msgstr "Align Sync"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:152
 msgid ""
 "Moves the selected regions to align the Sync point of the regions to the "
 "Edit point"
-msgstr ""
+msgstr "移动所选区域，使其同步点与编辑点对齐"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:155
 msgid "Align Sync Relative"
-msgstr ""
+msgstr "Align Sync Relative"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:155
 msgid ""
 "When multiple regions are selected, moves all the regions together as a "
 "block to align the earliest Sync point to the Edit point."
-msgstr ""
+msgstr "选中多个区域时，将它们作为整体一同移动，使最早的同步点与编辑点对齐。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:159
 msgid "Fade"
-msgstr ""
+msgstr "Fade"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:161
 msgid "Fade Range Selection"
-msgstr ""
+msgstr "Fade Range Selection"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:161
 msgid ""
 "For all the regions that either begin or end in the range, create a fade in "
 "or out on the regions length."
-msgstr ""
+msgstr "为起点或终点位于范围内的所有区域创建淡入或淡出。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:164
 msgid "Set Fade In Length"
-msgstr ""
+msgstr "Set Fade In Length"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:164
 msgid ""
 "If the edit point is within the region boundaries, adjusts selected audio "
 "regions\\' fade in to end at the edit point."
-msgstr ""
+msgstr "如果编辑点位于区域边界内，将所选音频区域的淡入终点调整至编辑点处。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:168
 msgid "□ Fade In"
-msgstr ""
+msgstr "□ Fade In"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:168
 msgid "Toggles the fade in on the selected region on or off"
-msgstr ""
+msgstr "开启或关闭所选区域的淡入"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:170
 msgid "Set Fade Out Length"
-msgstr ""
+msgstr "Set Fade Out Length"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:170
 msgid "Same as above, for the fade out"
-msgstr ""
+msgstr "同上，用于淡出"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:172
 msgid "□ Fade Out"
-msgstr ""
+msgstr "□ Fade Out"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:172
 msgid "Toggles the fade out on the selected region on or off"
-msgstr ""
+msgstr "开启或关闭所选区域的淡出"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:174
 msgid "Analyze"
-msgstr ""
+msgstr "Analyze"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:176
 msgid "Spectral Analysis"
-msgstr ""
+msgstr "Spectral Analysis"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:176
 msgid ""
 "For the selected range and tracks, shows the Spectral analysis, showing a "
 "frequency vs dBFS graph."
-msgstr ""
+msgstr "为所选范围和音轨显示频谱分析（频率 vs dBFS 图表）。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:179
 msgid "Loudness Analysis"
-msgstr ""
+msgstr "Loudness Analysis"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:179
 msgid ""
 "For the selected range, one tab per track, shows the [Audio "
 "Report/Analysis](@@export-dialog#export_analyze), showing in particular a "
 "time vs dBFS graph."
-msgstr ""
+msgstr "为所选范围显示[音频报告/分析](@@export-dialog#export_analyze)（每条音轨一个选项卡），主要显示时间 vs dBFS 图表。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:184
 msgid "Loudness Assistant"
-msgstr ""
+msgstr "Loudness Assistant"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:184
 msgid ""
 "For the selected range and tracks, shows the [Loudness Analyzer and "
 "Normalizer](@@loudness-analyzer)."
-msgstr ""
+msgstr "为所选范围和音轨显示[响度分析与归一化器](@@loudness-analyzer)。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:187
 msgid "Tag Last Capture"
-msgstr ""
+msgstr "Tag Last Capture"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:187
 msgid ""
 "Prompts for a text to tag the last record, this tag is visible in the "
 "[Region list](@@the-region-list)"
-msgstr ""
+msgstr "提示输入文本以标记上一次录音，该标签会显示在[区域列表](@@the-region-list)中"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:190
 msgid "Remove Last Capture"
-msgstr ""
+msgstr "Remove Last Capture"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:190
 msgid ""
 "Destroy the last recording. A prompt reminds the user this *cannot* be "
 "undone."
-msgstr ""
+msgstr "销毁上一次录音。系统会弹出提示，提醒用户此操作*无法*撤销。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:193
 msgid "Edit point"
-msgstr ""
+msgstr "Edit point"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:195
 msgid "Change Edit Point"
-msgstr ""
+msgstr "Change Edit Point"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:195
 msgid "Toggles between the mouse and the playhead as the Edit point"
-msgstr ""
+msgstr "在鼠标与播放头之间切换编辑点"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:198
 msgid "Change Edit Point Including Marker"
-msgstr ""
+msgstr "Change Edit Point Including Marker"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:198
 msgid "Toggles between the mouse, the playhead and marker as the Edit point"
-msgstr ""
+msgstr "在鼠标、播放头与标记之间循环切换编辑点"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:201
 msgid "Toggle Snap"
-msgstr ""
+msgstr "Toggle Snap"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:201
 msgid ""
 "Activates/deactivates snapping, which aligns region boundaries to the "
 "closest selected time marker when moved"
-msgstr ""
+msgstr "启用/禁用吸附；移动区域时，吸附会将其边界对齐至最近的选定时间标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:205
 msgid "Snap & Grid"
-msgstr ""
+msgstr "Snap & Grid"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:207
 msgid "Previous Quantize Grid Choice"
-msgstr ""
+msgstr "Previous Quantize Grid Choice"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:207
 msgid "Changes the snap quantization to the previous one in the list below"
-msgstr ""
+msgstr "将吸附量化单位切换为下方列表中的上一项"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:210
 msgid "Next Quantize Grid Choice"
-msgstr ""
+msgstr "Next Quantize Grid Choice"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:210
 msgid "Changes the snap quantization to the next one in the list below"
-msgstr ""
+msgstr "将吸附量化单位切换为下方列表中的下一项"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:213
 msgid "○ No Grid"
-msgstr ""
+msgstr "○ No Grid"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:213
 msgid ""
 "Disables [snapping](@@grid-controls), i.e. allows free movement of regions "
 "and boundaries"
-msgstr ""
+msgstr "禁用[吸附](@@grid-controls)，允许自由移动区域和边界"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:216
 msgid "○ Bar"
-msgstr ""
+msgstr "○ Bar"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:216
 msgid ""
 "Snaps to the closest musical bar, bars can be set and seen in the "
 "[Ruler](@@ruler)"
-msgstr ""
+msgstr "吸附到最近的小节；小节可在[标尺](@@ruler)中设置和查看"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:219
 msgid "○ 1/4 Note → 1/28 (32nd septuplet)"
-msgstr ""
+msgstr "○ 1/4 Note → 1/28 (32nd septuplet)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:219
 msgid "Selects the division of musical time to snap to"
-msgstr ""
+msgstr "选择要吸附到的音乐时间细分"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:222
 msgid "○ Timecode"
-msgstr ""
+msgstr "○ Timecode"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:222
 msgid ""
 "Snaps to the closest frame, a timecode being Hrs:Min:Sec:Frame. The number "
 "of frames per second is defined in the [Session Properties](@@session-"
 "properties#properties-timecode)."
-msgstr ""
+msgstr "吸附到最近的时间码帧（格式为 时:分:秒:帧）。每秒帧数在[会话属性](@@session-properties#properties-timecode)中定义。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:227
 msgid "○ MinSec"
-msgstr ""
+msgstr "○ MinSec"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:227
 msgid "Snaps to the closest second in the timeline."
-msgstr ""
+msgstr "吸附到时间线上最近的整秒。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:229
 msgid "○ CD Frames"
-msgstr ""
+msgstr "○ CD Frames"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:229
 msgid ""
 "Snaps to the closest CD Frame, one CD frame being 1/75^th^ of a second."
-msgstr ""
+msgstr "吸附到最近的 CD 帧（1 CD 帧为 1/75 秒）。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:232
 msgid "Tempo"
-msgstr ""
+msgstr "Tempo"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:234
 msgid "Set Tempo from Region = Bar"
-msgstr ""
+msgstr "Set Tempo from Region = Bar"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:234
 msgid ""
 "Computes the tempo so that the duration of the first selected region is 1 "
 "bar. Ardour prompts if the user wants it to be the global tempo, or a tempo "
 "marker at the beginning of the region used"
-msgstr ""
+msgstr "计算速度，使第一个所选区域的时长恰好为 1 小节。Ardour 会询问用户是将其设为全局速度，还是在区域起点创建速度标记"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:239
 msgid "Set Tempo from Edit Range = Bar"
-msgstr ""
+msgstr "Set Tempo from Edit Range = Bar"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:239
 msgid "Same thing, with the current Range instead of a region"
-msgstr ""
+msgstr "同上，使用当前范围代替区域"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:241
 msgid "□ Smart Mode"
-msgstr ""
+msgstr "□ Smart Mode"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:241
 msgid ""
 "Toggles the Smart Mode, allowing the mouse to be in Range Mode in the upper "
 "half of a region, and in Grab Mode in the lower half"
-msgstr ""
+msgstr "切换智能模式：鼠标在区域上半部分表现为范围模式，在下半部分表现为抓取模式"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:245
 msgid "□ Show Automation Lane on Touch"
-msgstr ""
+msgstr "□ Show Automation Lane on Touch"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:245
 msgid ""
 "When toggled on, clicking on a plugin parameter, hardware controller, etc..."
 " makes Ardour show the relevant [automation](@@automation) lane"
-msgstr ""
+msgstr "启用后，单击插件参数、硬件控制器等时，Ardour 会自动显示对应的[自动化](@@automation)通道"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:249
 msgid "Lua Scripts"
-msgstr ""
+msgstr "Lua Scripts"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:251
 msgid "□ Script Manager"
-msgstr ""
+msgstr "□ Script Manager"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:251
 msgid ""
 "Shows the [Script manager](@@lua-scripting), allowing to use and manage the "
 "Lua scripts in the session"
-msgstr ""
+msgstr "显示[脚本管理器](@@lua-scripting)，用于使用和管理会话中的 Lua 脚本"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:254
 msgid "*Action script #n*"
-msgstr ""
+msgstr "*Action script #n*"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:254
 msgid ""
 "Executes the *n*th script. The script list is defined in the Script Manager."
-msgstr ""
+msgstr "执行第 *n* 个脚本。脚本列表在脚本管理器中定义。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:257
 msgid "Preferences"
-msgstr ""
+msgstr "Preferences"
 
 #: ../../../docs/source/ardours-interface/main-menu/Edit-menu.md:257
 msgid ""
 "Displays the [Preferences](@@preferences) panels, allowing to change "
 "Ardour\\'s behaviour"
-msgstr ""
+msgstr "显示[首选项](@@preferences)面板，用于更改 Ardour 的行为"

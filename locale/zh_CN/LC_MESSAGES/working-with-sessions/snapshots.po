@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-sessions/snapshots.md:1
 msgid "Snapshots"
-msgstr ""
+msgstr "快照"
 
 #: ../../../docs/source/working-with-sessions/snapshots.md:2
 #, python-brace-format
@@ -33,13 +33,14 @@ msgid ""
 "session at a certain point in time, or as a starting point for a different "
 "approach to editing and mixing within the same session."
 msgstr ""
+"[快照]{.dfn}是会话当前状态的备份。与普通保存不同，快照允许同时保留会话的多个版本。你可以把快照理解为会话在某一时间点的“冻结”版本，或者在同一会话中尝试不同编辑与混音思路的起点。"
 
 #: ../../../docs/source/working-with-sessions/snapshots.md:8
 msgid ""
 "For example, creating a snapshot before changing the entire arrangement of a"
 " piece, or drastically altering the signal processing provides a reference "
 "to come back to, should that not work out."
-msgstr ""
+msgstr "例如，在对整首作品进行大幅重新编排或彻底调整信号处理之前创建一个快照，就能在结果不理想时随时退回参考。"
 
 #: ../../../docs/source/working-with-sessions/snapshots.md:12
 #, python-brace-format
@@ -48,15 +49,16 @@ msgid ""
 ".menu} menus. A small dialog will appear, allowing to enter a name for the "
 "snapshot. The default name is based on the current date and time."
 msgstr ""
+"使用 [Session \\> Snapshot]{.kbd .menu} 下的任一菜单项即可创建快照。随后会出现一个小对话框供输入快照名称，默认名称基于当前日期和时间。"
 
 #: ../../../docs/source/working-with-sessions/snapshots.md:16
 msgid "The difference between the two snapshot menus is:"
-msgstr ""
+msgstr "两个快照菜单的区别在于："
 
 #: ../../../docs/source/working-with-sessions/snapshots.md:18
 #, python-brace-format
 msgid "[Snapshot (& keep working on current version)\\...]{.kbd .menu}"
-msgstr ""
+msgstr "[Snapshot (& keep working on current version)\\...]{.kbd .menu}"
 
 #: ../../../docs/source/working-with-sessions/snapshots.md:18
 #, python-brace-format
@@ -65,11 +67,12 @@ msgid ""
 "any subsequent [Session \\> Save]{.kbd .menu} will overwrite the original "
 "session, and the snapshot will remain unchanged."
 msgstr ""
+"保存会话快照，但保持当前会话处于活动状态；也就是说，后续的 [Session \\> Save]{.kbd .menu} 会覆盖原会话，而快照保持不变。"
 
 #: ../../../docs/source/working-with-sessions/snapshots.md:18
 #, python-brace-format
 msgid "[Snapshot (& switch to new version)\\...]{.kbd .menu}"
-msgstr ""
+msgstr "[Snapshot (& switch to new version)\\...]{.kbd .menu}"
 
 #: ../../../docs/source/working-with-sessions/snapshots.md:18
 #, python-brace-format
@@ -78,21 +81,22 @@ msgid ""
 "active session, i.e. any subsequent [Session \\> Save]{.kbd .menu} will "
 "overwrite the snapshot, and the original session will remain unchanged."
 msgstr ""
+"保存会话快照，并切换为以该快照作为当前活动会话；也就是说，后续的 [Session \\> Save]{.kbd .menu} 会覆盖该快照，而原会话保持不变。"
 
 #: ../../../docs/source/working-with-sessions/snapshots.md:23
 msgid "Any number of snapshots can be created."
-msgstr ""
+msgstr "可以创建任意数量的快照。"
 
 #: ../../../docs/source/working-with-sessions/snapshots.md:25
 msgid ""
 "Creating a snapshot does **not** modify the session, nor does it save the "
 "session. Instead, it saves an alternate version of the session, within the "
 "session folder. The snapshot shares all data present in the session."
-msgstr ""
+msgstr "创建快照**不会**修改当前会话，也不会保存当前会话。它只是在会话文件夹内另存一份会话的备选版本，并共享会话中的全部数据。"
 
 #: ../../../docs/source/working-with-sessions/snapshots.md:30
 msgid "Switching to a Snapshot"
-msgstr ""
+msgstr "切换到快照"
 
 #: ../../../docs/source/working-with-sessions/snapshots.md:32
 msgid ""
@@ -101,10 +105,11 @@ msgid ""
 "snapshot. Ardour will switch to the snapshot, and, if there are unsaved "
 "changes in the current session, offer to save them."
 msgstr ""
+"要切换到现有快照，请在[快照列表](@@the-snapshot-list)中单击目标快照的名称。Ardour 会切换到该快照；如果当前会话有未保存的更改，会提示是否保存。"
 
 #: ../../../docs/source/working-with-sessions/snapshots.md:37
 msgid "Starting Ardour With a Snapshot"
-msgstr ""
+msgstr "使用快照启动 Ardour"
 
 #: ../../../docs/source/working-with-sessions/snapshots.md:39
 msgid ""
@@ -115,3 +120,4 @@ msgid ""
 "Clicking on it shows the list, and then clicking on the name of the snapshot"
 " loads it."
 msgstr ""
+"由于快照本质上就是存放在会话文件夹内的另一个会话文件，因此可以在载入现有会话时直接选择该“版本”。在“Open Session”对话框的浏览器中，包含多个会话文件（即存在快照）的会话旁会显示一个展开箭头。点击箭头即可看到快照列表，再点击快照名称即可载入。"

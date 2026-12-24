@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,31 +21,31 @@ msgstr ""
 
 #: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:1
 msgid "Mixing Linear and Non-Linear Workflows"
-msgstr ""
+msgstr "混合使用线性与非线性工作流"
 
 #: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:2
 msgid ""
 "It\\'s possible to combine the linear workflow, i.e. working with regions on"
 " the timeline, and the non-linear workflow, i.e. launching clips from "
 "trigger slots."
-msgstr ""
+msgstr "可以将线性工作流（即在时间线上使用区域）与非线性工作流（即从触发槽位启动剪辑）结合使用。"
 
 #: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:6
 msgid "The general steps to do so are:"
-msgstr ""
+msgstr "一般步骤如下："
 
 #: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:8
 msgid ""
 "Setting up the trigger slots grid: loading clips into slots and grouping "
 "them into cues."
-msgstr ""
+msgstr "设置触发槽位网格：将剪辑载入槽位并将它们编入乐段。"
 
 #: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:10
 msgid ""
 "Setting up follow actions to make transitions from one cue to another, "
 "although in some cases this would be fairly optional as it is possible to "
 "trigger specific cues from the timeline."
-msgstr ""
+msgstr "设置后续动作以实现乐段之间的过渡；不过在某些情况下这一步是可选的，因为也可以从时间线触发指定乐段。"
 
 #: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:13
 #, python-brace-format
@@ -56,14 +55,15 @@ msgid ""
 "marker](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-"
 "marker-add.png){style=\"width:50%;\"}"
 msgstr ""
+"在标尺上需要开始播放循环剪辑的位置添加乐段标记。这会启动整个乐段（孤立槽位除外）。![添加乐段标记](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-marker-add.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:13
 msgid "Adding a cuemarker"
-msgstr ""
+msgstr "添加乐段标记"
 
 #: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:17
 msgid "Adding the \\\"Stop all cues\\\" marker where all cues should stop playing."
-msgstr ""
+msgstr "在所有乐段应停止播放的位置添加 \\\"Stop all cues\\\" 标记。"
 
 #: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:20
 msgid ""
@@ -71,6 +71,7 @@ msgid ""
 "then all cues are stopped at bar 11. After that, cue C is triggered on bar "
 "15, then cue D on bar 19, then all cues are stopped at bar 23."
 msgstr ""
+"在下面的示例中，乐段 A 在第 3 小节开始，接着乐段 B 在第 7 小节开始，然后在第 11 小节停止所有乐段。之后，乐段 C 在第 15 小节触发，乐段 D 在第 19 小节触发，最后在第 23 小节停止所有乐段。"
 
 #: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:24
 #, python-brace-format
@@ -79,17 +80,18 @@ msgid ""
 "markers](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-"
 "markers-ruler-example.png){style=\"width:75%;\"}"
 msgstr ""
+"![使用乐段标记](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-markers-ruler-example.png){style=\"width:75%;\"}"
 
 #: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:24
 msgid "Using Cuemarkers"
-msgstr ""
+msgstr "使用乐段标记"
 
 #: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:27
 msgid ""
 "Just like any other markers, cue markers can be repositioned. Moreover, "
 "right-clicking on an existing marker allows changing the cue that should be "
 "triggered."
-msgstr ""
+msgstr "与其他标记一样，乐段标记可以重新定位。此外，右键单击现有标记可以更改要触发的乐段。"
 
 #: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:31
 #, python-brace-format
@@ -98,19 +100,20 @@ msgid ""
 "cue](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-"
 "marker-change.png){style=\"width:50%;\"}"
 msgstr ""
+"![更改触发的乐段](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-marker-change.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:31
 msgid "Changing the triggeredcue"
-msgstr ""
+msgstr "更改触发的乐段"
 
 #: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:34
 msgid ""
 "The rest of the composition would be written the usual way, by adding "
 "consecutive audio and/or MIDI regions to the canvas."
-msgstr ""
+msgstr "作品的其余部分可按常规方式编写，即在画布中添加连续的音频和/或 MIDI 区域。"
 
 #: ../../../docs/source/cue/mixing-linear-nonlinear-workflows.md:37
 msgid ""
 "A session that is set up in such a way can be exported just like any other, "
 "into a single audio file or through stem exporting."
-msgstr ""
+msgstr "以这种方式设置的会话可像其他会话一样导出为单个音频文件，或通过分轨导出。"

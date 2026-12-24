@@ -22,11 +22,11 @@ msgstr ""
 
 #: ../../../docs/source/editing-and-arranging/edit-midi/note-selection.md:1
 msgid "Note Selection"
-msgstr ""
+msgstr "音符选择"
 
 #: ../../../docs/source/editing-and-arranging/edit-midi/note-selection.md:2
 msgid "Navigating/Selecting notes with the keyboard"
-msgstr ""
+msgstr "使用键盘浏览/选择音符"
 
 #: ../../../docs/source/editing-and-arranging/edit-midi/note-selection.md:4
 #, python-brace-format
@@ -35,10 +35,11 @@ msgid ""
 "selects the previous note. Holding down the []{.kbd .mod3} key as well "
 "prevents previously visited notes from being deselected."
 msgstr ""
+"[tab]{.kbd} 会选中 MIDI 区域中的下一个音符，[tab]{.kbd .mod1} 则会选中上一个音符。同时按住 []{.kbd .mod3} 键可以防止取消选择之前访问过的音符。"
 
 #: ../../../docs/source/editing-and-arranging/edit-midi/note-selection.md:8
 msgid "Selecting notes with the mouse"
-msgstr ""
+msgstr "使用鼠标选择音符"
 
 #: ../../../docs/source/editing-and-arranging/edit-midi/note-selection.md:10
 #, python-brace-format
@@ -52,6 +53,7 @@ msgid ""
 "rectangle; holding down the []{.kbd .mod3n} key will prevent any previously "
 "selected notes from being deselected."
 msgstr ""
+"在[内部编辑模式](@@toolbox)下，单击任意音符即可选中它。选中一个音符后，对另一个音符执行 [left]{.kbd .mouse .mod3} 单击即可选中这两个音符之间的所有音符。通过 [left]{.kbd .mouse .mod1} 单击可将音符添加到选择中或从选择中移除。在音符外单击并拖动会[框选]{.dfn}矩形区域内的所有音符；按住 []{.kbd .mod3n} 键可保留先前已选中的音符。"
 
 #: ../../../docs/source/editing-and-arranging/edit-midi/note-selection.md:19
 #, python-brace-format
@@ -63,10 +65,11 @@ msgid ""
 "that note, clearing the previous selection. Scroomer selections work on all "
 "MIDI regions of a track at once."
 msgstr ""
+"在任意模式下，对 Scroomer（音轨的钢琴键盘头，详见 [MIDI 音轨控件](@@midi-track-controls)）上的某个音符执行 [left]{.kbd .mod3 .mouse} 单击，会将该音高的所有音符添加到当前选择；而执行 [middle]{.kbd .mouse} 单击则会清除先前选择，仅选中/取消选中该音高的所有音符。Scroomer 选择会同时作用于该音轨上的所有 MIDI 区域。"
 
 #: ../../../docs/source/editing-and-arranging/edit-midi/note-selection.md:27
 msgid "Listening to Selected Notes"
-msgstr ""
+msgstr "试听所选音符"
 
 #: ../../../docs/source/editing-and-arranging/edit-midi/note-selection.md:29
 #, python-brace-format
@@ -77,3 +80,4 @@ msgid ""
 "appropriate device or synthesizer attached to the track, these should be "
 "audible."
 msgstr ""
+"如果启用了 [Edit \\> Preferences \\> MIDI \\> Sound MIDI notes as they are selected]{.kbd .menu}，Ardour 会在选中音符时通过该音轨发送一对 NoteOn/NoteOff 消息。只要该音轨连接了合适的设备或合成器，就能听到相应音高。"

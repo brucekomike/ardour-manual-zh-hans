@@ -22,11 +22,11 @@ msgstr ""
 
 #: ../../../docs/source/appendix/files-and-directories.md:1
 msgid "Files and Directories Ardour Knows About"
-msgstr ""
+msgstr "Ardour 涉及的文件与目录"
 
 #: ../../../docs/source/appendix/files-and-directories.md:2
 msgid "Configuration Directory"
-msgstr ""
+msgstr "配置目录"
 
 #: ../../../docs/source/appendix/files-and-directories.md:4
 msgid ""
@@ -37,17 +37,19 @@ msgid ""
 "made in the GUI as well as being a place the user can add control surface "
 "device files, scripts etc."
 msgstr ""
+"Ardour 将配置文件存放在两个位置：系统配置目录和用户配置目录。系统配置目录用于存放安装时的默认配置文件；用户配置目录用于存放用户在 GUI 中做出"
+"的配置更改，同时也是用户添加控制面设备文件、脚本等的位置。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:11
 msgid ""
 "Ardour tries to use standard places for these directories for the platform "
 "it is running on."
-msgstr ""
+msgstr "Ardour 会尽量在所运行的平台上使用标准目录位置。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:14
 #: ../../../docs/source/appendix/files-and-directories.md:61
 msgid "Linux"
-msgstr ""
+msgstr "Linux"
 
 #: ../../../docs/source/appendix/files-and-directories.md:16
 #, python-brace-format
@@ -63,15 +65,19 @@ msgid ""
 "major version number. For example, `ardour5` where the Ardour version is "
 "5.6."
 msgstr ""
+"用户配置目录位于用户主目录内。Linux 系统的主目录通常为 `/home/$USER/`，也可通过 `$HOME` 或 `~` 获取。常见位置是 `$"
+"HOME/.config/ardour*/`，其中 `*` 表示主版本号。不过，系统也可能通过 `$XDG_CONFIG_HOME` 环境变量将其设为其"
+"他位置。如果找不到 `$HOME/.config/`，可运行 `echo ${XDG_CONFIG_HOME}` 查看发行版使用的位置。无论哪种情况，A"
+"rdour 都会在该路径后附加 `ardour*` 目录（`*` 为主版本号），例如 Ardour 5.6 对应 `ardour5`。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:27
 msgid "In Linux, all path names are lowercase and case-sensitive."
-msgstr ""
+msgstr "在 Linux 中，所有路径名均为小写且区分大小写。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:29
 #: ../../../docs/source/appendix/files-and-directories.md:94
 msgid "macOS"
-msgstr ""
+msgstr "macOS"
 
 #: ../../../docs/source/appendix/files-and-directories.md:31
 msgid ""
@@ -79,11 +85,13 @@ msgid ""
 "`$HOME/Library/Preferences/Ardour*/` where `*` is the major version number. "
 "For example, `Ardour5` where the Ardour version is 5.6."
 msgstr ""
+"macOS 上的用户配置目录为 `$HOME/Library/Preferences/Ardour*/`，其中 `*` 为主版本号，例如 Ardour "
+"5.6 对应 `Ardour5`。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:35
 #: ../../../docs/source/appendix/files-and-directories.md:107
 msgid "Windows"
-msgstr ""
+msgstr "Windows"
 
 #: ../../../docs/source/appendix/files-and-directories.md:37
 msgid ""
@@ -93,6 +101,8 @@ msgid ""
 "GUI in preferences. However, there are devices that may need a custom file "
 "and that would be in the users configuration directory."
 msgstr ""
+"Windows 用户通常不需要手动编辑配置文件，一般通过 GUI 工具修改配置选项。Ardour 的绝大多数配置都在首选项 GUI 中管理。不过，某些设"
+"备可能需要自定义文件，这类文件会放在用户配置目录中。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:43
 #, python-format
@@ -102,6 +112,8 @@ msgid ""
 " Ardour version is 5.6. The official path would look like: "
 "`%localappdata%\\Ardour5\\` Windows expands `%localappdata%` to a real path."
 msgstr ""
+"Ardour 会向系统请求该目录，并在路径后附加 `Ardour*`（`*` 为主版本号），例如 Ardour 5.6 对应 `Ardour5`。正式路"
+"径形如 `%localappdata%\\Ardour5\\`，Windows 会将 `%localappdata%` 展开为实际路径。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:49
 msgid ""
@@ -109,32 +121,33 @@ msgid ""
 "`C:\\<User>\\AppData\\Local\\Ardour5\\` The user in the path would be the "
 "user\\'s account name."
 msgstr ""
+"Windows 10 中的配置路径示例：`C:\\<User>\\AppData\\Local\\Ardour5\\`，其中 `<User>` 为用户账户名。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:53
 msgid ""
 "The above is only an example and may not even be true for all installations "
 "of Windows 10."
-msgstr ""
+msgstr "以上仅为示例，并非适用于所有 Windows 10 安装环境。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:56
 msgid "Plugins"
-msgstr ""
+msgstr "插件"
 
 #: ../../../docs/source/appendix/files-and-directories.md:58
 msgid ""
 "Plugins will be installed in various places, some by standard and some by "
 "developer whim. Some are installed incorrectly by distro policy."
-msgstr ""
+msgstr "插件可能安装在各种位置，有的遵循标准，有的由开发者自行决定，还有的可能被发行版策略错误放置。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:63
 msgid ""
 "On Linux, there are 4 kinds of plugins Ardour can use: LADSPA, LV2 (LADSPA "
 "version 2), VST2, and VST3."
-msgstr ""
+msgstr "在 Linux 上，Ardour 可以使用 4 种插件：LADSPA、LV2（LADSPA 第 2 版）、VST2 和 VST3。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:66
 msgid "LADSPA"
-msgstr ""
+msgstr "LADSPA"
 
 #: ../../../docs/source/appendix/files-and-directories.md:68
 msgid ""
@@ -145,11 +158,14 @@ msgid ""
 "find that by default. The user can either add a link from this actual "
 "directory to the standard directory or add this path to LADSPA_PATH."
 msgstr ""
+"LADSPA 插件应位于 `/usr/lib/ladspa/`、`/usr/local/lib/ladspa/` 或 `LADSPA_PATH` 环境变"
+"量指定的目录中。发行版打包者最常见的错误是使用类似 `/usr/lib/$ARCH/ladspa/` 的路径，导致 Ardour 默认找不到它们。用户可"
+"以将实际目录链接到标准目录，或将该路径添加到 `LADSPA_PATH`。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:76
 #: ../../../docs/source/appendix/files-and-directories.md:121
 msgid "LV2"
-msgstr ""
+msgstr "LV2"
 
 #: ../../../docs/source/appendix/files-and-directories.md:78
 msgid ""
@@ -161,10 +177,13 @@ msgid ""
 "from this actual directory to the standard directory or add this path to "
 "LV2_PATH."
 msgstr ""
+"LV2 插件应位于 `/usr/lib/lv2/`、`/usr/local/lib/lv2/` 或 `LV2_PATH` 环境变量指定的目录中。发行版打"
+"包者最常见的错误是使用类似 `/usr/lib/$ARCH/lv2/`、`/usr/lib64/lv2` 或 `/usr/local/lib64/lv2"
+"` 的路径，导致 Ardour 默认找不到它们。用户可以将实际目录链接到标准目录，或将该路径添加到 `LV2_PATH`。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:86
 msgid "Linux VST or lxvst"
-msgstr ""
+msgstr "Linux VST 或 lxvst"
 
 #: ../../../docs/source/appendix/files-and-directories.md:88
 msgid ""
@@ -174,6 +193,9 @@ msgid ""
 "about anywhere. Therefore Ardour allows the user to set extra VST paths in "
 "the preferences GUI under Plugins\\>VST."
 msgstr ""
+"它们通常安装在 `/usr/lib/lxvst`、`/usr/local/lib/lxvst` 或 `LXVST_PATH` 环境变量指定的目录中。不过"
+"这并非强制标准，VST 插件开发者可能会把插件安装到任意位置。因此，Ardour 允许用户在首选项 GUI 的 Plugins\\>VST 下添加额外的 "
+"VST 路径。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:96
 msgid ""
@@ -187,6 +209,11 @@ msgid ""
 " OSX. I am not sure if these have a standard place to be, but as with other "
 "VSTs the search path can be edited at Plugins\\>VST."
 msgstr ""
+"在 Mac 上，插件通常应安装在正确位置。Ardour 使用系统工具扫描 AU 插件，而 LV2 插件应位于以下目录：`$HOME/Library/Au"
+"dio/Plug-Ins/LV2/`、`/Library/Audio/Plug-Ins/LV2/`、`/usr/local/lib/lv2/`、`/us"
+"r/lib/lv2/`。如果 AU 或 LV2 插件未在 Mac 上显示，通常是插件本身开发有问题，在其他宿主中也无法使用。Ardour 5.6 及以上"
+"版本支持原生 VST 插件（即面向 macOS 构建的 VST 插件），我不确定它们是否有统一的标准目录，但与其他 VST 一样，可在 Plugins\\"
+">VST 中编辑搜索路径。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:109
 msgid ""
@@ -196,10 +223,12 @@ msgid ""
 "to be cross platform and therefore allow the same Ardour project to be "
 "worked on in Windows, OSX and Linux."
 msgstr ""
+"Windows 上最常见的插件是 VST，不过也支持 LADSPA 和 LV2 插件。事实上，Ardour 的内置插件就是 LV2 格式。LV2 插件最"
+"大的优势在于最容易实现跨平台，从而允许同一个 Ardour 工程在 Windows、macOS 和 Linux 之间通用。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:115
 msgid "VST"
-msgstr ""
+msgstr "VST"
 
 #: ../../../docs/source/appendix/files-and-directories.md:117
 msgid ""
@@ -207,6 +236,8 @@ msgid ""
 "reside. Ardour Preferences\\>Plugins\\>VST allows setting the VST path from "
 "the GUI."
 msgstr ""
+"与其他平台一样，Windows 上的 VST 没有标准安装位置。可在 Ardour 的 Preferences\\>Plugins\\>VST 中通过 GU"
+"I 设置 VST 路径。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:123
 msgid ""
@@ -215,10 +246,13 @@ msgid ""
 "`C:\\<User>\\AppData\\Roaming\\LV2\\` or `C:\\Program Files\\Common "
 "Files\\LV2\\`)."
 msgstr ""
+"Windows 上 LV2 的标准路径是 `%APPDATA%/LV2/` 或 `%COMMONPROGRAMFILES%/LV2/`（Windows "
+"10 上为 `C:\\<User>\\AppData\\Roaming\\LV2\\` 或 `C:\\Program Files\\Common Files\\LV2\\"
+"`）。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:128
 msgid "Project Directory"
-msgstr ""
+msgstr "工程目录"
 
 #: ../../../docs/source/appendix/files-and-directories.md:130
 msgid ""
@@ -226,12 +260,12 @@ msgid ""
 " is chosen when creating a project. In most cases the user does not need to "
 "know about the files inside of the project directory. However there are a "
 "few sub-directories worth noting."
-msgstr ""
+msgstr "Ardour 会将工程目录放在用户指定的位置，该目录在创建工程时选定。大多数情况下用户无需了解工程目录内的具体文件，但有几个子目录值得注意。"
 
 #: ../../../docs/source/appendix/files-and-directories.md:135
 msgid "export"
-msgstr ""
+msgstr "export"
 
 #: ../../../docs/source/appendix/files-and-directories.md:137
 msgid "This is the sub-directory where exported files end up."
-msgstr ""
+msgstr "导出的文件存放在此子目录中。"

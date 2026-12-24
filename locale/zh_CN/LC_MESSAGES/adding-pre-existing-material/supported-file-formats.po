@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/adding-pre-existing-material/supported-file-formats.md:1
 msgid "Supported File Formats"
-msgstr ""
+msgstr "支持的文件格式"
 
 #: ../../../docs/source/adding-pre-existing-material/supported-file-formats.md:2
 msgid ""
@@ -30,6 +30,7 @@ msgid ""
 "Ogg/Vorbis, Ogg/Opus, AIFF, AIFC, CAF, W64 and BWF, with all typical sample "
 "formats (8-, 16-, 24-, 32-bit integer, floating point, and more)."
 msgstr ""
+"Ardour 支持所有常见音频文件格式，包括 WAV、FLAC、Ogg/Vorbis、Ogg/Opus、AIFF、AIFC、CAF、W64 和 BWF，并支持所有常见采样格式（8、16、24、32 位整数、浮点数等）。"
 
 #: ../../../docs/source/adding-pre-existing-material/supported-file-formats.md:6
 #, python-brace-format
@@ -39,12 +40,14 @@ msgid ""
 "[libsndfile]{.dfn}, an excellent and widely used software library by "
 "Australian programmer Erik de Castro Lopo."
 msgstr ""
+"Ardour 支持的音频文件格式列表非常长。大多数格式的支持基于 [libsndfile]{.dfn}，这是由澳大利亚程序员 Erik de Castro Lopo 开发的出色且广泛使用的软件库。"
 
 #: ../../../docs/source/adding-pre-existing-material/supported-file-formats.md:11
 msgid ""
 "A full list of libsndfile\\'s supported formats is available on the "
 "[libsndfile website](http://www.mega-nerd.com/libsndfile/#Features)."
 msgstr ""
+"libsndfile 支持格式的完整列表请参阅 [libsndfile 网站](http://www.mega-nerd.com/libsndfile/#Features)。"
 
 #: ../../../docs/source/adding-pre-existing-material/supported-file-formats.md:14
 msgid ""
@@ -52,7 +55,8 @@ msgid ""
 "not recommend importing these for any serious work, but the option is "
 "available if you are forced to use such files."
 msgstr ""
+"此外，Ardour 也支持有损压缩的 MP3 格式文件。我们不建议在任何严肃工作中使用 MP3，但如果不得不使用此类文件，Ardour 提供了相应支持。"
 
 #: ../../../docs/source/adding-pre-existing-material/supported-file-formats.md:18
 msgid "For MIDI import, Ardour will read any Standard MIDI Format (SMF) file."
-msgstr ""
+msgstr "对于 MIDI 导入，Ardour 可以读取任意标准 MIDI 格式（SMF）文件。"

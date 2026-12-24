@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:1
 msgid "The Track and Bus Group List"
-msgstr ""
+msgstr "音轨与总线编组列表"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:2
 msgid ""
@@ -30,125 +29,125 @@ msgid ""
 "groups allow related tracks to share various properties (such as mute or "
 "record enable state). For full details, see the section called [Track and "
 "Bus Groups](@@track-and-bus-groups)."
-msgstr ""
+msgstr "此面板用于管理会话中存在的音轨/总线编组。编组可让相关音轨共享多种属性（如静音或预备录音状态）。完整详情请参阅[音轨与总线编组](@@track-and-bus-groups)章节。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:7
 msgid "Columns"
-msgstr ""
+msgstr "列"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:8
 #, python-brace-format
 msgid "{#track-and-bus-group-list-columns}"
-msgstr ""
+msgstr "{#track-and-bus-group-list-columns}"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:10
 msgid "The columns in this list are as follows:"
-msgstr ""
+msgstr "该列表包含以下列："
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "Col"
-msgstr ""
+msgstr "Col"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "the colour that the group uses for its tab in the editor."
-msgstr ""
+msgstr "编组在编辑器标签上使用的颜色。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "Name"
-msgstr ""
+msgstr "Name"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "the group name."
-msgstr ""
+msgstr "编组名称。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "V"
-msgstr ""
+msgstr "V"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "whether the tracks and busses in the group are visible."
-msgstr ""
+msgstr "编组内的音轨和总线是否可见。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "On"
-msgstr ""
+msgstr "On"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "whether the group is enabled."
-msgstr ""
+msgstr "编组是否已启用。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "G"
-msgstr ""
+msgstr "G"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "ticked if the constituents of the group are sharing gain settings."
-msgstr ""
+msgstr "勾选表示编组成员共享增益设置。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "Rel"
-msgstr ""
+msgstr "Rel"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "ticked if shared gains are relative."
-msgstr ""
+msgstr "勾选表示共享增益为相对模式。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "M"
-msgstr ""
+msgstr "M"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "ticked if the constituents share mute status."
-msgstr ""
+msgstr "勾选表示成员共享静音状态。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "S"
-msgstr ""
+msgstr "S"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "ticked if the constituents share solo status."
-msgstr ""
+msgstr "勾选表示成员共享独奏状态。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "Rec"
-msgstr ""
+msgstr "Rec"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "ticked if the constituents share record-enable status."
-msgstr ""
+msgstr "勾选表示成员共享预备录音状态。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "Mon"
-msgstr ""
+msgstr "Mon"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "whether the constituents share monitor settings."
-msgstr ""
+msgstr "成员是否共享监听设置。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "Sel"
-msgstr ""
+msgstr "Sel"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "whether the constituents are selected together."
-msgstr ""
+msgstr "成员是否同步选中。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "A"
-msgstr ""
+msgstr "A"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:12
 msgid "whether the constituents share active status."
-msgstr ""
+msgstr "成员是否共享活动状态。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:27
 msgid "Buttons"
-msgstr ""
+msgstr "按钮"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:28
 #, python-brace-format
 msgid "{#track-and-bus-group-list-buttons}"
-msgstr ""
+msgstr "{#track-and-bus-group-list-buttons}"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:30
 #, python-brace-format
@@ -156,166 +155,166 @@ msgid ""
 "The [+]{.kbd .menu} button under the list allows the creation of an (empty) "
 "group, while the [−]{.kbd .menu} button deletes the selected group (but not "
 "the tracks in this group)."
-msgstr ""
+msgstr "列表下方的 [+]{.kbd .menu} 按钮用于创建（空）编组，[−]{.kbd .menu} 按钮用于删除所选编组（但不会删除组内的音轨）。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:34
 msgid "Right-click menu"
-msgstr ""
+msgstr "右键菜单"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:35
 #, python-brace-format
 msgid "{#track-and-bus-group-list-right-click-menu}"
-msgstr ""
+msgstr "{#track-and-bus-group-list-right-click-menu}"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:37
 #, python-brace-format
 msgid ""
 "The context menu, reached by [right]{.kbd .mouse}-clicking a group, allows "
 "for multiple mixing actions:"
-msgstr ""
+msgstr "在编组上[right]{.kbd .mouse}击打开的上下文菜单提供多项混音操作："
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:42
 msgid "Create New Group From..."
-msgstr ""
+msgstr "Create New Group From..."
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:42
 msgid "Creates a new group based on some track properties. The choice is:"
-msgstr ""
+msgstr "根据特定音轨属性创建新编组。可选："
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:45
 #, python-brace-format
 msgid "[Selection...]{.kbd .menu} to create a group of all selected tracks"
-msgstr ""
+msgstr "[Selection...]{.kbd .menu}：为所有已选音轨创建编组"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:48
 #, python-brace-format
 msgid ""
 "[Record Enabled...]{.kbd .menu} to create a group of all the tracks that are"
 " record enabled"
-msgstr ""
+msgstr "[Record Enabled...]{.kbd .menu}：为所有已预备录音的音轨创建编组"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:51
 #, python-brace-format
 msgid "[Soloed...]{.kbd .menu} to create a group of all the soloed tracks"
-msgstr ""
+msgstr "[Soloed...]{.kbd .menu}：为所有已独奏的音轨创建编组"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:55
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:86
 msgid "Create New Group with Master From..."
-msgstr ""
+msgstr "Create New Group with Master From..."
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:55
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:86
 msgid ""
 "Acts exactly as the previous choice, but also creates a Control Master tied "
 "to these tracks."
-msgstr ""
+msgstr "与上一项操作相同，但同时创建一个关联到这些音轨的控制主控（Control Master）。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:60
 msgid "Assign Selection to Control Master..."
-msgstr ""
+msgstr "Assign Selection to Control Master..."
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:60
 msgid ""
 "Allows to link all the selected tracks to a chosen Control Master, whether "
 "or not they belong to a group."
-msgstr ""
+msgstr "将所有已选音轨链接到选定的控制主控，无论它们是否属于某个编组。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:65
 msgid "Assign Record Enabled to Control Master..."
-msgstr ""
+msgstr "Assign Record Enabled to Control Master..."
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:65
 msgid "Allows to link all the record armed tracks to a chosen Control Master."
-msgstr ""
+msgstr "将所有已预备录音的音轨链接到选定的控制主控。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:69
 msgid "Assign Soloed to Control Master..."
-msgstr ""
+msgstr "Assign Soloed to Control Master..."
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:69
 msgid "Allows to link all the soloed tracks to a chosen Control Master."
-msgstr ""
+msgstr "将所有已独奏的音轨链接到选定的控制主控。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:73
 msgid "Enable All Groups"
-msgstr ""
+msgstr "Enable All Groups"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:73
 msgid ""
 "Enable all the groups, i.e. their selected properties are synchronized."
-msgstr ""
+msgstr "启用所有编组，即同步其所选属性。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:77
 msgid "Disable All Groups"
-msgstr ""
+msgstr "Disable All Groups"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:77
 msgid ""
 "Disable all the groups, i.e. changing a property in a track won\\'t affect "
 "the others."
-msgstr ""
+msgstr "禁用所有编组，即修改某条音轨的属性不会影响其他音轨。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:83
 #, python-brace-format
 msgid ""
 "When a group is selected, [right]{.kbd .mouse} clicking it adds the "
 "following menu entries:"
-msgstr ""
+msgstr "选中某个编组后，[right]{.kbd .mouse}击它会增加以下菜单项："
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:86
 msgid "Edit Group..."
-msgstr ""
+msgstr "Edit Group..."
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:86
 #, python-brace-format
 msgid ""
 "Shows the [Track/bus Group]{.kbd .menu} [window](@@the-track-and-bus-group-"
 "list)."
-msgstr ""
+msgstr "显示 [Track/bus Group]{.kbd .menu} [窗口](@@the-track-and-bus-group-list)。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
 msgid "Collect Group"
-msgstr ""
+msgstr "Collect Group"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
 msgid ""
 "Rearranges the tracks/busses order to visually group together the tracks "
 "belonging to the same group."
-msgstr ""
+msgstr "重新排列音轨/总线顺序，将属于同一编组的音轨在视觉上聚拢在一起。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
 msgid "Remove Group"
-msgstr ""
+msgstr "Remove Group"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
 msgid "Deletes the group (but not the tracks/busses belonging to this group)."
-msgstr ""
+msgstr "删除该编组（但不会删除属于该编组的音轨/总线）。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
 msgid "Assign Group to Control Master..."
-msgstr ""
+msgstr "Assign Group to Control Master..."
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
 msgid "Allows to link all the tracks in the group to a chosen VCA."
-msgstr ""
+msgstr "将该编组中的所有音轨链接到选定的 VCA。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
 msgid "Add/Remove Subgroup Bus"
-msgstr ""
+msgstr "Add/Remove Subgroup Bus"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
 msgid ""
 "Creates/removes a new bus connected to the Master, and send the output of "
 "all the tracks in the group to this new bus."
-msgstr ""
+msgstr "创建/移除一条连接到主总线的新子编组总线，并将编组中所有音轨的输出发送至此新总线。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
 msgid "Add New Aux Bus (pre/post-fader)"
-msgstr ""
+msgstr "Add New Aux Bus (pre/post-fader)"
 
 #: ../../../docs/source/ardours-interface/editor-lists/track-and-bus-group-list.md:89
 msgid ""
 "Creates a new bus connected to the Master, and create [Aux Sends](@@aux-"
 "sends) (pre or post-fader) in all the tracks in the group to this new bus."
-msgstr ""
+msgstr "创建一条连接到主总线的新总线，并在编组中所有音轨上创建指向该新总线的 [Aux 发送](@@aux-sends)（推子前或推子后）。"

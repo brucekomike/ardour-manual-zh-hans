@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/rhythm-ferret.md:1
 msgid "Rhythm Ferret"
-msgstr ""
+msgstr "Rhythm Ferret"
 
 #: ../../../docs/source/rhythm-ferret.md:2
 msgid ""
@@ -30,10 +30,11 @@ msgid ""
 "window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/rhythm-"
 "ferret.png)"
 msgstr ""
+"![Rhythm Ferret 窗口](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/rhythm-ferret.png)"
 
 #: ../../../docs/source/rhythm-ferret.md:2
 msgid "The Rhythm Ferret window"
-msgstr ""
+msgstr "Rhythm Ferret 窗口"
 
 #: ../../../docs/source/rhythm-ferret.md:4
 msgid ""
@@ -42,16 +43,17 @@ msgid ""
 "time grid. It is especially useful for drum tracks, either to match a "
 "different tempo, or to adjust a slightly out of tempo performance."
 msgstr ""
+"Rhythm Ferret 是一个专用工具，用于加速将音频区域切分并对齐到指定时间网格这一通常繁琐的工作。它特别适合鼓音轨，无论是匹配不同速度还是修正略有抢拍/拖拍的演奏。"
 
 #: ../../../docs/source/rhythm-ferret.md:10
 msgid ""
 "It is not limited to this use though, as it supports both percussive and "
 "note type detection, and can be used on melodic material too."
-msgstr ""
+msgstr "不过它的用途不止于此：它同时支持打击乐和音符起始检测，因此也可用于旋律性素材。"
 
 #: ../../../docs/source/rhythm-ferret.md:13
 msgid "Accessing the Rhythm Ferret"
-msgstr ""
+msgstr "打开 Rhythm Ferret"
 
 #: ../../../docs/source/rhythm-ferret.md:15
 #, python-brace-format
@@ -60,36 +62,37 @@ msgid ""
 "any audio region, then [*Name_Of_The_Region* \\> Edit \\> Rhythm "
 "Ferret]{.kbd .menu}."
 msgstr ""
+"[右键]{.kbd .mouse}单击任意音频区域，然后选择 [*Name_Of_The_Region* \\> Edit \\> Rhythm Ferret]{.kbd .menu} 即可打开 Rhythm Ferret 窗口。"
 
 #: ../../../docs/source/rhythm-ferret.md:19
 msgid ""
 "Once the window is open, selecting any region will make it the focus of the "
 "Rhythm Ferret\\'s detection, hence allowing to process multiple regions "
 "sequentially without reopening the window each time."
-msgstr ""
+msgstr "窗口打开后，选中任意区域都会使其成为 Rhythm Ferret 的检测对象，因此可以连续处理多个区域而无需每次重新打开窗口。"
 
 #: ../../../docs/source/rhythm-ferret.md:23
 msgid "The window itself is made of:"
-msgstr ""
+msgstr "窗口本身包含："
 
 #: ../../../docs/source/rhythm-ferret.md:25
 msgid "a \\\"mode\\\" selection"
-msgstr ""
+msgstr "“模式”选择"
 
 #: ../../../docs/source/rhythm-ferret.md:26
 msgid "some parameters for this mode"
-msgstr ""
+msgstr "该模式对应的参数"
 
 #: ../../../docs/source/rhythm-ferret.md:27
 #, python-brace-format
 msgid ""
 "an operation selection, that for now only allows to [Split regions]{.kbd "
 ".menu}."
-msgstr ""
+msgstr "操作选择（目前仅支持 [Split regions]{.kbd .menu}）。"
 
 #: ../../../docs/source/rhythm-ferret.md:30
 msgid "The \\\"Mode\\\" selection"
-msgstr ""
+msgstr "“模式”选择"
 
 #: ../../../docs/source/rhythm-ferret.md:32
 msgid ""
@@ -97,34 +100,34 @@ msgid ""
 "notes, it is important to choose the best suited mode for the considered "
 "material, so that Ardour can perform the detection with the greatest "
 "accuracy :"
-msgstr ""
+msgstr "由于 Rhythm Ferret 既能检测打击乐敲击也能检测旋律音符，因此必须为当前素材选择最合适的模式，以获得最高检测精度："
 
 #: ../../../docs/source/rhythm-ferret.md:37
 #, python-brace-format
 msgid ""
 "[Percussive Onset]{.dfn} will detect the start of each hit based on the "
 "sudden change in energy (= volume) of the waveform"
-msgstr ""
+msgstr "[Percussive Onset]{.dfn} 根据波形能量（即音量）的突变来检测每次敲击的起点"
 
 #: ../../../docs/source/rhythm-ferret.md:39
 #, python-brace-format
 msgid ""
 "[Note Onset]{.dfn} will detect the start of each note based on the changes "
 "in the frequency domain."
-msgstr ""
+msgstr "[Note Onset]{.dfn} 根据频域变化来检测每个音符的起点。"
 
 #: ../../../docs/source/rhythm-ferret.md:42
 msgid "The Percussive Onset mode"
-msgstr ""
+msgstr "Percussive Onset 模式"
 
 #: ../../../docs/source/rhythm-ferret.md:44
 msgid "In this mode, only two parameters are active:"
-msgstr ""
+msgstr "此模式下只有两个参数生效："
 
 #: ../../../docs/source/rhythm-ferret.md:46
 #, python-brace-format
 msgid "[Sensitivity]{.dfn} (%)"
-msgstr ""
+msgstr "[Sensitivity]{.dfn} (%)"
 
 #: ../../../docs/source/rhythm-ferret.md:46
 msgid ""
@@ -132,19 +135,19 @@ msgid ""
 "order for an onset to be detected (at frames in which the detection function"
 " peaks). This roughly corresponds to how \\\"noisy\\\" a percussive sound "
 "must be in order to be detected."
-msgstr ""
+msgstr "采样中必须超过能量上升阈值的比例（在检测函数出现峰值的帧处），才能判定为一次起始。这大致对应打击乐声音需要有多“噪”才会被检测到。"
 
 #: ../../../docs/source/rhythm-ferret.md:46
 #, python-brace-format
 msgid "[Cut Pos Threshold]{.dfn} (dB)"
-msgstr ""
+msgstr "[Cut Pos Threshold]{.dfn} (dB)"
 
 #: ../../../docs/source/rhythm-ferret.md:46
 msgid ""
 "The rise in energy amongst a group of samples that is required for that to "
 "be counted toward the detection function\\'s count. This roughly corresponds"
 " to how \\\"loud\\\" a percussive sound must be in order to be detected."
-msgstr ""
+msgstr "一组采样中被计入检测函数计数所需的能量升幅。这大致对应打击乐声音需要有多“响”才会被检测到。"
 
 #: ../../../docs/source/rhythm-ferret.md:51
 #, python-brace-format
@@ -154,85 +157,86 @@ msgid ""
 "parameters by trial and error, and trying using the [Analyze]{.kbd .menu} "
 "button after each try."
 msgstr ""
+"由于这些参数高度依赖具体素材，并没有放之四海而皆准的配方；良好的峰值检测需要反复试调这两个参数，并在每次调整后单击 [Analyze]{.kbd .menu} 按钮查看结果。"
 
 #: ../../../docs/source/rhythm-ferret.md:56
 msgid ""
 "Vertical grey markers will appear on the selected region, showing where "
 "Ardour detects onsets as per the parameters. This markers can be manually "
 "adjusted, see below."
-msgstr ""
+msgstr "所选区域上会出现垂直灰色标记，显示 Ardour 根据参数检测到的起始位置。这些标记可以手动调整，详见下文。"
 
 #: ../../../docs/source/rhythm-ferret.md:60
 msgid "The Note Onset Mode"
-msgstr ""
+msgstr "Note Onset 模式"
 
 #: ../../../docs/source/rhythm-ferret.md:62
 msgid "In the Note Onset mode, more parameters are active:"
-msgstr ""
+msgstr "在 Note Onset 模式下，有更多参数生效："
 
 #: ../../../docs/source/rhythm-ferret.md:64
 #, python-brace-format
 msgid "[Detection function]{.dfn}"
-msgstr ""
+msgstr "[Detection function]{.dfn}"
 
 #: ../../../docs/source/rhythm-ferret.md:64
 msgid "The method used to detect note changes. More on this below."
-msgstr ""
+msgstr "用于检测音符变化的方法。详见下文。"
 
 #: ../../../docs/source/rhythm-ferret.md:64
 #, python-brace-format
 msgid "[Trigger gap (postproc)]{.dfn} (ms)"
-msgstr ""
+msgstr "[Trigger gap (postproc)]{.dfn} (ms)"
 
 #: ../../../docs/source/rhythm-ferret.md:64
 msgid ""
 "Set the minimum inter-onset interval, in milliseconds, i.e. the shortest "
 "interval between two consecutive onsets."
-msgstr ""
+msgstr "设置最小起始间隔（单位毫秒），即两个连续起始之间的最短时间间隔。"
 
 #: ../../../docs/source/rhythm-ferret.md:64
 #, python-brace-format
 msgid "[Peak threshold]{.dfn}"
-msgstr ""
+msgstr "[Peak threshold]{.dfn}"
 
 #: ../../../docs/source/rhythm-ferret.md:64
 msgid ""
 "Set the threshold value for the onset peak picking. Lower threshold values "
 "imply more onsets detected. Increasing this threshold should reduce the "
 "number of incorrect detections."
-msgstr ""
+msgstr "设置起始峰值拾取的阈值。阈值越低，检测到的起始越多；提高阈值可减少误检。"
 
 #: ../../../docs/source/rhythm-ferret.md:64
 #, python-brace-format
 msgid "[Silence threshold]{.dfn} (dB)"
-msgstr ""
+msgstr "[Silence threshold]{.dfn} (dB)"
 
 #: ../../../docs/source/rhythm-ferret.md:64
 msgid ""
 "Set the silence threshold, in dB, under which the onset will not be "
 "detected. A value of -20.0 would eliminate most onsets but the loudest ones."
 " A value of -90.0 would select all onsets."
-msgstr ""
+msgstr "设置静音阈值（单位 dB），低于该值的起始不会被检测到。-20.0 会过滤掉除最响亮起始外的大多数结果；-90.0 则会保留所有起始。"
 
 #: ../../../docs/source/rhythm-ferret.md:71
 msgid ""
 "The Detection function, used in Note Onset mode to choose the mathematical "
 "strategy used to detect the note changes, is user-selectable:"
-msgstr ""
+msgstr "Note Onset 模式下用于选择音符变化数学检测策略的 Detection function 可由用户选择："
 
 #: ../../../docs/source/rhythm-ferret.md:75
 #, python-brace-format
 msgid "[Energy based]{.dfn}"
-msgstr ""
+msgstr "[Energy based]{.dfn}"
 
 #: ../../../docs/source/rhythm-ferret.md:75
 msgid "This function calculates the local energy of the input spectral frame"
-msgstr ""
+msgstr "此函数计算输入频谱帧的局部能量"
 
 #: ../../../docs/source/rhythm-ferret.md:75
 #, python-brace-format
 msgid "[Spectral Difference]{.dfn}"
-msgstr ""
+msgstr "[Spectral Difference]{.dfn}"
 
 #: ../../../docs/source/rhythm-ferret.md:75
 msgid ""
@@ -240,11 +244,12 @@ msgid ""
 "Shingo Uchihashi\\'s \\\"The beat spectrum: a new approach to rhythm "
 "analysis\\\" (2001)"
 msgstr ""
+"基于 Jonathan Foote 和 Shingo Uchihashi 的《The beat spectrum: a new approach to rhythm analysis》（2001）的频谱差起始检测函数"
 
 #: ../../../docs/source/rhythm-ferret.md:75
 #, python-brace-format
 msgid "[High-Frequency Content]{.dfn}"
-msgstr ""
+msgstr "[High-Frequency Content]{.dfn}"
 
 #: ../../../docs/source/rhythm-ferret.md:75
 msgid ""
@@ -253,45 +258,47 @@ msgid ""
 "Based on Paul Masri\\'s \\\"Computer modeling of Sound for Transformation "
 "and Synthesis of Musical Signal\\\" (1996)"
 msgstr ""
+"此方法计算输入频谱帧的高频含量（HFC），对打击乐起始检测十分高效。基于 Paul Masri 的《Computer modeling of Sound for Transformation and Synthesis of Musical Signal》（1996）"
 
 #: ../../../docs/source/rhythm-ferret.md:75
 #, python-brace-format
 msgid "[Complex Domain]{.dfn}"
-msgstr ""
+msgstr "[Complex Domain]{.dfn}"
 
 #: ../../../docs/source/rhythm-ferret.md:75
 msgid ""
 "This function uses information both in frequency and in phase to determine "
 "changes in the spectral content that might correspond to musical onsets. It "
 "is best suited for complex signals such as polyphonic recordings."
-msgstr ""
+msgstr "此函数同时利用频率和相位信息来判断可能对应音乐起始的频谱变化，最适合复音录音等复杂信号。"
 
 #: ../../../docs/source/rhythm-ferret.md:75
 #, python-brace-format
 msgid "[Phase Deviation]{.dfn}"
-msgstr ""
+msgstr "[Phase Deviation]{.dfn}"
 
 #: ../../../docs/source/rhythm-ferret.md:75
 msgid ""
 "This function uses information both energy and in phase to determine musical"
 " onsets."
-msgstr ""
+msgstr "此函数同时利用能量和相位信息来判断音乐起始。"
 
 #: ../../../docs/source/rhythm-ferret.md:75
 #, python-brace-format
 msgid "[Kullback-Liebler]{.dfn}"
-msgstr ""
+msgstr "[Kullback-Liebler]{.dfn}"
 
 #: ../../../docs/source/rhythm-ferret.md:75
 msgid ""
 "Kulback-Liebler onset detection function based on Stephen Hainsworth and "
 "Malcolm Macleod\\'s \\\"Onset detection in music audio signals\\\" (2003)"
 msgstr ""
+"基于 Stephen Hainsworth 和 Malcolm Macleod 的《Onset detection in music audio signals》（2003）的 Kullback-Liebler 起始检测函数"
 
 #: ../../../docs/source/rhythm-ferret.md:75
 #, python-brace-format
 msgid "[Modified Kullback-Liebler]{.dfn}"
-msgstr ""
+msgstr "[Modified Kullback-Liebler]{.dfn}"
 
 #: ../../../docs/source/rhythm-ferret.md:75
 msgid ""
@@ -299,16 +306,17 @@ msgid ""
 " \\\"Automatic annotation of musical audio for interactive systems\\\" "
 "(2006)"
 msgstr ""
+"基于 Paul Brossier 的《Automatic annotation of musical audio for interactive systems》（2006）的改进型 Kullback-Liebler 起始检测函数"
 
 #: ../../../docs/source/rhythm-ferret.md:85
 msgid ""
 "Ardour defaults to Complex Domain, which usually gives good result for "
 "harmonic material."
-msgstr ""
+msgstr "Ardour 默认使用 Complex Domain，对谐波类素材通常效果良好。"
 
 #: ../../../docs/source/rhythm-ferret.md:88
 msgid "Manual adjustment"
-msgstr ""
+msgstr "手动调整"
 
 #: ../../../docs/source/rhythm-ferret.md:101
 #, python-brace-format
@@ -320,6 +328,7 @@ msgid ""
 "markers can be manually dragged with the [LEFT]{.kbd .mouse} mouse button to"
 " adjust their positions."
 msgstr ""
+"使用 Rhythm Ferret 通常是通过调整参数并单击 [Analyze]{.kbd .menu} 按钮来找到合适的切分位置。每次运行分析，Ardour 都会清除上次结果并按新参数在区域上生成灰色标记。可用鼠标[左键]{.kbd .mouse}手动拖动这些标记以调整位置。"
 
 #: ../../../docs/source/rhythm-ferret.md:108
 #, python-brace-format
@@ -329,6 +338,7 @@ msgid ""
 "operation. At the moment of writing, only the Split Region is available, "
 "which will split the region at the markers."
 msgstr ""
+"标记位置合适后，使用 Rhythm Ferret 窗口下方的第二个按钮 [Apply]{.kbd .menu} 应用操作。编写本文时仅提供 Split Region 操作，即在标记处拆分区域。"
 
 #: ../../../docs/source/rhythm-ferret.md:113
 #, python-brace-format
@@ -338,3 +348,4 @@ msgid ""
 "by selecting all the regions, and using the [right]{.kbd .mouse} click then "
 "[Selected Regions \\> Position \\> Snap position to grid]{.kbd .menu}."
 msgstr ""
+"之后可以手动对齐这些区域，或者选中全部区域，[右键]{.kbd .mouse}单击并选择 [Selected Regions \\> Position \\> Snap position to grid]{.kbd .menu}，将其同步点吸附到最近的网格（按当前生效的[网格设置](@@grid-controls)）。"

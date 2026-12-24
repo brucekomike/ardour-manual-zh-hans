@@ -22,18 +22,18 @@ msgstr ""
 
 #: ../../../docs/source/working-with-tracks/track-modes.md:1
 msgid "Track Modes"
-msgstr ""
+msgstr "音轨模式"
 
 #: ../../../docs/source/working-with-tracks/track-modes.md:2
 #, python-brace-format
 msgid ""
 "Audio tracks in Ardour have a [mode]{.dfn} which affects how they behave "
 "when recording:"
-msgstr ""
+msgstr "Ardour 中的音频音轨具有不同的[模式]{.dfn}，决定它们在录音时的行为："
 
 #: ../../../docs/source/working-with-tracks/track-modes.md:5
 msgid "Layered"
-msgstr ""
+msgstr "分层（Layered）"
 
 #: ../../../docs/source/working-with-tracks/track-modes.md:5
 #, python-brace-format
@@ -43,10 +43,11 @@ msgid ""
 "top of existing ones. This is the recommended mode for most workflows. When "
 "recording with the [layered mode]{.dfn}, Ardour only does input monitoring."
 msgstr ""
+"处于[分层模式]{.dfn}的音轨会进行非破坏性录音——新数据写入新文件，叠录时新区域会叠加在现有区域之上。这是大多数工作流的推荐模式。使用[分层模式]{.dfn}录音时，Ardour 仅执行输入监听。"
 
 #: ../../../docs/source/working-with-tracks/track-modes.md:5
 msgid "Non-Layered"
-msgstr ""
+msgstr "非分层（Non-Layered）"
 
 #: ../../../docs/source/working-with-tracks/track-modes.md:5
 #, python-brace-format
@@ -59,10 +60,11 @@ msgid ""
 "combination with [push/pull trimming](@@pushpull-trimming). When recording "
 "with the [non-layered mode]{.dfn}, Ardour only does input monitoring."
 msgstr ""
+"使用[非分层模式]{.dfn}的音轨同样是非破坏性录音——新数据写入新文件，但叠录时会裁剪现有区域以避免重叠。这不会破坏先前录制的音频数据，被裁剪的区域随时可以重新展开。非分层模式非常适合语音/对白素材，尤其是与[推拉裁剪](@@pushpull-trimming)配合使用时。使用[非分层模式]{.dfn}录音时，Ardour 仅执行输入监听。"
 
 #: ../../../docs/source/working-with-tracks/track-modes.md:8
 msgid "Sound on Sound"
-msgstr ""
+msgstr "声上声（Sound on Sound）"
 
 #: ../../../docs/source/working-with-tracks/track-modes.md:8
 #, python-brace-format
@@ -75,6 +77,7 @@ msgid ""
 "events on top of recorded live performance. When recording in the [sound-on-"
 "sound mode]{.dfn}, Ardour does cue monitoring."
 msgstr ""
+"使用[声上声模式]{.dfn}的音轨同样是非破坏性录音——新数据写入新文件，但叠录时新区域会以非不透明（透明）模式叠加在现有区域之上，这意味着录音结束后新旧内容会同时回放。这非常适合各种用例，例如在已录制的现场演奏之上叠加 MIDI 控制变化（CC）事件。在[声上声模式]{.dfn}下录音时，Ardour 会执行 cue 监听。"
 
 #: ../../../docs/source/working-with-tracks/track-modes.md:11
 msgid ""
@@ -83,13 +86,14 @@ msgid ""
 "layers, because in that case new regions with overdubs are created with "
 "disabled *Opaque* setting."
 msgstr ""
+"分层模式和非分层模式的录音结果在视觉上相同；但在声上声模式下，上层区域下方可以看到下层区域，因为此时新录制的叠录区域会以禁用 *Opaque*（不透明）设置的方式创建。"
 
 #: ../../../docs/source/working-with-tracks/track-modes.md:24
 msgid ""
 "To illustrate the difference, here is the screenshot of the same tracks, but"
 " this time --- in *Stacked* track mode (rather than *Overlaid* as on the "
 "screenshot above)."
-msgstr ""
+msgstr "为了直观展示差异，下面是同一组音轨在*堆叠*音轨模式（而非上图中的*叠加*模式）下的截图。"
 
 #: ../../../docs/source/working-with-tracks/track-modes.md:35
 msgid ""
@@ -98,10 +102,11 @@ msgid ""
 "matching part of the original content. And for the *Sound on Sound* mode, "
 "it\\'s a transparent region on top of the original content."
 msgstr ""
+"在*分层*模式下，叠录是位于原始内容之上的不透明区域；在*非分层*模式下，它会完全取代原始内容中的对应部分；而在*声上声*模式下，它是位于原始内容之上的透明区域。"
 
 #: ../../../docs/source/working-with-tracks/track-modes.md:40
 msgid ""
 "The switch between layered, non-layered, and sound-on-sound modes is a "
 "global setting available in the main toolbar right below the buttons "
 "enabling Punch In and Punch Out."
-msgstr ""
+msgstr "分层、非分层和声上声模式之间的切换是全局设置，位于主工具栏中 Punch In 和 Punch Out 按钮的正下方。"

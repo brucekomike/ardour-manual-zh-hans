@@ -22,11 +22,11 @@ msgstr ""
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:1
 msgid "Editing Clocks"
-msgstr ""
+msgstr "编辑时钟"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:2
 msgid "Clock Modes"
-msgstr ""
+msgstr "时钟模式"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:4
 #, python-brace-format
@@ -38,10 +38,11 @@ msgid ""
 "other clock\\'s mode; others are linked so that changing one changes all "
 "clocks in that group. The different modes are:"
 msgstr ""
+"Ardour 中的每个时钟都有多种可选的[时钟模式]{.dfn}。每种模式以不同的单位显示时间。在时钟上 [Right]{.kbd .mouse} 单击并从菜单中选择所需模式即可切换时钟模式。某些时钟完全独立于其他时钟的模式，另一些时钟则相互联动，修改其中一个会同时改变该组中的所有时钟。各种模式如下："
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:11
 msgid "Timecode"
-msgstr ""
+msgstr "时间码"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:11
 #, python-brace-format
@@ -57,46 +58,47 @@ msgid ""
 "of the current timecode source (`INT`{.sample} means that Ardour is its own "
 "timecode source)."
 msgstr ""
+"时间以 [[SMPTE]{.abbr title=\"Society of Motion Picture and Television Engineers\"} 时间码]{.dfn} 的“时:分:秒:帧”格式显示，从时间线上的时间码零点开始计算（取决于可配置的时间码偏移量，该零点不一定对应会话起点和/或时间线的绝对零点）。帧数值由[会话属性](@@session-properties#properties-timecode)中的时间码帧率决定；若同步到外部时间码主控，则由主控设置决定。走带时钟下方会指示当前时间码来源（`INT`{.sample} 表示 Ardour 以自身作为时间码来源）。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:13
 msgid "Bars:Beats"
-msgstr ""
+msgstr "小节:拍"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:13
 #, python-brace-format
 msgid "Time is shown as Bars:Beats:Ticks, indicating [musical time]{.dfn}."
-msgstr ""
+msgstr "时间以“小节:拍:tick”格式显示，用于表示[音乐时间]{.dfn}。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:13
 msgid "Minutes:Seconds"
-msgstr ""
+msgstr "分:秒"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:13
 msgid "Time is shown as Hours:Minutes:Seconds.Milliseconds."
-msgstr ""
+msgstr "时间以“时:分:秒.毫秒”格式显示。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:13
 msgid "Seconds"
-msgstr ""
+msgstr "秒"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:13
 msgid "Time is shown as Seconds.Deciseconds."
-msgstr ""
+msgstr "时间以“秒.十分之一秒”格式显示。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:13
 msgid "Samples"
-msgstr ""
+msgstr "采样"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:13
 #, python-brace-format
 msgid ""
 "Time is shown as a [sample count]{.dfn}. The number of samples per second is"
 " given by the current sample rate."
-msgstr ""
+msgstr "时间以[采样计数]{.dfn}显示。每秒的采样数由当前采样率决定。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:19
 msgid "Changing clock values with the keyboard"
-msgstr ""
+msgstr "使用键盘修改时钟值"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:21
 #, python-brace-format
@@ -112,16 +114,18 @@ msgid ""
 "edit, after typing [3]{.kbd}[2]{.kbd}[2]{.kbd}[2]{.kbd} the clock might look"
 " like this:"
 msgstr ""
+"单击相应时钟后，即可直接输入新的时钟值。单击后，下一个待覆盖字符的右侧会出现一条细竖光标。输入时间的顺序应与当前时钟模式一致——例如在时间码模式下，顺序为时、分、秒、帧。因此，要将时间改为 12:15:20:15，可依次输入 [1]{.kbd}[2]{.kbd}[1]{.kbd}[5]{.kbd}[2]{.kbd} [0]{.kbd}[1]{.kbd}[5]{.kbd}。新输入的数字会以不同颜色从右向左覆盖原有数值。编辑中途输入 [3]{.kbd}[2]{.kbd}[2]{.kbd}[2]{.kbd} 后，时钟可能显示如下："
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:33
 msgid ""
 "![A clock being edited in "
 "Ardour](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/clockedit.png)"
 msgstr ""
+"![正在 Ardour 中编辑的时钟](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/clockedit.png)"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:33
 msgid "A clock being edited in Ardour"
-msgstr ""
+msgstr "正在 Ardour 中编辑的时钟"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:35
 #, python-brace-format
@@ -133,10 +137,11 @@ msgid ""
 "second), the clock will reset at the end of the edit, and move the cursor "
 "back to the start to allow for another try."
 msgstr ""
+"按 [ENTER]{.kbd} 或 [Tab]{.kbd} 键完成编辑；按 [ESC]{.kbd} 键可在不修改时钟的情况下退出编辑。如果输入错误导致新值非法（例如时间码设为每秒 30 帧时输入了超过 30 的帧数），时钟会在编辑结束时重置，并将光标移回起点以便重新输入。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:42
 msgid "Avoiding the mouse entirely"
-msgstr ""
+msgstr "完全不使用鼠标"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:44
 #, python-brace-format
@@ -148,16 +153,17 @@ msgid ""
 "clicking on the primary (left) transport clock, and editing can begin "
 "immediately."
 msgstr ""
+"有一个快捷键可以让你完全不使用鼠标来编辑走带时钟。它位于[键盘快捷键](@@keyboard-shortcuts)窗口中的 [Global \\> Transport \\> Focus On Clock]{.kbd .menu}。如果为其绑定了按键（默认为 [/]{.kbd}），按下该键等效于单击主（左侧）走带时钟，并可立即开始编辑。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:51
 msgid "Entering Partial Times"
-msgstr ""
+msgstr "输入部分时间"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:53
 msgid ""
 "One detail of the editing design that is not immediately obvious is that it "
 "is possible to enter part of a full time value."
-msgstr ""
+msgstr "时钟编辑设计中有一个不太显眼的细节：你可以只输入完整时间值的一部分。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:56
 #, python-brace-format
@@ -171,10 +177,11 @@ msgid ""
 "[0]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd} to reset the"
 " minutes, seconds and milliseconds fields."
 msgstr ""
+"例如，假设时钟处于“小节:拍”模式并显示 `024|03|0029`{.sample}，只需单击时钟并输入 [0]{.kbd}[1]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd} 即可将其改为当前小节的第 1 拍。同理，如果时钟处于“分:秒”模式并显示 `02:03:04.456`{.sample}，只需单击时钟并输入 [0]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd} 将分、秒和毫秒字段清零，即可准确跳到 2 小时整。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:65
 msgid "Entering Delta Times"
-msgstr ""
+msgstr "输入增量时间"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:67
 #, python-brace-format
@@ -188,14 +195,15 @@ msgid ""
 "[2]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd} and [-]{.kbd}, rather than ending with "
 "[Enter]{.kbd} or [Tab]{.kbd}."
 msgstr ""
+"你还可以在时钟中输入相对变化量，而不是新的绝对值，方法是在输入结束时按 [+]{.kbd} 或 [-]{.kbd}（小键盘上的加减键同样有效）。加号键会将输入值加到时钟当前值上，减号键则会减去该值。例如，如果时钟处于“采样”模式并显示 `2917839`{.sample}，要将其回退 2000 个采样，只需输入 [2]{.kbd}[0]{.kbd}[0]{.kbd}[0]{.kbd} 并按 [-]{.kbd}，而不是按 [Enter]{.kbd} 或 [Tab]{.kbd} 结束。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:76
 msgid "Changing clock values with the mouse"
-msgstr ""
+msgstr "使用鼠标修改时钟值"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:78
 msgid "Using a scroll wheel"
-msgstr ""
+msgstr "使用滚轮"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:80
 #, python-brace-format
@@ -206,10 +214,11 @@ msgid ""
 "The step size is equal to the unit of the field hovered over (seconds, "
 "hours, etc.)."
 msgstr ""
+"将鼠标指针悬停在时钟上时，滚动鼠标滚轮即可修改时钟值。向上滚动（[⇑]{.kbd .mouse}）增大时钟显示值，向下滚动（[⇓]{.kbd .mouse}）减小显示值。步进大小等于鼠标悬停所在字段的单位（秒、小时等）。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:86
 msgid "Dragging the mouse"
-msgstr ""
+msgstr "拖动鼠标"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/editing-clocks.md:88
 msgid ""
@@ -217,4 +226,4 @@ msgid ""
 "dragging also affects the clocks: dragging upwards increases the value shown"
 " on the clock, dragging downwards decreases it, again with a step size equal"
 " to the unit of the field where the drag began on."
-msgstr ""
+msgstr "将鼠标指针放在时钟上，按住鼠标左键并拖动也可以调整时钟：向上拖动增大时钟显示值，向下拖动减小显示值，步进大小同样等于开始拖动时所在字段的单位。"

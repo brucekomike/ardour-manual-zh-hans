@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,14 +21,14 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/editor-lists/snapshot-list.md:1
 msgid "The Snapshot List"
-msgstr ""
+msgstr "快照列表"
 
 #: ../../../docs/source/ardours-interface/editor-lists/snapshot-list.md:2
 msgid ""
 "This list gives the snapshots that exist of this session. Clicking on a "
 "snapshot name will load that snapshot."
-msgstr ""
+msgstr "此列表显示当前会话中存在的快照。单击快照名称即可载入该快照。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/snapshot-list.md:5
 msgid "See [Snapshots](@@snapshots) for more information on snapshots."
-msgstr ""
+msgstr "有关快照的更多信息，请参阅[快照](@@snapshots)。"

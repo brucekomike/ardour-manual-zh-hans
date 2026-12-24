@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/setting-up-your-system/connecting-audio-and-midi-devices.md:1
 msgid "Connecting Audio and MIDI Devices"
-msgstr ""
+msgstr "连接音频和 MIDI 设备"
 
 #: ../../../docs/source/setting-up-your-system/connecting-audio-and-midi-devices.md:2
 msgid ""
@@ -33,6 +33,7 @@ msgid ""
 "However, there are some things that Ardour can do to help troubleshoot "
 "problems with audio and MIDI connections---at least on the computer side."
 msgstr ""
+"通常，Ardour 并不关心音频和 MIDI 如何进入计算机——它基本只处理自身的输入和输出；确保所有外部路由正确无误需要由用户自行完成。毕竟，Ardour 无法得知外部信号是如何到达它的。不过，Ardour 仍提供了一些功能来帮助排查音频和 MIDI 连接问题——至少在计算机一侧如此。"
 
 #: ../../../docs/source/setting-up-your-system/connecting-audio-and-midi-devices.md:10
 msgid ""
@@ -43,13 +44,14 @@ msgid ""
 "the sound source to the physical audio input of the computer---in this "
 "example, the cable connecting between the mixer and the computer."
 msgstr ""
+"例如，典型的连接配置可能包含：麦克风接入混音器，混音器再接入计算机。整条信号链中的任何环节都可能出现故障，包括连接各设备的线缆。就 Ardour 而言，最重要的连接是从声源到计算机物理音频输入的那一段——在上述例子中，就是连接混音器和计算机的线缆。"
 
 #: ../../../docs/source/setting-up-your-system/connecting-audio-and-midi-devices.md:18
 msgid ""
 "Common sense and basic troubleshooting skills are needed when problems "
 "arise, and in the above example, one would have to go through the entire "
 "signal chain to ensure that each component was working as it should."
-msgstr ""
+msgstr "出现问题时需要结合常识和基本的排查技巧；在上述例子中，需要逐一检查整条信号链，确保每个组件都正常工作。"
 
 #: ../../../docs/source/setting-up-your-system/connecting-audio-and-midi-devices.md:22
 msgid ""
@@ -57,10 +59,11 @@ msgid ""
 "automatically saving I/O per device to sessions and restoring connections "
 "when switching the backend, e.g. from ALSA to PulseAudio and vice versa."
 msgstr ""
+"在某些情况下，Ardour 会主动避免可能出现的 I/O 问题。例如，它会自动按设备将 I/O 保存到会话中，并在切换后端（如从 ALSA 切换到 PulseAudio 或反之）时自动恢复连接。"
 
 #: ../../../docs/source/setting-up-your-system/connecting-audio-and-midi-devices.md:27
 msgid "Common Problems"
-msgstr ""
+msgstr "常见问题"
 
 #: ../../../docs/source/setting-up-your-system/connecting-audio-and-midi-devices.md:29
 msgid ""
@@ -70,19 +73,20 @@ msgid ""
 "is active, the meters on Ardour\\'s master channel should move. If they "
 "don\\'t, some things to check include:"
 msgstr ""
+"Ardour 会尽量以合理的方式自动配置连接：将计算机的硬件输入连接到主输入，将硬件输出连接到主输出。如果硬件输入端有有效信号，Ardour 主通道上的电平表应该会跳动。如果没有反应，可以检查以下几点："
 
 #: ../../../docs/source/setting-up-your-system/connecting-audio-and-midi-devices.md:35
 msgid "Making sure there is actually an input signal"
-msgstr ""
+msgstr "确认确实存在输入信号"
 
 #: ../../../docs/source/setting-up-your-system/connecting-audio-and-midi-devices.md:36
 msgid "Making sure the input signal is getting into the computer"
-msgstr ""
+msgstr "确认输入信号已进入计算机"
 
 #: ../../../docs/source/setting-up-your-system/connecting-audio-and-midi-devices.md:37
 msgid "Making sure that Ardour is talking to the correct sound card"
-msgstr ""
+msgstr "确认 Ardour 正在使用正确的声卡"
 
 #: ../../../docs/source/setting-up-your-system/connecting-audio-and-midi-devices.md:38
 msgid "Making sure that the sound card in use by Ardour is working properly"
-msgstr ""
+msgstr "确认 Ardour 正在使用的声卡工作正常"

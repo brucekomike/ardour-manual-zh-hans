@@ -22,109 +22,109 @@ msgstr ""
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:1
 msgid "Default Keyboard Shortcuts"
-msgstr ""
+msgstr "默认键盘快捷键"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:2
 msgid "Window: Editor"
-msgstr ""
+msgstr "窗口：编辑器"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:6
 msgid "Aligning with the Edit Point"
-msgstr ""
+msgstr "与编辑点对齐"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:8
 #: ../../../docs/source/default-keyboard-shortcuts.md:873
 #, python-brace-format
 msgid "[x]{.kbd}"
-msgstr ""
+msgstr "[x]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:8
 msgid "Align Sync Relative"
-msgstr ""
+msgstr "相对同步点对齐"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:10
 #, python-brace-format
 msgid "[]{.kbd .mod3}[a]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[a]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:10
 msgid "Align Sync"
-msgstr ""
+msgstr "对齐同步点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:12
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[a]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[a]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:12
 msgid "Align Start Relative"
-msgstr ""
+msgstr "相对起点对齐"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:15
 #, python-brace-format
 msgid "[]{.kbd .mod2}[a]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[a]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:15
 msgid "Align End"
-msgstr ""
+msgstr "对齐终点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:17
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod2}[a]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod2}[a]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:17
 msgid "Align Start"
-msgstr ""
+msgstr "对齐起点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:20
 msgid "Basic Editing"
-msgstr ""
+msgstr "基本编辑"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:22
 #: ../../../docs/source/default-keyboard-shortcuts.md:779
 #, python-brace-format
 msgid "[/]{.kbd}"
-msgstr ""
+msgstr "[/]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:22
 msgid "Fade Range Selection"
-msgstr ""
+msgstr "淡化范围选区"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:24
 #: ../../../docs/source/default-keyboard-shortcuts.md:855
 #, python-brace-format
 msgid "[h]{.kbd}"
-msgstr ""
+msgstr "[h]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:24
 msgid "Play Selected Regions"
-msgstr ""
+msgstr "播放所选区域"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:26
 #: ../../../docs/source/default-keyboard-shortcuts.md:934
 #, python-brace-format
 msgid "[p]{.kbd}"
-msgstr ""
+msgstr "[p]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:26
 msgid "Playhead to Mouse"
-msgstr ""
+msgstr "播放头移至鼠标位置"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:28
 #: ../../../docs/source/default-keyboard-shortcuts.md:879
 #: ../../../docs/source/default-keyboard-shortcuts.md:958
 #, python-brace-format
 msgid "[BackSpace]{.kbd}"
-msgstr ""
+msgstr "[BackSpace]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:28
 #: ../../../docs/source/default-keyboard-shortcuts.md:30
 #: ../../../docs/source/default-keyboard-shortcuts.md:958
 #: ../../../docs/source/default-keyboard-shortcuts.md:960
 msgid "Delete"
-msgstr ""
+msgstr "删除"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:30
 #: ../../../docs/source/default-keyboard-shortcuts.md:597
@@ -132,293 +132,293 @@ msgstr ""
 #: ../../../docs/source/default-keyboard-shortcuts.md:960
 #, python-brace-format
 msgid "[Delete]{.kbd}"
-msgstr ""
+msgstr "[Delete]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:32
 #, python-brace-format
 msgid "[]{.kbd .mod3}[\\\"]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[\\\"]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:32
 msgid "New Playlist For Selected Tracks"
-msgstr ""
+msgstr "为所选音轨新建播放列表"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:34
 #, python-brace-format
 msgid "[]{.kbd .mod3}[:]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[:]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:34
 msgid "Copy Playlist For Selected Tracks"
-msgstr ""
+msgstr "为所选音轨复制播放列表"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:37
 #, python-brace-format
 msgid "[]{.kbd .mod3}[question]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[question]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:37
 msgid "Show Playlist Selector"
-msgstr ""
+msgstr "显示播放列表选择器"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:39
 #, python-brace-format
 msgid "[]{.kbd .mod3}[f]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[f]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:39
 msgid "Stationary Playhead"
-msgstr ""
+msgstr "固定播放头"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:41
 #: ../../../docs/source/default-keyboard-shortcuts.md:793
 #: ../../../docs/source/default-keyboard-shortcuts.md:938
 #, python-brace-format
 msgid "[]{.kbd .mod3}[l]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[l]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:41
 msgid "Show Editor List"
-msgstr ""
+msgstr "显示编辑器列表"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:43
 #, python-brace-format
 msgid "[]{.kbd .mod3}[s]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[s]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:43
 msgid "Show Summary"
-msgstr ""
+msgstr "显示概览"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:45
 msgid "[]{.kbd .mod3}[{]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[{]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:45
 msgid "Overlaid layer display"
-msgstr ""
+msgstr "叠加图层显示"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:47
 #: ../../../docs/source/default-keyboard-shortcuts.md:904
 #, python-brace-format
 msgid "[]{.kbd .mod3}[bar]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[bar]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:47
 msgid "Raise to Top"
-msgstr ""
+msgstr "置于顶层"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:49
 msgid "[]{.kbd .mod3}[}]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[}]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:49
 msgid "Stacked layer display"
-msgstr ""
+msgstr "堆叠图层显示"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:51
 #: ../../../docs/source/default-keyboard-shortcuts.md:785
 #, python-brace-format
 msgid "[]{.kbd .mod1}[c]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[c]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:51
 msgid "Copy"
-msgstr ""
+msgstr "复制"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:53
 #: ../../../docs/source/default-keyboard-shortcuts.md:614
 #, python-brace-format
 msgid "[]{.kbd .mod1}[d]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[d]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:53
 msgid "Duplicate"
-msgstr ""
+msgstr "制作副本"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:55
 #, python-brace-format
 msgid "[]{.kbd .mod1}[f]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[f]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:55
 msgid "Follow Playhead"
-msgstr ""
+msgstr "跟随播放头"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:57
 #: ../../../docs/source/default-keyboard-shortcuts.md:682
 #: ../../../docs/source/default-keyboard-shortcuts.md:944
 #, python-brace-format
 msgid "[]{.kbd .mod1}[r]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[r]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:57
 #: ../../../docs/source/default-keyboard-shortcuts.md:63
 #: ../../../docs/source/default-keyboard-shortcuts.md:82
 msgid "Redo"
-msgstr ""
+msgstr "重做"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:59
 #: ../../../docs/source/default-keyboard-shortcuts.md:787
 #, python-brace-format
 msgid "[]{.kbd .mod1}[v]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[v]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:59
 msgid "Paste"
-msgstr ""
+msgstr "粘贴"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:61
 #: ../../../docs/source/default-keyboard-shortcuts.md:789
 #, python-brace-format
 msgid "[]{.kbd .mod1}[x]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[x]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:61
 msgid "Cut"
-msgstr ""
+msgstr "剪切"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:63
 #, python-brace-format
 msgid "[]{.kbd .mod1}[y]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[y]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:65
 #, python-brace-format
 msgid "[]{.kbd .mod1}[z]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[z]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:65
 msgid "Undo (capture)"
-msgstr ""
+msgstr "撤销（录音）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:67
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[space]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[space]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:67
 msgid "Play from Edit Point and Return"
-msgstr ""
+msgstr "从编辑点播放并返回"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:70
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[\\\"]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[\\\"]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:70
 msgid "New Playlist For All Tracks"
-msgstr ""
+msgstr "为所有音轨新建播放列表"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:73
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[:]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[:]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:73
 msgid "Copy Playlist For All Tracks"
-msgstr ""
+msgstr "为所有音轨复制播放列表"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:76
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[c]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[c]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:76
 msgid "Crop"
-msgstr ""
+msgstr "裁剪"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:79
 #: ../../../docs/source/default-keyboard-shortcuts.md:684
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[r]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[r]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:79
 msgid "Set Range to Selected Regions"
-msgstr ""
+msgstr "将范围设为所选区域"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:82
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[z]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[z]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:85
 #, python-brace-format
 msgid "[]{.kbd .mod2}[d]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[d]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:85
 msgid "Multi-Duplicate\\..."
-msgstr ""
+msgstr "多重制作副本…"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:87
 #, python-brace-format
 msgid "[]{.kbd .mod2}[v]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[v]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:87
 msgid "Video Monitor"
-msgstr ""
+msgstr "视频监视器"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:89
 #, python-brace-format
 msgid "[]{.kbd .mod2}[]{.kbd .mod3}[c]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[]{.kbd .mod3}[c]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:89
 msgid "Consolidate Range"
-msgstr ""
+msgstr "合并范围"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:92
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod2}[]{.kbd .mod3}[\\\"]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod2}[]{.kbd .mod3}[\\\"]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:92
 msgid "New Playlist For Rec-Armed Tracks"
-msgstr ""
+msgstr "为预备录音音轨新建播放列表"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:95
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod2}[]{.kbd .mod3}[:]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod2}[]{.kbd .mod3}[:]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:95
 msgid "Copy Playlist For Rec-Armed Tracks"
-msgstr ""
+msgstr "为预备录音音轨复制播放列表"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:98
 msgid "Changing What\\'s Visible"
-msgstr ""
+msgstr "更改可见内容"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:100
 #, python-brace-format
 msgid "[-]{.kbd}"
-msgstr ""
+msgstr "[-]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:100
 msgid "Zoom Out"
-msgstr ""
+msgstr "缩小"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:102
 #, python-brace-format
 msgid "[=]{.kbd}"
-msgstr ""
+msgstr "[=]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:102
 msgid "Zoom In"
-msgstr ""
+msgstr "放大"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:104
 #: ../../../docs/source/default-keyboard-shortcuts.md:851
 #, python-brace-format
 msgid "[f]{.kbd}"
-msgstr ""
+msgstr "[f]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:104
 msgid "Fit Selection (Vertical)"
-msgstr ""
+msgstr "适应选区（垂直）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:106
 #: ../../../docs/source/default-keyboard-shortcuts.md:591
@@ -426,11 +426,11 @@ msgstr ""
 #: ../../../docs/source/default-keyboard-shortcuts.md:884
 #, python-brace-format
 msgid "[Up]{.kbd}"
-msgstr ""
+msgstr "[Up]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:106
 msgid "Step Tracks Up"
-msgstr ""
+msgstr "上移一条音轨"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:108
 #: ../../../docs/source/default-keyboard-shortcuts.md:595
@@ -438,225 +438,225 @@ msgstr ""
 #: ../../../docs/source/default-keyboard-shortcuts.md:886
 #, python-brace-format
 msgid "[Down]{.kbd}"
-msgstr ""
+msgstr "[Down]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:108
 msgid "Step Tracks Down"
-msgstr ""
+msgstr "下移一条音轨"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:110
 #, python-brace-format
 msgid "[Page_Up]{.kbd}"
-msgstr ""
+msgstr "[Page_Up]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:110
 msgid "Scroll Tracks Up"
-msgstr ""
+msgstr "向上滚动音轨"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:112
 #, python-brace-format
 msgid "[Page_Down]{.kbd}"
-msgstr ""
+msgstr "[Page_Down]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:112
 msgid "Scroll Tracks Down"
-msgstr ""
+msgstr "向下滚动音轨"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:114
 #, python-brace-format
 msgid "[]{.kbd .mod3}[+]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[+]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:114
 msgid "Expand Track Height"
-msgstr ""
+msgstr "增大音轨高度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:116
 #, python-brace-format
 msgid "[]{.kbd .mod3}[e]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[e]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:116
 msgid "Show Editor Mixer"
-msgstr ""
+msgstr "显示编辑器混音器"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:118
 #, python-brace-format
 msgid "[]{.kbd .mod3}[z]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[z]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:118
 msgid "Toggle Zoom State"
-msgstr ""
+msgstr "切换缩放状态"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:120
 #: ../../../docs/source/default-keyboard-shortcuts.md:622
 #: ../../../docs/source/default-keyboard-shortcuts.md:910
 #, python-brace-format
 msgid "[]{.kbd .mod1}[Up]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[Up]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:120
 msgid "Move Selected Tracks Up"
-msgstr ""
+msgstr "将所选音轨上移"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:122
 #: ../../../docs/source/default-keyboard-shortcuts.md:624
 #: ../../../docs/source/default-keyboard-shortcuts.md:912
 #, python-brace-format
 msgid "[]{.kbd .mod1}[Down]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[Down]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:122
 msgid "Move Selected Tracks Down"
-msgstr ""
+msgstr "将所选音轨下移"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:124
 #, python-brace-format
 msgid "[]{.kbd .mod2}[]{.kbd .mod3}[+]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[]{.kbd .mod3}[+]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:124
 msgid "Shrink Track Height"
-msgstr ""
+msgstr "减小音轨高度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:127
 #, python-brace-format
 msgid "[]{.kbd .mod2}[]{.kbd .mod3}[underscore]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[]{.kbd .mod3}[underscore]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:127
 msgid "Zoom to Session"
-msgstr ""
+msgstr "缩放到整个会话"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:130
 msgid "Defining Loop, Punch Range and Tempo Changes"
-msgstr ""
+msgstr "定义循环、插录范围与速度变化"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:132
 #: ../../../docs/source/default-keyboard-shortcuts.md:751
 #: ../../../docs/source/default-keyboard-shortcuts.md:819
 #, python-brace-format
 msgid "[0]{.kbd}"
-msgstr ""
+msgstr "[0]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:132
 msgid "Set Tempo from Edit Range = Bar"
-msgstr ""
+msgstr "根据编辑范围设定速度（= 1 小节）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:134
 #: ../../../docs/source/default-keyboard-shortcuts.md:837
 #, python-brace-format
 msgid "[9]{.kbd}"
-msgstr ""
+msgstr "[9]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:134
 msgid "Set Tempo from Region = Bar"
-msgstr ""
+msgstr "根据区域设定速度（= 1 小节）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:136
 #, python-brace-format
 msgid "[\\[]{.kbd}"
-msgstr ""
+msgstr "[\\[]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:136
 msgid "Set Punch from Selection"
-msgstr ""
+msgstr "根据选区设定插录范围"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:138
 #, python-brace-format
 msgid "[\\]]{.kbd}"
-msgstr ""
+msgstr "[\\]]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:138
 msgid "Set Loop from Selection"
-msgstr ""
+msgstr "根据选区设定循环范围"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:140
 msgid "Editing with Edit Point"
-msgstr ""
+msgstr "使用编辑点编辑"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:142
 #: ../../../docs/source/default-keyboard-shortcuts.md:813
 #, python-brace-format
 msgid "[\\']{.kbd}"
-msgstr ""
+msgstr "[\\']{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:142
 msgid "To Previous Region Sync"
-msgstr ""
+msgstr "移至上一区域同步点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:144
 #: ../../../docs/source/default-keyboard-shortcuts.md:821
 #, python-brace-format
 msgid "[1]{.kbd}"
-msgstr ""
+msgstr "[1]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:144
 msgid "Cycle Edit Mode"
-msgstr ""
+msgstr "循环切换编辑模式"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:146
 #: ../../../docs/source/default-keyboard-shortcuts.md:823
 #, python-brace-format
 msgid "[2]{.kbd}"
-msgstr ""
+msgstr "[2]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:146
 msgid "Change Edit Point"
-msgstr ""
+msgstr "更改编辑点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:148
 #, python-brace-format
 msgid "[;]{.kbd}"
-msgstr ""
+msgstr "[;]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:148
 msgid "To Next Region Sync"
-msgstr ""
+msgstr "移至下一区域同步点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:150
 #: ../../../docs/source/default-keyboard-shortcuts.md:756
 #: ../../../docs/source/default-keyboard-shortcuts.md:928
 #, python-brace-format
 msgid "[i]{.kbd}"
-msgstr ""
+msgstr "[i]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:150
 msgid "Insert Region from Source List"
-msgstr ""
+msgstr "从源列表插入区域"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:152
 #: ../../../docs/source/default-keyboard-shortcuts.md:857
 #, python-brace-format
 msgid "[j]{.kbd}"
-msgstr ""
+msgstr "[j]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:152
 msgid "Trim Start at Edit Point"
-msgstr ""
+msgstr "在编辑点处裁剪起点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:154
 #, python-brace-format
 msgid "[k]{.kbd}"
-msgstr ""
+msgstr "[k]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:154
 msgid "Trim End at Edit Point"
-msgstr ""
+msgstr "在编辑点处裁剪终点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:156
 #, python-brace-format
 msgid "[]{.kbd .mod1}[2]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[2]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:156
 msgid "Change Edit Point Including Marker"
-msgstr ""
+msgstr "更改编辑点（含标记）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:159
 msgid "Editor Views"
-msgstr ""
+msgstr "编辑器视图"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:161
 #: ../../../docs/source/default-keyboard-shortcuts.md:695
@@ -664,11 +664,11 @@ msgstr ""
 #: ../../../docs/source/default-keyboard-shortcuts.md:970
 #, python-brace-format
 msgid "[F1]{.kbd}"
-msgstr ""
+msgstr "[F1]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:161
 msgid "Go to View 1"
-msgstr ""
+msgstr "转到视图 1"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:163
 #: ../../../docs/source/default-keyboard-shortcuts.md:697
@@ -676,11 +676,11 @@ msgstr ""
 #: ../../../docs/source/default-keyboard-shortcuts.md:972
 #, python-brace-format
 msgid "[F2]{.kbd}"
-msgstr ""
+msgstr "[F2]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:163
 msgid "Go to View 2"
-msgstr ""
+msgstr "转到视图 2"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:165
 #: ../../../docs/source/default-keyboard-shortcuts.md:699
@@ -688,11 +688,11 @@ msgstr ""
 #: ../../../docs/source/default-keyboard-shortcuts.md:974
 #, python-brace-format
 msgid "[F3]{.kbd}"
-msgstr ""
+msgstr "[F3]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:165
 msgid "Go to View 3"
-msgstr ""
+msgstr "转到视图 3"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:167
 #: ../../../docs/source/default-keyboard-shortcuts.md:701
@@ -700,11 +700,11 @@ msgstr ""
 #: ../../../docs/source/default-keyboard-shortcuts.md:976
 #, python-brace-format
 msgid "[F4]{.kbd}"
-msgstr ""
+msgstr "[F4]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:167
 msgid "Go to View 4"
-msgstr ""
+msgstr "转到视图 4"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:169
 #: ../../../docs/source/default-keyboard-shortcuts.md:703
@@ -712,11 +712,11 @@ msgstr ""
 #: ../../../docs/source/default-keyboard-shortcuts.md:978
 #, python-brace-format
 msgid "[F5]{.kbd}"
-msgstr ""
+msgstr "[F5]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:169
 msgid "Go to View 5"
-msgstr ""
+msgstr "转到视图 5"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:171
 #: ../../../docs/source/default-keyboard-shortcuts.md:705
@@ -724,11 +724,11 @@ msgstr ""
 #: ../../../docs/source/default-keyboard-shortcuts.md:980
 #, python-brace-format
 msgid "[F6]{.kbd}"
-msgstr ""
+msgstr "[F6]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:171
 msgid "Go to View 6"
-msgstr ""
+msgstr "转到视图 6"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:173
 #: ../../../docs/source/default-keyboard-shortcuts.md:707
@@ -736,11 +736,11 @@ msgstr ""
 #: ../../../docs/source/default-keyboard-shortcuts.md:982
 #, python-brace-format
 msgid "[F7]{.kbd}"
-msgstr ""
+msgstr "[F7]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:173
 msgid "Go to View 7"
-msgstr ""
+msgstr "转到视图 7"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:175
 #: ../../../docs/source/default-keyboard-shortcuts.md:709
@@ -748,2372 +748,2372 @@ msgstr ""
 #: ../../../docs/source/default-keyboard-shortcuts.md:984
 #, python-brace-format
 msgid "[F8]{.kbd}"
-msgstr ""
+msgstr "[F8]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:175
 msgid "Go to View 8"
-msgstr ""
+msgstr "转到视图 8"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:177
 #: ../../../docs/source/default-keyboard-shortcuts.md:711
 #, python-brace-format
 msgid "[F9]{.kbd}"
-msgstr ""
+msgstr "[F9]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:177
 msgid "Go to View 9"
-msgstr ""
+msgstr "转到视图 9"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:179
 #: ../../../docs/source/default-keyboard-shortcuts.md:713
 #, python-brace-format
 msgid "[F10]{.kbd}"
-msgstr ""
+msgstr "[F10]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:179
 msgid "Go to View 10"
-msgstr ""
+msgstr "转到视图 10"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:181
 #: ../../../docs/source/default-keyboard-shortcuts.md:715
 #, python-brace-format
 msgid "[F11]{.kbd}"
-msgstr ""
+msgstr "[F11]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:181
 msgid "Go to View 11"
-msgstr ""
+msgstr "转到视图 11"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:183
 #: ../../../docs/source/default-keyboard-shortcuts.md:717
 #, python-brace-format
 msgid "[F12]{.kbd}"
-msgstr ""
+msgstr "[F12]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:183
 msgid "Go to View 12"
-msgstr ""
+msgstr "转到视图 12"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:185
 #: ../../../docs/source/default-keyboard-shortcuts.md:719
 #, python-brace-format
 msgid "[]{.kbd .mod1}[F1]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[F1]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:185
 msgid "Save View 1"
-msgstr ""
+msgstr "保存视图 1"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:187
 #: ../../../docs/source/default-keyboard-shortcuts.md:721
 #, python-brace-format
 msgid "[]{.kbd .mod1}[F2]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[F2]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:187
 msgid "Save View 2"
-msgstr ""
+msgstr "保存视图 2"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:189
 #: ../../../docs/source/default-keyboard-shortcuts.md:723
 #, python-brace-format
 msgid "[]{.kbd .mod1}[F3]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[F3]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:189
 msgid "Save View 3"
-msgstr ""
+msgstr "保存视图 3"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:191
 #: ../../../docs/source/default-keyboard-shortcuts.md:725
 #, python-brace-format
 msgid "[]{.kbd .mod1}[F4]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[F4]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:191
 msgid "Save View 4"
-msgstr ""
+msgstr "保存视图 4"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:193
 #: ../../../docs/source/default-keyboard-shortcuts.md:727
 #, python-brace-format
 msgid "[]{.kbd .mod1}[F5]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[F5]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:193
 msgid "Save View 5"
-msgstr ""
+msgstr "保存视图 5"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:195
 #: ../../../docs/source/default-keyboard-shortcuts.md:729
 #, python-brace-format
 msgid "[]{.kbd .mod1}[F6]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[F6]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:195
 msgid "Save View 6"
-msgstr ""
+msgstr "保存视图 6"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:197
 #: ../../../docs/source/default-keyboard-shortcuts.md:731
 #, python-brace-format
 msgid "[]{.kbd .mod1}[F7]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[F7]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:197
 msgid "Save View 7"
-msgstr ""
+msgstr "保存视图 7"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:199
 #: ../../../docs/source/default-keyboard-shortcuts.md:733
 #, python-brace-format
 msgid "[]{.kbd .mod1}[F8]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[F8]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:199
 msgid "Save View 8"
-msgstr ""
+msgstr "保存视图 8"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:201
 #: ../../../docs/source/default-keyboard-shortcuts.md:735
 #, python-brace-format
 msgid "[]{.kbd .mod1}[F9]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[F9]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:201
 msgid "Save View 9"
-msgstr ""
+msgstr "保存视图 9"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:203
 #: ../../../docs/source/default-keyboard-shortcuts.md:737
 #, python-brace-format
 msgid "[]{.kbd .mod1}[F10]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[F10]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:203
 msgid "Save View 10"
-msgstr ""
+msgstr "保存视图 10"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:205
 #: ../../../docs/source/default-keyboard-shortcuts.md:739
 #, python-brace-format
 msgid "[]{.kbd .mod1}[F11]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[F11]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:205
 msgid "Save View 11"
-msgstr ""
+msgstr "保存视图 11"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:207
 #: ../../../docs/source/default-keyboard-shortcuts.md:741
 #, python-brace-format
 msgid "[]{.kbd .mod1}[F12]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[F12]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:207
 msgid "Save View 12"
-msgstr ""
+msgstr "保存视图 12"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:209
 msgid "Grid Settings + Editor Modes"
-msgstr ""
+msgstr "网格设置与编辑器模式"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:211
 #: ../../../docs/source/default-keyboard-shortcuts.md:827
 #, python-brace-format
 msgid "[4]{.kbd}"
-msgstr ""
+msgstr "[4]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:211
 msgid "Toggle Snap"
-msgstr ""
+msgstr "切换吸附"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:213
 #: ../../../docs/source/default-keyboard-shortcuts.md:829
 #, python-brace-format
 msgid "[5]{.kbd}"
-msgstr ""
+msgstr "[5]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:213
 msgid "Previous Quantize Grid Choice"
-msgstr ""
+msgstr "上一量化网格选项"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:215
 #: ../../../docs/source/default-keyboard-shortcuts.md:831
 #, python-brace-format
 msgid "[6]{.kbd}"
-msgstr ""
+msgstr "[6]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:215
 msgid "Next Quantize Grid Choice"
-msgstr ""
+msgstr "下一量化网格选项"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:217
 msgid "Markers & Locations"
-msgstr ""
+msgstr "标记与位置"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:219
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[Left]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[Left]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:219
 msgid "To Previous Region Boundary"
-msgstr ""
+msgstr "移至上一区域边界"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:222
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[Right]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[Right]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:222
 msgid "To Next Region Boundary"
-msgstr ""
+msgstr "移至下一区域边界"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:225
 msgid "Mouse Modes"
-msgstr ""
+msgstr "鼠标模式"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:227
 #: ../../../docs/source/default-keyboard-shortcuts.md:825
 #, python-brace-format
 msgid "[3]{.kbd}"
-msgstr ""
+msgstr "[3]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:227
 msgid "Smart Mode"
-msgstr ""
+msgstr "智能模式"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:229
 #: ../../../docs/source/default-keyboard-shortcuts.md:581
 #: ../../../docs/source/default-keyboard-shortcuts.md:845
 #, python-brace-format
 msgid "[c]{.kbd}"
-msgstr ""
+msgstr "[c]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:229
 msgid "Cut Tool"
-msgstr ""
+msgstr "剪切工具"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:231
 #: ../../../docs/source/default-keyboard-shortcuts.md:754
 #: ../../../docs/source/default-keyboard-shortcuts.md:847
 #, python-brace-format
 msgid "[d]{.kbd}"
-msgstr ""
+msgstr "[d]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:231
 msgid "Note Drawing Tool"
-msgstr ""
+msgstr "音符绘制工具"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:233
 #: ../../../docs/source/default-keyboard-shortcuts.md:849
 #: ../../../docs/source/default-keyboard-shortcuts.md:926
 #, python-brace-format
 msgid "[e]{.kbd}"
-msgstr ""
+msgstr "[e]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:233
 msgid "Content Tool"
-msgstr ""
+msgstr "内容工具"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:235
 #: ../../../docs/source/default-keyboard-shortcuts.md:853
 #, python-brace-format
 msgid "[g]{.kbd}"
-msgstr ""
+msgstr "[g]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:235
 msgid "Object Tool"
-msgstr ""
+msgstr "对象工具"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:237
 #: ../../../docs/source/default-keyboard-shortcuts.md:761
 #: ../../../docs/source/default-keyboard-shortcuts.md:936
 #, python-brace-format
 msgid "[r]{.kbd}"
-msgstr ""
+msgstr "[r]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:237
 msgid "Range Tool"
-msgstr ""
+msgstr "范围工具"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:239
 #: ../../../docs/source/default-keyboard-shortcuts.md:865
 #, python-brace-format
 msgid "[t]{.kbd}"
-msgstr ""
+msgstr "[t]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:239
 msgid "Time FX Tool"
-msgstr ""
+msgstr "时间效果工具"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:241
 #: ../../../docs/source/default-keyboard-shortcuts.md:877
 #, python-brace-format
 msgid "[z]{.kbd}"
-msgstr ""
+msgstr "[z]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:241
 msgid "Zoom to Selection"
-msgstr ""
+msgstr "缩放到选区"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:243
 msgid "Moving the Playhead in the Editor"
-msgstr ""
+msgstr "在编辑器中移动播放头"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:245
 #, python-brace-format
 msgid "[]{.kbd .mod1}[Left]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[Left]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:245
 msgid "Move to Previous Transient"
-msgstr ""
+msgstr "移至上一瞬态"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:247
 #, python-brace-format
 msgid "[]{.kbd .mod1}[Right]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[Right]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:247
 msgid "Move to Next Transient"
-msgstr ""
+msgstr "移至下一瞬态"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:249
 #, python-brace-format
 msgid "[]{.kbd .mod2}[]{.kbd .mod3}[Left]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[]{.kbd .mod3}[Left]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:249
 msgid "Playhead to Previous Region Boundary"
-msgstr ""
+msgstr "播放头移至上一区域边界"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:252
 #, python-brace-format
 msgid "[]{.kbd .mod2}[]{.kbd .mod3}[Right]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[]{.kbd .mod3}[Right]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:252
 msgid "Playhead to Next Region Boundary"
-msgstr ""
+msgstr "播放头移至下一区域边界"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:255
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod2}[Left]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod2}[Left]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:255
 msgid "Playhead to Previous Region Sync"
-msgstr ""
+msgstr "播放头移至上一区域同步点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:258
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod2}[Right]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod2}[Right]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:258
 msgid "Playhead to Next Region Sync"
-msgstr ""
+msgstr "播放头移至下一区域同步点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:261
 msgid "Region Operations"
-msgstr ""
+msgstr "区域操作"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:263
 #: ../../../docs/source/default-keyboard-shortcuts.md:758
 #: ../../../docs/source/default-keyboard-shortcuts.md:859
 #, python-brace-format
 msgid "[m]{.kbd}"
-msgstr ""
+msgstr "[m]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:263
 msgid "Add Region Cue Marker"
-msgstr ""
+msgstr "添加区域乐段标记"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:265
 #: ../../../docs/source/default-keyboard-shortcuts.md:863
 #, python-brace-format
 msgid "[s]{.kbd}"
-msgstr ""
+msgstr "[s]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:265
 msgid "Split/Separate"
-msgstr ""
+msgstr "拆分/分离"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:267
 #: ../../../docs/source/default-keyboard-shortcuts.md:585
 #: ../../../docs/source/default-keyboard-shortcuts.md:869
 #, python-brace-format
 msgid "[v]{.kbd}"
-msgstr ""
+msgstr "[v]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:267
 msgid "Set Sync Position"
-msgstr ""
+msgstr "设置同步位置"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:269
 #, python-brace-format
 msgid "[]{.kbd .mod3}[u]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[u]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:269
 msgid "Unlink from unselected"
-msgstr ""
+msgstr "与未选内容解除链接"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:271
 #, python-brace-format
 msgid "[]{.kbd .mod1}[/]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[/]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:271
 msgid "Set Fade In Length"
-msgstr ""
+msgstr "设置淡入长度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:273
 #, python-brace-format
 msgid "[]{.kbd .mod1}[\\\\]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[\\\\]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:273
 msgid "Set Fade Out Length"
-msgstr ""
+msgstr "设置淡出长度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:275
 #, python-brace-format
 msgid "[]{.kbd .mod1}[j]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[j]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:275
 msgid "Trim to Previous"
-msgstr ""
+msgstr "裁剪至上一处"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:277
 #, python-brace-format
 msgid "[]{.kbd .mod1}[k]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[k]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:277
 msgid "Trim to Next"
-msgstr ""
+msgstr "裁剪至下一处"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:279
 #, python-brace-format
 msgid "[]{.kbd .mod2}[0]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[0]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:279
 msgid "Opaque"
-msgstr ""
+msgstr "不透明"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:281
 #, python-brace-format
 msgid "[]{.kbd .mod2}[1]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[1]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:281
 #: ../../../docs/source/default-keyboard-shortcuts.md:400
 msgid "Mute"
-msgstr ""
+msgstr "静音"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:283
 #, python-brace-format
 msgid "[]{.kbd .mod2}[2]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[2]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:283
 msgid "Move to Original Position"
-msgstr ""
+msgstr "移回原始位置"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:285
 #, python-brace-format
 msgid "[]{.kbd .mod2}[3]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[3]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:285
 msgid "Normalize\\..."
-msgstr ""
+msgstr "归一化…"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:287
 #, python-brace-format
 msgid "[]{.kbd .mod2}[4]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[4]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:287
 msgid "Reverse"
-msgstr ""
+msgstr "倒放"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:289
 #, python-brace-format
 msgid "[]{.kbd .mod2}[5]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[5]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:289
 msgid "Quantize\\..."
-msgstr ""
+msgstr "量化…"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:291
 #, python-brace-format
 msgid "[]{.kbd .mod2}[6]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[6]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:291
 msgid "Boost Gain"
-msgstr ""
+msgstr "提升增益"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:293
 #, python-brace-format
 msgid "[]{.kbd .mod2}[7]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[7]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:293
 msgid "Cut Gain"
-msgstr ""
+msgstr "衰减增益"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:295
 #, python-brace-format
 msgid "[]{.kbd .mod2}[8]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[8]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:295
 msgid "Pitch Shift\\..."
-msgstr ""
+msgstr "变调…"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:297
 #, python-brace-format
 msgid "[]{.kbd .mod2}[9]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[9]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:297
 msgid "Rename\\..."
-msgstr ""
+msgstr "重命名…"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:299
 #, python-brace-format
 msgid "[]{.kbd .mod2}[f]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[f]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:299
 msgid "Rhythm Ferret\\..."
-msgstr ""
+msgstr "Rhythm Ferret…"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:301
 #, python-brace-format
 msgid "[]{.kbd .mod2}[]{.kbd .mod3}[r]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[]{.kbd .mod3}[r]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:301
 msgid "Add Single Range Marker"
-msgstr ""
+msgstr "添加单一范围标记"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:304
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod2}[e]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod2}[e]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:304
 msgid "Export\\..."
-msgstr ""
+msgstr "导出…"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:307
 #: ../../../docs/source/default-keyboard-shortcuts.md:562
 msgid "Selecting"
-msgstr ""
+msgstr "选择"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:309
 #: ../../../docs/source/default-keyboard-shortcuts.md:867
 #, python-brace-format
 msgid "[u]{.kbd}"
-msgstr ""
+msgstr "[u]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:309
 msgid "Select All Inside Edit Range"
-msgstr ""
+msgstr "全选编辑范围内对象"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:311
 #, python-brace-format
 msgid "[Numpad +]{.kbd}"
-msgstr ""
+msgstr "[Numpad +]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:311
 msgid "Nudge Later"
-msgstr ""
+msgstr "微调后移"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:313
 #: ../../../docs/source/default-keyboard-shortcuts.md:410
 #, python-brace-format
 msgid "[Numpad -]{.kbd}"
-msgstr ""
+msgstr "[Numpad -]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:313
 msgid "Nudge Earlier"
-msgstr ""
+msgstr "微调前移"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:315
 #, python-brace-format
 msgid "[]{.kbd .mod3}[d]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[d]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:315
 msgid "Select All in Punch Range"
-msgstr ""
+msgstr "全选插录范围内对象"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:317
 #: ../../../docs/source/default-keyboard-shortcuts.md:783
 #, python-brace-format
 msgid "[]{.kbd .mod1}[a]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[a]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:317
 msgid "Select All Objects"
-msgstr ""
+msgstr "全选对象"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:319
 #: ../../../docs/source/default-keyboard-shortcuts.md:942
 #, python-brace-format
 msgid "[]{.kbd .mod1}[l]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[l]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:319
 msgid "Select All in Loop Range"
-msgstr ""
+msgstr "全选循环范围内对象"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:321
 #, python-brace-format
 msgid "[]{.kbd .mod1}[u]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[u]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:321
 msgid "Select All Overlapping Edit Range"
-msgstr ""
+msgstr "全选与编辑范围重叠的对象"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:324
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[e]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[e]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:324
 msgid "Select All After Edit Point"
-msgstr ""
+msgstr "全选编辑点之后的对象"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:327
 #: ../../../docs/source/default-keyboard-shortcuts.md:644
 #: ../../../docs/source/default-keyboard-shortcuts.md:801
 #, python-brace-format
 msgid "[]{.kbd .mod2}[Up]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[Up]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:327
 msgid "Select Previous Track or Bus"
-msgstr ""
+msgstr "选择上一条音轨或总线"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:329
 #: ../../../docs/source/default-keyboard-shortcuts.md:648
 #: ../../../docs/source/default-keyboard-shortcuts.md:803
 #, python-brace-format
 msgid "[]{.kbd .mod2}[Down]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[Down]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:329
 msgid "Select Next Track or Bus"
-msgstr ""
+msgstr "选择下一条音轨或总线"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:331
 #: ../../../docs/source/default-keyboard-shortcuts.md:650
 #, python-brace-format
 msgid "[]{.kbd .mod2}[]{.kbd .mod3}[Up]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[]{.kbd .mod3}[Up]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:331
 msgid "Select Previous Strip"
-msgstr ""
+msgstr "选择上一声道条"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:334
 #: ../../../docs/source/default-keyboard-shortcuts.md:653
 #, python-brace-format
 msgid "[]{.kbd .mod2}[]{.kbd .mod3}[Down]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[]{.kbd .mod3}[Down]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:334
 msgid "Select Next Strip"
-msgstr ""
+msgstr "选择下一声道条"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:337
 msgid "Track Actions from the Editor"
-msgstr ""
+msgstr "编辑器中的音轨操作"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:339
 #, python-brace-format
 msgid "[]{.kbd .mod3}[b]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[b]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:339
 msgid "Toggle Record Enable"
-msgstr ""
+msgstr "切换预备录音"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:341
 #: ../../../docs/source/default-keyboard-shortcuts.md:770
 #, python-brace-format
 msgid "[]{.kbd .mod2}[i]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[i]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:341
 msgid "Toggle MIDI Input Active for Editor-Selected Tracks/Busses"
-msgstr ""
+msgstr "切换编辑器所选音轨/总线的 MIDI 输入激活状态"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:344
 #, python-brace-format
 msgid "[]{.kbd .mod2}[s]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[s]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:344
 msgid "Toggle Solo"
-msgstr ""
+msgstr "切换独奏"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:348
 msgid "Window: Global"
-msgstr ""
+msgstr "窗口：全局"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:352
 msgid "Global Editing Operations"
-msgstr ""
+msgstr "全局编辑操作"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:354
 #: ../../../docs/source/default-keyboard-shortcuts.md:577
 #: ../../../docs/source/default-keyboard-shortcuts.md:815
 #, python-brace-format
 msgid "[,]{.kbd}"
-msgstr ""
+msgstr "[,]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:354
 #: ../../../docs/source/default-keyboard-shortcuts.md:366
 msgid "Start Range"
-msgstr ""
+msgstr "设定范围起点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:356
 #: ../../../docs/source/default-keyboard-shortcuts.md:579
 #: ../../../docs/source/default-keyboard-shortcuts.md:817
 #, python-brace-format
 msgid "[.]{.kbd}"
-msgstr ""
+msgstr "[.]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:356
 #: ../../../docs/source/default-keyboard-shortcuts.md:364
 msgid "Finish Range"
-msgstr ""
+msgstr "设定范围终点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:358
 #, python-brace-format
 msgid "[Escape]{.kbd}"
-msgstr ""
+msgstr "[Escape]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:358
 msgid "Escape (deselect all)"
-msgstr ""
+msgstr "取消（全部取消选择）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:360
 #: ../../../docs/source/default-keyboard-shortcuts.md:610
 #, python-brace-format
 msgid "[]{.kbd .mod1}[,]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[,]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:360
 msgid "Start Punch Range"
-msgstr ""
+msgstr "设定插录范围起点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:362
 #: ../../../docs/source/default-keyboard-shortcuts.md:612
 #: ../../../docs/source/default-keyboard-shortcuts.md:906
 #, python-brace-format
 msgid "[]{.kbd .mod1}[.]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[.]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:362
 msgid "Finish Punch Range"
-msgstr ""
+msgstr "设定插录范围终点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:364
 #, python-brace-format
 msgid "[]{.kbd .mod1}[Numpad Up]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[Numpad Up]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:366
 #, python-brace-format
 msgid "[]{.kbd .mod1}[Numpad Down]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[Numpad Down]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:369
 #: ../../../docs/source/default-keyboard-shortcuts.md:638
 #, python-brace-format
 msgid "[]{.kbd .mod2}[,]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[,]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:369
 msgid "Start Loop Range"
-msgstr ""
+msgstr "设定循环范围起点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:371
 #: ../../../docs/source/default-keyboard-shortcuts.md:640
 #, python-brace-format
 msgid "[]{.kbd .mod2}[.]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[.]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:371
 msgid "Finish Loop Range"
-msgstr ""
+msgstr "设定循环范围终点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:373
 msgid "Global MIDI commands"
-msgstr ""
+msgstr "全局 MIDI 命令"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:375
 #, python-brace-format
 msgid "[]{.kbd .mod1}[\\`]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[\\`]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:375
 msgid "Panic (Send MIDI all-notes-off)"
-msgstr ""
+msgstr "紧急静音（发送 MIDI All-Notes-Off）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:377
 msgid "Global Marker Operations"
-msgstr ""
+msgstr "全局标记操作"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:379
 #: ../../../docs/source/default-keyboard-shortcuts.md:583
 #, python-brace-format
 msgid "[q]{.kbd}"
-msgstr ""
+msgstr "[q]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:379
 #: ../../../docs/source/default-keyboard-shortcuts.md:392
 msgid "Jump to Previous Mark"
-msgstr ""
+msgstr "跳至上一标记"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:381
 #: ../../../docs/source/default-keyboard-shortcuts.md:871
 #, python-brace-format
 msgid "[w]{.kbd}"
-msgstr ""
+msgstr "[w]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:381
 #: ../../../docs/source/default-keyboard-shortcuts.md:395
 msgid "Jump to Next Mark"
-msgstr ""
+msgstr "跳至下一标记"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:383
 #: ../../../docs/source/default-keyboard-shortcuts.md:587
 #: ../../../docs/source/default-keyboard-shortcuts.md:882
 #, python-brace-format
 msgid "[Tab]{.kbd}"
-msgstr ""
+msgstr "[Tab]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:383
 #: ../../../docs/source/default-keyboard-shortcuts.md:385
 msgid "Add Mark from Playhead"
-msgstr ""
+msgstr "在播放头处添加标记"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:385
 #, python-brace-format
 msgid "[Numpad Enter]{.kbd}"
-msgstr ""
+msgstr "[Numpad Enter]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:387
 #: ../../../docs/source/default-keyboard-shortcuts.md:620
 #: ../../../docs/source/default-keyboard-shortcuts.md:908
 #, python-brace-format
 msgid "[]{.kbd .mod1}[Tab]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[Tab]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:387
 #: ../../../docs/source/default-keyboard-shortcuts.md:389
 msgid "Remove Mark at Playhead"
-msgstr ""
+msgstr "移除播放头处的标记"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:389
 #, python-brace-format
 msgid "[]{.kbd .mod1}[Numpad Enter]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[Numpad Enter]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:392
 #, python-brace-format
 msgid "[]{.kbd .mod1}[Numpad Left]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[Numpad Left]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:395
 #, python-brace-format
 msgid "[]{.kbd .mod1}[Numpad Right]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[Numpad Right]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:398
 msgid "Global Monitor Operations"
-msgstr ""
+msgstr "全局监听操作"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:400
 #, python-brace-format
 msgid "[]{.kbd .mod1}[m]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[m]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:402
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[m]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[m]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:402
 msgid "Dim"
-msgstr ""
+msgstr "衰减（Dim）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:405
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod2}[m]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod2}[m]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:405
 msgid "Mono"
-msgstr ""
+msgstr "单声道（Mono）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:408
 msgid "Global NumPad Transport Functions"
-msgstr ""
+msgstr "全局小键盘走带功能"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:410
 #: ../../../docs/source/default-keyboard-shortcuts.md:412
 msgid "Numpad Decimal"
-msgstr ""
+msgstr "小键盘小数点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:412
 #, python-brace-format
 msgid "[Numpad .]{.kbd}"
-msgstr ""
+msgstr "[Numpad .]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:414
 #, python-brace-format
 msgid "[Numpad 0]{.kbd}"
-msgstr ""
+msgstr "[Numpad 0]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:414
 msgid "Numpad 0"
-msgstr ""
+msgstr "小键盘 0"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:416
 #, python-brace-format
 msgid "[Numpad 1]{.kbd}"
-msgstr ""
+msgstr "[Numpad 1]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:416
 msgid "Numpad 1"
-msgstr ""
+msgstr "小键盘 1"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:418
 #, python-brace-format
 msgid "[Numpad 2]{.kbd}"
-msgstr ""
+msgstr "[Numpad 2]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:418
 msgid "Numpad 2"
-msgstr ""
+msgstr "小键盘 2"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:420
 #, python-brace-format
 msgid "[Numpad 3]{.kbd}"
-msgstr ""
+msgstr "[Numpad 3]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:420
 msgid "Numpad 3"
-msgstr ""
+msgstr "小键盘 3"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:422
 #, python-brace-format
 msgid "[Numpad 4]{.kbd}"
-msgstr ""
+msgstr "[Numpad 4]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:422
 msgid "Numpad 4"
-msgstr ""
+msgstr "小键盘 4"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:424
 #, python-brace-format
 msgid "[Numpad 5]{.kbd}"
-msgstr ""
+msgstr "[Numpad 5]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:424
 msgid "Numpad 5"
-msgstr ""
+msgstr "小键盘 5"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:426
 #, python-brace-format
 msgid "[Numpad 6]{.kbd}"
-msgstr ""
+msgstr "[Numpad 6]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:426
 msgid "Numpad 6"
-msgstr ""
+msgstr "小键盘 6"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:428
 #, python-brace-format
 msgid "[Numpad 7]{.kbd}"
-msgstr ""
+msgstr "[Numpad 7]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:428
 msgid "Numpad 7"
-msgstr ""
+msgstr "小键盘 7"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:430
 #, python-brace-format
 msgid "[Numpad 8]{.kbd}"
-msgstr ""
+msgstr "[Numpad 8]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:430
 msgid "Numpad 8"
-msgstr ""
+msgstr "小键盘 8"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:432
 #, python-brace-format
 msgid "[Numpad 9]{.kbd}"
-msgstr ""
+msgstr "[Numpad 9]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:432
 msgid "Numpad 9"
-msgstr ""
+msgstr "小键盘 9"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:434
 msgid "Global Playhead Operations"
-msgstr ""
+msgstr "全局播放头操作"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:436
 #: ../../../docs/source/default-keyboard-shortcuts.md:775
 #, python-brace-format
 msgid "[Return]{.kbd}"
-msgstr ""
+msgstr "[Return]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:436
 #: ../../../docs/source/default-keyboard-shortcuts.md:438
 #: ../../../docs/source/default-keyboard-shortcuts.md:775
 msgid "Go to Start"
-msgstr ""
+msgstr "跳至起点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:438
 #, python-brace-format
 msgid "[Home]{.kbd}"
-msgstr ""
+msgstr "[Home]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:440
 #: ../../../docs/source/default-keyboard-shortcuts.md:589
 #: ../../../docs/source/default-keyboard-shortcuts.md:745
 #, python-brace-format
 msgid "[Left]{.kbd}"
-msgstr ""
+msgstr "[Left]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:440
 msgid "Playhead to Previous Grid"
-msgstr ""
+msgstr "播放头移至上一网格线"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:442
 #: ../../../docs/source/default-keyboard-shortcuts.md:593
 #: ../../../docs/source/default-keyboard-shortcuts.md:747
 #, python-brace-format
 msgid "[Right]{.kbd}"
-msgstr ""
+msgstr "[Right]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:442
 msgid "Playhead to Next Grid"
-msgstr ""
+msgstr "播放头移至下一网格线"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:444
 #, python-brace-format
 msgid "[End]{.kbd}"
-msgstr ""
+msgstr "[End]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:444
 msgid "Go to End"
-msgstr ""
+msgstr "跳至终点"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:446
 #: ../../../docs/source/default-keyboard-shortcuts.md:642
 #, python-brace-format
 msgid "[]{.kbd .mod2}[Left]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[Left]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:446
 msgid "Nudge Playhead Backward"
-msgstr ""
+msgstr "播放头微调后退"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:448
 #: ../../../docs/source/default-keyboard-shortcuts.md:646
 #, python-brace-format
 msgid "[]{.kbd .mod2}[Right]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[Right]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:448
 msgid "Nudge Playhead Forward"
-msgstr ""
+msgstr "播放头微调前进"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:450
 msgid "Global Session & File Handling"
-msgstr ""
+msgstr "全局会话与文件处理"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:452
 #: ../../../docs/source/default-keyboard-shortcuts.md:616
 #, python-brace-format
 msgid "[]{.kbd .mod1}[e]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[e]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:452
 msgid "Quick Audio Export\\..."
-msgstr ""
+msgstr "快速音频导出…"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:454
 #: ../../../docs/source/default-keyboard-shortcuts.md:618
 #, python-brace-format
 msgid "[]{.kbd .mod1}[i]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[i]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:454
 msgid "Import"
-msgstr ""
+msgstr "导入"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:456
 #, python-brace-format
 msgid "[]{.kbd .mod1}[n]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[n]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:456
 msgid "New\\..."
-msgstr ""
+msgstr "新建…"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:458
 #, python-brace-format
 msgid "[]{.kbd .mod1}[o]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[o]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:458
 msgid "Open\\..."
-msgstr ""
+msgstr "打开…"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:460
 #, python-brace-format
 msgid "[]{.kbd .mod1}[q]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[q]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:460
 msgid "Quit"
-msgstr ""
+msgstr "退出"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:462
 #, python-brace-format
 msgid "[]{.kbd .mod1}[s]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[s]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:462
 msgid "Save"
-msgstr ""
+msgstr "保存"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:464
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[n]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[n]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:464
 msgid "Add Track, Bus or VCA\\..."
-msgstr ""
+msgstr "添加音轨、总线或 VCA…"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:467
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[o]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[o]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:467
 msgid "Recent\\..."
-msgstr ""
+msgstr "最近打开…"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:470
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[s]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[s]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:470
 msgid "Snapshot (& keep working on current version) \\..."
-msgstr ""
+msgstr "创建快照（并继续当前版本）…"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:473
 #, python-brace-format
 msgid "[]{.kbd .mod2}[e]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[e]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:473
 msgid "Export to Audio File(s)\\..."
-msgstr ""
+msgstr "导出为音频文件…"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:475
 #, python-brace-format
 msgid "[]{.kbd .mod2}[]{.kbd .mod3}[e]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[]{.kbd .mod3}[e]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:475
 msgid "Stem export\\..."
-msgstr ""
+msgstr "分轨导出…"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:478
 msgid "Global Transport & Recording Control"
-msgstr ""
+msgstr "全局走带与录音控制"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:480
 #, python-brace-format
 msgid "[space]{.kbd}"
-msgstr ""
+msgstr "[space]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:480
 msgid "Start/Stop"
-msgstr ""
+msgstr "开始/停止"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:482
 #: ../../../docs/source/default-keyboard-shortcuts.md:841
 #: ../../../docs/source/default-keyboard-shortcuts.md:922
 #, python-brace-format
 msgid "[a]{.kbd}"
-msgstr ""
+msgstr "[a]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:482
 msgid "Solo Selection"
-msgstr ""
+msgstr "独奏选区"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:484
 #: ../../../docs/source/default-keyboard-shortcuts.md:930
 #, python-brace-format
 msgid "[l]{.kbd}"
-msgstr ""
+msgstr "[l]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:484
 msgid "Play Loop Range"
-msgstr ""
+msgstr "播放循环范围"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:486
 #, python-brace-format
 msgid "[]{.kbd .mod3}[space]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[space]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:486
 msgid "Start Recording"
-msgstr ""
+msgstr "开始录音"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:488
 #, python-brace-format
 msgid "[]{.kbd .mod3}[less]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[less]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:488
 msgid "Record w/Preroll"
-msgstr ""
+msgstr "预卷录音"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:490
 #, python-brace-format
 msgid "[]{.kbd .mod3}[greater]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[greater]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:490
 msgid "Record w/Count-In"
-msgstr ""
+msgstr "预备拍录音"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:492
 #: ../../../docs/source/default-keyboard-shortcuts.md:940
 #, python-brace-format
 msgid "[]{.kbd .mod3}[r]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[r]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:492
 msgid "Enable Record"
-msgstr ""
+msgstr "启用录音"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:494
 #, python-brace-format
 msgid "[]{.kbd .mod3}[Left]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[Left]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:494
 msgid "Rewind"
-msgstr ""
+msgstr "倒带"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:496
 #: ../../../docs/source/default-keyboard-shortcuts.md:604
 #, python-brace-format
 msgid "[]{.kbd .mod3}[Up]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[Up]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:496
 msgid "Transition to Roll"
-msgstr ""
+msgstr "切换为正向走带"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:498
 #, python-brace-format
 msgid "[]{.kbd .mod3}[Right]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[Right]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:498
 msgid "Forward"
-msgstr ""
+msgstr "快进"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:500
 #: ../../../docs/source/default-keyboard-shortcuts.md:607
 #, python-brace-format
 msgid "[]{.kbd .mod3}[Down]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[Down]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:500
 msgid "Transition to Reverse"
-msgstr ""
+msgstr "切换为倒放走带"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:502
 #, python-brace-format
 msgid "[]{.kbd .mod1}[space]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[space]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:502
 msgid "Stop and Forget Capture"
-msgstr ""
+msgstr "停止并丢弃录音"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:504
 #, python-brace-format
 msgid "[]{.kbd .mod1}[Numpad +]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[Numpad +]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:504
 msgid "Nudge Next Later"
-msgstr ""
+msgstr "下一对象微调后移"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:506
 #, python-brace-format
 msgid "[]{.kbd .mod1}[Numpad -]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[Numpad -]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:506
 msgid "Nudge Next Earlier"
-msgstr ""
+msgstr "下一对象微调前移"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:508
 #, python-brace-format
 msgid "[]{.kbd .mod2}[space]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[space]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:508
 msgid "Play Selection"
-msgstr ""
+msgstr "播放选区"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:510
 #, python-brace-format
 msgid "[]{.kbd .mod2}[\\`]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[\\`]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:510
 msgid "Use External Positional Sync Source"
-msgstr ""
+msgstr "使用外部位置同步源"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:513
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod2}[space]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod2}[space]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:513
 msgid "Start/Continue/Stop"
-msgstr ""
+msgstr "开始/继续/停止"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:516
 msgid "Global Transport Modes"
-msgstr ""
+msgstr "全局走带模式"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:518
 #: ../../../docs/source/default-keyboard-shortcuts.md:833
 #, python-brace-format
 msgid "[7]{.kbd}"
-msgstr ""
+msgstr "[7]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:518
 msgid "Auto Return"
-msgstr ""
+msgstr "自动返回"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:520
 #: ../../../docs/source/default-keyboard-shortcuts.md:835
 #, python-brace-format
 msgid "[8]{.kbd}"
-msgstr ""
+msgstr "[8]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:520
 msgid "Punch In/Out"
-msgstr ""
+msgstr "自动插录（Punch In/Out）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:522
 #: ../../../docs/source/default-keyboard-shortcuts.md:839
 #, python-brace-format
 msgid "[\\`]{.kbd}"
-msgstr ""
+msgstr "[\\`]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:522
 msgid "Click"
-msgstr ""
+msgstr "节拍器"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:524
 #, python-brace-format
 msgid "[]{.kbd .mod1}[3]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[3]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:524
 msgid "Follow Range"
-msgstr ""
+msgstr "跟随范围"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:526
 #, python-brace-format
 msgid "[]{.kbd .mod1}[7]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[7]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:526
 msgid "Auto Play"
-msgstr ""
+msgstr "自动播放"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:528
 msgid "Global Window Visibility"
-msgstr ""
+msgstr "全局窗口可见性"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:530
 #, python-brace-format
 msgid "[Numpad /]{.kbd}"
-msgstr ""
+msgstr "[Numpad /]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:530
 msgid "Focus On Clock"
-msgstr ""
+msgstr "聚焦到时钟"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:532
 #, python-brace-format
 msgid "[]{.kbd .mod1}[Page_Up]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[Page_Up]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:532
 msgid "Previous Tab"
-msgstr ""
+msgstr "上一选项卡"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:534
 #, python-brace-format
 msgid "[]{.kbd .mod1}[Page_Down]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[Page_Down]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:534
 msgid "Next Tab"
-msgstr ""
+msgstr "下一选项卡"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:536
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[f]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[f]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:536
 msgid "Maximise Mixer Space"
-msgstr ""
+msgstr "最大化混音器空间"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:539
 #, python-brace-format
 msgid "[]{.kbd .mod2}[b]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[b]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:539
 msgid "Meterbridge"
-msgstr ""
+msgstr "电平表桥"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:541
 #, python-brace-format
 msgid "[]{.kbd .mod2}[c]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[c]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:541
 msgid "Show Cues"
-msgstr ""
+msgstr "显示乐段"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:543
 #, python-brace-format
 msgid "[]{.kbd .mod2}[k]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[k]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:543
 msgid "Virtual Keyboard"
-msgstr ""
+msgstr "虚拟键盘"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:545
 #: ../../../docs/source/default-keyboard-shortcuts.md:946
 #, python-brace-format
 msgid "[]{.kbd .mod2}[l]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[l]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:545
 msgid "Locations"
-msgstr ""
+msgstr "位置"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:547
 #: ../../../docs/source/default-keyboard-shortcuts.md:799
 #, python-brace-format
 msgid "[]{.kbd .mod2}[m]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[m]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:547
 msgid "Show Mixer"
-msgstr ""
+msgstr "显示混音器"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:549
 #, python-brace-format
 msgid "[]{.kbd .mod2}[o]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[o]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:549
 msgid "Properties"
-msgstr ""
+msgstr "属性"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:551
 #: ../../../docs/source/default-keyboard-shortcuts.md:948
 #, python-brace-format
 msgid "[]{.kbd .mod2}[r]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[r]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:551
 msgid "Show Recorder"
-msgstr ""
+msgstr "显示录音器"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:553
 #, python-brace-format
 msgid "[]{.kbd .mod2}[]{.kbd .mod3}[a]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[]{.kbd .mod3}[a]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:553
 msgid "Audio Connections"
-msgstr ""
+msgstr "音频连接"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:556
 #, python-brace-format
 msgid "[]{.kbd .mod2}[]{.kbd .mod3}[m]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod2}[]{.kbd .mod3}[m]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:556
 msgid "MIDI Connections"
-msgstr ""
+msgstr "MIDI 连接"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:559
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod2}[f]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod2}[f]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:559
 msgid "Maximise Editor Space"
-msgstr ""
+msgstr "最大化编辑器空间"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:564
 #, python-brace-format
 msgid "[]{.kbd .mod1}[t]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[t]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:564
 msgid "Select All Visible Lanes"
-msgstr ""
+msgstr "全选可见通道"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:566
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[i]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[i]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:566
 msgid "Invert Selection"
-msgstr ""
+msgstr "反选"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:571
 msgid "Window: MIDI"
-msgstr ""
+msgstr "窗口：MIDI"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:575
 msgid "Note Editing"
-msgstr ""
+msgstr "音符编辑"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:577
 msgid "Move Note Start Earlier"
-msgstr ""
+msgstr "音符起点前移"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:579
 msgid "Move Note Ends Later"
-msgstr ""
+msgstr "音符终点后移"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:581
 msgid "Edit Note Channels"
-msgstr ""
+msgstr "编辑音符声道"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:583
 msgid "Quantize Selected Notes"
-msgstr ""
+msgstr "量化所选音符"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:585
 msgid "Edit Note Velocities"
-msgstr ""
+msgstr "编辑音符力度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:587
 msgid "Select Next"
-msgstr ""
+msgstr "选择下一个"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:589
 msgid "Nudge Notes Earlier (grid)"
-msgstr ""
+msgstr "音符微调前移（网格）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:591
 msgid "Transpose Up (semitone)"
-msgstr ""
+msgstr "向上移调（半音）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:593
 msgid "Nudge Notes Later (grid)"
-msgstr ""
+msgstr "音符微调后移（网格）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:595
 msgid "Transpose Down (semitone)"
-msgstr ""
+msgstr "向下移调（半音）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:597
 msgid "Delete Selection (alternate)"
-msgstr ""
+msgstr "删除选区（备选）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:599
 #, python-brace-format
 msgid "[]{.kbd .mod3}[ISO_Left_Tab]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[ISO_Left_Tab]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:599
 msgid "Add Next to Selection (alternate)"
-msgstr ""
+msgstr "将下一个添加到选区（备选）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:602
 #, python-brace-format
 msgid "[]{.kbd .mod3}[Tab]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[Tab]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:602
 msgid "Add Next to Selection"
-msgstr ""
+msgstr "将下一个添加到选区"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:604
 msgid "Transpose Up (octave, allow mush)"
-msgstr ""
+msgstr "向上移调（八度，允许越界压缩）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:607
 msgid "Transpose Down (octave, allow mush)"
-msgstr ""
+msgstr "向下移调（八度，允许越界压缩）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:610
 msgid "Move Note Start Later"
-msgstr ""
+msgstr "音符起点后移"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:612
 msgid "Move Note Ends Earlier"
-msgstr ""
+msgstr "音符终点前移"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:614
 msgid "Duplicate Note Selection"
-msgstr ""
+msgstr "复制所选音符"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:616
 msgid "Extend Note Selection"
-msgstr ""
+msgstr "扩展音符选区"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:618
 msgid "Invert Note Selection"
-msgstr ""
+msgstr "反选音符"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:620
 msgid "Select Previous"
-msgstr ""
+msgstr "选择上一个"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:622
 msgid "Increase Velocity"
-msgstr ""
+msgstr "增大力度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:624
 msgid "Decrease Velocity"
-msgstr ""
+msgstr "减小力度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:626
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[ISO_Left_Tab]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[ISO_Left_Tab]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:626
 msgid "Add Previous to Selection (alternate)"
-msgstr ""
+msgstr "将上一个添加到选区（备选）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:629
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[Tab]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[Tab]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:629
 msgid "Add Previous to Selection"
-msgstr ""
+msgstr "将上一个添加到选区"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:632
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[Up]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[Up]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:632
 msgid "Increase Velocity (allow mush)"
-msgstr ""
+msgstr "增大力度（允许越界压缩）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:635
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod3}[Down]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod3}[Down]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:635
 msgid "Decrease Velocity (allow mush)"
-msgstr ""
+msgstr "减小力度（允许越界压缩）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:638
 msgid "Move Note Start Earlier (fine)"
-msgstr ""
+msgstr "音符起点前移（精细）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:640
 msgid "Move Note Ends Later (fine)"
-msgstr ""
+msgstr "音符终点后移（精细）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:642
 msgid "Nudge Notes Earlier (1/4 grid)"
-msgstr ""
+msgstr "音符微调前移（1/4 网格）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:644
 msgid "Transpose Up (octave)"
-msgstr ""
+msgstr "向上移调（八度）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:646
 msgid "Nudge Notes Later (1/4 grid)"
-msgstr ""
+msgstr "音符微调后移（1/4 网格）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:648
 msgid "Transpose Down (octave)"
-msgstr ""
+msgstr "向下移调（八度）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:650
 msgid "Transpose Up (semitone, allow mush)"
-msgstr ""
+msgstr "向上移调（半音，允许越界压缩）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:653
 msgid "Transpose Down (semitone, allow mush)"
-msgstr ""
+msgstr "向下移调（半音，允许越界压缩）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:656
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod2}[,]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod2}[,]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:656
 msgid "Move Note Start Later (fine)"
-msgstr ""
+msgstr "音符起点后移（精细）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:659
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod2}[.]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod2}[.]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:659
 msgid "Move Note Ends Earlier (fine)"
-msgstr ""
+msgstr "音符终点前移（精细）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:662
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod2}[Up]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod2}[Up]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:662
 msgid "Increase Velocity (fine)"
-msgstr ""
+msgstr "增大力度（精细）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:665
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod2}[Down]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod2}[Down]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:665
 msgid "Decrease Velocity (fine)"
-msgstr ""
+msgstr "减小力度（精细）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:668
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod2}[]{.kbd .mod3}[Up]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod2}[]{.kbd .mod3}[Up]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:668
 msgid "Increase Velocity (fine, allow mush)"
-msgstr ""
+msgstr "增大力度（精细，允许越界压缩）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:671
 #, python-brace-format
 msgid "[]{.kbd .mod1}[]{.kbd .mod2}[]{.kbd .mod3}[Down]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod1}[]{.kbd .mod2}[]{.kbd .mod3}[Down]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:671
 msgid "Decrease Velocity (fine, allow mush)"
-msgstr ""
+msgstr "减小力度（精细，允许越界压缩）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:676
 msgid "Window: Recorder"
-msgstr ""
+msgstr "窗口：录音器"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:680
 msgid "Recorder Page"
-msgstr ""
+msgstr "录音器页面"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:682
 msgid "Record Arm All Tracks"
-msgstr ""
+msgstr "为所有音轨预备录音"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:684
 msgid "Disable Record Arm of All Tracks"
-msgstr ""
+msgstr "取消所有音轨预备录音"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:689
 msgid "Window: Mixer"
-msgstr ""
+msgstr "窗口：混音器"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:693
 msgid "Mixer Scenes"
-msgstr ""
+msgstr "混音器场景"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:695
 msgid "Recall Mixer Scene #1"
-msgstr ""
+msgstr "调用混音器场景 #1"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:697
 msgid "Recall Mixer Scene #2"
-msgstr ""
+msgstr "调用混音器场景 #2"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:699
 msgid "Recall Mixer Scene #3"
-msgstr ""
+msgstr "调用混音器场景 #3"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:701
 msgid "Recall Mixer Scene #4"
-msgstr ""
+msgstr "调用混音器场景 #4"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:703
 msgid "Recall Mixer Scene #5"
-msgstr ""
+msgstr "调用混音器场景 #5"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:705
 msgid "Recall Mixer Scene #6"
-msgstr ""
+msgstr "调用混音器场景 #6"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:707
 msgid "Recall Mixer Scene #7"
-msgstr ""
+msgstr "调用混音器场景 #7"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:709
 msgid "Recall Mixer Scene #8"
-msgstr ""
+msgstr "调用混音器场景 #8"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:711
 msgid "Recall Mixer Scene #9"
-msgstr ""
+msgstr "调用混音器场景 #9"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:713
 msgid "Recall Mixer Scene #10"
-msgstr ""
+msgstr "调用混音器场景 #10"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:715
 msgid "Recall Mixer Scene #11"
-msgstr ""
+msgstr "调用混音器场景 #11"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:717
 msgid "Recall Mixer Scene #12"
-msgstr ""
+msgstr "调用混音器场景 #12"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:719
 msgid "Store Mixer Scene #1"
-msgstr ""
+msgstr "保存混音器场景 #1"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:721
 msgid "Store Mixer Scene #2"
-msgstr ""
+msgstr "保存混音器场景 #2"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:723
 msgid "Store Mixer Scene #3"
-msgstr ""
+msgstr "保存混音器场景 #3"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:725
 msgid "Store Mixer Scene #4"
-msgstr ""
+msgstr "保存混音器场景 #4"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:727
 msgid "Store Mixer Scene #5"
-msgstr ""
+msgstr "保存混音器场景 #5"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:729
 msgid "Store Mixer Scene #6"
-msgstr ""
+msgstr "保存混音器场景 #6"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:731
 msgid "Store Mixer Scene #7"
-msgstr ""
+msgstr "保存混音器场景 #7"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:733
 msgid "Store Mixer Scene #8"
-msgstr ""
+msgstr "保存混音器场景 #8"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:735
 msgid "Store Mixer Scene #9"
-msgstr ""
+msgstr "保存混音器场景 #9"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:737
 msgid "Store Mixer Scene #10"
-msgstr ""
+msgstr "保存混音器场景 #10"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:739
 msgid "Store Mixer Scene #11"
-msgstr ""
+msgstr "保存混音器场景 #11"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:741
 msgid "Store Mixer Scene #12"
-msgstr ""
+msgstr "保存混音器场景 #12"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:743
 msgid "Navigation operations"
-msgstr ""
+msgstr "导航操作"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:745
 msgid "Scroll Mixer Window to the left"
-msgstr ""
+msgstr "向左滚动混音器窗口"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:747
 msgid "Scroll Mixer Window to the right"
-msgstr ""
+msgstr "向右滚动混音器窗口"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:749
 msgid "Operations on the selected strip(s)"
-msgstr ""
+msgstr "对所选声道条的操作"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:751
 msgid "Set Gain to 0dB on Mixer-Selected Tracks/Busses"
-msgstr ""
+msgstr "将混音器所选音轨/总线增益设为 0dB"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:754
 msgid "Toggle Disk Monitoring"
-msgstr ""
+msgstr "切换磁盘监听"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:756
 msgid "Toggle Input Monitoring"
-msgstr ""
+msgstr "切换输入监听"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:758
 msgid "Toggle Mute on Mixer-Selected Tracks/Busses"
-msgstr ""
+msgstr "切换混音器所选音轨/总线静音"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:761
 msgid "Toggle Rec-enable on Mixer-Selected Tracks/Busses"
-msgstr ""
+msgstr "切换混音器所选音轨/总线预备录音"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:764
 msgid "Increase Gain on Mixer-Selected Tracks/Busses"
-msgstr ""
+msgstr "提高混音器所选音轨/总线增益"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:767
 msgid "Decrease Gain on Mixer-Selected Tracks/Busses"
-msgstr ""
+msgstr "降低混音器所选音轨/总线增益"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:770
 msgid "Toggle MIDI Input Active for Mixer-Selected Tracks/Busses"
-msgstr ""
+msgstr "切换混音器所选音轨/总线的 MIDI 输入激活状态"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:773
 msgid "Playhead to Start Marker"
-msgstr ""
+msgstr "播放头移至起点标记"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:777
 msgid "Processor operations on the selected strip(s)"
-msgstr ""
+msgstr "对所选声道条的处理器操作"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:779
 msgid "Toggle Selected Plugins"
-msgstr ""
+msgstr "切换所选插件"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:781
 msgid "Delete Selected Processors"
-msgstr ""
+msgstr "删除所选处理器"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:783
 msgid "Select All (visible) Processors"
-msgstr ""
+msgstr "全选（可见）处理器"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:785
 msgid "Copy Selected Processors"
-msgstr ""
+msgstr "复制所选处理器"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:787
 msgid "Paste Selected Processors"
-msgstr ""
+msgstr "粘贴所选处理器"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:789
 msgid "Cut Selected Processors"
-msgstr ""
+msgstr "剪切所选处理器"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:791
 msgid "Window Visibility"
-msgstr ""
+msgstr "窗口可见性"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:793
 msgid "Mixer: Show Mixer List"
-msgstr ""
+msgstr "混音器：显示混音器列表"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:795
 #, python-brace-format
 msgid "[]{.kbd .mod3}[m]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[m]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:795
 msgid "Mixer: Show Monitor Section"
-msgstr ""
+msgstr "混音器：显示监听区"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:797
 #, python-brace-format
 msgid "[]{.kbd .mod3}[v]{.kbd}"
-msgstr ""
+msgstr "[]{.kbd .mod3}[v]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:797
 msgid "Mixer: Show VCAs"
-msgstr ""
+msgstr "混音器：显示 VCA"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:799
 msgid "Show Editor"
-msgstr ""
+msgstr "显示编辑器"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:801
 msgid "Select Previous Mixer Strip"
-msgstr ""
+msgstr "选择上一混音器声道条"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:803
 msgid "Select Next Mixer Strip"
-msgstr ""
+msgstr "选择下一混音器声道条"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:807
 msgid "Window: Step Editing"
-msgstr ""
+msgstr "窗口：步进编辑"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:811
 #: ../../../docs/source/default-keyboard-shortcuts.md:920
 #: ../../../docs/source/default-keyboard-shortcuts.md:956
 #: ../../../docs/source/default-keyboard-shortcuts.md:968
 msgid "Uncategorized"
-msgstr ""
+msgstr "未分类"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:813
 msgid "Toggle Triple Notes"
-msgstr ""
+msgstr "切换三连音"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:815
 #: ../../../docs/source/default-keyboard-shortcuts.md:859
 msgid "Set Note Velocity to Fortississimo"
-msgstr ""
+msgstr "将音符力度设为极强（fff）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:817
 msgid "Toggled Dotted Notes"
-msgstr ""
+msgstr "切换附点音符"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:819
 msgid "Switch to the 11th octave"
-msgstr ""
+msgstr "切换至第 11 八度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:821
 msgid "Switch to the 2nd octave"
-msgstr ""
+msgstr "切换至第 2 八度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:823
 msgid "Switch to the 3rd octave"
-msgstr ""
+msgstr "切换至第 3 八度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:825
 msgid "Switch to the 4th octave"
-msgstr ""
+msgstr "切换至第 4 八度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:827
 msgid "Switch to the 5th octave"
-msgstr ""
+msgstr "切换至第 5 八度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:829
 msgid "Switch to the 6th octave"
-msgstr ""
+msgstr "切换至第 6 八度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:831
 msgid "Switch to the 7th octave"
-msgstr ""
+msgstr "切换至第 7 八度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:833
 msgid "Switch to the 8th octave"
-msgstr ""
+msgstr "切换至第 8 八度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:835
 msgid "Switch to the 9th octave"
-msgstr ""
+msgstr "切换至第 9 八度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:837
 msgid "Switch to the 10th octave"
-msgstr ""
+msgstr "切换至第 10 八度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:839
 msgid "Switch to the 1st octave"
-msgstr ""
+msgstr "切换至第 1 八度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:841
 msgid "Insert Note C"
-msgstr ""
+msgstr "插入音符 C"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:843
 #: ../../../docs/source/default-keyboard-shortcuts.md:924
 #, python-brace-format
 msgid "[b]{.kbd}"
-msgstr ""
+msgstr "[b]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:843
 msgid "Set Note Velocity to Mezzo-Forte"
-msgstr ""
+msgstr "将音符力度设为中强（mf）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:845
 msgid "Set Note Velocity to Piano"
-msgstr ""
+msgstr "将音符力度设为弱（p）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:847
 msgid "Insert Note E"
-msgstr ""
+msgstr "插入音符 E"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:849
 msgid "Insert Note D-sharp"
-msgstr ""
+msgstr "插入音符 D#"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:851
 msgid "Insert Note F"
-msgstr ""
+msgstr "插入音符 F"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:853
 msgid "Insert Note G"
-msgstr ""
+msgstr "插入音符 G"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:855
 msgid "Insert Note A"
-msgstr ""
+msgstr "插入音符 A"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:857
 msgid "Insert Note B"
-msgstr ""
+msgstr "插入音符 B"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:861
 #, python-brace-format
 msgid "[n]{.kbd}"
-msgstr ""
+msgstr "[n]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:861
 msgid "Set Note Velocity to Forte"
-msgstr ""
+msgstr "将音符力度设为强（f）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:863
 msgid "Insert Note D"
-msgstr ""
+msgstr "插入音符 D"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:865
 msgid "Insert Note F-sharp"
-msgstr ""
+msgstr "插入音符 F#"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:867
 msgid "Insert Note A-sharp"
-msgstr ""
+msgstr "插入音符 A#"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:869
 msgid "Set Note Velocity to Mezzo-Piano"
-msgstr ""
+msgstr "将音符力度设为中弱（mp）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:871
 msgid "Insert Note C-sharp"
-msgstr ""
+msgstr "插入音符 C#"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:873
 msgid "Set Note Velocity to Pianissimo"
-msgstr ""
+msgstr "将音符力度设为很弱（pp）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:875
 #, python-brace-format
 msgid "[y]{.kbd}"
-msgstr ""
+msgstr "[y]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:875
 msgid "Insert Note G-sharp"
-msgstr ""
+msgstr "插入音符 G#"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:877
 msgid "Set Note Velocity to Pianississimo"
-msgstr ""
+msgstr "将音符力度设为极弱（ppp）"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:879
 msgid "Move Insert Position Back by Note Length"
-msgstr ""
+msgstr "将插入位置回退一个音符时值"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:882
 msgid "Insert a Note-length Rest"
-msgstr ""
+msgstr "插入一个音符时值的休止符"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:884
 msgid "Move to Next Note Velocity"
-msgstr ""
+msgstr "切换至下一音符力度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:886
 msgid "Move to Previous Note Velocity"
-msgstr ""
+msgstr "切换至上一音符力度"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:888
 msgid "Set Note Length to Whole"
-msgstr ""
+msgstr "将音符时值设为全音符"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:890
 msgid "Set Note Length to 1/2"
-msgstr ""
+msgstr "将音符时值设为 1/2"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:892
 msgid "Set Note Length to 1/3"
-msgstr ""
+msgstr "将音符时值设为 1/3"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:894
 msgid "Set Note Length to 1/4"
-msgstr ""
+msgstr "将音符时值设为 1/4"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:896
 msgid "Set Note Length to 1/8"
-msgstr ""
+msgstr "将音符时值设为 1/8"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:898
 msgid "Set Note Length to 1/16"
-msgstr ""
+msgstr "将音符时值设为 1/16"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:900
 msgid "Set Note Length to 1/32"
-msgstr ""
+msgstr "将音符时值设为 1/32"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:902
 msgid "Set Note Length to 1/64"
-msgstr ""
+msgstr "将音符时值设为 1/64"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:904
 msgid "Toggle Chord Entry"
-msgstr ""
+msgstr "切换和弦输入"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:906
 msgid "No Dotted Notes"
-msgstr ""
+msgstr "无附点音符"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:908
 msgid "Insert a Snap-length Rest"
-msgstr ""
+msgstr "插入一个吸附长度的休止符"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:910
 msgid "Move to Next Note Length"
-msgstr ""
+msgstr "切换至下一音符时值"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:912
 msgid "Move to Previous Note Length"
-msgstr ""
+msgstr "切换至上一音符时值"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:916
 msgid "Window: Monitor Section"
-msgstr ""
+msgstr "窗口：监听区"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:922
 msgid "After Fade Listen (AFL) solo"
-msgstr ""
+msgstr "推子后试听（AFL）独奏"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:924
 msgid "Toggle Monitor Section Processor Box"
-msgstr ""
+msgstr "切换监听区处理器框"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:926
 msgid "Toggle exclusive solo mode"
-msgstr ""
+msgstr "切换独占独奏模式"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:928
 msgid "In-place solo"
-msgstr ""
+msgstr "就地独奏"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:930
 msgid "Cut monitor channel 0"
-msgstr ""
+msgstr "切断监听声道 0"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:932
 #, python-brace-format
 msgid "[o]{.kbd}"
-msgstr ""
+msgstr "[o]{.kbd}"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:932
 msgid "Toggle mute overrides solo mode"
-msgstr ""
+msgstr "切换静音覆盖独奏模式"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:934
 msgid "Pre Fade Listen (PFL) solo"
-msgstr ""
+msgstr "推子前试听（PFL）独奏"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:936
 msgid "Cut monitor channel 1"
-msgstr ""
+msgstr "切断监听声道 1"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:938
 msgid "Invert monitor channel 0"
-msgstr ""
+msgstr "反转监听声道 0 相位"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:940
 msgid "Invert monitor channel 1"
-msgstr ""
+msgstr "反转监听声道 1 相位"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:942
 msgid "Solo monitor channel 0"
-msgstr ""
+msgstr "独奏监听声道 0"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:944
 msgid "Solo monitor channel 1"
-msgstr ""
+msgstr "独奏监听声道 1"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:946
 msgid "Dim monitor channel 0"
-msgstr ""
+msgstr "衰减监听声道 0"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:948
 msgid "Dim monitor channel 1"
-msgstr ""
+msgstr "衰减监听声道 1"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:952
 msgid "Window: Processor Box"
-msgstr ""
+msgstr "窗口：处理器框"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:964
 msgid "Window: Cues"
-msgstr ""
+msgstr "窗口：乐段"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:970
 msgid "Trigger Cue A"
-msgstr ""
+msgstr "触发乐段 A"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:972
 msgid "Trigger Cue B"
-msgstr ""
+msgstr "触发乐段 B"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:974
 msgid "Trigger Cue C"
-msgstr ""
+msgstr "触发乐段 C"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:976
 msgid "Trigger Cue D"
-msgstr ""
+msgstr "触发乐段 D"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:978
 msgid "Trigger Cue E"
-msgstr ""
+msgstr "触发乐段 E"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:980
 msgid "Trigger Cue F"
-msgstr ""
+msgstr "触发乐段 F"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:982
 msgid "Trigger Cue G"
-msgstr ""
+msgstr "触发乐段 G"
 
 #: ../../../docs/source/default-keyboard-shortcuts.md:984
 msgid "Trigger Cue H"
-msgstr ""
+msgstr "触发乐段 H"

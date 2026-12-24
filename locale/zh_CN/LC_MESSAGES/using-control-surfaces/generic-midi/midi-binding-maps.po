@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:1
 msgid "Generic MIDI Binding Maps"
-msgstr ""
+msgstr "通用 MIDI 绑定映射"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:2
 #, python-brace-format
@@ -36,242 +36,245 @@ msgid ""
 " can set up an arbitrary number of physical controls with anything inside "
 "Ardour that can be controlled."
 msgstr ""
+"Ardour 2.X 已支持对几乎任意控件进行 [[MIDI 学习]{.dfn}](@@generic-midi-learn)。这项功能如今不少 DAW"
+" 也已具备，但它无法让 Ardour 对市售 MIDI 控制器做到\\\"开箱即用\\\"。在 Ardour 3 及更高版本中，我们在 MIDI 学习之外新增了"
+"载入 [MIDI 绑定映射]{.dfn}（MIDI binding map）的能力，可为任意数量的物理控件批量映射到 Ardour 中任意可控参数。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:11
 msgid "As of this writing we offer presets for the following devices/modes:"
-msgstr ""
+msgstr "截至撰文时，我们为以下设备/模式提供了预设："
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:13
 msgid "AKAI MPD32"
-msgstr ""
+msgstr "AKAI MPD32"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:14
 msgid "AKAI APC mini"
-msgstr ""
+msgstr "AKAI APC mini"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:15
 msgid "AKAI APC mini mk2"
-msgstr ""
+msgstr "AKAI APC mini mk2"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:16
 msgid "AKAI MidiMix EQ Mode"
-msgstr ""
+msgstr "AKAI MidiMix EQ 模式"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:17
 msgid "AKAI MidiMix Normal Mode"
-msgstr ""
+msgstr "AKAI MidiMix 普通模式"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:18
 msgid "AKAI MPK61"
-msgstr ""
+msgstr "AKAI MPK61"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:19
 msgid "AKAI MPK 225 (Normal): preset 6"
-msgstr ""
+msgstr "AKAI MPK 225 (Normal)：预设 6"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:20
 msgid "AKAI MPK 225 (Eq mode): preset 6"
-msgstr ""
+msgstr "AKAI MPK 225 (Eq mode)：预设 6"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:21
 msgid "AKAI MPK249"
-msgstr ""
+msgstr "AKAI MPK249"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:22
 msgid "AKAI MPK mini mk1"
-msgstr ""
+msgstr "AKAI MPK mini mk1"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:23
 msgid "AKAI MPK mini mk3"
-msgstr ""
+msgstr "AKAI MPK mini mk3"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:24
 msgid "AKAI MPK miniplus"
-msgstr ""
+msgstr "AKAI MPK miniplus"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:25
 msgid "Alesis Q49 MKII"
-msgstr ""
+msgstr "Alesis Q49 MKII"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:26
 msgid "Alesis QX25"
-msgstr ""
+msgstr "Alesis QX25"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:27
 msgid "Alesis VI25"
-msgstr ""
+msgstr "Alesis VI25"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:28
 msgid "Arturia KeyLab 49"
-msgstr ""
+msgstr "Arturia KeyLab 49"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:29
 msgid "Arturia Keylab 49/61/88 mk2 (MCU/Analog Lab mode)"
-msgstr ""
+msgstr "Arturia Keylab 49/61/88 mk2 (MCU/Analog Lab 模式)"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:30
 msgid "Arturia MiniLab 3"
-msgstr ""
+msgstr "Arturia MiniLab 3"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:31
 msgid "Arturia MiniLab mk2"
-msgstr ""
+msgstr "Arturia MiniLab mk2"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:32
 msgid "Behringer BCF2000 Factory Preset 2"
-msgstr ""
+msgstr "Behringer BCF2000 出厂预设 2"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:33
 msgid "Behringer BCF2000 Mackie Control"
-msgstr ""
+msgstr "Behringer BCF2000 Mackie Control"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:34
 msgid "Behringer DDX3216"
-msgstr ""
+msgstr "Behringer DDX3216"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:35
 msgid "Devine VersaKey"
-msgstr ""
+msgstr "Devine VersaKey"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:36
 msgid "Donner StarryPad"
-msgstr ""
+msgstr "Donner StarryPad"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:37
 msgid "Donner DMK25 SpacLine"
-msgstr ""
+msgstr "Donner DMK25 SpacLine"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:38
 msgid "E-MU Xboard 61"
-msgstr ""
+msgstr "E-MU Xboard 61"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:39
 msgid "Korg nanoKONTROL"
-msgstr ""
+msgstr "Korg nanoKONTROL"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:40
 msgid "Korg nanoKONTROL w/Master"
-msgstr ""
+msgstr "Korg nanoKONTROL（含主控）"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:41
 msgid "Korg nanoKONTROL Studio"
-msgstr ""
+msgstr "Korg nanoKONTROL Studio"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:42
 msgid "Korg nanoKONTROL2"
-msgstr ""
+msgstr "Korg nanoKONTROL2"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:43
 msgid "Korg nanoKONTROL2 With Master"
-msgstr ""
+msgstr "Korg nanoKONTROL2（含主控）"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:44
 msgid "Korg Taktile (mode 9)"
-msgstr ""
+msgstr "Korg Taktile（模式 9）"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:45
 msgid "LAudio EASYCONTROL.9"
-msgstr ""
+msgstr "LAudio EASYCONTROL.9"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:46
 msgid "M-Audio Axiom 25 - Transport Controls"
-msgstr ""
+msgstr "M-Audio Axiom 25 - 走带控制"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:47
 msgid "M-Audio Axiom 49 MkII"
-msgstr ""
+msgstr "M-Audio Axiom 49 MkII"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:48
 msgid "M-Audio Axiom 61"
-msgstr ""
+msgstr "M-Audio Axiom 61"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:49
 msgid "M-Audio Axiom AIR Mini 32"
-msgstr ""
+msgstr "M-Audio Axiom AIR Mini 32"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:50
 msgid "M-Audio Axiom Air 25 (2015 Model) - Transport Controls"
-msgstr ""
+msgstr "M-Audio Axiom Air 25（2015 款）- 走带控制"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:51
 msgid "M-Audio Oxygen 49"
-msgstr ""
+msgstr "M-Audio Oxygen 49"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:52
 msgid "M-Audio Oxygen 61 v3"
-msgstr ""
+msgstr "M-Audio Oxygen 61 v3"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:53
 msgid "M-Audio Oxygen25 (3rd Gen)"
-msgstr ""
+msgstr "M-Audio Oxygen25（第 3 代）"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:54
 msgid "M-Audio Oxygen25 (factory default)"
-msgstr ""
+msgstr "M-Audio Oxygen25（出厂默认）"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:55
 msgid "M-Audio Oxygen61 V3 by samtuke"
-msgstr ""
+msgstr "M-Audio Oxygen61 V3 (by samtuke)"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:56
 msgid "M-Audio Oxygen8 V2"
-msgstr ""
+msgstr "M-Audio Oxygen8 V2"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:57
 msgid "Nektar Impact GX"
-msgstr ""
+msgstr "Nektar Impact GX"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:58
 msgid "Nektar Impact LX"
-msgstr ""
+msgstr "Nektar Impact LX"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:59
 msgid "Nektar Panorama"
-msgstr ""
+msgstr "Nektar Panorama"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:60
 msgid "Novation Impulse 49"
-msgstr ""
+msgstr "Novation Impulse 49"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:61
 msgid "Novation Impulse 61"
-msgstr ""
+msgstr "Novation Impulse 61"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:62
 msgid "Novation Launch Control XL"
-msgstr ""
+msgstr "Novation Launch Control XL"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:63
 msgid "Novation LaunchKey 49"
-msgstr ""
+msgstr "Novation LaunchKey 49"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:64
 msgid "Novation Launchkey 25"
-msgstr ""
+msgstr "Novation Launchkey 25"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:65
 msgid "Roland A-30"
-msgstr ""
+msgstr "Roland A-30"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:66
 msgid "Roland SI-24"
-msgstr ""
+msgstr "Roland SI-24"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:67
 msgid "Roland V-Studio 20"
-msgstr ""
+msgstr "Roland V-Studio 20"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:68
 msgid "WiiMote via midikb"
-msgstr ""
+msgstr "WiiMote via midikb"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:69
 msgid "Yamaha KX25 Transport Controls"
-msgstr ""
+msgstr "Yamaha KX25 走带控制"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:71
 msgid "At this time, new binding maps need to be created with a text editor."
-msgstr ""
+msgstr "目前，新建绑定映射需要使用文本编辑器。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:73
 #, python-brace-format
@@ -280,14 +283,16 @@ msgid ""
 "\\> Control Surfaces \\> Generic MIDI]{.kbd .menu}. Ardour will retain your "
 "selection after you choose one."
 msgstr ""
+"双击 [Edit \\> Preferences \\> Control Surfaces \\> Generic MIDI]{.kbd .menu} 即可访"
+"问 MIDI 绑定映射。选择后 Ardour 会保留你的选择。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:77
 msgid "Creating new MIDI maps"
-msgstr ""
+msgstr "创建新的 MIDI 映射"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:79
 msgid "The Basic Concept"
-msgstr ""
+msgstr "基本概念"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:81
 #, python-brace-format
@@ -301,16 +306,19 @@ msgid ""
 "know that there is a \\\"first track\\\" and its remote control ID is 1, and"
 " so on."
 msgstr ""
+"从很早以前（2.X 系列早期）起，Ardour 就使用 [远程控制 ID]{.dfn}（remote control ID）来标识每条音轨和总线。该 I"
+"D 唯一标识一条音轨或总线，使 MIDI 或 OSC 消息到达时能够确定控制目标。详情见 [远程控制 ID](@@controlling-track-o"
+"rdering)。你只需知道\\\"第一条音轨\\\"的远程控制 ID 为 1，依此类推。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:90
 msgid "Getting Started"
-msgstr ""
+msgstr "入门步骤"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:92
 msgid ""
 "MIDI bindings are stored in files with the suffix \\\".map\\\" attached to "
 "their name. The minimal content looks like this:"
-msgstr ""
+msgstr "MIDI 绑定存储在后缀为\\\".map\\\"的文件中，最小内容如下："
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:95
 msgid ""
@@ -318,20 +326,25 @@ msgid ""
 "\\<ArdourMIDIBindings version=\\\"1.0.0\\\" name=\\\"The name of this set of bindings\\\" manufacturer=\\\"Maker of the MIDI device\\\"\\>"
 " \\</ArdourMIDIBindings\\>"
 msgstr ""
+"\\<?xml version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?\\> \\<ArdourMIDIBindings version=\\\""
+"1.0.0\\\" name=\\\"The name of this set of bindings\\\" manufacturer=\\\"Maker of th"
+"e MIDI device\\\"\\> \\</ArdourMIDIBindings\\>"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:99
 msgid "So, to start, create a file with that as the initial contents."
-msgstr ""
+msgstr "首先创建包含上述初始内容的文件。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:101
 msgid ""
 "The file should be located in the midi_maps sub directory located in the "
 "[Ardour configuration directory](@@files-and-directories-ardour-knows-about)"
 msgstr ""
+"文件应放在 [Ardour 配置目录](@@files-and-directories-ardour-knows-about) 下的 `midi_map"
+"s` 子目录中。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:105
 msgid "Finding out what your MIDI control surface sends"
-msgstr ""
+msgstr "查看 MIDI 控制面发送的内容"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:107
 msgid ""
@@ -345,10 +358,13 @@ msgid ""
 "of the MIDI data received will show up in the terminal window. (Note: in "
 "Ardour3, you get a dedicated, custom dialog for this kind of tracing.)"
 msgstr ""
+"这是整个过程中最复杂的一步，但其实也不难。你需要将控制面连接到能够显示每次操作旋钮、滑块、按钮时所发数据的应用（常见如 `gmidimon` 和 `km"
+"idimon`；其实也可以直接用 Ardour：在终端启动 Ardour，连接 MIDI 端口，在首选项窗口为对应 MIDI 端口启用\\\"Trace I"
+"nput\\\"，收到的完整 MIDI 数据就会打印在终端中。注：Ardour 3 起提供了专用的自定义跟踪对话框。）"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:118
 msgid "Types of Bindings"
-msgstr ""
+msgstr "绑定类型"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:120
 msgid ""
@@ -358,14 +374,16 @@ msgid ""
 "Ardour\\'s state in some way (the \\\"something\\\" could either be called a"
 " function or an action, see below)."
 msgstr ""
+"你可以在 MIDI 消息与 Ardour 内部对象之间建立两种基本绑定：第一种绑定到音轨或总线的特定参数；第二种绑定到会以某种方式改变 Ardour 状"
+"态的操作（下称\\\"函数\\\"或\\\"动作\\\"）。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:127
 msgid "Binding to Track/Bus controls"
-msgstr ""
+msgstr "绑定到音轨/总线控件"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:129
 msgid "A track/bus binding has one of three basic structures"
-msgstr ""
+msgstr "音轨/总线绑定有以下三种基本结构之一："
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:131
 msgid ""
@@ -373,21 +391,24 @@ msgid ""
 "`<Binding `*`msg specification`*` function=\"`*`… function name …`*`\"/>` "
 "`<Binding `*`msg specification`*` action=\"`*`… action name …`*`\"/> `"
 msgstr ""
+"` <Binding `*`msg specification`*` uri=\"`*`… control address …`*`\"/>` `<Bind"
+"ing `*`msg specification`*` function=\"`*`… function name …`*`\"/>` `<Binding "
+"`*`msg specification`*` action=\"`*`… action name …`*`\"/> `"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:135
 msgid "Message specifications"
-msgstr ""
+msgstr "消息规范"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:137
 msgid ""
 "You can create a binding for either 3 types of channel messages, or for a "
 "system exclusive (\\\"sysex\\\") message. A channel message specification "
 "looks like this:"
-msgstr ""
+msgstr "你可以为 3 种声道消息之一或系统独占消息（\\\"sysex\\\"）创建绑定。声道消息规范格式如下："
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:141
 msgid "` <Binding channel=\"1\" ctl=\"13\" … `"
-msgstr ""
+msgstr "` <Binding channel=\"1\" ctl=\"13\" … `"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:143
 msgid ""
@@ -397,6 +418,8 @@ msgid ""
 " (to create binding for a Note On message) or `pgm` (to create a binding for"
 " a Program Change message)."
 msgstr ""
+"这定义了一条针对 MIDI 通道 1 上控制器 13 的连续控制器（CC）消息绑定。MIDI 共有 16 个通道，编号 1 到 16。上例中 `ctl`"
+" 的位置也可替换为 `note`（绑定 Note On 消息）或 `pgm`（绑定 Program Change 消息）。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:149
 msgid ""
@@ -404,50 +427,52 @@ msgid ""
 "controllers. The use of Encoders, RPN, NRPN, and controller buttons that "
 "give a 0 value when released instead of toggling are now supported. These "
 "all have their own type. The whole list of CC types are:"
-msgstr ""
+msgstr "随着控制器演进，连续控制器（CC）现已支持编码器、RPN、NRPN 以及松开时发送 0 而非切换状态的按钮。它们各有专用类型，完整列表如下："
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:154
 msgid ""
 "ctl - sets a CC to the value sent (works the same as `note` with the "
 "`momentary` parameter set)"
-msgstr ""
+msgstr "ctl - 将 CC 设为所发送的值（行为与带 `momentary` 参数的 `note` 相同）"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:156
 msgid ""
 "ctl-toggle - for CC controls that send a 127 for button press and 0 for "
 "button release. The release is ignored and the value is toggled with each "
 "press. (works the same as `note`)"
-msgstr ""
+msgstr "ctl-toggle - 用于按下发 127、松开发 0 的 CC 按钮。忽略松开事件，每次按下切换状态（与 `note` 相同）"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:159
 msgid "ctl-dial - passes the CC value to the controlled object"
-msgstr ""
+msgstr "ctl-dial - 将 CC 值直接传递给受控对象"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:160
 msgid "rpn - The CC value may be a 14 bit value"
-msgstr ""
+msgstr "rpn - CC 值可为 14 位值"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:161
 msgid "nrpn - The CC number and the value may both be 14 bit values"
-msgstr ""
+msgstr "nrpn - CC 编号和值均可为 14 位值"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:162
 msgid ""
 "rpn-delta - The value is expected to be a signed 14bit value that is added "
 "to the current value. For use with encoders"
-msgstr ""
+msgstr "rpn-delta - 该值应为有符号 14 位值，加到当前值上，用于编码器"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:164
 msgid ""
 "nrpn-delta - The value is expected to be a signed 14bit value that is added "
 "to the current value. For use with encoders"
-msgstr ""
+msgstr "nrpn-delta - 该值应为有符号 14 位值，加到当前值上，用于编码器"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:166
 msgid ""
 "enc-r, enc-l, enc-2 and enc-b - For 7 bit encoders. [Learn more about "
 "working with encoders](@@generic-midi-and-encoders)"
 msgstr ""
+"enc-r、enc-l、enc-2 和 enc-b - 用于 7 位编码器。[了解如何使用编码器](@@generic-midi-and-encoder"
+"s)"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:169
 msgid ""
@@ -455,30 +480,33 @@ msgid ""
 "message resets the control to 0. Setting \\\"Enable Feedback\\\" on allows "
 "encoders to work as expected."
 msgstr ""
+"Ardour 5.12 在编码器检测方面存在一个缺陷，首条编码器消息会把控件重置为 0。开启\\\"Enable Feedback\\\"可让编码器按预期工作。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:173
 msgid "You can also bind sysex messages:"
-msgstr ""
+msgstr "也可以绑定 sysex 消息："
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:175
 msgid ""
 "` <Binding sysex=\"f0 0 0 e 9 0 5b f7\" ….` `<Binding sysex=\"f0 7f 0 6 7 "
 "f7\" …. `"
 msgstr ""
+"` <Binding sysex=\"f0 0 0 e 9 0 5b f7\" ….` `<Binding sysex=\"f0 7f 0 6 7 f7\" …"
+". `"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:178
 msgid ""
 "The string after the `sysex=` part is the sequence of MIDI bytes, as "
 "hexadecimal values, that make up the sysex message."
-msgstr ""
+msgstr "`sysex=` 后面的字符串是构成该 sysex 消息的十六进制 MIDI 字节序列。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:181
 msgid "Finally, you can bind a totally arbitrary MIDI message:"
-msgstr ""
+msgstr "最后，你还可以绑定完全任意的 MIDI 消息："
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:183
 msgid "` <Binding msg=\"f0 0 0 e 9 0 5b f7\" ….` `<Binding msg=\"80 60 40\" …. `"
-msgstr ""
+msgstr "` <Binding msg=\"f0 0 0 e 9 0 5b f7\" ….` `<Binding msg=\"80 60 40\" …. `"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:186
 msgid ""
@@ -486,13 +514,13 @@ msgid ""
 "hexadecimal values, that make up the message you want to bind. Using this is"
 " slightly less efficient than the other variants shown above, but is useful "
 "for some oddly designed control devices."
-msgstr ""
+msgstr "`msg=` 后面的字符串是要绑定的消息的十六进制 MIDI 字节序列。这种方式效率略低于上述变体，但对某些设计奇特的控制设备很有用。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:191
 msgid ""
 "As of Ardour 4.6 it is possible to use multi-event MIDI strings such as two "
 "event CC messages, RPN or NRPN."
-msgstr ""
+msgstr "自 Ardour 4.6 起，支持使用多事件 MIDI 字符串，例如双事件 CC 消息、RPN 或 NRPN。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:194
 msgid ""
@@ -501,136 +529,138 @@ msgid ""
 "addresses. Controls used with `uri=` require a *Value* which is only "
 "available in a known place with channel mode MIDI events."
 msgstr ""
+"`sysex=` 和 `msg=` 绑定仅适用于 `function=` 或 `action=` 控制地址，*不*适用于 `uri=` 控制地址。使用 "
+"`uri=` 的控件需要一个*值（Value）*，只有声道模式 MIDI 事件在已知位置提供该值。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:199
 msgid "Control address"
-msgstr ""
+msgstr "控制地址"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:201
 #, python-brace-format
 msgid ""
 "A [control address]{.dfn} defines what the binding will actually control. "
 "There are quite a few different things that can be specified here:"
-msgstr ""
+msgstr "[控制地址]{.dfn}（control address）定义了绑定实际要控制的对象，可指定以下多种地址："
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:205
 msgid "Enable Feedback applies to these \\\"Control Addresses\\\" only."
-msgstr ""
+msgstr "启用反馈（Enable Feedback）仅适用于这些\\\"控制地址\\\"。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "/route/gain"
-msgstr ""
+msgstr "/route/gain"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "the gain control (\\\"fader\\\") for the track/bus"
-msgstr ""
+msgstr "音轨/总线的增益控制（\\\"推子\\\"）"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "/route/trim"
-msgstr ""
+msgstr "/route/trim"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "the trim control for the track/bus (new in 4.1)"
-msgstr ""
+msgstr "音轨/总线的输入微调控制（4.1 新增）"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "/route/solo"
-msgstr ""
+msgstr "/route/solo"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "a toggleable control for solo (and listen) of the track/bus"
-msgstr ""
+msgstr "音轨/总线的独奏（及试听）开关"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "/route/mute"
-msgstr ""
+msgstr "/route/mute"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "a toggleable control to mute/unmute the track/bus"
-msgstr ""
+msgstr "音轨/总线的静音/取消静音开关"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "/route/recenable"
-msgstr ""
+msgstr "/route/recenable"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "a toggleable control to record-enable the track"
-msgstr ""
+msgstr "音轨的预备录音开关"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "/route/panwidth"
-msgstr ""
+msgstr "/route/panwidth"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "interpreted by the track/bus panner, should control image \\\"width\\\""
-msgstr ""
+msgstr "由音轨/总线声像器解释，用于控制声像\\\"宽度\\\""
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "/route/pandirection"
-msgstr ""
+msgstr "/route/pandirection"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "interpreted by the track/bus panner, should control image \\\"direction\\\""
-msgstr ""
+msgstr "由音轨/总线声像器解释，用于控制声像\\\"方向\\\""
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "/route/plugin/parameter"
-msgstr ""
+msgstr "/route/plugin/parameter"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "the Mth parameter of the Nth plugin of a track/bus"
-msgstr ""
+msgstr "音轨/总线上第 N 个插件的第 M 个参数"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "/route/send/gain"
-msgstr ""
+msgstr "/route/send/gain"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:207
 msgid "the gain control (\\\"fader\\\") of the Nth send of a track/bus"
-msgstr ""
+msgstr "音轨/总线上第 N 个发送的增益控制（\\\"推子\\\"）"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:219
 msgid ""
 "Each of the specifications needs an address, which takes various forms too. "
 "For track-level controls (solo/gain/mute/recenable), the address is one the "
 "following:"
-msgstr ""
+msgstr "每项规范都需要附带一个地址，地址也有多种形式。对于音轨级控件（solo/gain/mute/recenable），地址为以下之一："
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:223
 msgid "a number, e.g. \\\"1\\\""
-msgstr ""
+msgstr "一个数字，如\\\"1\\\""
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:223
 msgid "identifies a track or bus by its remote control ID"
-msgstr ""
+msgstr "通过远程控制 ID 标识音轨或总线"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:223
 msgid "B, followed by a number"
-msgstr ""
+msgstr "B 后跟数字"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:223
 msgid ""
 "identifies a track or bus by its remote control ID within the current bank "
 "(see below for more on banks)"
-msgstr ""
+msgstr "通过当前库（bank）内的远程控制 ID 标识音轨或总线（库的说明见下文）"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:223
 msgid "S, followed by a number"
-msgstr ""
+msgstr "S 后跟数字"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:223
 msgid ""
 "identifies a selected track in order they have been selected, S1 should be "
 "the same track as the Editor Mixer"
-msgstr ""
+msgstr "按选中顺序标识已选音轨，S1 通常对应编辑器混音器中的同一条音轨"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:223
 msgid "one or more words"
-msgstr ""
+msgstr "一个或多个单词"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:223
 msgid "identifies a track or bus by its name"
-msgstr ""
+msgstr "按名称标识音轨或总线"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:230
 msgid ""
@@ -640,6 +670,8 @@ msgid ""
 "component: a number identifying the plugin parameter number (starting from "
 "1)."
 msgstr ""
+"对于发送/插入/插件控件，地址由音轨/总线地址（如上所述）后跟标识插件/发送的数字（从 1 开始）组成。对于插件参数，还需第三个组成部分：标识插件参数编"
+"号的数字（从 1 开始）。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:236
 msgid ""
@@ -649,14 +681,16 @@ msgid ""
 "targeted track or bus, but then when a NoteOff arrives, it will un-solo or "
 "un-mute it."
 msgstr ""
+"还有一个附加特性：对于独奏和静音绑定，可在控制地址后添加 `momentary=\"yes\"`。这主要用于 NoteOn 绑定——收到 NoteOn 时独"
+"奏或静音目标音轨/总线，收到 NoteOff 时取消独奏或取消静音。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:242
 msgid "Bindings to Ardour \\\"functions\\\""
-msgstr ""
+msgstr "绑定到 Ardour \\\"函数\\\""
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:244
 msgid "There is currently no feedback available for functions."
-msgstr ""
+msgstr "函数目前不支持反馈。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:246
 msgid ""
@@ -666,124 +700,126 @@ msgid ""
 "\\\"functions\\\" to do the most common operations, using a binding that "
 "looks like this:"
 msgstr ""
+"有时比起绑定到特定音轨/总线/插件控件，用 MIDI 控制器改变 Ardour 的全局状态更有用。Ardour 通用 MIDI 支持提供了一小组常用\\\""
+"函数\\\"，绑定格式如下："
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:252
 msgid "` <Binding channel=\"1\" note=\"13\" function=\"transport-roll\"/> `"
-msgstr ""
+msgstr "` <Binding channel=\"1\" note=\"13\" function=\"transport-roll\"/> `"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:254
 msgid ""
 "In this case, a NoteOn message for note number 13 (on channel 1) will start "
 "the transport rolling."
-msgstr ""
+msgstr "上例中，通道 1 上音符 13 的 NoteOn 消息将启动走带。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:257
 msgid ""
 "Note that a much greater number of operations are possible using actions, "
 "described below."
-msgstr ""
+msgstr "注意，使用下文介绍的动作（actions）可以实现多得多的操作。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:260
 msgid "The following function names are available:"
-msgstr ""
+msgstr "可用的函数名称如下："
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:262
 msgid "`transport-stop`"
-msgstr ""
+msgstr "`transport-stop`"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:264
 msgid "stop the transport"
-msgstr ""
+msgstr "停止走带"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:264
 msgid "`transport-roll`"
-msgstr ""
+msgstr "`transport-roll`"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:265
 msgid "start the transport \\\"rolling\\\""
-msgstr ""
+msgstr "启动走带"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:265
 msgid "`transport-zero`"
-msgstr ""
+msgstr "`transport-zero`"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:266
 msgid "move the playhead to the zero position"
-msgstr ""
+msgstr "将播放头移至零点位置"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:266
 msgid "`transport-start`"
-msgstr ""
+msgstr "`transport-start`"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:267
 msgid "move the playhead to the start marker"
-msgstr ""
+msgstr "将播放头移至开始标记"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:267
 msgid "`transport-end`"
-msgstr ""
+msgstr "`transport-end`"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:268
 msgid "move the playhead to the end marker"
-msgstr ""
+msgstr "将播放头移至结束标记"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:268
 msgid "`loop-toggle`"
-msgstr ""
+msgstr "`loop-toggle`"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:269
 msgid "turn on loop playback"
-msgstr ""
+msgstr "开启循环播放"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:269
 msgid "`toggle-rec-enable`"
-msgstr ""
+msgstr "`toggle-rec-enable`"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:270
 msgid "toggle the global record button"
-msgstr ""
+msgstr "切换全局预备录音按钮"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:270
 msgid "`rec-enable`"
-msgstr ""
+msgstr "`rec-enable`"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:271
 msgid "enable the global record button"
-msgstr ""
+msgstr "启用全局预备录音按钮"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:271
 msgid "`rec-disable`"
-msgstr ""
+msgstr "`rec-disable`"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:272
 msgid "disable the global record button"
-msgstr ""
+msgstr "禁用全局预备录音按钮"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:272
 msgid "`next-bank`"
-msgstr ""
+msgstr "`next-bank`"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:273
 msgid "move track/bus mapping to the next bank (see Banks below)"
-msgstr ""
+msgstr "将音轨/总线映射移至下一库（见下文“库”）"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:273
 msgid "`prev-bank`"
-msgstr ""
+msgstr "`prev-bank`"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:274
 msgid "move track/bus mapping to the previous bank (see Banks below)"
-msgstr ""
+msgstr "将音轨/总线映射移至上一库（见下文“库”）"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:276
 msgid "Binding to Ardour \\\"actions\\\""
-msgstr ""
+msgstr "绑定到 Ardour \\\"动作\\\""
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:278
 msgid ""
 "It is not possible to have feedback available for actions because these "
 "represent keyboard shortcuts which are input only."
-msgstr ""
+msgstr "动作无法提供反馈，因为它们代表仅限输入的键盘快捷键。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:281
 msgid ""
@@ -792,6 +828,8 @@ msgid ""
 "actions](@@list-of-menu-actions) shows all available values of *action-"
 "name*."
 msgstr ""
+"你也可以将 sysex 或任意消息绑定到 Ardour 主菜单及其子菜单中的任意条目。[动作列表](@@list-of-menu-actions)列出了"
+"所有可用的 *action-name* 值。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:286
 msgid ""
@@ -799,21 +837,23 @@ msgid ""
 "off on channel 1 of MIDI note 60 (hex) with release velocity 40 (hex)), the "
 "binding file would contain:"
 msgstr ""
+"要绑定一条任意 MIDI 消息（本例使用通道 1 上 MIDI 音符 60（十六进制）、释放力度 40（十六进制）的 Note Off），绑定文件应包含"
+"："
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:290
 msgid "` <Binding msg=\"80 60 40\" action=\"Editor/temporal-zoom-in\"/> `"
-msgstr ""
+msgstr "` <Binding msg=\"80 60 40\" action=\"Editor/temporal-zoom-in\"/> `"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:292
 msgid ""
 "The general rule, when taken an item from the keybindings file and using it "
 "in a MIDI binding is to simply strip the `<Action>` prefix of the second "
 "field in the keybinding definition."
-msgstr ""
+msgstr "将快捷键绑定文件中的条目用于 MIDI 绑定时，通用规则是去掉第二个字段中的 `<Action>` 前缀。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:296
 msgid "Transport controls via MMC"
-msgstr ""
+msgstr "通过 MMC 进行走带控制"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:298
 #, python-brace-format
@@ -826,6 +866,9 @@ msgid ""
 "is connected to the `MMC in` port found in the `Ardour Misc` right-hand side"
 " tab."
 msgstr ""
+"部分控制器（如 Arturia KeyLab 49）的走带按钮默认发送 MIDI 机器控制（MMC）命令。Ardour 会自动将 MMC 命令映射到对应"
+"的走带功能，但需要由 `ardour:MMC in` MIDI 端口接收。在 [Window \\> MIDI Connections]{.kbd .me"
+"nu} 中，请确保 MIDI 控制器已连接到右侧 `Ardour Misc` 标签页中的 `MMC in` 端口。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:306
 #, python-brace-format
@@ -835,10 +878,13 @@ msgid ""
 "checked and [Inbound MMC device ID:]{.dfn} is the same as the MIDI "
 "controller\\'s internal setting (usually 127 or 0)."
 msgstr ""
+"此外，在 [Transport \\> Chase](@@preferences#preferences-transport-chase) 首选项中，请确"
+"保勾选了 [Respond to MMC commands]{.dfn}，且 [Inbound MMC device ID:]{.dfn} 与 MIDI"
+" 控制器的内部设置一致（通常为 127 或 0）。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:312
 msgid "Banks and Banking"
-msgstr ""
+msgstr "库与切库（Banks and Banking）"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:314
 #, python-brace-format
@@ -852,6 +898,9 @@ msgid ""
 " above (\\\"B1\\\" to identify the first track of a bank of tracks, rather "
 "than \\\"1\\\" to identify the first track)."
 msgstr ""
+"由于许多现代控制面提供的单轨控件数量远少于用户想控制的音轨与总线总数，Ardour 提供了常见的 [库]{.dfn}（banks）概念。无论控制面有多少"
+"个推子/旋钮，使用库都可以轻松控制任意数量的音轨和/或总线。使用切库时，控制地址必须采用上文提到的 [库相对]{.dfn} 格式（用\\\"B1\\\"标识当前"
+"库的第一条音轨，而非\\\"1\\\"）。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:324
 msgid ""
@@ -860,10 +909,11 @@ msgid ""
 "tracks/busses to use per bank. If the device has 8 faders, then 8 would be a"
 " sensible value to use for this. The line looks like this:"
 msgstr ""
+"使用切库还需要一条非常重要的额外配置：在绑定列表开头附近指定每库包含多少条音轨/总线。如果设备有 8 个推子，设为 8 就很合理。该行格式如下："
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:330
 msgid "` <DeviceInfo bank-size=\"8\"/> `"
-msgstr ""
+msgstr "` <DeviceInfo bank-size=\"8\"/> `"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:332
 msgid ""
@@ -871,22 +921,22 @@ msgid ""
 "control surface to the `next-bank` and `prev-bank` functions, otherwise you "
 "and other users will have to use the mouse and the GUI to change banks, "
 "which rather defeats the purpose of the bindings."
-msgstr ""
+msgstr "此外，通常还应将控制面上的某组按钮绑定到 `next-bank` 和 `prev-bank` 函数，否则切换库时还得依赖鼠标和 GUI。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:337
 msgid "The Selected Strip"
-msgstr ""
+msgstr "所选声道条"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:339
 msgid ""
 "Often times one wants to just deal with the strip currently selected by the "
 "GUI (or the control surface). In the same way as with banks above the "
 "selected strip can be designated with *S1*."
-msgstr ""
+msgstr "有时只想操作 GUI（或控制面）当前选中的声道条。与上述库的写法类似，所选声道条可用 *S1* 指定。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:343
 msgid "A Complete (though muddled) Example"
-msgstr ""
+msgstr "完整示例（略显杂乱）"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:345
 msgid ""
@@ -931,10 +981,32 @@ msgid ""
 "  \\<Binding channel=\\\"1\\\" note=\\\"10\\\" function=\\\"transport-"
 "end\\\"/\\> \\</ArdourMIDIBindings\\>"
 msgstr ""
+"\\<?xml version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?\\> \\<ArdourMIDIBindings version=\\\""
+"1.0.0\\\" name=\\\"pc1600x transport controls\\\" manufacturer=\\\"Peavey\\\"\\>   \\<De"
+"viceInfo bank-size=\\\"16\\\"/\\>   \\<Binding channel=\\\"1\\\" ctl=\\\"1\\\"   uri=\\\"/ro"
+"ute/gain B1\\\"/\\>   \\<Binding channel=\\\"1\\\" ctl=\\\"2\\\"   uri=\\\"/route/gain B2\\"
+"\"/\\>   \\<Binding channel=\\\"1\\\" ctl=\\\"3\\\"   uri=\\\"/route/send/gain B1 1\\\"/\\> "
+"  \\<Binding channel=\\\"1\\\" ctl=\\\"4\\\"   uri=\\\"/route/plugin/parameter B1 1 1\\\""
+"/\\>   \\<Binding channel=\\\"1\\\" ctl=\\\"6\\\"   uri=\\\"/bus/gain master\\\"/\\>    \\<B"
+"inding channel=\\\"1\\\" note=\\\"1\\\"  uri=\\\"/route/solo B1\\\"/\\>   \\<Binding chann"
+"el=\\\"1\\\" note=\\\"2\\\"  uri=\\\"/route/solo B2\\\" momentary=\\\"yes\\\"/\\>    \\<Bindin"
+"g channel=\\\"1\\\" note=\\\"15\\\"  uri=\\\"/route/mute B1\\\" momentary=\\\"yes\\\"/\\>   \\"
+"<Binding channel=\\\"1\\\" note=\\\"16\\\"  uri=\\\"/route/mute B2\\\" momentary=\\\"yes\\\""
+"/\\>    \\<Binding channel=\\\"1\\\" enc-r=\\\"11\\\"   uri=\\\"/route/pandirection B1\\\""
+"/\\>   \\<Binding channel=\\\"1\\\" enc-r=\\\"12\\\"   uri=\\\"/route/pandirection B2\\\"/"
+"\\>    \\<Binding sysex=\\\"f0 0 0 e 9 0 5b f7\\\" function=\\\"transport-start\\\"/\\>"
+"   \\<Binding sysex=\\\"f0 7f 0 6 7 f7\\\" function=\\\"rec-disable\\\"/\\>   \\<Bindin"
+"g sysex=\\\"f0 7f 0 6 6 f7\\\" function=\\\"rec-enable\\\"/\\>   \\<Binding sysex=\\\"f0"
+" 0 0 e 9 0 53 0 0 f7\\\" function=\\\"loop-toggle\\\"/\\>    \\<Binding channel=\\\"1\\"
+"\" note=\\\"13\\\" function=\\\"transport-roll\\\"/\\>   \\<Binding channel=\\\"1\\\" note="
+"\\\"14\\\" function=\\\"transport-stop\\\"/\\>   \\<Binding channel=\\\"1\\\" note=\\\"12\\\" "
+"function=\\\"transport-start\\\"/\\>   \\<Binding channel=\\\"1\\\" note=\\\"11\\\" functi"
+"on=\\\"transport-zero\\\"/\\>   \\<Binding channel=\\\"1\\\" note=\\\"10\\\" function=\\\"tr"
+"ansport-end\\\"/\\> \\</ArdourMIDIBindings\\>"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/midi-binding-maps.md:375
 msgid ""
 "Please note that channel, controller and note numbers are specified as "
 "decimal numbers in the ranges 1-16, 0-127 and 0-127 respectively (the "
 "channel range may change at some point)."
-msgstr ""
+msgstr "请注意，通道号、控制器号和音符号均以十进制指定，范围分别为 1-16、0-127 和 0-127（通道范围未来可能变化）。"

@@ -22,18 +22,18 @@ msgstr ""
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:1
 msgid "Understanding Basic Concepts and Terminology"
-msgstr ""
+msgstr "理解基本概念与术语"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:2
 msgid ""
 "In order to fully grasp the terms used in Ardour (and this manual), it is "
 "necessary to understand what things like sessions, tracks, busses, regions "
 "and so on---as used in Ardour---are."
-msgstr ""
+msgstr "为了充分掌握 Ardour（以及本手册）中使用的术语，有必要先理解会话、音轨、总线、区域等概念在 Ardour 中的含义。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:6
 msgid "Sessions"
-msgstr ""
+msgstr "会话"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:8
 #, python-brace-format
@@ -45,6 +45,7 @@ msgid ""
 "of levels, and everything else related to the project. A session might "
 "typically contain a song, an entire album, or a complete live recording."
 msgstr ""
+"Ardour 的[会话]{.dfn}是整个工程的容器。一个会话可以包含任意数量的音频和 [MIDI]{.abbr title=\"Musical Instrument Digital   Interface\"} 数据[音轨]{.dfn}与[总线]{.dfn}，以及关于如何处理这些音轨、各轨电平混音以及与工程相关的其他所有信息。一个会话通常可以存放一首歌曲、一张完整专辑，或者一场完整的现场录音。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:17
 #, python-brace-format
@@ -54,6 +55,7 @@ msgid ""
 "number of other state files that Ardour requires. The session file describes"
 " the structure of the session, and holds automation data and other details."
 msgstr ""
+"Ardour 会话保存在目录中；这些目录包含一个或多个[会话文件]{.dfn}、部分或全部音频和 MIDI 数据，以及 Ardour 所需的其他若干状态文件。会话文件描述了会话的结构，并保存自动化数据和其他详细信息。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:23
 #, python-brace-format
@@ -64,27 +66,28 @@ msgid ""
 "number of optional formats, and MIDI files as [SMF]{.abbr title=\"Standard "
 "MIDI   File\"}."
 msgstr ""
+"Ardour 的会话文件采用 [XML]{.abbr title=\"eXtensible Markup   Language\"} 格式编写，其优点在于*一定程度上*可读，在紧急情况下也可以手动编辑。声音文件以多种可选格式之一存储，MIDI 文件则以 [SMF]{.abbr title=\"Standard MIDI   File\"} 格式存储。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:31
 msgid ""
 "It is also possible for Ardour sessions to reference sound and MIDI files "
 "outside the session directory, to conserve disk space and avoid unnecessary "
 "copying if the data is available elsewhere on the disk."
-msgstr ""
+msgstr "Ardour 会话也可以引用位于会话目录外部的声音和 MIDI 文件，以便在磁盘其他位置已有相关数据时节省磁盘空间并避免不必要的复制。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:35
 msgid ""
 "Ardour has a single current session at all times; if Ardour is started "
 "without specifying one, it will offer to load or create one."
-msgstr ""
+msgstr "Ardour 在任何时候都只有一个当前会话；如果在启动 Ardour 时未指定会话，它将提示载入现有会话或创建新会话。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:38
 msgid "More details can be found in the [Sessions](@@sessions) chapter."
-msgstr ""
+msgstr "更多详情请参阅[会话](@@sessions)一章。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:40
 msgid "Tracks"
-msgstr ""
+msgstr "音轨"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:42
 #, python-brace-format
@@ -94,13 +97,14 @@ msgid ""
 "MIDI data to disk, and then replay it with processing. They also allow the "
 "audio or MIDI data to be edited in a variety of different ways."
 msgstr ""
+"[音轨]{.dfn}是大多数 [DAWs]{.abbr title=\"Digital Audio   Workstation\"} 中常见的概念，Ardour 也不例外。音轨可以将音频或 MIDI 数据录到磁盘上，然后配合各种处理进行回放，还支持对音频或 MIDI 数据进行多种方式的编辑。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:48
 msgid ""
 "In a typical pop production, one track might be used for the kick drum, "
 "another for the snare, more perhaps for the drum overheads and others for "
 "bass, guitars and vocals."
-msgstr ""
+msgstr "在典型的流行音乐制作中，可能会用一条音轨录底鼓，另一条录军鼓，再加几条用于鼓组悬吊麦（overhead），其余音轨用于贝斯、吉他和人声。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:52
 msgid ""
@@ -109,6 +113,7 @@ msgid ""
 "number of plugins, panned, and/or its level altered to achieve a suitable "
 "mix."
 msgstr ""
+"Ardour 可以同时向任意数量的音轨录音，然后将其回放。回放时，音轨上的录音可以经过任意数量的插件处理、调整声像和/或改变电平，以获得合适的混音效果。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:57
 msgid ""
@@ -118,14 +123,15 @@ msgid ""
 "remains MIDI (in the sense that its on-disk recordings are MIDI), its output"
 " may be audio-only."
 msgstr ""
+"音轨的类型实际上只与其存储在磁盘上的数据类型有关。例如，你可以有一条 MIDI 音轨，上面挂载了将 MIDI 转换为音频的合成器插件。尽管该音轨仍然是 MIDI 音轨（就其磁盘录音为 MIDI 而言），但其输出可能只有音频。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:63
 msgid "More details can be found in the [Tracks](@@tracks) chapter."
-msgstr ""
+msgstr "更多详情请参阅[音轨](@@tracks)一章。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:65
 msgid "Busses"
-msgstr ""
+msgstr "总线"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:67
 #, python-brace-format
@@ -135,6 +141,7 @@ msgid ""
 " run processing plugins. The only difference is that their input is obtained"
 " from other tracks or busses, rather than from disk."
 msgstr ""
+"[总线]{.dfn}是 DAW 和硬件混音器中的另一个常见概念。它在许多方面与音轨相似：可以处理音频或 MIDI，也可以运行处理插件。唯一区别在于，总线的输入来自其他音轨或总线，而不是来自磁盘。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:72
 #, python-brace-format
@@ -147,10 +154,11 @@ msgid ""
 "applied to the mix of all the tracks. Such busses are also called "
 "[groups]{.dfn}."
 msgstr ""
+"总线通常用于汇总相关音轨的输出。例如，对于一个包含底鼓、军鼓和悬吊麦三条音轨的鼓组录音，可以把这三条音轨的输出都连接到一条名为“drums”的总线，这样就能作为整体调节鼓组电平，并对所有这些音轨的混合信号统一施加处理（如均衡或压缩）。这类总线也被称为[编组]{.dfn}。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:80
 msgid "Regions"
-msgstr ""
+msgstr "区域"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:82
 #, python-brace-format
@@ -162,15 +170,16 @@ msgid ""
 "many editing operations; they may be moved around, split, trimmed, copied, "
 "and so on."
 msgstr ""
+"一条音轨可以包含许多段音频或 MIDI。Ardour 将这些片段封装在称为[区域]{.dfn}的对象中，区域是相互独立的音频或 MIDI 数据片段。例如，每次录音都会在每一条已预备录音的音轨上生成一个区域。可以对区域执行多种编辑操作：移动、分割、裁剪、复制等。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:89
 msgid ""
 "More details can be found at [Working With Regions](@@working-with-regions)."
-msgstr ""
+msgstr "更多详情请参阅[使用区域](@@working-with-regions)。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:92
 msgid "Playlists"
-msgstr ""
+msgstr "播放列表"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:94
 #, python-brace-format
@@ -180,14 +189,15 @@ msgid ""
 "has an active playlist, and can have other playlists which can be switched "
 "in and out as required."
 msgstr ""
+"每条音轨具体应回放哪些内容由[播放列表]{.dfn}决定。播放列表本质上就是区域的列表；每条音轨始终有一个当前活动的播放列表，同时也可以拥有其他播放列表，以便按需切换。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:99
 msgid "More details can be found in the [Playlists](@@playlists) chapter."
-msgstr ""
+msgstr "更多详情请参阅[播放列表](@@playlists)一章。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:101
 msgid "Plugins"
-msgstr ""
+msgstr "插件"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:103
 #, python-brace-format
@@ -196,46 +206,47 @@ msgid ""
 " These are external pieces of code, commonly seen as VST plugins on Windows "
 "or AU plugins on Mac OS X. Ardour supports the following plugin standards:"
 msgstr ""
+"Ardour 支持使用任意数量的[插件]{.dfn}来处理音频和 MIDI。这些插件是外部代码，常见如 Windows 上的 VST 插件或 Mac OS X 上的 AU 插件。Ardour 支持以下插件标准："
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:108
 #, python-brace-format
 msgid "[LADSPA]{.abbr title=\"Linux Audio Developers' Simple Plugin API\"}"
-msgstr ""
+msgstr "[LADSPA]{.abbr title=\"Linux Audio Developers' Simple Plugin API\"}"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:108
 msgid ""
 "the first major plugin standard for Linux. Many LADSPA plugins are "
 "available, mostly free and open-source."
-msgstr ""
+msgstr "Linux 上最早的主流插件标准。LADSPA 插件数量众多，且大多免费开源。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:108
 #, python-brace-format
 msgid "[LV2]{.abbr title=\"LADSPA Version 2\"}"
-msgstr ""
+msgstr "[LV2]{.abbr title=\"LADSPA Version 2\"}"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:108
 msgid ""
 "the successor to LADSPA. Lots of plugins have been ported from LADSPA to "
 "LV2, and also many new plugins written."
-msgstr ""
+msgstr "LADSPA 的继任者。大量插件已从 LADSPA 移植到 LV2，同时也有许多全新编写的 LV2 插件。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:108
 #, python-brace-format
 msgid "[VST]{.abbr title=\"Virtual Studio Technology\"}"
-msgstr ""
+msgstr "[VST]{.abbr title=\"Virtual Studio Technology\"}"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:108
 msgid "Ardour supports VST plugins that have been compiled for Linux."
-msgstr ""
+msgstr "Ardour 支持为 Linux 编译的 VST 插件。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:108
 #, python-brace-format
 msgid "[AU]{.abbr title=\"Audio Units\"}"
-msgstr ""
+msgstr "[AU]{.abbr title=\"Audio Units\"}"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:108
 msgid "Mac OS X versions of Ardour support AudioUnit plugins."
-msgstr ""
+msgstr "Mac OS X 版本的 Ardour 支持 AudioUnit 插件。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:115
 msgid ""
@@ -246,8 +257,9 @@ msgid ""
 "strongly advisable to use native LADSPA, LV2 or Linux VST plugins on Linux, "
 "or AU on Mac OS X."
 msgstr ""
+"Ardour 对在 Linux 上运行 Windows VST 插件提供了一定支持，但这相当复杂，Ardour 开发者极难调试，而且通常不太可靠，因为它需要在模拟环境中运行大量 Windows 代码。只要有可能，强烈建议在 Linux 上使用原生 LADSPA、LV2 或 Linux VST 插件，在 Mac OS X 上使用 AU 插件。"
 
 #: ../../../docs/source/introducing-ardour/understanding-basic-concepts-and-terminology.md:122
 msgid ""
 "More details can be found at [Working With Plugins](@@working-with-plugins)."
-msgstr ""
+msgstr "更多详情请参阅[使用插件](@@working-with-plugins)。"

@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,27 +21,27 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/selection-and-punch-clocks.md:1
 msgid "Selection Clocks"
-msgstr ""
+msgstr "选区时钟"
 
 #: ../../../docs/source/ardours-interface/selection-and-punch-clocks.md:2
 msgid "The Selection Clocks"
-msgstr ""
+msgstr "选区时钟"
 
 #: ../../../docs/source/ardours-interface/selection-and-punch-clocks.md:3
 #, python-brace-format
 msgid "{#selection_clocks}"
-msgstr ""
+msgstr "{#selection_clocks}"
 
 #: ../../../docs/source/ardours-interface/selection-and-punch-clocks.md:5
 msgid ""
 "![The range "
 "clocks](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/selection-"
 "clocks.png)"
-msgstr ""
+msgstr "![范围时钟](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/selection-clocks.png)"
 
 #: ../../../docs/source/ardours-interface/selection-and-punch-clocks.md:5
 msgid "The range clocks"
-msgstr ""
+msgstr "范围时钟"
 
 #: ../../../docs/source/ardours-interface/selection-and-punch-clocks.md:7
 #, python-brace-format
@@ -50,13 +49,13 @@ msgid ""
 "The current [selection range]{.dfn}, as set with the [Range Mode "
 "tool](@@toolbox), is displayed in these three clocks: start of the range, "
 "end of the range, and length."
-msgstr ""
+msgstr "使用[范围模式工具](@@toolbox)设置的当前[选区范围]{.dfn}会显示在这三个时钟中：范围开始时间、范围结束时间和时长。"
 
 #: ../../../docs/source/ardours-interface/selection-and-punch-clocks.md:11
 msgid ""
 "Clicking on the range clocks will locate to either the beginning or end of "
 "the punch range."
-msgstr ""
+msgstr "单击范围时钟可将播放头定位到插录范围的开始或结束处。"
 
 #: ../../../docs/source/ardours-interface/selection-and-punch-clocks.md:14
 #, python-brace-format
@@ -65,4 +64,4 @@ msgid ""
 "allowing to change the type of time display between the [4 clock "
 "modes](@@editing-clocks), and to copy the selected clock\\'s time to the "
 "clipboard."
-msgstr ""
+msgstr "在任意时钟上[Right]{.kbd .mouse}击会弹出上下文菜单，可在 [4 种时钟模式](@@editing-clocks)之间切换时间显示格式，并将所选时钟的时间复制到剪贴板。"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:1
 msgid "Track Layering"
-msgstr ""
+msgstr "音轨分层显示"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:8
 #, python-brace-format
@@ -31,6 +31,7 @@ msgid ""
 "of regions at a given position. By default, the regions are [overlaid]{.dfn}"
 " in the editor window, to save vertical space."
 msgstr ""
+"Ardour 允许区域的任意[分层]{.dfn}——在同一位置可以存在任意数量的区域。默认情况下，区域在编辑器窗口中以[叠加]{.dfn}方式显示，以节省垂直空间。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:12
 msgid ""
@@ -42,23 +43,25 @@ msgid ""
 "layering, there are times when being able to clearly see all regions in a "
 "track without any overlaps is reassuring and useful."
 msgstr ""
+"不过，对于包含大量叠录的音轨，这种显示模式可能让人困惑，因为不容易看出叠录之间的层级顺序。尽管还有其他方法可以将特定区域移到重叠层的顶部，而且 Ardour 也提供了播放列表来更高效地管理[录音条](@@playlist-usecases)，但有时能够毫无重叠地清楚看到音轨中的所有区域依然让人安心且非常实用。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:20
 #, python-brace-format
 msgid ""
 "The example below shows a track with a rather drastic overdub situation, "
 "viewed in normal [overlaid mode]{.dfn}:"
-msgstr ""
+msgstr "下图展示了一条包含大量叠录的音轨在常规[叠加模式]{.dfn}下的视图："
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:23
 msgid ""
 "![Overlapping regions in *overlaid* "
 "mode](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/overlaps_layered.png)"
 msgstr ""
+"![*叠加*模式下的重叠区域](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/overlaps_layered.png)"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:23
 msgid "Overlapping regions in overlaid mode"
-msgstr ""
+msgstr "叠加模式下的重叠区域"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:25
 #, python-brace-format
@@ -68,16 +71,18 @@ msgid ""
 "and [overlaid]{.kbd .menu} is currently selected. Clicking on [stacked]{.kbd"
 " .menu}, the track display changes to:"
 msgstr ""
+"在音轨头上执行 [right]{.kbd .mouse} 单击可更改此显示方式，打开上图所示的菜单。Layers 下有两个选项，当前选中的是 [overlaid]{.kbd .menu}。点击 [stacked]{.kbd .menu} 后，音轨显示会变为："
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:30
 msgid ""
 "![Overlapping regions in *stacked* "
 "mode](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/layers_stacked.png)"
 msgstr ""
+"![*堆叠*模式下的重叠区域](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/layers_stacked.png)"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:30
 msgid "Overlapping regions in stacked mode"
-msgstr ""
+msgstr "堆叠模式下的重叠区域"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/layering-display.md:32
 #, python-brace-format
@@ -90,3 +95,4 @@ msgid ""
 "one spot, it will end up with 10 lanes. Obviously, using a large track "
 "height works much better for this than a small one."
 msgstr ""
+"区域仍可照常移动，也可以拖动到相互重叠的位置；但松开鼠标按钮后，所有区域会自动重新整齐地堆叠排列。音轨的[通道层]{.dfn}数取决于整条音轨中任意单点上存在的最大区域数——因此如果某处堆叠了 10 次叠录，音轨就会显示为 10 层。显然，配合较大的音轨高度使用堆叠模式效果会好得多。"

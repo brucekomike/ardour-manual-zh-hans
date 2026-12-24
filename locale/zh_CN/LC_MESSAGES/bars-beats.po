@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/bars-beats.md:1
 msgid "Bars:Beats"
-msgstr ""
+msgstr "小节:拍"
 
 #: ../../../docs/source/bars-beats.md:2
 #, python-brace-format
@@ -33,6 +33,7 @@ msgid ""
 "session there would be a musical time origin. However it\\'s entirely "
 "possible to reset to an arbitrary value such as 7\\|3\\|0."
 msgstr ""
+"[BBT 标记]{.dfn}允许将时间线重置为指定的小节和拍。大多数情况下，BBT 标记会将其重置为 1\\|1\\|0（第一小节的第一拍），以便在包含多首歌曲的会话中为每首歌曲设置音乐时间原点。不过也可以重置为任意值，例如 7\\|3\\|0。"
 
 #: ../../../docs/source/bars-beats.md:8
 #, python-brace-format
@@ -42,6 +43,7 @@ msgid ""
 "name the marker and define what bar (left field) and beat (right field) this"
 " marker should reset the time to."
 msgstr ""
+"要创建新的 BBT 标记，在 Bars:Beats 标尺上按住 []{.kbd .mod1n} 并单击。这会打开名为 [New Music Time]{.kbd .window} 的对话框，你可以在其中命名标记，并定义该标记将时间重置到哪一小节（左侧栏）和哪一拍（右侧栏）。"
 
 #: ../../../docs/source/bars-beats.md:13
 #, python-brace-format
@@ -50,14 +52,15 @@ msgid ""
 "dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/new-"
 "music-time.png){.hdimage}"
 msgstr ""
+"![New Music Time 对话框](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/new-music-time.png){.hdimage}"
 
 #: ../../../docs/source/bars-beats.md:13
 msgid "New Music Time dialog"
-msgstr ""
+msgstr "New Music Time 对话框"
 
 #: ../../../docs/source/bars-beats.md:15
 msgid "The timeline grid and the ruler will be updated accordingly:"
-msgstr ""
+msgstr "时间线网格和标尺会随之更新："
 
 #: ../../../docs/source/bars-beats.md:17
 #, python-brace-format
@@ -66,23 +69,24 @@ msgid ""
 "time](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bbt-"
 "marker-resets-musical-time.png){.hdimage}"
 msgstr ""
+"![BBT 标记重置音乐时间](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bbt-marker-resets-musical-time.png){.hdimage}"
 
 #: ../../../docs/source/bars-beats.md:17
 msgid "The BBT marker resets the musicaltime"
-msgstr ""
+msgstr "BBT 标记重置音乐时间"
 
 #: ../../../docs/source/bars-beats.md:20
 msgid ""
 "Dragging a BBT marker right or left will reset the musical time at a "
 "different position on the timeline."
-msgstr ""
+msgstr "左右拖动 BBT 标记可在时间线的不同位置重置音乐时间。"
 
 #: ../../../docs/source/bars-beats.md:23
 #, python-brace-format
 msgid ""
 "Right-clicking on a BBT marker opens a menu with two options: [Edit...]{.kbd"
 " .menu} and [Remove]{.kbd .menu}."
-msgstr ""
+msgstr "右键单击 BBT 标记会打开包含两个选项的菜单：[Edit...]{.kbd .menu} 和 [Remove]{.kbd .menu}。"
 
 #: ../../../docs/source/bars-beats.md:26
 #, python-brace-format
@@ -91,6 +95,7 @@ msgid ""
 "dialog where it\\'s possible to rename the marker and set a different bar "
 "and/or beat to reset the musical time to:"
 msgstr ""
+"选择 [Edit...]{.kbd .menu} 会打开 [Edit Musical Time]{.kbd .menu} 对话框，你可以在其中重命名标记并设置要重置到的其他小节和/或拍："
 
 #: ../../../docs/source/bars-beats.md:30
 #, python-brace-format
@@ -99,12 +104,13 @@ msgid ""
 "dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/edit-"
 "bbt-marker.png){.hdimage alt=\"Edit Musical Time\"}"
 msgstr ""
+"![Edit Musical Time 对话框](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/edit-bbt-marker.png){.hdimage alt=\"Edit Musical Time\"}"
 
 #: ../../../docs/source/bars-beats.md:30
 msgid "The Edit Musical Time dialog"
-msgstr ""
+msgstr "Edit Musical Time 对话框"
 
 #: ../../../docs/source/bars-beats.md:33
 #, python-brace-format
 msgid "Choosing [Remove]{.kbd .menu} deletes the marker."
-msgstr ""
+msgstr "选择 [Remove]{.kbd .menu} 会删除该标记。"

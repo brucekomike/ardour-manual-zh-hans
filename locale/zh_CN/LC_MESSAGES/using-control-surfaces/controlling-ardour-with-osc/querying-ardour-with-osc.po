@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:1
 msgid "Querying Ardour"
-msgstr ""
+msgstr "查询 Ardour"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:2
 msgid ""
@@ -36,167 +36,170 @@ msgid ""
 "such as position or metering. Here are the commands used to query Ardour: "
 "(added in Ardour 5.5)"
 msgstr ""
+"为了打造能够获知 Ardour 当前包含哪些声道条的自定义控制器，控制器必须能够向 Ardour 查询这些信息。这组命令面向具备处理逻辑的智能控制面，对"
+" touchOSC 等固定映射型控制器用处不大。控制器需要按需定期向 Ardour 发送查询；对于位置或电平表等需要频繁更新的数据，使用常规反馈机制更为"
+"合适。以下是用于查询 Ardour 的命令（Ardour 5.5 新增）："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:12
 #, python-brace-format
 msgid "[/strip/list]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/list]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:12
 msgid "Ask for a list of strips"
-msgstr ""
+msgstr "请求声道条列表"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:12
 #, python-brace-format
 msgid "[/strip/sends *ssid*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/sends *ssid*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:15
 msgid "Asks for a list of sends on the strip *ssid*"
-msgstr ""
+msgstr "请求声道条 *ssid* 上的发送列表"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:15
 #, python-brace-format
 msgid "[/strip/receives *ssid*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/receives *ssid*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:16
 msgid ""
 "Asks for a list of tracks that have sends to the strip *ssid* points to"
-msgstr ""
+msgstr "请求向 *ssid* 指向的声道条发送信号的音轨列表"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:16
 #, python-brace-format
 msgid "[/strip/plugin/list *ssid*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/plugin/list *ssid*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:17
 msgid "Asks for a list of plug-ins for strip *ssid.*"
-msgstr ""
+msgstr "请求声道条 *ssid* 上的插件列表。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:17
 #, python-brace-format
 msgid "[/strip/plugin/descriptor *ssid* *piid*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/plugin/descriptor *ssid* *piid*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:18
 msgid "Asks for a list of descriptors for plug-in *piid* on strip *ssid*"
-msgstr ""
+msgstr "请求声道条 *ssid* 上插件 *piid* 的参数描述符列表"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:18
 #, python-brace-format
 msgid "[/set_surface]{.kbd .osc}"
-msgstr ""
+msgstr "[/set_surface]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:18
 msgid ""
 "Ask for the current surface setting. Reply is in the same form as setting "
 "the surface would be."
-msgstr ""
+msgstr "查询当前控制面设置。返回值格式与设置控制面时的参数相同。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:18
 #, python-brace-format
 msgid "[/surface/list]{.kbd .osc}"
-msgstr ""
+msgstr "[/surface/list]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:18
 msgid "Print a list of known surfaces and Link Sets to the log window."
-msgstr ""
+msgstr "在日志窗口打印已知控制面及链接组（Link Set）列表。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:22
 msgid "A list of strips"
-msgstr ""
+msgstr "声道条列表"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:24
 msgid ""
 "`/strip/list` asks Ardour for a list of strips that the current session has."
 " Ardour replies with a message for each strip with the following "
 "information:"
-msgstr ""
+msgstr "`/strip/list` 向 Ardour 请求当前会话的声道条列表。Ardour 会为每条声道条回复一条包含以下信息的消息："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:28
 msgid "Strip type - One of:"
-msgstr ""
+msgstr "声道条类型 - 以下之一："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:29
 msgid "AT - Audio Track"
-msgstr ""
+msgstr "AT - 音频音轨"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:30
 msgid "MT - MIDI Track"
-msgstr ""
+msgstr "MT - MIDI 音轨"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:31
 msgid "B - Audio Bus"
-msgstr ""
+msgstr "B - 音频总线"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:32
 msgid "MB - MIDI bus"
-msgstr ""
+msgstr "MB - MIDI 总线"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:33
 msgid "FB - Foldback bus"
-msgstr ""
+msgstr "FB - 监听总线"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:34
 msgid "V - VCA"
-msgstr ""
+msgstr "V - VCA"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:35
 msgid "Strip name"
-msgstr ""
+msgstr "声道条名称"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:36
 msgid "Number of inputs"
-msgstr ""
+msgstr "输入数量"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:37
 msgid "Number of outputs"
-msgstr ""
+msgstr "输出数量"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:38
 msgid "Muted"
-msgstr ""
+msgstr "是否静音"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:39
 msgid "Soloed"
-msgstr ""
+msgstr "是否独奏"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:40
 msgid "Ssid (strip number)"
-msgstr ""
+msgstr "Ssid（声道条编号）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:41
 msgid "Record enabled"
-msgstr ""
+msgstr "是否预备录音"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:43
 msgid ""
 "After all the strip messages have been sent, one final message is sent with:"
-msgstr ""
+msgstr "发送完所有声道条消息后，会发送最后一条结束消息，包含："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:46
 msgid "The text `end_route_list`"
-msgstr ""
+msgstr "文本 `end_route_list`"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:47
 msgid "The session frame rate"
-msgstr ""
+msgstr "会话帧率"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:48
 msgid "The last frame number of the session"
-msgstr ""
+msgstr "会话最后一帧编号"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:49
 msgid "Monitor section present"
-msgstr ""
+msgstr "是否存在监听区"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:51
 msgid ""
 "The `/set_surface` should be set before this is called. That way The right "
 "set of strips will be sent in return (though the default is good for most "
 "uses) and feedback will start correctly."
-msgstr ""
+msgstr "调用此命令前应先执行 `/set_surface`，这样才能返回正确的声道条集合（尽管默认值对大多数用途已足够）并正确启动反馈。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:55
 msgid ""
@@ -206,17 +209,19 @@ msgid ""
 "have previously requested a `/strip/list`. This lets the surface know that "
 "its list of strips is no longer valid."
 msgstr ""
+"如果控制面使用 `/strip/list`，它需要获知声道条是否发生变化（例如移动、创建或删除声道条）。发生变更时，Ardour 会向此前请求过 `/s"
+"trip/list` 的控制面发送 `/strip/list`，通知其当前声道条列表已失效。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:61
 msgid ""
 "A bus will not have a record enable and so a bus message will have one less "
 "parameter than a track. It is the controllers responsibility to deal with "
 "this."
-msgstr ""
+msgstr "总线没有预备录音状态，因此总线消息会比音轨消息少一个参数，控制器需自行处理此差异。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:65
 msgid "A list of sends"
-msgstr ""
+msgstr "发送列表"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:67
 msgid ""
@@ -224,98 +229,99 @@ msgid ""
 "ssid. The reply is sent back to the controller as one message with the "
 "following information:"
 msgstr ""
+"`/strip/sends `*`ssid`* 向 Ardour 请求声道条 ssid 的发送列表。回复作为单条消息返回给控制器，包含以下信息："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:71
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:100
 msgid "Ssid that information is for"
-msgstr ""
+msgstr "该信息对应的 ssid"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:72
 msgid "Each send\\'s information:"
-msgstr ""
+msgstr "每个发送的信息："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:73
 msgid "The send\\'s target bus ssid"
-msgstr ""
+msgstr "发送的目标总线 ssid"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:74
 msgid "The send\\'s target bus name"
-msgstr ""
+msgstr "发送的目标总线名称"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:75
 msgid "The send id for this strip"
-msgstr ""
+msgstr "该声道条上的发送 ID"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:76
 msgid "The send gain as a fader position"
-msgstr ""
+msgstr "发送增益（以推子位置表示）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:77
 msgid "The Send\\'s enable state"
-msgstr ""
+msgstr "发送的启用状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:79
 msgid ""
 "The controller can tell how many sends there are from the number of "
 "parameters as each send has 5 parameters and there is one extra for ssid."
-msgstr ""
+msgstr "每个发送占 5 个参数，外加 1 个 ssid 参数，控制器可据此判断发送数量。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:83
 msgid "A list if tracks that send audio to a bus"
-msgstr ""
+msgstr "向总线发送音频的音轨列表"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:85
 msgid ""
 "`/strip/receives `*`ssid`* will return a list of tracks that have sends to "
 "the bus at the ssid. The reply will contain the following information for "
 "each track connected to this bus:"
-msgstr ""
+msgstr "`/strip/receives `*`ssid`* 返回向 ssid 对应总线发送信号的音轨列表。每条连接到该总线的音轨包含以下信息："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:89
 msgid "The ssid of the track sending"
-msgstr ""
+msgstr "发送源音轨的 ssid"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:90
 msgid "The name of the sending track"
-msgstr ""
+msgstr "发送源音轨的名称"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:91
 msgid "The id of the send at that track"
-msgstr ""
+msgstr "该音轨上的发送 ID"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:92
 msgid "It\\'s gain in fader position"
-msgstr ""
+msgstr "增益（以推子位置表示）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:93
 msgid "The send\\'s enable state"
-msgstr ""
+msgstr "发送的启用状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:95
 msgid "A list of plug-ins for strip"
-msgstr ""
+msgstr "声道条的插件列表"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:97
 msgid ""
 "`/strip/plugin/list `*`ssid`* will return a list of plug-ins that strip ssid"
 " has. The reply will contain the following information:"
-msgstr ""
+msgstr "`/strip/plugin/list `*`ssid`* 返回声道条 ssid 上的插件列表，每条包含："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:101
 msgid "Each plugin\\'s information:"
-msgstr ""
+msgstr "每个插件的信息："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:102
 msgid "The plug-in\\'s id"
-msgstr ""
+msgstr "插件 ID"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:103
 msgid "The plug-in\\'s name"
-msgstr ""
+msgstr "插件名称"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:105
 msgid "A list of a plug-in\\'s parameters"
-msgstr ""
+msgstr "插件参数列表"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:107
 msgid ""
@@ -324,55 +330,57 @@ msgid ""
 "number of messages, one for each parameter. Each message will contain the "
 "following information:"
 msgstr ""
+"`/strip/plugin/descriptor `*`ssid`*` `*`piid`* 返回声道条 ssid 上插件 piid 的参数列表。每个参"
+"数单独发送一条消息，包含以下信息："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:112
 msgid "Ssid of the strip the plug-in is in"
-msgstr ""
+msgstr "插件所在声道条的 ssid"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:113
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:134
 msgid "The plug-in id for the plug-in"
-msgstr ""
+msgstr "插件 ID"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:114
 msgid "The plug-in parameter id for the plug-in"
-msgstr ""
+msgstr "插件参数 ID"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:115
 msgid "The plug-in parameter\\'s name"
-msgstr ""
+msgstr "插件参数名称"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:116
 msgid "Information about that parameter:"
-msgstr ""
+msgstr "该参数的相关信息："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:117
 msgid "A bitset of flags (see below)"
-msgstr ""
+msgstr "标志位集合（见下文）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:118
 msgid "Data type"
-msgstr ""
+msgstr "数据类型"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:119
 msgid "Minimum value"
-msgstr ""
+msgstr "最小值"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:120
 msgid "Maximum value"
-msgstr ""
+msgstr "最大值"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:121
 msgid "The number of scale points"
-msgstr ""
+msgstr "刻度点数量"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:122
 msgid "zero or more scale points of one value and one string each"
-msgstr ""
+msgstr "零个或多个刻度点（每个包含一个数值和一个字符串）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:123
 msgid "The current parameter value"
-msgstr ""
+msgstr "当前参数值"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:125
 msgid ""
@@ -381,54 +389,56 @@ msgid ""
 " use the position in the list of *controllable* parameters only (as "
 "specified by the controllable flag, see below)."
 msgstr ""
+"插件参数 ID 是该参数在完整参数列表中的位置，但用于控制参数值及其反馈的消息仅使用*可控制*参数列表中的位置（由下文 controllable 标志位"
+"指定）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:130
 msgid ""
 "After all the parameters have been sent this way, one final message\\\" "
 "`/strip/plugin/descriptor_end` is sent with these parameters:"
-msgstr ""
+msgstr "发送完所有参数后，会发送最后一条消息 `/strip/plugin/descriptor_end`，包含："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:133
 msgid "Ssid of the strip the plugin is in"
-msgstr ""
+msgstr "插件所在声道条的 ssid"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:136
 msgid "The flag bitset above has been defined as (from lsb):"
-msgstr ""
+msgstr "上述标志位集合定义如下（从最低位起）："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:138
 msgid "0---enumeration"
-msgstr ""
+msgstr "0---枚举（enumeration）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:139
 msgid "1---integer step"
-msgstr ""
+msgstr "1---整数步进（integer step）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:140
 msgid "2---logarithmic"
-msgstr ""
+msgstr "2---对数（logarithmic）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:141
 msgid "5---sample rate dependent"
-msgstr ""
+msgstr "5---依赖采样率（sample rate dependent）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:142
 msgid "6---toggled"
-msgstr ""
+msgstr "6---开关（toggled）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:143
 msgid "7---controllable"
-msgstr ""
+msgstr "7---可控制（controllable）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:144
 msgid "8---hidden"
-msgstr ""
+msgstr "8---隐藏（hidden）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:146
 msgid ""
 "Bits 3 and 4 are not used, they were max unbound and min unbound in previous"
 " versions and always zero."
-msgstr ""
+msgstr "第 3 位和第 4 位未使用（旧版本中为 max unbound 和 min unbound），始终为 0。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:149
 msgid ""
@@ -436,10 +446,11 @@ msgid ""
 "value will in most cases give you all you need. For simpler access to plug-"
 "ins, the /select/plugin/ set of commands will handle most needs."
 msgstr ""
+"虽然看起来略显复杂，但实际并不难：大多数情况下只需最小值、最大值和当前值。如需更简洁地访问插件，可使用 /select/plugin/ 系列命令。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:153
 msgid "Obtaining a list of surfaces Ardour knows about"
-msgstr ""
+msgstr "获取 Ardour 已知控制面列表"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:155
 #, python-brace-format
@@ -453,6 +464,10 @@ msgid ""
 "\\> Log]{.kbd .option}. This would be useful information to include with any"
 " OSC related Bug report. The output is printed in this format:"
 msgstr ""
+"Ardour 可以同时使用多个 OSC 控制面。有时需要查看所有已知控制面保存的信息。从任意控制面发送 `/surface/list`，或在 OSC 设"
+"置对话框的 [Debug]{.kbd .menu} 下拉菜单中选择 [Print surface information to Log window]{"
+".kbd .menu}，即可在日志窗口列出 Ardour 用于计算反馈的所有信息。日志窗口可通过菜单 [Window \\> Log]{.kbd .opt"
+"ion} 打开。提交 OSC 相关 Bug 报告时附上此信息非常有用。输出格式如下："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:165
 msgid ""
@@ -460,7 +475,9 @@ msgid ""
 "Output](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/osc-"
 "surface-log.png)"
 msgstr ""
+"![控制面输出](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/s"
+"ource/images/osc-surface-log.png)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/querying-ardour-with-osc.md:165
 msgid "Surface Output"
-msgstr ""
+msgstr "控制面输出"

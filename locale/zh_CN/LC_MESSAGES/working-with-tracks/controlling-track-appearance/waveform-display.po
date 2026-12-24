@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:1
 msgid "Waveform display"
-msgstr ""
+msgstr "波形显示"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:2
 #, python-brace-format
@@ -33,35 +33,36 @@ msgid ""
 "\\> Editor]{.kbd .menu} dialog, to support different use cases and user "
 "preferences. The following options are available:"
 msgstr ""
+"[波形]{.dfn}（更准确地说是[峰值包络]{.dfn}，因为实际波形只有在最高缩放级别下才可见）的显示方式可通过 [Edit \\> Preferences \\> Appearance \\> Editor]{.kbd .menu} 对话框进行配置，以满足不同使用场景和个人偏好。可用选项如下："
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:10
 msgid "Show waveforms in regions"
-msgstr ""
+msgstr "Show waveforms in regions（在区域中显示波形）"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:10
 msgid ""
 "By default, Ardour draws waveforms within audio regions. Disable this option"
 " to hide them."
-msgstr ""
+msgstr "默认情况下，Ardour 会在音频区域内部绘制波形。禁用此选项可隐藏波形。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:14
 msgid "Waveform scale"
-msgstr ""
+msgstr "Waveform scale（波形刻度）"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:14
 msgid "Linear"
-msgstr ""
+msgstr "Linear（线性）"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:14
 #, python-brace-format
 msgid ""
 "This is the traditional [linear]{.dfn} (1:1) display of the peak envelope, "
 "or, at higher zoom levels, the individual samples."
-msgstr ""
+msgstr "这是峰值包络传统的[线性]{.dfn}（1:1）显示方式，在更高缩放级别下则显示各个采样点。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:23
 msgid "Logarithmic"
-msgstr ""
+msgstr "Logarithmic（对数）"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:23
 #, python-brace-format
@@ -71,28 +72,29 @@ msgid ""
 "dBs) and plot soft passages more clearly, which is useful for soft "
 "recordings or small track height."
 msgstr ""
+"也可以改用峰值包络的[对数]{.dfn}显示方式。它能更直观地反映节目响度（类似 dB 刻度），并更清晰地绘制轻柔段落，适合低电平录音或较小的音轨高度。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:38
 msgid "Waveform shape"
-msgstr ""
+msgstr "Waveform shape（波形形状）"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:38
 msgid "Traditional"
-msgstr ""
+msgstr "Traditional（传统）"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:38
 #, python-brace-format
 msgid ""
 "The [zero]{.dfn} line appears in the middle of the display and waveforms "
 "appear as positive and negative peaks above *and* below."
-msgstr ""
+msgstr "[零点线]{.dfn}位于显示区域中央，波形以正负峰值分别显示在零点线*上方和下方*。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:47
 msgid "Rectified"
-msgstr ""
+msgstr "Rectified（整流）"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/waveform-display.md:47
 msgid ""
 "The zero line appears at the bottom of the display and waveforms appear as "
 "absolute peaks *above* the line only."
-msgstr ""
+msgstr "零点线位于显示区域底部，波形仅以绝对值峰值显示在零点线*上方*。"

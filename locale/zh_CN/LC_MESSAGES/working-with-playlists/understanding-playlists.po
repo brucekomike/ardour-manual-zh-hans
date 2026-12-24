@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-playlists/understanding-playlists.md:1
 msgid "Understanding Playlists"
-msgstr ""
+msgstr "理解播放列表"
 
 #: ../../../docs/source/working-with-playlists/understanding-playlists.md:2
 #, python-brace-format
@@ -35,6 +35,7 @@ msgid ""
 "edits of a given recording, parallel effects such as reverb or compression, "
 "and other tasks."
 msgstr ""
+"[播放列表]{.dfn}是按时间排序的区域列表，它定义了应在何时播放哪些源文件的哪些部分。播放列表属于相对进阶的主题，在许多类型的音频制作中都可以放心忽略。但善用播放列表能让音频工程师在处理以下任务时更加灵活：同一乐器的多条录音条、同一录音的备选剪辑版本、混响或压缩等并行效果处理等。"
 
 #: ../../../docs/source/working-with-playlists/understanding-playlists.md:10
 #, python-brace-format
@@ -46,16 +47,17 @@ msgid ""
 "manipulating regions: their position, length and so forth. This is covered "
 "in the chapter [Working With Regions](@@working-with-regions)."
 msgstr ""
+"Ardour 中的每条音频[音轨]{.dfn}本质上只是一种读取播放列表并生成其所代表音频流的机制。因此，编辑音轨其实就是以某种方式修改它的播放列表。由于播放列表是区域的列表，大多数修改操作都涉及对区域的处理：调整其位置、长度等。详见[使用区域](@@working-with-regions)一章。"
 
 #: ../../../docs/source/working-with-playlists/understanding-playlists.md:17
 msgid ""
 "This page covers some of the things that can be done with playlists as "
 "objects in their own right."
-msgstr ""
+msgstr "本页介绍如何将播放列表本身作为对象来进行操作。"
 
 #: ../../../docs/source/working-with-playlists/understanding-playlists.md:20
 msgid "Tracks are not Playlists"
-msgstr ""
+msgstr "音轨不是播放列表"
 
 #: ../../../docs/source/working-with-playlists/understanding-playlists.md:22
 msgid ""
@@ -68,6 +70,7 @@ msgid ""
 "of the playlist will be heard. The playlist associated with a track can be "
 "changed at (almost) any time, and tracks can even share playlists."
 msgstr ""
+"务必理解：音轨*不是*播放列表，音轨*拥有*播放列表。音轨是生成播放列表所代表的音频流并将其送入信号处理链路的机制。在任意时刻，每条音轨都关联着一个播放列表。用音轨录音时，该播放列表会新增一个或多个区域；用音轨回放时，则会听到该播放列表中的内容。音轨所关联的播放列表（几乎）可以随时更换，不同音轨之间甚至可以共享播放列表。"
 
 #: ../../../docs/source/working-with-playlists/understanding-playlists.md:32
 #, python-brace-format
@@ -80,10 +83,11 @@ msgid ""
 " and new terminology (\\\"virtual\\\" and \\\"track\\\"), which might be "
 "confusing."
 msgstr ""
+"某些其他 [DAW]{.abbr title=\"Digital Audio Workstation\"} 使用[“虚拟音轨”]{.dfn}这一术语来表示本身不播放、不执行处理、但可以映射或分配给真实音轨的音轨。这个概念在功能上与 Ardour 的播放列表完全相同。我们只是希望更清晰地表达实际发生的事情，而不是混用新旧术语（“虚拟”和“音轨”）造成困惑。"
 
 #: ../../../docs/source/working-with-playlists/understanding-playlists.md:40
 msgid "Playlists are Cheap"
-msgstr ""
+msgstr "播放列表开销极低"
 
 #: ../../../docs/source/working-with-playlists/understanding-playlists.md:42
 msgid ""
@@ -95,3 +99,4 @@ msgid ""
 "extra CPU time. If a playlist is not in use, it occupies a small amount of "
 "memory, and nothing more."
 msgstr ""
+"需要记住的是，播放列表的开销非常低。它不消耗任何 CPU 资源，对内存的占用也微乎其微。因此，建议在需要时随时创建新的播放列表。它不同于需要额外 CPU 时间和较多内存的音轨、占用磁盘空间的音频文件，或需要额外 CPU 时间的插件。未使用的播放列表仅占用极少量的内存，别无其他开销。"

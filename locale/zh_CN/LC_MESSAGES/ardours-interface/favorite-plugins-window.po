@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,25 +21,25 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:1
 msgid "Favorite Plugins Window"
-msgstr ""
+msgstr "常用插件窗口"
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:7
 #, python-brace-format
 msgid ""
 "The [Favorite Plugins]{.dfn} window is on the top-left side of the [Mixer "
 "Window]{.dfn}."
-msgstr ""
+msgstr "[常用插件]{.dfn}窗口位于[混音器窗口]{.dfn}的左上方。"
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:10
 msgid ""
 "A selector at the top allows to switch between different views of the "
 "favorites:"
-msgstr ""
+msgstr "顶部的选择器用于在以下不同常用视图之间切换："
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:13
 #, python-brace-format
 msgid "[Favorite Plugins]{.dfn} which have been selected by the user as such,"
-msgstr ""
+msgstr "[Favorite Plugins]{.dfn}：用户手动收藏的插件，"
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:14
 #, python-brace-format
@@ -48,35 +47,35 @@ msgid ""
 "[Recent Plugins]{.dfn} which are the *n* last used plugins, *n* being a "
 "chosen value in the *Statistics* section of the "
 "[Preferences](@@preferences#preferences-plugins),"
-msgstr ""
+msgstr "[Recent Plugins]{.dfn}：最近使用的 *n* 个插件，其中 *n* 是在[首选项](@@preferences#preferences-plugins)的 *Statistics* 部分中设定的值，"
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:17
 #, python-brace-format
 msgid ""
 "[Top-10 Plugins]{.dfn} which are the *n* most used plugins, *n* being also "
 "chosen value in the Preferences (so it is more of a \\\"Top-*n*\\\")."
-msgstr ""
+msgstr "[Top-10 Plugins]{.dfn}：最常用的 *n* 个插件，其中 *n* 同样在首选项中设定（因此实际上更像是“Top-*n*”）。"
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:20
 msgid ""
 "At the bottom of the window is a search field to look for a specific plugin."
-msgstr ""
+msgstr "窗口底部有一个搜索栏，用于查找特定插件。"
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:23
 msgid "Features"
-msgstr ""
+msgstr "功能"
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:25
 msgid ""
 "The Favorite Plugins window provides easy access to frequently used plugins:"
-msgstr ""
+msgstr "常用插件窗口方便快速访问经常使用的插件："
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:28
 msgid ""
 "Plugin names that have a right facing triangle (▷) next to them have presets"
 " associated with them; clicking on the triangle will cause all presets "
 "associated with the plugin to show in the list."
-msgstr ""
+msgstr "名称旁带有向右三角形（▷）的插件包含关联的预设；单击该三角形会在列表中展开该插件的所有预设。"
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:31
 #, python-brace-format
@@ -84,42 +83,42 @@ msgid ""
 "Plugins can be dragged from the window to any track or bus [[processor "
 "box]{.dfn}](@@processor-box), which will add the plugin to that track or bus"
 " at the given position."
-msgstr ""
+msgstr "可将插件从窗口拖放到任意音轨或总线的[[处理器栏]{.dfn}](@@processor-box)中，从而在该位置将插件添加到对应音轨或总线。"
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:34
 msgid ""
 "The list includes user-presets for the plugins. Dragging a preset to a given"
 " track or bus will load that preset after adding the plugin."
-msgstr ""
+msgstr "列表包含插件的用户预设。将某个预设拖放到指定音轨或总线时，会在添加插件后自动载入该预设。"
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:36
 msgid ""
 "Double-clicking on a plugin or preset adds the given plugin to all selected "
 "tracks/busses pre-fader. Other insert positions are available from the "
 "context menu (right click)."
-msgstr ""
+msgstr "双击插件或预设会在所有已选音轨/总线的推子前位置添加该插件。右键菜单（上下文菜单）中还提供其他插入位置。"
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:39
 msgid ""
 "Dragging a plugin from a track into the window will add it to the list and "
 "optionally create a new preset from the current settings. The horizontal "
 "line in the list shows the spot where the plugin will land."
-msgstr ""
+msgstr "将插件从音轨拖入此窗口可将其添加到列表，并可选择基于当前设置创建新预设。列表中的水平线表示插件将放置的位置。"
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:42
 msgid ""
 "The context-menu allows the deletion of presets or removal of the plugin "
 "from the list."
-msgstr ""
+msgstr "右键菜单可用于删除预设或将插件从列表中移除。"
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:44
 msgid ""
 "Plugins in the list can be re-ordered using drag & drop. The custom order is"
 " saved."
-msgstr ""
+msgstr "可通过拖放调整列表中插件的顺序，自定义顺序会被保存。"
 
 #: ../../../docs/source/ardours-interface/favorite-plugins-window.md:47
 msgid ""
 "When favorites are added with the [Plugin Selector](@@plugin-selector), they"
 " are appended to the bottom of the list."
-msgstr ""
+msgstr "通过[插件选择器](@@plugin-selector)添加收藏插件时，它们会追加到列表底部。"

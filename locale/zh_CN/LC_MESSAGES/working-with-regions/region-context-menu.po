@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-regions/region-context-menu.md:1
 msgid "Region Context Menu"
-msgstr ""
+msgstr "区域上下文菜单"
 
 #: ../../../docs/source/working-with-regions/region-context-menu.md:2
 #, python-brace-format
@@ -33,10 +33,11 @@ msgid ""
 "are selected. Selecting it will display [the Region menu](@@the-region-menu)"
 " for operations on this(these) region(s)."
 msgstr ""
+"在编辑器窗口中，右键单击（上下文单击）某个区域会弹出包含[音轨和区域操作]{.dfn}的菜单。菜单顶部显示该区域的名称，如果选中了多个区域则显示 [Selected Regions]{.kbd .menu}。选择该项会展开针对此（这些）区域的[区域菜单](@@the-region-menu)。"
 
 #: ../../../docs/source/working-with-regions/region-context-menu.md:8
 msgid "Some items may not be in the exact same order as in the main menu."
-msgstr ""
+msgstr "部分菜单项的排列顺序可能与主菜单略有不同。"
 
 #: ../../../docs/source/working-with-regions/region-context-menu.md:10
 #, python-brace-format
@@ -46,10 +47,11 @@ msgid ""
 "which region should be on the top [layer]{.dfn}. See [Adjusting Region "
 "Layering](@@layering-display) for more details."
 msgstr ""
+"如果单击位置处叠加了多个区域，菜单中还会包含 [Choose Top]{.kbd .menu} 项，用于选择哪个区域应位于最顶[层]{.dfn}。详见[调整区域分层](@@layering-display)。"
 
 #: ../../../docs/source/working-with-regions/region-context-menu.md:15
 #, python-brace-format
 msgid ""
 "Below these items is the rest of the [Track Context Menu](@@track-context-"
 "menu), which provides access to [track-level operations]{.dfn}."
-msgstr ""
+msgstr "这些项目下方是其余的[音轨上下文菜单](@@track-context-menu)，提供[音轨级操作]{.dfn}的访问入口。"

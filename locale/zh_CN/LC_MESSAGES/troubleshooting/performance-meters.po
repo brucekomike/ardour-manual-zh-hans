@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/troubleshooting/performance-meters.md:1
 msgid "Performance Meters"
-msgstr ""
+msgstr "性能电平表"
 
 #: ../../../docs/source/troubleshooting/performance-meters.md:2
 #, python-brace-format
@@ -32,6 +32,7 @@ msgid ""
 "where this is useful is when you need to determine whether Ardour is in "
 "charge for excessive xruns."
 msgstr ""
+"[性能电平表]{.dfn}窗口用于对 Ardour 内部进行的数字信号处理进行底层监控。它的常见用途之一是帮助你判断是否由 Ardour 导致了过多的 xrun。"
 
 #: ../../../docs/source/troubleshooting/performance-meters.md:14
 msgid ""
@@ -40,3 +41,4 @@ msgid ""
 "see average and standard deviation values, hover either the Engine or the "
 "Session values with the mouse pointer to see the tooltip."
 msgstr ""
+"该窗口显示的是最坏情况下的测量值，不一定与窗口右上角的 DSP 电平表一致。要查看平均值和标准差，请将鼠标指针悬停在 Engine 或 Session 数值上以显示工具提示。"

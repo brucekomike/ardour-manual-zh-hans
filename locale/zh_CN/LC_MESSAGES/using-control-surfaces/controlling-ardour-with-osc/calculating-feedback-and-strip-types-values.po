@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:1
 msgid "Feedback and strip-types values"
-msgstr ""
+msgstr "反馈与 strip-types 数值计算"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:2
 msgid ""
@@ -32,6 +32,8 @@ msgid ""
 "feedback on or off or to determine which kinds of strips are currently "
 "viewed/controlled."
 msgstr ""
+"*/set_surface* 有两个需要用户预先计算的数值。通常不会在运行时动态计算，而是提前计算好。可以配置多个带不同数值的按钮，用于开关不同类型的反"
+"馈，或切换当前查看/控制的声道条类型。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:8
 msgid ""
@@ -41,10 +43,12 @@ msgid ""
 "a unique value to the number as a whole. So for each kind of feedback or "
 "strip type to be used, that number should be added to the total."
 msgstr ""
+"*feedback* 和 *strip-types* 都使用位集合（bitset）来记录状态。计算机中的任意数字都由若干开关位组成，我们通常用十进制数表"
+"示。每个置位的比特都会为总数贡献一个唯一的数值，因此只需将所需功能对应的数值相加即可得到总值。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:15
 msgid "strip_types"
-msgstr ""
+msgstr "strip_types"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:17
 msgid ""
@@ -54,50 +58,52 @@ msgid ""
 "kind of strips will be included in bank. This would include: Audio, MIDI, "
 "busses, VCAs, Master, Monitor and hidden or selected strips."
 msgstr ""
+"strip_types 是由多个位组成的整数。最简单的理解方式是把每个 strip_types 项看作一个数值，然后把需要的项全部相加作为要发送的值。S"
+"trip Types 决定库中包含哪些类型的声道条，包括：音频、MIDI、总线、VCA、主总线、监听，以及隐藏或选中声道条。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:24
 msgid "1: AudioTracks."
-msgstr ""
+msgstr "1: AudioTracks（音频音轨）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:25
 msgid "2: MidiTracks."
-msgstr ""
+msgstr "2: MidiTracks（MIDI 音轨）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:26
 msgid "4: AudioBusses."
-msgstr ""
+msgstr "4: AudioBusses（音频总线）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:27
 msgid "8: MidiBusses."
-msgstr ""
+msgstr "8: MidiBusses（MIDI 总线）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:28
 msgid "16: VCAs."
-msgstr ""
+msgstr "16: VCAs。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:29
 msgid "32: Master."
-msgstr ""
+msgstr "32: Master（主总线）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:30
 msgid "64: Monitor."
-msgstr ""
+msgstr "64: Monitor（监听）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:31
 msgid "128: FoldbackBusses."
-msgstr ""
+msgstr "128: FoldbackBusses（监听总线）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:32
 msgid "256: Selected."
-msgstr ""
+msgstr "256: Selected（选中）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:33
 msgid "512: Hidden."
-msgstr ""
+msgstr "512: Hidden（隐藏）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:34
 msgid "1024: Use Group."
-msgstr ""
+msgstr "1024: Use Group（使用编组）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:36
 msgid ""
@@ -107,6 +113,8 @@ msgid ""
 "Using Hidden with other flags will allow Hidden strips to show inline with "
 "other strips."
 msgstr ""
+"通常不需要设置 Selected 和 Hidden 位，因为 Ardour 默认显示选中声道条且不显示隐藏声道条。这两个标志的作用是允许仅显示选中声道条"
+"或仅显示隐藏声道条。将 Hidden 与其他标志组合使用可让隐藏声道条与其他声道条一起内联显示。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:42
 msgid ""
@@ -116,6 +124,8 @@ msgid ""
 "`/use_group f state` command can be used to temporarily change this on the "
 "fly."
 msgstr ""
+"启用 Use Group 会告诉 Ardour：对编组内任一声道条控件的操作都会影响该编组中的所有声道条。默认关闭（即控件仅影响所操作的声道条）。`/u"
+"se_group f state` 命令可用于实时临时切换此行为。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:48
 msgid ""
@@ -129,44 +139,48 @@ msgid ""
 "hidden. As such, a control surface will likely have a number of buttons with"
 " different strip_types for convenience."
 msgstr ""
+"一些常用数值包括：15（所有音轨和总线 = 1 + 2 + 4 + 8）、31（再加上 VCA = 15 + 16）。对于自带专用主控/监听区的控制面，"
+"通常不需要在 strip_types 中加入 Master 或 Monitor，因为已有 /master\\* 和 /monitor\\* 命令。但在仅有一"
+"组推子条的控制面上，加入主总线或监听即可在库中访问它们。Selected 适合操作编组或用户选中的一组声道条，Hidden 用于显示 GUI 中已隐藏的"
+"声道条。因此，控制面通常会配备多个不同 strip_types 值的按钮以便切换。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:58
 #, python-brace-format
 msgid "Mixer - All strip types [/set_surface/strip_types 159]{.kbd .osc}"
-msgstr ""
+msgstr "混音器 - 所有声道条类型 [/set_surface/strip_types 159]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:59
 #, python-brace-format
 msgid ""
 "Audio Tracks - Just Audio tracks that can record [/set_surface/strip_types "
 "1]{.kbd .osc}"
-msgstr ""
+msgstr "音频音轨 - 仅可录音的音频音轨 [/set_surface/strip_types 1]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:61
 #, python-brace-format
 msgid ""
 "MIDI Tracks - Tracks with at least 1 MIDI input that can record "
 "[/set_surface/strip_types 2]{.kbd .osc}"
-msgstr ""
+msgstr "MIDI 音轨 - 至少有一个 MIDI 输入且可录音的音轨 [/set_surface/strip_types 2]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:63
 #, python-brace-format
 msgid ""
 "Busses - A mix of all busses, possibly including VCAs "
 "[/set_surface/strip_types 156]{.kbd .osc}"
-msgstr ""
+msgstr "总线 - 所有总线的组合，可含 VCA [/set_surface/strip_types 156]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:65
 #, python-brace-format
 msgid ""
 "Selected - All strips that are currently selected [/set_surface/strip_types "
 "256]{.kbd .osc}"
-msgstr ""
+msgstr "选中 - 当前选中的所有声道条 [/set_surface/strip_types 256]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:67
 #, python-brace-format
 msgid "Hidden - All hidden strips [/set_surface/strip_types 512]{.kbd .osc}"
-msgstr ""
+msgstr "隐藏 - 所有隐藏的声道条 [/set_surface/strip_types 512]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:68
 #, python-brace-format
@@ -174,15 +188,17 @@ msgid ""
 "Custom - see [Making a user selected strip list.](@@osc58-custom-strips) "
 "[/strip/custom/mode 1]{.kbd .osc}"
 msgstr ""
+"自定义 - 参见 [创建用户选择的声道条列表。](@@osc58-custom-strips) [/strip/custom/mode 1]{.kbd "
+".osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:71
 msgid "Using hidden strips"
-msgstr ""
+msgstr "使用隐藏声道条"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:72
 #, python-brace-format
 msgid "{#hidden}"
-msgstr ""
+msgstr "{#hidden}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:74
 #, python-brace-format
@@ -203,6 +219,13 @@ msgid ""
 "to vanish. A [/set_surface/strip_types 159]{.kbd .osc} will then show the "
 "default strip types or replace the 159 with the desired strip_types."
 msgstr ""
+"Ardour 允许隐藏任意声道条，使其不在 GUI 混音器或编辑器中显示。OSC 默认跟随 GUI，不显示隐藏声道条。自 Ardour 6.0 起，OS"
+"C 命令包括用于所选声道条的 [/select/hide *y/n*]{.kbd .osc} 和用于任意声道条的 [/strip/hide *ssid*"
+" *y/n*]{.kbd .osc}，允许控制面隐藏或取消隐藏声道条。需要注意的是，隐藏声道条会使其消失并取消选中。因此，如果选中的声道条被隐藏，它将不"
+"再处于选中状态，select 声道将回退到默认选中声道条（主总线）。要重新显示隐藏的声道条，需先使用 [/set_surface/strip_types"
+" 512]{.kbd .osc} 仅显示隐藏声道条，然后使用 [/strip/hide *SSID* 0]{.kbd .osc} 或 [/select/"
+"hide 0]{.kbd .osc} 显示该声道条。当然，由于此时仅显示隐藏声道条，取消隐藏的声道条看起来会消失；再发送 [/set_surface/s"
+"trip_types 159]{.kbd .osc}（或换成你需要的 strip_types 值）即可恢复显示默认声道条类型。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:91
 msgid ""
@@ -212,95 +235,97 @@ msgid ""
 "pressed 3 times. A more intuitive method would be to hide strips from right "
 "to left (7, 6 and 5) which will work as expected."
 msgstr ""
+"连续隐藏多条声道条时，隐藏前请先检查声道条名称，因为每隐藏一条，后续声道条的位置都会像 GUI 混音器中一样前移。因此要隐藏第 5、6、7 条声道条，需"
+"要按 3 次 `ssid` 5 的隐藏按钮。更直观的方法是从右向左隐藏（7、6、5），这样行为符合预期。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:97
 msgid ""
 "In short, shown strips can only be hidden when they are viewable and hidden "
 "strip can only shown (or un-hid) when strip_types include hidden strips."
-msgstr ""
+msgstr "简言之，只有可见的声道条才能被隐藏，而隐藏的声道条只有在 strip_types 包含隐藏声道条时才能被显示（取消隐藏）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:101
 msgid "feedback"
-msgstr ""
+msgstr "feedback"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:103
 msgid ""
 "Feedback is an integer made up of bits. The easy way to deal with this is to"
 " think of feedback items being worth a number and then adding all those "
 "numbers together for a value to send."
-msgstr ""
+msgstr "Feedback 是由多个位组成的整数。最简单的理解方式是把每个 feedback 项看作一个数值，然后把需要的项全部相加作为要发送的值。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:107
 msgid "1: Button status for strips."
-msgstr ""
+msgstr "1: 声道条的按钮状态。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:108
 msgid "2: Variable control values for strips."
-msgstr ""
+msgstr "2: 声道条的可变控件值。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:109
 msgid ""
 "4: Send SSID (or for \\`/select/\\*\\` messages the send or plugin parameter"
 " id) as path extension."
-msgstr ""
+msgstr "4: 将 SSID（或对于 `/select/*` 消息，将发送或插件参数 ID）作为路径扩展发送。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:111
 msgid "8: heartbeat to surface."
-msgstr ""
+msgstr "8: 向控制面发送心跳。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:112
 msgid "16: Enable master section feedback."
-msgstr ""
+msgstr "16: 启用主控区反馈。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:113
 msgid "32: Send Bar and Beat."
-msgstr ""
+msgstr "32: 发送小节与拍。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:114
 msgid "64: Send timecode."
-msgstr ""
+msgstr "64: 发送时间码。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:115
 msgid "128: Send meter as dB (-193 to +6) or 0 to 1 depending on gainmode"
-msgstr ""
+msgstr "128: 以 dB（-193 至 +6）或 0 至 1（取决于 gainmode）发送电平表值。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:116
 msgid ""
 "256: Send meter a 16 bit value where each bit is a level and all bits of "
 "lower level are on. For use in a LED strip. This will not work if the above "
 "option is turned on."
-msgstr ""
+msgstr "256: 以 16 位值发送电平表，每位代表一个电平阶梯且所有较低位均置位，用于 LED 灯条。启用上述选项时此选项不会生效。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:119
 msgid "512: Send signal present, true if level is higher than -40dB"
-msgstr ""
+msgstr "512: 发送信号存在指示，电平高于 -40dB 时为 true。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:120
 msgid "1024: Send position in samples"
-msgstr ""
+msgstr "1024: 以采样数发送位置。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:121
 msgid "2048: Send position in time, hours, minutes, seconds and milliseconds"
-msgstr ""
+msgstr "2048: 以时、分、秒、毫秒发送位置。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:122
 msgid "8192: Turn on select channel feedback"
-msgstr ""
+msgstr "8192: 开启选中声道反馈。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:123
 msgid "16384: Use OSC 1.0 /reply instead of #reply"
-msgstr ""
+msgstr "16384: 使用 OSC 1.0 的 /reply 而非 #reply。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:124
 msgid "32768: Report 8x8 Trigger Grid status"
-msgstr ""
+msgstr "32768: 报告 8x8 触发网格状态。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:125
 msgid "65536: Report Mixer Scene status"
-msgstr ""
+msgstr "65536: 报告混音器场景状态。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/calculating-feedback-and-strip-types-values.md:127
 msgid ""
 "So using a value of 19 (1 + 2 + 16) would turn on feedback for strip and "
 "master controls, but leave meters, timecode and bar/beat feedback off."
-msgstr ""
+msgstr "因此，使用数值 19（1 + 2 + 16）会开启声道条和主控区控件的反馈，但保持电平表、时间码和小节/拍反馈关闭。"

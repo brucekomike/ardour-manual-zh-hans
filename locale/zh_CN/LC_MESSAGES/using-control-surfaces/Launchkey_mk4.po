@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:1
 msgid "Using the Novation Launchkey mk4"
-msgstr ""
+msgstr "使用 Novation Launchkey mk4"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:2
 msgid ""
@@ -30,28 +30,30 @@ msgid ""
 "supported in Ardour since v8.7, with the minor exception for Linux-based "
 "distributions running any v6.x version of the kernel."
 msgstr ""
+"Novation Launchkey mk4 系列于 2024 年 8 月推出，自 Ardour v8.7 起获得支持（唯一例外是运行任意 v6.x 内"
+"核的 Linux 发行版）。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:6
 msgid "There are currently 6 devices in the series:"
-msgstr ""
+msgstr "该系列目前有 6 款设备："
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:8
 msgid ""
 "Launchkey Mini 25 and 37 have 16 pads, 8 encoders, no faders, and only 2 "
 "transport controls."
-msgstr ""
+msgstr "Launchkey Mini 25 和 37：配备 16 个打击垫、8 个编码器，无推子，仅 2 个走带控制按钮。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:10
 msgid ""
 "Launchkey 25 and 37 have 16 pads, 8 encoders, no faders, all transport "
 "controls."
-msgstr ""
+msgstr "Launchkey 25 和 37：配备 16 个打击垫、8 个编码器，无推子，具备全部走带控制按钮。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:12
 msgid ""
 "Launchkey 49 and 61 have 16 pads, 8 encoders, 9 faders, 9 track buttons, all"
 " transport controls."
-msgstr ""
+msgstr "Launchkey 49 和 61：配备 16 个打击垫、8 个编码器、9 个推子、9 个音轨按钮及全部走带控制按钮。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:15
 msgid ""
@@ -60,6 +62,8 @@ msgid ""
 "Please refer to the Launchkey user manual for specifics on operating your "
 "controller."
 msgstr ""
+"本文档涵盖仅在 Launchkey 49 和 61 上提供的完整功能集，对同系列入门型号部分适用。有关控制器具体操作，请参阅 Launchkey 用户手"
+"册。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:20
 #, python-brace-format
@@ -68,58 +72,61 @@ msgid ""
 "61](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/novation-"
 "launchkey-mk4-61.svg){.invert-in-dark style=\"width:75%;\"}"
 msgstr ""
+"![Novation Launchkey mk4 61](https://raw.githubusercontent.com/Ardour/manual"
+"/refs/heads/master/source/images/novation-launchkey-mk4-61.svg){.invert-in-d"
+"ark style=\"width:75%;\"}"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:20
 msgid "Novation Launchkey mk461"
-msgstr ""
+msgstr "Novation Launchkey mk461"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:24
 msgid "Configuration"
-msgstr ""
+msgstr "配置"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:26
 msgid ""
 "All configuration of the devices is expected to be done in Novation "
 "Components. Thus in Ardour, you can only select ports for incoming and "
 "outgoing MIDI messages."
-msgstr ""
+msgstr "所有设备配置均应在 Novation Components 中完成。因此在 Ardour 中，只需选择输入和输出 MIDI 消息的端口即可。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:30
 msgid "General behavior"
-msgstr ""
+msgstr "一般行为"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:32
 msgid ""
 "Ardour ships with a number of hardcoded mappings between hardware controls "
 "and the DAW\\'s features:"
-msgstr ""
+msgstr "Ardour 内置了一组硬件控件与 DAW 功能之间的硬编码映射："
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:35
 msgid ""
 "**Track selection**: you can press left-pointing and right-pointing buttons "
 "to select the previous or the next track."
-msgstr ""
+msgstr "**音轨选择**：可按左右方向键选择上一条或下一条音轨。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:37
 msgid ""
 "**Faders**: 8 faders are mapped to the first 8 tracks, 1 fader (on the "
 "right) is mapped either to the monitor (if the monitor section exists) or to"
 " the master bus (if there is no monitor section)."
-msgstr ""
+msgstr "**推子**：8 个推子映射到前 8 条音轨，右侧 1 个推子映射到监听区（若存在）或主总线（若不存在监听区）。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:40
 msgid "**Basic transport controls**: rolling, stopping, toggling rec-mode."
-msgstr ""
+msgstr "**基本走带控制**：播放、停止、切换录音模式。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:41
 msgid ""
 "**Workflow buttons**: Undo/Redo (Shift+Undo), Metronome toggle. Capture MIDI"
 " is not a function available in Ardour, thus there is no mapping for it."
-msgstr ""
+msgstr "**工作流按钮**：撤销/重做（Shift+Undo）、节拍器开关。Ardour 中没有 Capture MIDI 功能，因此该按钮无映射。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:45
 msgid "Encoder modes"
-msgstr ""
+msgstr "编码器模式"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:47
 #, python-brace-format
@@ -128,46 +135,48 @@ msgid ""
 "modes. To switch to a particular mode, press and hold the [Shift]{.kbd "
 ".button} button and then press the corresponding pad."
 msgstr ""
+"Launchkey mk4 控制器提供 4 种预定义编码器模式和 4 种自定义模式。要切换到某模式，请按住 [Shift]{.kbd .button} "
+"按钮并按下对应的打击垫。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:51
 msgid "Plugin"
-msgstr ""
+msgstr "插件"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:51
 msgid "Encoders control plugin parameters."
-msgstr ""
+msgstr "编码器控制插件参数。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:51
 msgid "Mixer"
-msgstr ""
+msgstr "混音器"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:51
 msgid ""
 "Encoders can be used for pan, the first 2 sends, and additional gain "
 "controls; pads do solo & mute."
-msgstr ""
+msgstr "编码器可用于控制声像、前 2 个发送和额外增益；打击垫控制独奏与静音。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:51
 msgid "Sends"
-msgstr ""
+msgstr "发送"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:51
 msgid "Encoders control 8 sends of the selected track."
-msgstr ""
+msgstr "编码器控制所选音轨的 8 个发送。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:51
 msgid "Transport"
-msgstr ""
+msgstr "走带"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:51
 msgid ""
 "Encoders control playhead, loop points, can be used to jump between markers,"
 " visual zoom."
-msgstr ""
+msgstr "编码器控制播放头、循环点，并可用于在标记间跳转和视觉缩放。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:58
 msgid "Pad modes"
-msgstr ""
+msgstr "打击垫模式"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:60
 #, python-brace-format
@@ -176,6 +185,8 @@ msgid ""
 "modes. To switch to a particular mode, press and hold the [Shift]{.kbd "
 ".button} button and then press the corresponding pad."
 msgstr ""
+"Launchkey mk4 控制器提供 4 种预定义打击垫模式和 4 种自定义模式。要切换到某模式，请按住 [Shift]{.kbd .button} "
+"按钮并按下对应的打击垫。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:64
 msgid ""
@@ -183,6 +194,8 @@ msgid ""
 "pads function to control 2 scenes/cues of 8 tracks. See the [Cue "
 "support](#cue-support) section below for more details."
 msgstr ""
+"Ardour 仅需要 DAW 打击垫模式的预定义映射。在此模式下，打击垫用于控制 8 条音轨的 2 个场景/乐段。详情见下文 [乐段支持](#cue-s"
+"upport) 一节。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:68
 msgid ""
@@ -190,10 +203,12 @@ msgid ""
 "involvement. All MIDI processing happens inside the box, the keyboard only "
 "sends final MIDI events to the output."
 msgstr ""
+"其他模式（Drum、User Chord、Arp Patterns）无需 DAW 参与。所有 MIDI 处理都在硬件内部完成，键盘仅向输出端口发送最终 "
+"MIDI 事件。"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:72
 msgid "Cue support"
-msgstr ""
+msgstr "乐段支持"
 
 #: ../../../docs/source/using-control-surfaces/Launchkey_mk4.md:74
 msgid ""
@@ -202,3 +217,5 @@ msgid ""
 "will toggle playback of individual clips in trigger slots. The arrow-right "
 "button will trigger an entire cue."
 msgstr ""
+"在 DAW 模式下，2×8 打击垫矩阵代表 8 条音轨中的 2 个乐段。可用上下方向键在乐段间滚动。按下打击垫会切换触发槽中单个剪辑的播放，右方向键会触"
+"发整个乐段。"

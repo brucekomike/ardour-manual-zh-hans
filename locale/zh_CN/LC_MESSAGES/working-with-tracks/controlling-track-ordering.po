@@ -22,13 +22,13 @@ msgstr ""
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:1
 msgid "Track Ordering"
-msgstr ""
+msgstr "音轨排序"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:2
 msgid ""
 "Ardour does not impose any particular ordering of tracks and busses in "
 "either the editor or mixer windows. The default arrangements are as follows:"
-msgstr ""
+msgstr "Ardour 不会在编辑器或混音器窗口中强制规定音轨和总线的特定顺序。默认排列方式如下："
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:6
 #, python-brace-format
@@ -36,7 +36,7 @@ msgid ""
 "In the [Editor]{.dfn} window, the Master bus will always be on top unless "
 "hidden. Tracks and busses will appear in their initial order, from top to "
 "bottom. The monitor section (if used) is never visible in the editor window."
-msgstr ""
+msgstr "在[编辑器]{.dfn}窗口中，除非被隐藏，否则主总线始终位于最顶部。音轨和总线按初始顺序从上到下排列。监听区（如启用）从不在编辑器窗口中显示。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:10
 #, python-brace-format
@@ -48,10 +48,11 @@ msgid ""
 " up at the right edge of the mixer window; it can also be torn off into a "
 "separate window."
 msgstr ""
+"在[混音器]{.dfn}窗口中，音轨和总线按初始顺序从左到右排列。主总线始终位于最右侧并占据独立窗格，因此无论存在多少其他混音器声道条，它都始终可见。如果启用了监听区，它会显示在混音器窗口的最右边缘，也可以将其拆分为独立窗口。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:17
 msgid "Reordering Tracks"
-msgstr ""
+msgstr "重新排序音轨"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:19
 #, python-brace-format
@@ -59,21 +60,21 @@ msgid ""
 "The [track ordering]{.dfn} of the Editor and Mixer is [synchronized]{.dfn}: "
 "if a track is reordered in one window, the ordering in the other window will"
 " follow."
-msgstr ""
+msgstr "编辑器和混音器的[音轨顺序]{.dfn}是[同步]{.dfn}的：在一个窗口中重新排序音轨后，另一个窗口的顺序也会随之更新。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:23
 msgid "Reordering in the Editor Window"
-msgstr ""
+msgstr "在编辑器窗口中重新排序"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:25
 msgid "There are three ways to reorder tracks/busses in the Editor window:"
-msgstr ""
+msgstr "在编辑器窗口中有三种方式可以重新排序音轨/总线："
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:27
 msgid ""
 "Selecting the tracks to be moved, then dragging them up or down with the "
 "mouse (available since Ardour 8.7)."
-msgstr ""
+msgstr "选中要移动的音轨，然后用鼠标上下拖动（自 Ardour 8.7 起提供）。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:29
 #, python-brace-format
@@ -82,6 +83,7 @@ msgid ""
 " Up]{.kbd .menu} (shortcut: [↑]{.kbd .mod1}) or [Track \\> Move Selected "
 "Tracks Down]{.kbd .menu} (shortcut: [↓]{.kbd .mod1})."
 msgstr ""
+"选中要移动的音轨，然后使用 [Track \\> Move Selected Tracks Up]{.kbd .menu}（快捷键：[↑]{.kbd .mod1}）或 [Track \\> Move Selected Tracks Down]{.kbd .menu}（快捷键：[↓]{.kbd .mod1}）。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:32
 #, python-brace-format
@@ -90,21 +92,22 @@ msgid ""
 " of the Editor Lists](@@the-tracks-and-busses-list) dock, then dragging them"
 " up or down."
 msgstr ""
+"在编辑器列表停靠区中的 [[Tracks & Busses]{.kbd .menu} 面板](@@the-tracks-and-busses-list)内选中要移动的音轨，然后上下拖动。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:36
 msgid "Reordering in the Mixer Window"
-msgstr ""
+msgstr "在混音器窗口中重新排序"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:38
 msgid ""
 "Within the [Strips List](@@strips-list) pane at the top left of the Mixer "
 "window, tracks and busses can be freely dragged-and-dropped into any desired"
 " order."
-msgstr ""
+msgstr "在混音器窗口左上方的[声道条列表](@@strips-list)窗格中，可以自由拖放音轨和总线以调整到任意顺序。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:42
 msgid "\\\"Collecting\\\" Group Members"
-msgstr ""
+msgstr "“归拢”编组成员"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:44
 #, python-brace-format
@@ -113,10 +116,11 @@ msgid ""
 "display contiguously within the Editor and Mixer windows, by [Right]{.kbd "
 ".mouse}-clicking on the group tab and choosing [Collect]{.kbd .menu}."
 msgstr ""
+"在编组选项卡上执行 [Right]{.kbd .mouse} 单击并选择 [Collect]{.kbd .menu}，即可将属于同一编组的音轨和总线重新排序，使它们在编辑器和混音器窗口中紧邻显示。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:49
 msgid "Ordering of New Tracks"
-msgstr ""
+msgstr "新音轨的顺序"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:51
 #, python-brace-format
@@ -127,16 +131,17 @@ msgid ""
 "bottom-most (in the editor) selected track. If no tracks are selected, new "
 "tracks will be added at the end, regardless of the choice."
 msgstr ""
+"[添加新音轨](@@adding-tracks-busses-and-vcas)时，[Insert:]{.kbd .menu} 字段可用于决定它们的放置位置。新音轨默认放在 *Last*（即在混音器中位于最右侧所选音轨之后，或在编辑器中位于最底部所选音轨之后）。如果未选中任何音轨，则无论该选项为何值，新音轨都会追加到末尾。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:57
 msgid ""
 "Because new tracks are automatically selected, they can be quickly reordered"
 " in the editor window via the keyboard shortcuts after adding them."
-msgstr ""
+msgstr "由于新建音轨会自动处于选中状态，因此在添加后即可直接用键盘快捷键在编辑器窗口中快速调整其顺序。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:61
 msgid "Track Ordering and Remote Control IDs"
-msgstr ""
+msgstr "音轨顺序与远程控制 ID"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:63
 #, python-brace-format
@@ -146,6 +151,7 @@ msgid ""
 "to control Ardour, these IDs are used to identify which track(s) or buss(es)"
 " are the intended target of incoming commands."
 msgstr ""
+"Ardour 中的每条音轨和总线都会被分配一个[远程控制 ID]{.dfn}。当使用[控制界面](@@control-surfaces)或其他远程控制器控制 Ardour 时，这些 ID 用于标识传入命令所指向的目标音轨或总线。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-ordering.md:68
 msgid ""
@@ -153,4 +159,4 @@ msgid ""
 "in the mixer window from left to right, starting from #1; manual assignment "
 "of remote IDs is not possible. The master bus and monitor section can be "
 "accessed by name."
-msgstr ""
+msgstr "远程 ID 按照音轨和总线在混音器窗口中从左到右的顺序从 #1 开始依次分配，不支持手动指定。主总线和监听区可以通过名称访问。"

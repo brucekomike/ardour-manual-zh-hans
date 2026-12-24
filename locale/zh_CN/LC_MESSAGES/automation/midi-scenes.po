@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/automation/midi-scenes.md:1
 msgid "MIDI Scene Automation"
-msgstr ""
+msgstr "MIDI 场景自动化"
 
 #: ../../../docs/source/automation/midi-scenes.md:2
 msgid ""
@@ -33,22 +33,24 @@ msgid ""
 "automatically change presets between songs or to change lighting conditions "
 "based on a specific position on the timeline."
 msgstr ""
+"Ardour 既可以用于录制，也可以用于发送 MIDI“场景”自动化。这类 MIDI 消息通常用于切换各种外部设备（或软件）上的预设或“场景”，包括灯光设备和其他音视频工具。常见用例包括在歌曲之间自动切换预设，或根据时间线上的特定位置改变灯光状态。"
 
 #: ../../../docs/source/automation/midi-scenes.md:9
 msgid ""
 "Each change from one scene to another is represented by a marker in the "
 "\\\"Marker\\\" bar."
-msgstr ""
+msgstr "从一个场景切换到另一个场景的每一次变化，都由“Marker”栏中的一个标记来表示。"
 
 #: ../../../docs/source/automation/midi-scenes.md:12
 msgid ""
 "Typically, scene changes are delivered as a combination of bank and program "
 "change MIDI messages. MIDI allows for 16384 banks, each with 128 programs."
 msgstr ""
+"通常，场景切换以 MIDI 库选择（Bank）和音色切换（Program Change）消息组合的形式发送。MIDI 允许 16384 个库，每个库包含 128 个音色。"
 
 #: ../../../docs/source/automation/midi-scenes.md:16
 msgid "Recording Scene Changes"
-msgstr ""
+msgstr "录制场景切换"
 
 #: ../../../docs/source/automation/midi-scenes.md:18
 msgid ""
@@ -56,6 +58,7 @@ msgid ""
 "changes can be done by connecting this port to whatever source(s) of MIDI "
 "scene (bank/program change) messages should be recorded."
 msgstr ""
+"Ardour 提供了一个名为“Scene In”的专用 MIDI 端口。要录制场景切换，只需将该端口连接到需要录制的 MIDI 场景（库/音色切换）消息源。"
 
 #: ../../../docs/source/automation/midi-scenes.md:22
 msgid ""
@@ -65,19 +68,20 @@ msgid ""
 "changes are automatically named as \\\"scene \\[N\\]\\\", where N is the "
 "program number that Ardour captured."
 msgstr ""
+"只要全局预备录音按钮处于启用状态且 Ardour 的走带正在走动，每当通过“Scene In”端口收到一条场景切换消息，就会创建一个新标记。为 MIDI 场景切换创建的标记会自动命名为“scene \\[N\\]”，其中 N 是 Ardour 捕获到的音色编号。"
 
 #: ../../../docs/source/automation/midi-scenes.md:35
 msgid ""
 "Ardour will also capture program change events as MIDI data and display them"
 " inside MIDI regions."
-msgstr ""
+msgstr "Ardour 还会将音色切换事件作为 MIDI 数据捕获，并显示在 MIDI 区域内部。"
 
 #: ../../../docs/source/automation/midi-scenes.md:45
 msgid ""
 "If two different scene changes are received within a certain time period, "
 "only the later one will be recorded as a new marker. The default threshold "
 "for this is 1 millisecond."
-msgstr ""
+msgstr "如果在一定时间间隔内收到两条不同的场景切换消息，则只有后一条会被记录为新标记。该时间阈值的默认值为 1 毫秒。"
 
 #: ../../../docs/source/automation/midi-scenes.md:49
 msgid ""
@@ -86,10 +90,11 @@ msgid ""
 "alter the scene change in the existing marker rather than adding a new one. "
 "The default threshold for this \\\"proximity\\\" test is 1 millisecond."
 msgstr ""
+"如果在播放头靠近某个已关联场景切换的现有标记时收到场景切换消息，录制过程会修改该现有标记中的场景切换信息，而不会添加新标记。此“邻近”判定的默认阈值同样为 1 毫秒。"
 
 #: ../../../docs/source/automation/midi-scenes.md:55
 msgid "Manually Creating Scene Changes"
-msgstr ""
+msgstr "手动创建场景切换"
 
 #: ../../../docs/source/automation/midi-scenes.md:57
 msgid ""
@@ -98,10 +103,11 @@ msgid ""
 "processed depends on what plugin, software, or hardware unit is listening to"
 " the MIDI events that Ardour transmits."
 msgstr ""
+"所有位置标记都可以携带 MIDI 场景切换信息，因此添加新位置标记即会创建一次场景切换。该信息是否被处理，取决于监听 Ardour 所发送 MIDI 事件的插件、软件或硬件设备。"
 
 #: ../../../docs/source/automation/midi-scenes.md:62
 msgid "Playing Back Scene Changes"
-msgstr ""
+msgstr "回放场景切换"
 
 #: ../../../docs/source/automation/midi-scenes.md:64
 msgid ""
@@ -109,17 +115,18 @@ msgid ""
 " changes can be done by connecting this port to whatever target(s) of MIDI "
 "scene (bank/program change) messages should be sent to."
 msgstr ""
+"Ardour 提供了一个名为“Scene Out”的专用 MIDI 端口。要回放场景切换，只需将该端口连接到需要接收 MIDI 场景（库/音色切换）消息的目标端。"
 
 #: ../../../docs/source/automation/midi-scenes.md:68
 msgid ""
 "When the global record enable button is *not* enabled, the relevant "
 "message(s) will be sent via the \\\"Scene Out\\\" port as the playhead rolls"
 " past each marker with a scene change associated with it."
-msgstr ""
+msgstr "当全局预备录音按钮*未*启用时，每当播放头经过关联有场景切换的标记，相关消息就会通过“Scene Out”端口发送出去。"
 
 #: ../../../docs/source/automation/midi-scenes.md:72
 msgid "Editing Scene Changes"
-msgstr ""
+msgstr "编辑场景切换"
 
 #: ../../../docs/source/automation/midi-scenes.md:80
 #, python-brace-format
@@ -127,7 +134,7 @@ msgid ""
 "To edit a MIDI scene change, double-click on a location marker and change "
 "program number, bank number, and channel number as required, and click "
 "[Edit]{.kbd .key} to confirm the changes."
-msgstr ""
+msgstr "要编辑 MIDI 场景切换，双击位置标记，按需修改音色编号、库编号和通道号，然后点击 [Edit]{.kbd .key} 确认更改。"
 
 #: ../../../docs/source/automation/midi-scenes.md:84
 #, python-brace-format
@@ -136,14 +143,15 @@ msgid ""
 "1), double-click on a location marker, enable the [Clear scene change]{.kbd "
 ".gui} checkbox, and click [Edit]{.kbd .key}."
 msgstr ""
+"要将场景切换重置为默认值（音色编号 1、库编号 1、通道 1），请双击位置标记，勾选 [Clear scene change]{.kbd .gui} 复选框，然后点击 [Edit]{.kbd .key}。"
 
 #: ../../../docs/source/automation/midi-scenes.md:88
 msgid "Disabling Scene Changes"
-msgstr ""
+msgstr "禁用场景切换"
 
 #: ../../../docs/source/automation/midi-scenes.md:90
 msgid ""
 "This feature is not currently implemented. However, you can prevent MIDI "
 "scene change data from being transmitted outside Ardour. To do that, "
 "disconnect the Scene Out port from whatever port it is connected to."
-msgstr ""
+msgstr "此功能目前尚未实现。不过，你可以阻止 MIDI 场景切换数据发送到 Ardour 外部：只需断开 Scene Out 端口与其连接目标之间的连接即可。"

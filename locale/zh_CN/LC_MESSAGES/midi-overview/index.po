@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/midi-overview/index.md:1
 msgid "MIDI Overview"
-msgstr ""
+msgstr "MIDI 概述"
 
 #: ../../../docs/source/midi-overview/index.md:2
 #, python-brace-format
@@ -37,17 +36,18 @@ msgid ""
 "volume or timbre, and they can also tell the instrument or synthesizer what "
 "sound to play using [Program Change]{.dfn} and [Bank Select]{.dfn} messages."
 msgstr ""
+"MIDI（乐器数字接口）是一种用适合计算机处理的形式来表示音乐概念的方法。MIDI 定义了 16 个不同的[声道]{.dfn}（通道），消息沿这些通道发送给支持 MIDI 协议的乐器或合成器；通过发送相应构造的 [NoteOn]{.dfn} 消息并紧接 [NoteOff]{.dfn} 消息来演奏音符。可以使用特殊的[控制器]{.dfn}消息来操纵 MIDI 通道，以改变乐器的音高、音量或音色，也可以使用 [Program Change]{.dfn} 和 [Bank Select]{.dfn} 消息告知乐器或合成器要播放哪种音色。"
 
 #: ../../../docs/source/midi-overview/index.md:13
 #, python-brace-format
 msgid ""
 "Typically Program Change and Bank Select messages are collectively referred "
 "to by the singular term [Patch Change]{.dfn}."
-msgstr ""
+msgstr "通常，Program Change 和 Bank Select 消息合称为 [Patch Change]{.dfn}。"
 
 #: ../../../docs/source/midi-overview/index.md:16
 msgid "Key features of Ardour MIDI handling"
-msgstr ""
+msgstr "Ardour MIDI 处理的核心特性"
 
 #: ../../../docs/source/midi-overview/index.md:18
 #, python-brace-format
@@ -59,6 +59,7 @@ msgid ""
 " [Internal Edit](@@toolbox#edit-internal) Mode, which allows the editing of "
 "MIDI data in a given region."
 msgstr ""
+"与音频一样，MIDI 也存在于区域中。MIDI 区域的行为与音频区域相同：可以移动、裁剪、复制（克隆）或删除。Ardour 允许编辑 MIDI（或音频）区域本身，或编辑 MIDI 区域内容（音符），但不能同时进行两者。默认情况下，[e]{.kbd} 键用于切换到[内部编辑](@@toolbox#edit-internal)模式，以编辑指定区域内的 MIDI 数据。"
 
 #: ../../../docs/source/midi-overview/index.md:25
 msgid ""
@@ -66,6 +67,7 @@ msgid ""
 "Ardour. In general, all backends provide sample accurate timing and maximal "
 "efficiency when communicating with external software synthesizers."
 msgstr ""
+"所有 MIDI I/O 均由启动 Ardour 时所选的音频/MIDI 后端处理。通常，所有后端在与外部软件合成器通信时都能提供采样级精度的时序和最高效率。"
 
 #: ../../../docs/source/midi-overview/index.md:29
 msgid ""
@@ -74,6 +76,7 @@ msgid ""
 " the track; the full flexibility of Ardour patching & connectivity is "
 "present for MIDI just as it is for audio."
 msgstr ""
+"每条 MIDI 音轨都有自己的输入端口；根据音轨中的信号处理方式，它可以拥有音频和 MIDI 输出的任意组合；Ardour 在音频上的全部跳线与连接灵活性同样适用于 MIDI。"
 
 #: ../../../docs/source/midi-overview/index.md:33
 #, python-brace-format
@@ -81,28 +84,29 @@ msgid ""
 "Full automation for MIDI tracks, integrated with the handling of all MIDI "
 "[CC]{.abbr title=\"Continuous Controller\"} data for each track."
 msgstr ""
+"为 MIDI 音轨提供完整的自动化支持，并与每条音轨的所有 MIDI [CC]{.abbr title=\"Continuous Controller\"} 数据处理集成。"
 
 #: ../../../docs/source/midi-overview/index.md:35
 msgid ""
 "Controllers (CC data) can be set to discrete or continuous modes; the latter"
 " will linearly interpolate between control points and send additional data."
-msgstr ""
+msgstr "控制器（CC 数据）可设置为离散模式或连续模式；后者会在控制点之间进行线性插值并发送额外数据。"
 
 #: ../../../docs/source/midi-overview/index.md:39
 msgid "Notable differences compared to other DAWs and sequencers"
-msgstr ""
+msgstr "与其他 DAW 及音序器的显著区别"
 
 #: ../../../docs/source/midi-overview/index.md:41
 msgid ""
 "Fader (volume) control currently operates on transmitted MIDI data, not by "
 "sending CC #7."
-msgstr ""
+msgstr "推子（音量）控制目前直接作用于传输的 MIDI 数据，而不是发送 CC #7。"
 
 #: ../../../docs/source/midi-overview/index.md:43
 msgid ""
 "All note/data editing is per-region. There are no cross-region operations at"
 " this time."
-msgstr ""
+msgstr "所有音符/数据编辑均按区域进行。目前不支持跨区域操作。"
 
 #: ../../../docs/source/midi-overview/index.md:45
 #, python-brace-format
@@ -116,3 +120,4 @@ msgid ""
 "its original length after an Unlink operation, and the operation cannot be "
 "undone."
 msgstr ""
+"默认情况下，复制 MIDI 区域会创建[深层链接]{.dfn}——两个区域共享同一数据源，编辑其中一个的内容会影响另一个。若要断开此链接，请在区域右键菜单中选择 [MIDI \\> Unlink from other copies]{.kbd .menu}；此后，所选区域将拥有*仅*包含其当前屏幕可见数据的独立副本。取消链接后，区域将无法再裁剪回原始长度，且该操作无法撤销。"

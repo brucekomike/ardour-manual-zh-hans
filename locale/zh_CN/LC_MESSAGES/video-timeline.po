@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/video-timeline.md:1
 msgid "Video Timeline and Monitoring"
-msgstr ""
+msgstr "视频时间线与监视"
 
 #: ../../../docs/source/video-timeline.md:2
 #, python-brace-format
@@ -30,73 +30,73 @@ msgid ""
 "Ardour offers a [video timeline]{.dfn} and [video monitoring]{.dfn} for "
 "convenient audio mixing and editing to video, in order to produce film "
 "soundtracks and music videos, or perform TV post-production tasks."
-msgstr ""
+msgstr "Ardour 提供[视频时间线]{.dfn}和[视频监视]{.dfn}功能，方便配合视频进行音频混音与编辑，以制作电影配乐、音乐视频或完成电视后期制作任务。"
 
 #: ../../../docs/source/video-timeline.md:6
 msgid "The video capabilities are:"
-msgstr ""
+msgstr "视频功能包括："
 
 #: ../../../docs/source/video-timeline.md:8
 msgid "Import a single video and optionally extract the soundtrack from it."
-msgstr ""
+msgstr "导入单个视频，并可选择从中提取音轨。"
 
 #: ../../../docs/source/video-timeline.md:9
 msgid ""
 "Provide a video monitor window, or full-screen display, of the imported "
 "video in sync with any of the available Ardour timecode sources."
-msgstr ""
+msgstr "提供所导入视频的视频监视器窗口或全屏显示，并与 Ardour 任意可用的时间码源保持同步。"
 
 #: ../../../docs/source/video-timeline.md:12
 msgid "Display a frame-by-frame (thumbnail) timeline of the video."
-msgstr ""
+msgstr "显示视频的逐帧（缩略图）时间线。"
 
 #: ../../../docs/source/video-timeline.md:13
 msgid "Allow for a configurable timecode offset."
-msgstr ""
+msgstr "支持可配置的时间码偏移。"
 
 #: ../../../docs/source/video-timeline.md:14
 msgid "*Lock* audio regions to the video."
-msgstr ""
+msgstr "将音频区域*锁定*到视频。"
 
 #: ../../../docs/source/video-timeline.md:15
 msgid "Move audio regions with the video at video-frame granularity."
-msgstr ""
+msgstr "以视频帧为单位将音频区域随视频一同移动。"
 
 #: ../../../docs/source/video-timeline.md:16
 msgid ""
 "Export the video, trim start and end, add blank frames and/or multiplex it "
 "with the soundtrack of the current session."
-msgstr ""
+msgstr "导出视频、裁剪开头和结尾、添加空白帧，以及/或将其与当前会话的音轨复用。"
 
 #: ../../../docs/source/video-timeline.md:19
 msgid ""
 "The setup of the video subsystem is modular and can be configured in "
 "different ways, including:"
-msgstr ""
+msgstr "视频子系统采用模块化设计，可通过多种方式配置，包括："
 
 #: ../../../docs/source/video-timeline.md:22
 msgid ""
 "One machine for all video decoding, video monitoring and audio editing tasks"
-msgstr ""
+msgstr "单机方案：所有视频解码、视频监视和音频编辑任务均在一台计算机上完成"
 
 #: ../../../docs/source/video-timeline.md:24
 msgid "Two machines, one for video monitoring, one for Ardour"
-msgstr ""
+msgstr "双机方案：一台用于视频监视，一台运行 Ardour"
 
 #: ../../../docs/source/video-timeline.md:25
 msgid ""
 "Three machines, separate video server (for timeline decoding and file "
 "archive), dedicated video monitor, and Ardour"
-msgstr ""
+msgstr "三机方案：独立的视频服务器（负责时间线解码和文件归档）、专用视频监视器，以及运行 Ardour 的计算机"
 
 #: ../../../docs/source/video-timeline.md:28
 msgid "Ardour does *not*:"
-msgstr ""
+msgstr "Ardour *不*支持："
 
 #: ../../../docs/source/video-timeline.md:30
 msgid "allow for more than one video to be loaded at a time."
-msgstr ""
+msgstr "同时载入多个视频。"
 
 #: ../../../docs/source/video-timeline.md:31
 msgid "provide video editing capabilities"
-msgstr ""
+msgstr "提供视频编辑功能"

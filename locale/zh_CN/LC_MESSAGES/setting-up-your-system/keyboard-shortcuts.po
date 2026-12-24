@@ -22,14 +22,14 @@ msgstr ""
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:1
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "键盘快捷键"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:2
 #, python-brace-format
 msgid ""
 "The [Keyboard Shortcuts]{.kbd .window} dialog allows easily redefining "
 "existing keyboard shortcuts to operations and creating new ones."
-msgstr ""
+msgstr "[Keyboard Shortcuts]{.kbd .window} 对话框可以方便地重新定义已有操作的键盘快捷键，也可以创建新的快捷键。"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:5
 #, python-brace-format
@@ -38,10 +38,11 @@ msgid ""
 "Shortcuts](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/keyboard-"
 "shortcuts-window.png){style=\"width:50%;\"}"
 msgstr ""
+"![键盘快捷键](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/keyboard-shortcuts-window.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:5
 msgid "KeyboardShortcuts"
-msgstr ""
+msgstr "键盘快捷键窗口"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:8
 #, python-brace-format
@@ -51,15 +52,16 @@ msgid ""
 "browser)]{.kbd} button show an up-to-date list of the current keyboard "
 "bindings, with customization, nicely laid out by theme and alphabetical."
 msgstr ""
+"Ardour 默认键盘快捷键的主题分类列表见[附录](@@default-shortcuts)；点击 [Print Bindings (to your web browser)]{.kbd} 按钮则可在浏览器中查看包含自定义修改在内的最新快捷键列表，并按主题和字母顺序清晰排版。"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:14
 msgid "Contexts and Subcontexts"
-msgstr ""
+msgstr "上下文与子上下文"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:15
 #, python-brace-format
 msgid "{#contexts-subcontexts}"
-msgstr ""
+msgstr "{#contexts-subcontexts}"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:17
 #, python-brace-format
@@ -71,6 +73,7 @@ msgid ""
 "context, [T]{.kbd} inserts an F-sharp note. The contexts are represented by "
 "tabs in this dialog, e.g. Editor, MIDI, Recorder, etc."
 msgstr ""
+"这里需要理解的一个重要概念是：同一个快捷键在不同的上下文中可以用于不同的操作。例如，在[编辑器]{.dfn}上下文中，[T]{.kbd} 键会切换到[拉伸]{.dfn}模式，用于在画布上时间拉伸剪辑；而在 MIDI 步进录入上下文中，[T]{.kbd} 键则会插入一个升 F 音符。上下文在该对话框中以选项卡形式呈现，例如 Editor、MIDI、Recorder 等。"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:25
 #, python-brace-format
@@ -81,6 +84,7 @@ msgid ""
 "snapping units, while the \\'Region\\' subcontext lists all actions "
 "accessible via the right-click menu."
 msgstr ""
+"在每个选项卡内部，功能被分组到不同的[子上下文]{.dfn}中，单击每个子上下文名称左侧的三角形按钮即可展开或折叠。例如，“Snap”子上下文列出了所有吸附单位，“Region”子上下文则列出了右键菜单中的所有操作。"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:31
 #, python-brace-format
@@ -89,16 +93,16 @@ msgid ""
 "currently selected context/tab only. If a search returned zero results, "
 "switching to a different context is a viable solution to locating the action"
 " of interest."
-msgstr ""
+msgstr "对话框底部的[搜索]{.dfn}功能仅在当前选中的上下文/选项卡内生效。如果搜索没有返回任何结果，可以切换到其他上下文来查找所需操作。"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:36
 msgid "Setting New Shortcuts"
-msgstr ""
+msgstr "设置新快捷键"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:37
 #, python-brace-format
 msgid "{#setting-new}"
-msgstr ""
+msgstr "{#setting-new}"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:39
 #, python-brace-format
@@ -107,16 +111,16 @@ msgid ""
 "keybinding to it is selecting the action in the list, then pressing the "
 "sequence of keys. The newly defined keybinding will immediately show up in "
 "the [Shortcut]{.dfn} column."
-msgstr ""
+msgstr "在列表中找到目标操作后，只需选中该操作并按下想要绑定的按键序列即可。新定义的快捷键会立即显示在 [Shortcut]{.dfn} 列中。"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:44
 msgid "Redefining Existing Shortcuts"
-msgstr ""
+msgstr "重新定义现有快捷键"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:45
 #, python-brace-format
 msgid "{#redefining-existing}"
-msgstr ""
+msgstr "{#redefining-existing}"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:47
 #, python-brace-format
@@ -124,11 +128,11 @@ msgid ""
 "An existing shortcut to an action can easily be replaced with a different "
 "one by selecting the action and pressing a new sequence of keys. The newly "
 "defined keybinding will immediately show up in the [Shortcut]{.dfn} column."
-msgstr ""
+msgstr "要替换某个操作已有的快捷键，只需选中该操作并按下新的按键序列即可。新定义的快捷键会立即显示在 [Shortcut]{.dfn} 列中。"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:52
 msgid "Handling Collisions"
-msgstr ""
+msgstr "处理冲突"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:54
 msgid ""
@@ -138,6 +142,7 @@ msgid ""
 "already taken (and by what action) and will ask to either reconsider or "
 "force-set the keybinding to a new action."
 msgstr ""
+"一旦某个快捷键绑定被分配给某项操作，它就被视为已占用。尝试将同一快捷键绑定分配给其他操作时会发生冲突。Ardour 会提示该快捷键已被占用（以及占用的操作），并询问是重新选择还是强制将该快捷键绑定到新操作。"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:60
 #, python-brace-format
@@ -146,26 +151,27 @@ msgid ""
 "collision](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/keyboard-"
 "shortcuts-collision.png){style=\"width:50%;\"}"
 msgstr ""
+"![键盘快捷键冲突](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/keyboard-shortcuts-collision.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:60
 msgid "A keyboard shortcutcollision"
-msgstr ""
+msgstr "键盘快捷键冲突"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:63
 msgid ""
 "Force-setting the keybinding of choice to a new action will remove the "
 "keybinding from the action it was previously assigned to. A new keybinding "
 "then can be assigned to that action."
-msgstr ""
+msgstr "若强制将所选快捷键绑定到新操作，它会从原先绑定的操作中移除。之后可以为原操作重新分配新的快捷键。"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:67
 msgid "Removing Existing Shortcuts"
-msgstr ""
+msgstr "移除现有快捷键"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:68
 #, python-brace-format
 msgid "{#removing-existing}"
-msgstr ""
+msgstr "{#removing-existing}"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:70
 #, python-brace-format
@@ -175,15 +181,16 @@ msgid ""
 "bottom of the dialog will do just that. The keybinding will immediately "
 "disappear from the [Shortcut]{.dfn} column."
 msgstr ""
+"有时你可能希望完全移除某个快捷键。选中目标操作，然后点击对话框底部的 [Remove shortcut]{.kbd} 按钮即可。该快捷键会立即从 [Shortcut]{.dfn} 列中消失。"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:75
 msgid "Reverting to Factory Settings"
-msgstr ""
+msgstr "恢复出厂设置"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:76
 #, python-brace-format
 msgid "{#reverting-to-defaults}"
-msgstr ""
+msgstr "{#reverting-to-defaults}"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:78
 #, python-brace-format
@@ -193,24 +200,25 @@ msgid ""
 "Bindings to Defaults]{.kbd} will remove all customizations and bring back "
 "default keybindings. Important: Ardour will not ask for a confirmation!"
 msgstr ""
+"如果对默认键盘快捷键所做的自定义效果不理想，可以恢复为“出厂设置”。点击 [Reset Bindings to Defaults]{.kbd} 会移除所有自定义设置并恢复默认快捷键绑定。重要提示：Ardour 不会弹出确认对话框！"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:84
 msgid "Using Search Prefixes"
-msgstr ""
+msgstr "使用搜索前缀"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:86
 #, python-brace-format
 msgid "The [Search]{.dfn} function supports the following prefixes:"
-msgstr ""
+msgstr "[搜索]{.dfn}功能支持以下前缀："
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:88
 #, python-brace-format
 msgid "[\\\"k:\\\"]{.dfn} search by shortcut name"
-msgstr ""
+msgstr "[\"k:\"]{.dfn} 按快捷键名称搜索"
 
 #: ../../../docs/source/setting-up-your-system/keyboard-shortcuts.md:89
 #, python-brace-format
 msgid ""
 "[\\\"p:\\\"]{.dfn} search by action path (as displayed when hovering a "
 "shortcut in the list)"
-msgstr ""
+msgstr "[\"p:\"]{.dfn} 按操作路径搜索（即鼠标悬停在列表中某个快捷键上时显示的路径）"

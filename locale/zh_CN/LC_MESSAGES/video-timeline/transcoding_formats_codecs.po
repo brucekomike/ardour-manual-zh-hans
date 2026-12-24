@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,13 +21,13 @@ msgstr ""
 
 #: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:1
 msgid "Transcoding, Formats and Codecs"
-msgstr ""
+msgstr "转码、格式与编解码器"
 
 #: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:2
 msgid ""
 "This chapter provides a short primer on video files, formats and codecs -- "
 "because it is often cause for confusion:"
-msgstr ""
+msgstr "本章简要介绍视频文件、格式和编解码器的基本概念，因为它们经常容易混淆："
 
 #: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:5
 #, python-brace-format
@@ -39,6 +38,7 @@ msgid ""
 "in the file is defined by the [file format]{.dfn}. Common formats are avi, "
 "mov, ogg, mkv, mpeg, mpeg-ts, mp4, flv, or vob."
 msgstr ""
+"视频文件是一个[容器]{.dfn}。它通常包含一条[视频轨]{.dfn}、一条或多条[音频轨]{.dfn}，以及可能的[字幕轨]{.dfn}、[章节]{.dfn}等。这些轨道在文件中的存储方式由[文件格式]{.dfn}定义。常见格式有 avi、mov、ogg、mkv、mpeg、mpeg-ts、mp4、flv 或 vob。"
 
 #: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:11
 #, python-brace-format
@@ -47,6 +47,7 @@ msgid ""
 "title=\"Coder-Decoder\"}. Common video codecs are h264, mpeg2, mpeg4, "
 "theora, mjpeg, wmv3. Common audio codecs are mp2, mp3, dts, aac, wav/pcm."
 msgstr ""
+"每条轨道本身都使用[[编解码器]{.dfn}]{.abbr title=\"Coder-Decoder\"}编码。常见视频编解码器有 h264、mpeg2、mpeg4、theora、mjpeg、wmv3。常见音频编解码器有 mp2、mp3、dts、aac、wav/pcm。"
 
 #: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:16
 msgid ""
@@ -56,6 +57,7 @@ msgid ""
 "much every audio/video codec combination can be contained in an avi file-"
 "format."
 msgstr ""
+"并非所有编解码器都能封装进指定格式。例如，mpeg 格式仅限于 mpeg2、mpeg4 和 mp3 编解码器（并非绝对）。DVD 也有严格限制。相反的是 .avi：几乎所有音频/视频编解码器组合都可以封装在 avi 文件格式中。"
 
 #: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:22
 msgid ""
@@ -64,10 +66,11 @@ msgid ""
 "it is a very wide and deep field. Suffice there are different uses for "
 "different codecs and formats."
 msgstr ""
+"更让人困惑的是，视频编解码器和格式的命名往往完全相同（尤其是 MPEG 系列）。总而言之，这是一个非常宽泛且深入的领域，只需知道不同编解码器和格式各有不同用途即可。"
 
 #: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:27
 msgid "Ardour specific issues"
-msgstr ""
+msgstr "Ardour 相关说明"
 
 #: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:29
 msgid ""
@@ -76,6 +79,7 @@ msgid ""
 "delegates handling of video files to [ffmpeg](http://ffmpeg.org/), which "
 "supports over 350 different video codecs and more than 250 file formats."
 msgstr ""
+"Ardour 支持多种视频文件格式和编解码器。更准确地说，Ardour 本身并不直接处理视频，而是将视频文件的处理委托给 [ffmpeg](http://ffmpeg.org/)，后者支持超过 350 种视频编解码器和 250 多种文件格式。"
 
 #: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:35
 #, python-brace-format
@@ -85,12 +89,13 @@ msgid ""
 "allows reliable seeking to frames at low CPU cost---the file size will "
 "increase, but hard disks are large and fast)."
 msgstr ""
+"将视频导入 Ardour 时，它会[转码]{.dfn}（从一种格式和编解码器转换为另一种）为 avi/mjpeg 供内部使用（这样能以较低 CPU 开销实现可靠的帧定位——文件体积会增大，但现代硬盘容量大且速度快）。"
 
 #: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:40
 msgid ""
 "The export dialog includes presets for common format and codec combinations "
 "(such as DVD, web-video,..). If in doubt, one of the presets should be used."
-msgstr ""
+msgstr "导出对话框包含常见格式与编解码器组合的预设（如 DVD、网络视频等）。如果不确定，建议直接使用预设。"
 
 #: ../../../docs/source/video-timeline/transcoding_formats_codecs.md:44
 #, python-brace-format
@@ -100,3 +105,4 @@ msgid ""
 "Audio and Video\"} process, one should always go back and use the original "
 "source of the video."
 msgstr ""
+"最后提醒：视频每转码一次，画质只会下降。因此，在最终母带/混流（[muxing]{.abbr title=\"Multiplexing Audio and Video\"}）阶段，应始终回到并使用原始视频源。"

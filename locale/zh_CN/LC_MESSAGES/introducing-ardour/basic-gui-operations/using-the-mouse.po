@@ -22,11 +22,11 @@ msgstr ""
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:1
 msgid "Using the Mouse"
-msgstr ""
+msgstr "使用鼠标"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:2
 msgid "Clicking"
-msgstr ""
+msgstr "单击"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:4
 #, python-brace-format
@@ -37,10 +37,11 @@ msgid ""
 "so forth. On touch surfaces, it also corresponds to a single, one-finger tap"
 " on the GUI."
 msgstr ""
+"在本手册中，[单击]{.dfn}是指按下并松开鼠标 [Left]{.kbd .mouse} 键的操作。该操作用于选择对象、激活按钮、切换选项开关、弹出菜单等。在触控设备上，它也对应于在 GUI 上的单指轻点。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:10
 msgid "Right-Clicking"
-msgstr ""
+msgstr "右键单击"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:12
 #, python-brace-format
@@ -51,17 +52,18 @@ msgid ""
 "seen). It is also used by default in combination with the shift key to "
 "delete objects within the editor window."
 msgstr ""
+"[右键单击]{.dfn}是指按下并松开鼠标 [Right]{.kbd .mouse} 键的操作。该操作用于弹出[上下文菜单]{.dfn}（因此也常见“上下文单击”这一说法）。默认情况下，它还与 Shift 键组合使用，用于在编辑器窗口中删除对象。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:18
 msgid ""
 "Some mice designed for use with Mac OS X may have only one button. By "
 "convention, pressing and holding the Control key while clicking is "
 "interpreted as a right-click by many applications."
-msgstr ""
+msgstr "某些为 Mac OS X 设计的鼠标可能只有一个按键。按照惯例，许多应用程序会将按住 Control 键的同时单击识别为右键单击。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:22
 msgid "Middle-Clicking"
-msgstr ""
+msgstr "中键单击"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:24
 #, python-brace-format
@@ -72,6 +74,7 @@ msgid ""
 "acts as a clickable middle button. This action is used for time-constrained "
 "region copying and mapping MIDI bindings."
 msgstr ""
+"[中键单击]{.dfn}是指按下并松开鼠标 [Middle]{.kbd .mouse} 键的操作。并非所有鼠标都有中键（详见[鼠标](@@mouse)一章）。有时滚轮也可以作为可按下的中键使用。该操作用于受时间约束的区域复制以及映射 MIDI 绑定。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:30
 #, python-brace-format
@@ -82,10 +85,11 @@ msgid ""
 "accommodate left-handed users, or to re-assign them arbitrarily. This manual"
 " assumes the canonical order."
 msgstr ""
+"在操作系统内部，鼠标按键可能分别被识别为 [Button1]{.kbd .mouse}、[Button2]{.kbd .mouse} 和 [Button3]{.kbd .mouse}。系统可能允许反转按键顺序以适应左撇子用户，或任意重新分配按键。本手册默认采用常规顺序。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:36
 msgid "Double-Clicking"
-msgstr ""
+msgstr "双击"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:38
 #, python-brace-format
@@ -95,10 +99,11 @@ msgid ""
 "determines whether this is seen as two clicks or one double click is "
 "controlled by your system preferences, not by Ardour."
 msgstr ""
+"[双击]{.dfn}是指快速连续两次按下并松开最左侧的鼠标按键。决定两次操作被识别为两次单击还是一次双击的时间间隔由系统首选项控制，而非 Ardour。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:43
 msgid "Dragging"
-msgstr ""
+msgstr "拖动"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:45
 #, python-brace-format
@@ -107,18 +112,18 @@ msgid ""
 "button, moving the mouse with the button held down, and then releasing the "
 "button. On touch surfaces, this term also corresponds to a single one-finger"
 " touch-move-release action."
-msgstr ""
+msgstr "[拖动]{.dfn}主要是指按住最左侧的鼠标按键、移动鼠标后再松开按键的操作。在触控设备上，该术语也对应于单指“按下—移动—抬起”的操作。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:50
 #, python-brace-format
 msgid ""
 "Ardour also uses the middle mouse button for certain kinds of drags, which "
 "will be referred to as a [middle-drag]{.dfn}."
-msgstr ""
+msgstr "Ardour 也会在某些拖动操作中使用鼠标中键，这类操作称为[中键拖动]{.dfn}。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:53
 msgid "Modifiers"
-msgstr ""
+msgstr "修饰键"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:55
 #, python-brace-format
@@ -129,59 +134,60 @@ msgid ""
 " .mod1n} key, carry out a left click while []{.kbd .mod1n} is held down, and"
 " then finally release the key."
 msgstr ""
+"Ardour 中有许多操作需要将鼠标按键与[修饰键]{.dfn}组合使用。当手册中提到 [Left]{.kbd .mod1 .mouse} 时，表示应先按下 []{.kbd .mod1n} 键，在按住 []{.kbd .mod1n} 键的同时执行左键单击，最后再松开该键。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:61
 msgid "Available modifiers depend on your platform:"
-msgstr ""
+msgstr "可用的修饰键取决于你的平台："
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:63
 msgid "Linux Modifiers"
-msgstr ""
+msgstr "Linux 修饰键"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:65
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:74
 #, python-brace-format
 msgid "[Ctrl]{.kbd} (Control)"
-msgstr ""
+msgstr "[Ctrl]{.kbd} (Control)"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:66
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:76
 #, python-brace-format
 msgid "[Shift]{.kbd}"
-msgstr ""
+msgstr "[Shift]{.kbd}"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:67
 #, python-brace-format
 msgid "[Alt]{.kbd}"
-msgstr ""
+msgstr "[Alt]{.kbd}"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:68
 #, python-brace-format
 msgid "[Win]{.kbd} (Super/Windows)"
-msgstr ""
+msgstr "[Win]{.kbd} (Super/Windows)"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:70
 msgid "macOS Modifiers"
-msgstr ""
+msgstr "macOS 修饰键"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:71
 #, python-brace-format
 msgid "{#mac-modifiers}"
-msgstr ""
+msgstr "{#mac-modifiers}"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:73
 #, python-brace-format
 msgid "[Cmd]{.kbd} (Command, \\\"windmill\\\")"
-msgstr ""
+msgstr "[Cmd]{.kbd} (Command，\"windmill\")"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:75
 #, python-brace-format
 msgid "[Alt]{.kbd} (Option)"
-msgstr ""
+msgstr "[Alt]{.kbd} (Option)"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:78
 msgid "Scroll Wheel"
-msgstr ""
+msgstr "滚轮"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:80
 #, python-brace-format
@@ -192,6 +198,7 @@ msgid ""
 ".mouse} (ScrollDown). Some also emit horizontal events, [⇐]{.kbd .mouse} "
 "(ScrollLeft) and [⇒]{.kbd .mouse} (ScrollRight)."
 msgstr ""
+"如果鼠标配备[滚轮]{.dfn}，Ardour 可以充分利用它来完成各种操作。滚轮会产生垂直滚动事件 [⇑]{.kbd .mouse}（ScrollUp）和 [⇓]{.kbd .mouse}（ScrollDown）；部分滚轮还会产生水平滚动事件 [⇐]{.kbd .mouse}（ScrollLeft）和 [⇒]{.kbd .mouse}（ScrollRight）。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:87
 msgid ""
@@ -199,9 +206,10 @@ msgid ""
 "scroll axes. Otherwise it will interpret ScrollDown and ScrollLeft as "
 "equivalent and similarly interpret ScrollUp and ScrollRight as equivalent."
 msgstr ""
+"在需要区分的情况下，Ardour 会区别对待这两个滚动轴；否则会将 ScrollDown 与 ScrollLeft 视为等效，将 ScrollUp 与 ScrollRight 视为等效。"
 
 #: ../../../docs/source/introducing-ardour/basic-gui-operations/using-the-mouse.md:92
-#, python-brace-format, python-format
+#, python-brace-format, no-python-format
 msgid ""
 "Typically, scroll wheel input is used to adjust [continuous controls]{.dfn} "
 "such as faders and knobs, or to scroll vertically or horizontally inside a "
@@ -209,3 +217,4 @@ msgid ""
 "[Ctrl]{.kbd} key while scrolling will use \\\"fine\\\" mode and the scroll "
 "wheel increments will then be 10% of normal."
 msgstr ""
+"通常，滚轮输入用于调节推子和旋钮等[连续控件]{.dfn}，或在窗口内进行垂直或水平滚动。在大多数[连续控件]{.dfn}上，按住 [Ctrl]{.kbd} 键的同时滚动滚轮会启用“精细”模式，此时滚轮的步进增量仅为正常的 10%。"

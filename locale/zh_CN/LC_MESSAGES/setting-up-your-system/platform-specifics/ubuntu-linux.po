@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:1
 msgid "Ubuntu Linux"
-msgstr ""
+msgstr "Ubuntu Linux"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:2
 #, python-brace-format
@@ -33,15 +33,16 @@ msgid ""
 "As a result, it is a common platform for people who want to use Ardour and "
 "other tools for music creation and pro-audio work."
 msgstr ""
+"[Ubuntu Linux]{.dfn} 是桌面和笔记本系统上最流行的 Linux 发行版。它背后有营利性公司（Canonical Inc.）支持，拥有清晰的理念和庞大且遍布全球的用户群。因此，它成为许多希望使用 Ardour 及其他工具进行音乐创作和专业音频工作的人的常见平台。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:9
 msgid "High Level Recommendations for Ubuntu Users"
-msgstr ""
+msgstr "Ubuntu 用户的高层建议"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:10
 #, python-brace-format
 msgid "{#high-level-reqs}"
-msgstr ""
+msgstr "{#high-level-reqs}"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:12
 msgid ""
@@ -54,15 +55,16 @@ msgid ""
 "also containing customized versions of Ubuntu packages, which often are more"
 " up to date."
 msgstr ""
+"目前，在原版 Ubuntu 上安装专业音频应用程序需要一些配置，才能让用户获得实时调度权限（见下文）。Ubuntu Studio 是 Ubuntu 的官方分支，与 Ubuntu 共享软件仓库，已预先完成此配置。KXStudio 和 Dreamstudio 等其他发行版也主要基于 Ubuntu，与 Ubuntu Studio 一样预配置了这些设置，同时包含通常更新的定制版 Ubuntu 软件包。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:21
 msgid "Installing Ardour"
-msgstr ""
+msgstr "安装 Ardour"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:22
 #, python-brace-format
 msgid "{#install-ardour}"
-msgstr ""
+msgstr "{#install-ardour}"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:24
 msgid ""
@@ -74,53 +76,54 @@ msgid ""
 "packages are not supported in the official Ardour forums or other support "
 "channels."
 msgstr ""
+"由于构建方式不同，Ubuntu 原生软件包可能存在意外差异甚至错误。因此，Ardour 开发者强烈建议从 [ardour.org](https://community.ardour.org/download) 下载并安装官方即用版本，因为 Ardour 官方论坛和其他支持渠道不为 Ubuntu 原生软件包提供支持。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:32
 msgid "Follow these steps to install the latest version of Ardour:"
-msgstr ""
+msgstr "按以下步骤安装最新版 Ardour："
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:34
 msgid ""
 "Download the latest release from "
 "[ardour.org](https://community.ardour.org/download)."
-msgstr ""
+msgstr "从 [ardour.org](https://community.ardour.org/download) 下载最新版本。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:36
 #, python-brace-format
 msgid "[Right]{.kbd .mouse}-click the downloaded file and choose properties."
-msgstr ""
+msgstr "[Right]{.kbd .mouse} 单击下载的文件并选择“属性”。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:38
 msgid ""
 "Click the Permissions tab and check the option \\\"Allow this file to run as"
 " a program\\\"."
-msgstr ""
+msgstr "点击“权限”选项卡，勾选“允许作为程序执行文件”。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:40
 msgid "Close the dialog and double-click the file."
-msgstr ""
+msgstr "关闭对话框并双击该文件。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:41
 msgid "Follow the prompts."
-msgstr ""
+msgstr "按照提示操作。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:43
 msgid "Problems with JACK configuration"
-msgstr ""
+msgstr "JACK 配置问题"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:44
 #, python-brace-format
 msgid "{#jack-issues}"
-msgstr ""
+msgstr "{#jack-issues}"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:46
 msgid "What is the problem?"
-msgstr ""
+msgstr "是什么问题？"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:47
 #, python-brace-format
 msgid "{#-jack-problem}"
-msgstr ""
+msgstr "{#-jack-problem}"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:49
 #, python-brace-format
@@ -134,10 +137,11 @@ msgid ""
 "[here](https://wiki.ubuntu.com/Audio/TheAudioGroup). Consequently, the user "
 "will not have permission to run JACK in the way they should."
 msgstr ""
+"为了按预期工作，JACK 需要访问两项操作系统机制：[实时调度]{.dfn}和[内存锁定]{.dfn}。这意味着启动 JACK 的用户*必须*被允许访问这两项机制。默认情况下，Ubuntu 确实创建了拥有该权限的用户组，但不会默认将新用户加入该组。有关原因详情请参阅[此处](https://wiki.ubuntu.com/Audio/TheAudioGroup)。因此，用户将没有权限以正确方式运行 JACK。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:58
 msgid "Symptoms"
-msgstr ""
+msgstr "症状"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:60
 #, python-brace-format
@@ -146,10 +150,11 @@ msgid ""
 " it starts up. This output may be hidden in the Messages window of QJackCtl "
 "(aka JACK Control), so one should check there."
 msgstr ""
+"JACK 启动输出中出现类似 `Cannot lock down memory`{.sample} 的消息。此输出可能隐藏在 QJackCtl（又名 JACK Control）的 Messages 窗口中，因此应前往该处检查。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:64
 msgid "How to fix"
-msgstr ""
+msgstr "解决方法"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:66
 msgid ""
@@ -157,21 +162,22 @@ msgid ""
 "/etc/security/limits.d/audio.conf.disabled, rename it to the former. Run the"
 " command:"
 msgstr ""
+"确认 /etc/security/limits.d/audio.conf 文件存在。如果它的文件名是 /etc/security/limits.d/audio.conf.disabled，请将其重命名为前者。然后运行命令："
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:70
 #, python-brace-format
 msgid "[sudo usermod -a -G audio *YOUR-LOGIN-NAME*]{.kbd .cmd .lin}"
-msgstr ""
+msgstr "[sudo usermod -a -G audio *YOUR-LOGIN-NAME*]{.kbd .cmd .lin}"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:72
 msgid ""
 "Then log out and log in again. On Ubuntu Studio the user is a member of "
 "audio group by default, but not on other official flavors."
-msgstr ""
+msgstr "然后注销并重新登录。在 Ubuntu Studio 上，用户默认属于 audio 组，但其他官方分支并非如此。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:75
 msgid "Reporting Issues"
-msgstr ""
+msgstr "报告问题"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:77
 #, python-brace-format
@@ -181,30 +187,32 @@ msgid ""
 "requested that issues and bug reports related to Ubuntu, Ubuntu Studio and "
 "other derivatives be directed to them."
 msgstr ""
+"鉴于支持 Ubuntu 的难度以及 Ardour 团队有限的时间和资源，[Ubuntu Studio Project]{.dfn} 已请求将与 Ubuntu、Ubuntu Studio 及其他衍生版相关的问题和错误报告直接提交给他们。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:82
 msgid "Contact Information for Ubuntu Studio"
-msgstr ""
+msgstr "Ubuntu Studio 联系方式"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:83
 #, python-brace-format
 msgid "{#ubuntu-studio-contacts}"
-msgstr ""
+msgstr "{#ubuntu-studio-contacts}"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:85
 msgid "[The Ubuntu Studio Homepage](http://ubuntustudio.org)"
-msgstr ""
+msgstr "[Ubuntu Studio 主页](http://ubuntustudio.org)"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:87
 msgid ""
 "[The Ubuntu Studio Forums.](http://ubuntuforums.org/forumdisplay.php?f=335)"
-msgstr ""
+msgstr "[Ubuntu Studio 论坛](http://ubuntuforums.org/forumdisplay.php?f=335)"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:90
 msgid ""
 "[Information on the Ubuntu Studio Mailing "
 "Lists.](https://help.ubuntu.com/community/UbuntuStudio/MailLists)"
 msgstr ""
+"[Ubuntu Studio 邮件列表信息](https://help.ubuntu.com/community/UbuntuStudio/MailLists)"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/ubuntu-linux.md:93
 msgid ""
@@ -212,3 +220,4 @@ msgid ""
 "channel.](https://help.ubuntu.com/community/UbuntuStudio/IRC) #ubuntustudio "
 "on irc.freenode.net"
 msgstr ""
+"[Ubuntu Studio IRC 频道信息](https://help.ubuntu.com/community/UbuntuStudio/IRC)（irc.freenode.net 上的 #ubuntustudio）"

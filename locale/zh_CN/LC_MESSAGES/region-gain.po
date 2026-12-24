@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/region-gain.md:1
 msgid "Region Gain"
-msgstr ""
+msgstr "区域增益"
 
 #: ../../../docs/source/region-gain.md:2
 msgid ""
@@ -33,6 +33,7 @@ msgid ""
 "Internally, region gain is an inherent property of regions, it can be edited"
 " directly in the region properties dialog."
 msgstr ""
+"Ardour 允许为区域应用恒定的增益调整，这与可随时间渐变调整增益的增益包络不同。与 Ardour 中的所有操作一样，这是非破坏性的更改，结果可以随时再次调整或完全放弃。在内部，区域增益是区域的固有属性，可直接在区域属性对话框中编辑。"
 
 #: ../../../docs/source/region-gain.md:9
 #, python-brace-format
@@ -41,27 +42,28 @@ msgid ""
 "Properties](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/region-"
 "properties-gain-adjusted.png){style=\"width:50%;\"}"
 msgstr ""
+"![区域属性](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/region-properties-gain-adjusted.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/region-gain.md:9
 msgid "RegionProperties"
-msgstr ""
+msgstr "区域属性"
 
 #: ../../../docs/source/region-gain.md:12
 msgid ""
 "There are two additional ways to adjust region gain: by boosting or cutting "
 "gain with a 1dB step, or by normalizing audio."
-msgstr ""
+msgstr "还有两种调整区域增益的方式：以 1dB 为步长提升或衰减增益，或者对音频进行归一化。"
 
 #: ../../../docs/source/region-gain.md:15
 msgid "Boosting and Cutting Gain"
-msgstr ""
+msgstr "提升与衰减增益"
 
 #: ../../../docs/source/region-gain.md:17
 msgid ""
 "The quickest way to increase or decrease gain of selected regions without "
 "involving the gain envelope is to use *Boost Gain* and *Cut Gain* commands "
 "respectively."
-msgstr ""
+msgstr "在不涉及增益包络的情况下，增减所选区域增益的最快方式是分别使用 *Boost Gain* 和 *Cut Gain* 命令。"
 
 #: ../../../docs/source/region-gain.md:21
 msgid ""
@@ -69,13 +71,14 @@ msgid ""
 "region\\'s context menu. A much easier way is to use shortcuts: **Alt+6** "
 "boosts gain by 1dB, **Alt+7** cuts gain by 1dB."
 msgstr ""
+"这些命令可通过主菜单 *Region \\> Gain* 或区域右键菜单访问。更便捷的方式是使用快捷键：**Alt+6** 提升 1dB 增益，**Alt+7** 衰减 1dB 增益。"
 
 #: ../../../docs/source/region-gain.md:25
 msgid ""
 "When gain is boosted or cut, the region caption in the bottom of the "
 "affected region specifies the amount in parentheses. In an example below, "
 "gain was cut by 2dB."
-msgstr ""
+msgstr "提升或衰减增益后，受影响区域底部的标题会在括号中显示调整量。在下例中，增益被衰减了 2dB。"
 
 #: ../../../docs/source/region-gain.md:29
 #, python-brace-format
@@ -84,14 +87,15 @@ msgid ""
 "cut](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/gain-"
 "cut-example.png){style=\"width:50%;\"}"
 msgstr ""
+"![增益衰减](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/gain-cut-example.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/region-gain.md:29
 msgid "Gain cut"
-msgstr ""
+msgstr "增益衰减"
 
 #: ../../../docs/source/region-gain.md:31
 msgid "Normalizing Audio Regions"
-msgstr ""
+msgstr "归一化音频区域"
 
 #: ../../../docs/source/region-gain.md:33
 msgid ""
@@ -99,7 +103,7 @@ msgid ""
 "level by applying the same amount of gain to an entire piece of audio data. "
 "Unlike other ways to treat perceived loudness, such as compression, "
 "normalization retains the original dynamic range."
-msgstr ""
+msgstr "音频归一化是指对整段音频数据施加相同的增益量，以将信号幅度调整至目标电平。与压缩等处理感知响度的方式不同，归一化保留了原有的动态范围。"
 
 #: ../../../docs/source/region-gain.md:38
 msgid ""
@@ -108,12 +112,13 @@ msgid ""
 "regions. This effectively changes the region gain setting, the same one that"
 " the boost/cut gain commands change."
 msgstr ""
+"归一化是导出整个工程为音频文件时的常见步骤。但在 Ardour 中，也可以仅对部分区域执行归一化。这实际上修改的是区域增益设置，与提升/衰减增益命令所改的是同一项。"
 
 #: ../../../docs/source/region-gain.md:43
 msgid ""
 "Region-level normalization in Ardour can be accessed via the *Region \\> "
 "Gain \\> Normalize...* menu command"
-msgstr ""
+msgstr "Ardour 中的区域级归一化可通过菜单命令 *Region \\> Gain \\> Normalize...* 访问。"
 
 #: ../../../docs/source/region-gain.md:46
 #, python-brace-format
@@ -122,10 +127,11 @@ msgid ""
 "Region](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/normalize-"
 "region-settings.png){style=\"width:50%;\"}"
 msgstr ""
+"![归一化区域](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/normalize-region-settings.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/region-gain.md:46
 msgid "NormalizeRegion"
-msgstr ""
+msgstr "归一化区域"
 
 #: ../../../docs/source/region-gain.md:49
 msgid ""
@@ -135,6 +141,7 @@ msgid ""
 "to -3dBFS, which led to -2.5dB gain reduction, and this is the part with the"
 " largest amplitude hitting the exact -3dBFS target:"
 msgstr ""
+"归一化工具会找出音频区域中幅度最大的部分，并调整整个区域的增益以使该部分精确匹配归一化目标。在下例中，某音频区域被归一化至 -3dBFS，产生了 -2.5dB 的增益衰减，图中所示即幅度最大的部分精确达到 -3dBFS 目标："
 
 #: ../../../docs/source/region-gain.md:55
 #, python-brace-format
@@ -143,10 +150,11 @@ msgid ""
 "in](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/peak-"
 "normalization-zoomed-in.png){style=\"width:50%;\"}"
 msgstr ""
+"![归一化区域（放大视图）](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/peak-normalization-zoomed-in.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/region-gain.md:55
 msgid "Normalized region, zoomedin"
-msgstr ""
+msgstr "归一化区域（放大视图）"
 
 #: ../../../docs/source/region-gain.md:58
 msgid ""
@@ -154,7 +162,7 @@ msgid ""
 " loudness of the material. The first option is to constraint root mean "
 "square (RMS) to a certain amplitude value. The second option is to constrain"
 " loudness units (LUFS) to a certain value."
-msgstr ""
+msgstr "也可以通过分析素材的感知响度来施加额外约束。第一个选项是将均方根（RMS）电平限制在特定幅度值；第二个选项是将响度单位（LUFS）限制在特定数值。"
 
 #: ../../../docs/source/region-gain.md:63
 msgid ""
@@ -168,6 +176,7 @@ msgid ""
 "resulted in the peak amplitude hitting -4.2dBFS rather than the target "
 "-3dBFS."
 msgstr ""
+"归一化工具仍会使用峰值幅度，但在约束条件需要时会进一步修正计算出的增益调整量。在下例中，与上例相同的区域仍以 -3dB 峰值幅度为目标进行归一化，但增加了 -21LUFS 的额外约束。归一化工具在确保峰值幅度不超过 -3dBFS 目标的同时，将区域增益进一步从 -2.5dB 调整至 -3.3dB 以满足 LUFS 约束，最终峰值幅度落在 -4.2dBFS 而非目标 -3dBFS。"
 
 #: ../../../docs/source/region-gain.md:73
 #, python-brace-format
@@ -176,18 +185,19 @@ msgid ""
 "in](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/peak-"
 "normalization-with-lufs-zoomed-in.png){style=\"width:50%;\"}"
 msgstr ""
+"![带 LUFS 约束的归一化（放大视图）](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/peak-normalization-with-lufs-zoomed-in.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/region-gain.md:73
 msgid "Normalization with LUFS constraint, zoomedin"
-msgstr ""
+msgstr "带 LUFS 约束的归一化（放大视图）"
 
 #: ../../../docs/source/region-gain.md:76
 msgid "Resetting Gain"
-msgstr ""
+msgstr "重置增益"
 
 #: ../../../docs/source/region-gain.md:78
 msgid ""
 "To reset gain correction for a region entirely you can either set it to `0` "
 "in the region properties dialog or use the *Region \\> Gain \\> Reset Gain* "
 "menu command."
-msgstr ""
+msgstr "要完全重置区域的增益修正，可以在区域属性对话框中将其设为 `0`，或使用菜单命令 *Region \\> Gain \\> Reset Gain*。"

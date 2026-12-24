@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-regions/region-editor.md:1
 msgid "Region Editor Pane"
-msgstr ""
+msgstr "区域编辑器窗格"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:2
 msgid ""
@@ -30,177 +30,178 @@ msgid ""
 "open a MIDI region for editing, make sure the [bottom pane is "
 "enabled](@@other-toolbar-items) and click on a region in the timeline."
 msgstr ""
+"区域编辑器位于编辑器窗口和乐段窗口的底部。要打开 MIDI 区域进行编辑，请确保[底部窗格已启用](@@other-toolbar-items)，然后在时间线上单击某个区域。"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:6
 msgid ""
 "The user interface largely resembles that of in-place editing in the main "
 "window on the timeline and is the same as in the [pianoroll "
 "windows](@@pianoroll-window)."
-msgstr ""
+msgstr "其用户界面在很大程度上与主窗口时间线上的就地编辑相似，也与[钢琴卷帘窗](@@pianoroll-window)相同。"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:16
 #: ../../../docs/source/working-with-regions/region-editor.md:21
 msgid "Region properties pane"
-msgstr ""
+msgstr "区域属性窗格"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:17
 #: ../../../docs/source/working-with-regions/region-editor.md:41
 msgid "Editor toolbar"
-msgstr ""
+msgstr "编辑器工具栏"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:18
 msgid "Note editing area"
-msgstr ""
+msgstr "音符编辑区"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:19
 msgid "Automation editing area"
-msgstr ""
+msgstr "自动化编辑区"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:29
 msgid "Displays essential information about the MIDI region:"
-msgstr ""
+msgstr "显示 MIDI 区域的基本信息："
 
 #: ../../../docs/source/working-with-regions/region-editor.md:31
 msgid "Name: the name of the region"
-msgstr ""
+msgstr "Name（名称）：区域的名称"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:32
 msgid "Source: the MIDI file where the notes are stored"
-msgstr ""
+msgstr "Source（源）：存储音符的 MIDI 文件"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:33
 msgid "Position: where on the timeline the region starts"
-msgstr ""
+msgstr "Position（位置）：区域在时间线上的起点"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:34
 msgid "End: where on the timeline the region ends"
-msgstr ""
+msgstr "End（结束）：区域在时间线上的终点"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:35
 msgid "Length: the duration of the region"
-msgstr ""
+msgstr "Length（长度）：区域的持续时长"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:36
 msgid ""
 "File start: where the visible part of the region begins, counting from the "
 "region\\'s start"
-msgstr ""
+msgstr "File start（文件起点）：从区域起点算起，可见部分的起始位置"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:38
 msgid "Sync point (relative to the region)"
-msgstr ""
+msgstr "Sync point（同步点，相对于区域）"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:39
 msgid "Sync point (absolute)"
-msgstr ""
+msgstr "Sync point（同步点，绝对位置）"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:43
 msgid "The editor toolbar provides playback, editing, and zoom controls."
-msgstr ""
+msgstr "编辑器工具栏提供回放、编辑和缩放控制。"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:50
 msgid "Playback controls:"
-msgstr ""
+msgstr "回放控制："
 
 #: ../../../docs/source/working-with-regions/region-editor.md:52
 msgid "Play once starting at the beginning of the region"
-msgstr ""
+msgstr "从区域起点开始单次播放"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:53
 msgid "Loop-playback the region until stopped"
-msgstr ""
+msgstr "循环播放该区域直至停止"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:54
 msgid "Solo toggle for the track where the region is located"
-msgstr ""
+msgstr "切换该区域所在音轨的独奏状态"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:56
 msgid "Note display controls:"
-msgstr ""
+msgstr "音符显示控制："
 
 #: ../../../docs/source/working-with-regions/region-editor.md:58
 msgid ""
 "Select visible MIDI channel: notes on this channel will be editable, notes "
 "on other channels will be displayed as ghost notes that cannot be edited"
-msgstr ""
+msgstr "选择可见 MIDI 通道：该通道上的音符可编辑，其他通道上的音符显示为不可编辑的幽灵音符"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:61
 msgid ""
 "Note mode selector: whether to display notes in regular or drum (diamond-"
 "shaped) mode"
-msgstr ""
+msgstr "音符模式选择器：选择以常规模式还是鼓组（菱形）模式显示音符"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:63
 msgid ""
 "Follow playhead: whether the pianoroll window should automatically scroll "
 "horizontally to follow the playhead"
-msgstr ""
+msgstr "跟随播放头：控制钢琴卷帘窗是否自动水平滚动以跟随播放头"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:66
 msgid "Note editing controls:"
-msgstr ""
+msgstr "音符编辑控制："
 
 #: ../../../docs/source/working-with-regions/region-editor.md:68
 msgid "Draw vs Edit mode selection"
-msgstr ""
+msgstr "绘图模式与编辑模式切换"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:69
 msgid "Snapping toggle: enables or disables snapping to selected grid units"
-msgstr ""
+msgstr "吸附开关：启用或禁用向所选网格单位的吸附"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:70
 msgid "Grid mode: allows selecting a specific grid unit or no grid at all"
-msgstr ""
+msgstr "网格模式：允许选择特定的网格单位或不使用网格"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:71
 msgid ""
 "Length: default note length for notes created by single-clicking on the "
 "timeline"
-msgstr ""
+msgstr "Length（长度）：在时间线上单击创建音符时的默认音符长度"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:73
 msgid ""
 "Velocity: default note velocity. The \\'Auto\\' option inherits the velocity"
 " from the nearest note"
-msgstr ""
+msgstr "Velocity（力度）：默认音符力度。“Auto”选项会继承最近音符的力度"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:76
 msgid "Zoom controls:"
-msgstr ""
+msgstr "缩放控制："
 
 #: ../../../docs/source/working-with-regions/region-editor.md:78
 msgid "Zoom in"
-msgstr ""
+msgstr "放大"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:79
 msgid "Zoom out"
-msgstr ""
+msgstr "缩小"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:80
 msgid "Zoom to show the entire region"
-msgstr ""
+msgstr "缩放以显示整个区域"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:81
 msgid "Zoom focus mode"
-msgstr ""
+msgstr "缩放焦点模式"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:83
 msgid "Note or audio waveform area"
-msgstr ""
+msgstr "音符或音频波形区"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:85
 msgid ""
 "For MIDI regions or clips, this areas displays all editable notes and "
 "provides control for panning between staves and tweaking the beginning and "
 "the end of the region."
-msgstr ""
+msgstr "对于 MIDI 区域或剪辑，该区域显示所有可编辑的音符，并提供在音域之间平移以及微调区域起点和终点的控件。"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:94
 msgid ""
 "The area on the left controls the visible note range. [See "
 "here](@@controlling-midi-range) for the detailed explanation how to use the "
 "widget."
-msgstr ""
+msgstr "左侧区域用于控制可见音符范围。有关该控件的详细用法请[参阅此处](@@controlling-midi-range)。"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:98
 msgid ""
@@ -208,12 +209,12 @@ msgid ""
 "end of the region\\'s visible part. For example, dragging the orange start "
 "marker (on the left) to the right is equivalent to using the Grab tool to "
 "pick the left side of the region and trim the beginning of the region."
-msgstr ""
+msgstr "左右两侧的橙色手柄控制区域可见部分的起点和终点。例如，将左侧的橙色起点标记向右拖动，等效于使用抓取工具选中区域左侧并裁剪区域开头。"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:104
 msgid ""
 "Drawing and editing MIDI notes works the same way as in the main window:"
-msgstr ""
+msgstr "绘制和编辑 MIDI 音符的方法与主窗口相同："
 
 #: ../../../docs/source/working-with-regions/region-editor.md:106
 #, python-brace-format
@@ -221,18 +222,18 @@ msgid ""
 "Select the Draw mode and then click and drag to add a note. Alternatively, "
 "press and hold [Shift]{.kbd} and click and drag to brush notes at the "
 "interval defined by global quantization."
-msgstr ""
+msgstr "选择绘图模式，然后单击并拖动即可添加音符。或者按住 [Shift]{.kbd} 键并单击拖动，按全局量化定义的间隔批量绘制音符。"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:109
 msgid ""
 "Select the Edit mode, click on a note or rubberband-select multiple note, "
 "then click and drag notes by their middle to move them, or click and drag on"
 " the left or the right side of one note to trim or extend."
-msgstr ""
+msgstr "选择编辑模式，单击某个音符或框选多个音符，然后拖动音符中部即可移动，或拖动音符左右边缘即可裁剪或延长。"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:113
 msgid "Automation area"
-msgstr ""
+msgstr "自动化区域"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:115
 msgid ""
@@ -240,22 +241,23 @@ msgid ""
 " and is disabled by default. Clicking on any of the available controller "
 "options (Velocity, Bender, Pressure, Modulation) enables it."
 msgstr ""
+"对于 MIDI 区域和剪辑，该区域显示音符力度和控制器数据，默认处于禁用状态。单击任一可用控制器选项（Velocity、Bender、Pressure、Modulation）即可启用。"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:124
 msgid ""
 "To enable or disable an automation lane, click on the small LED indicator to"
 " the left of its name on the bottom toolbar."
-msgstr ""
+msgstr "要启用或禁用某条自动化通道，请单击底部工具栏上其名称左侧的小 LED 指示灯。"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:127
 msgid ""
 "The area can display data from multiple controllers, overlaid on top of each"
 " other, but only one automation lane is editable at the time."
-msgstr ""
+msgstr "该区域可以叠加显示来自多个控制器的数据，但同一时间只有一条自动化通道处于可编辑状态。"
 
 #: ../../../docs/source/working-with-regions/region-editor.md:130
 msgid ""
 "To select the automation lane to edit, click on the controller name. The "
 "lane data will become editable, and the relevant button will get a red "
 "outline (Velocity on the screenshot above)."
-msgstr ""
+msgstr "要选择待编辑的自动化通道，单击控制器名称即可。该通道的数据将变为可编辑状态，对应按钮会出现红色外框（如上图中的 Velocity）。"

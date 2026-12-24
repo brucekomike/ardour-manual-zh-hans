@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/bundle-manager.md:1
 msgid "Bundle Manager"
-msgstr ""
+msgstr "束管理器"
 
 #: ../../../docs/source/bundle-manager.md:2
 #, python-brace-format
@@ -34,12 +34,13 @@ msgid ""
 " every one of them separately, you can create a bundle and connect just the "
 "bundle."
 msgstr ""
+"当用途相近的乐器/麦克风分散在多声道音频接口的各处时，[束管理器]{.dfn}可以简化 I/O 声道的连接。一个常见场景是使用 6 支麦克风录制鼓组。如果需要在会话中重新路由这些麦克风，无需逐一连接每一支，只需创建一个束并连接该束即可。"
 
 #: ../../../docs/source/bundle-manager.md:9
 msgid ""
 "Bundles can be created for both sources (e.g. mic inputs) and destinations "
 "(e.g. studio monitors). You can create as many bundles as you like."
-msgstr ""
+msgstr "既可以为源（例如麦克风输入）创建束，也可以为目标（例如监听音箱）创建束。你可以根据需要创建任意数量的束。"
 
 #: ../../../docs/source/bundle-manager.md:13
 msgid ""
@@ -47,14 +48,15 @@ msgid ""
 "window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bundle-"
 "manager-main-window.png)"
 msgstr ""
+"![束管理器主窗口](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bundle-manager-main-window.png)"
 
 #: ../../../docs/source/bundle-manager.md:13
 msgid "Bundle Manager main window"
-msgstr ""
+msgstr "束管理器主窗口"
 
 #: ../../../docs/source/bundle-manager.md:15
 msgid "Creating a bundle"
-msgstr ""
+msgstr "创建束"
 
 #: ../../../docs/source/bundle-manager.md:17
 #, python-brace-format
@@ -63,7 +65,7 @@ msgid ""
 "dialog, give it a name, choose whether you want this to be a bundle of "
 "source or destination channels, then connect the ports that you want to "
 "collect to the bundle port."
-msgstr ""
+msgstr "单击 [New]{.kbd .menu} 按钮创建新束。在新打开的对话框中为其命名，选择将其作为源声道束还是目标声道束，然后将要归集的端口连接到该束端口。"
 
 #: ../../../docs/source/bundle-manager.md:22
 msgid ""
@@ -71,18 +73,19 @@ msgid ""
 "setup](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bundle-"
 "manager-connection-setup.png)"
 msgstr ""
+"![束管理器连接设置](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bundle-manager-connection-setup.png)"
 
 #: ../../../docs/source/bundle-manager.md:22
 msgid "Bundle Manager connectionsetup"
-msgstr ""
+msgstr "束管理器连接设置"
 
 #: ../../../docs/source/bundle-manager.md:25
 msgid "Close the dialog to apply changes."
-msgstr ""
+msgstr "关闭对话框以应用更改。"
 
 #: ../../../docs/source/bundle-manager.md:27
 msgid "Connecting a bundle"
-msgstr ""
+msgstr "连接束"
 
 #: ../../../docs/source/bundle-manager.md:29
 msgid ""
@@ -90,7 +93,7 @@ msgid ""
 "physical ports. Clicking to connect a bundle (here, \\\"Guitar tracks "
 "in\\\") to an input automatically connects all the actuel ports in the "
 "bundle at once."
-msgstr ""
+msgstr "将束连接到端口时，它充当物理端口的便捷代理。单击将束（此处为“Guitar tracks in”）连接到输入，会自动一次性连接该束中的所有实际端口。"
 
 #: ../../../docs/source/bundle-manager.md:34
 msgid ""
@@ -98,14 +101,15 @@ msgid ""
 "Manager](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bundle-"
 "manager-use.png)"
 msgstr ""
+"![音频连接管理器中的束路由](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bundle-manager-use.png)"
 
 #: ../../../docs/source/bundle-manager.md:34
 msgid "Bundle routing in the Audio ConnectionManager"
-msgstr ""
+msgstr "音频连接管理器中的束路由"
 
 #: ../../../docs/source/bundle-manager.md:37
 msgid "Editing and deleting bundles"
-msgstr ""
+msgstr "编辑和删除束"
 
 #: ../../../docs/source/bundle-manager.md:39
 #, python-brace-format
@@ -113,18 +117,18 @@ msgid ""
 "At any time you can re-open the Bundle Manager window, select a bundle, "
 "click [Edit]{.kbd .menu} and change connection of physical ports to the "
 "bundle. Close the window to apply changes."
-msgstr ""
+msgstr "你可以随时重新打开束管理器窗口，选中一个束，单击 [Edit]{.kbd .menu} 并更改物理端口到该束的连接。关闭窗口以应用更改。"
 
 #: ../../../docs/source/bundle-manager.md:43
 #, python-brace-format
 msgid ""
 "You can easily delete an existing bundle. Open the Bundle Manager window, "
 "select a bundle, click [Delete]{.kbd .menu}."
-msgstr ""
+msgstr "删除现有束也很简单：打开束管理器窗口，选中一个束，单击 [Delete]{.kbd .menu}。"
 
 #: ../../../docs/source/bundle-manager.md:46
 msgid "Reusing bundles"
-msgstr ""
+msgstr "复用束"
 
 #: ../../../docs/source/bundle-manager.md:48
 msgid ""
@@ -133,3 +137,4 @@ msgid ""
 "create and connect tracks, busses, and bundles, then save your session as a "
 "template. Choose this template when creating a new session."
 msgstr ""
+"由于束属于会话而非全局设置，你可以将其作为模板的一部分保存以便后续复用。只需创建一个新会话，创建并连接音轨、总线和束，然后将该会话保存为模板。创建新会话时选择该模板即可。"

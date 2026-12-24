@@ -22,23 +22,23 @@ msgstr ""
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:1
 msgid "New/Open Session Dialog"
-msgstr ""
+msgstr "新建/打开会话对话框"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:2
 #, python-brace-format
 msgid ""
 "The initial [Session]{.dfn} dialog, displayed at each start of Ardour, "
 "consists of several consecutive pages:"
-msgstr ""
+msgstr "每次启动 Ardour 时显示的初始[会话]{.dfn}对话框由几个连续的页面组成："
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:5
 msgid "Recent Page"
-msgstr ""
+msgstr "Recent（最近）页面"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:6
 #, python-brace-format
 msgid "{#recent-sessions}"
-msgstr ""
+msgstr "{#recent-sessions}"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:14
 #, python-brace-format
@@ -48,6 +48,7 @@ msgid ""
 "clicking on the arrow next to the session name to display all snapshots, and"
 " then selecting one."
 msgstr ""
+"在此页面可以打开[现有会话]{.dfn}。点击会话名称旁边的箭头可以展开并显示该会话的所有[快照](@@snapshots)，从而直接选择并打开某个快照。"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:19
 #, python-brace-format
@@ -56,49 +57,50 @@ msgid ""
 "Sessions]{.kbd .menu} button will bring up a file selection dialog to "
 "navigate the file system."
 msgstr ""
+"如果目标会话未出现在 Recent Sessions 列表中，点击 [Other Sessions]{.kbd .menu} 按钮会弹出文件选择对话框以浏览文件系统。"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:23
 #, python-brace-format
 msgid "Alternatively, a [New Session]{.kbd .menu} can be created."
-msgstr ""
+msgstr "此外，也可以创建 [New Session]{.kbd .menu}（新会话）。"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:25
 msgid "Open Page"
-msgstr ""
+msgstr "Open（打开）页面"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:26
 #, python-brace-format
 msgid "{#open-sessions}"
-msgstr ""
+msgstr "{#open-sessions}"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:34
 msgid "This page allows to open an arbitrary session from the disk."
-msgstr ""
+msgstr "在此页面可以从磁盘打开任意会话。"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:36
 msgid "Available options are:"
-msgstr ""
+msgstr "支持的选项包括："
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:38
 msgid "Regular Ardour sessions"
-msgstr ""
+msgstr "常规 Ardour 会话"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:39
 msgid "Ardour session archives"
-msgstr ""
+msgstr "Ardour 会话归档"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:40
 msgid "Sessions in the Advanced Authoring Format (AAF)"
-msgstr ""
+msgstr "Advanced Authoring Format（AAF）格式的会话"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:42
 msgid "New Page"
-msgstr ""
+msgstr "New（新建）页面"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:43
 #, python-brace-format
 msgid "{#new-sessions}"
-msgstr ""
+msgstr "{#new-sessions}"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:51
 msgid ""
@@ -107,13 +109,14 @@ msgid ""
 "different templates, both the \\\"factory\\\" ones and the ones created by "
 "the user, are easily available on the left-side panel."
 msgstr ""
+"在此页面可以输入会话名称、选择保存文件夹，并可选择使用现有[模板](@@session-templates)。左侧面板清晰列出了各种模板，包括“出厂”模板和用户自建模板。"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:63
 msgid ""
 "Depending on the chosen template, a specific Template Setup window may be "
 "shown, allowing the user to fine-tune the details of the template and/or "
 "choose between the different options of the template."
-msgstr ""
+msgstr "根据所选模板的不同，可能会显示专门的 Template Setup 窗口，让用户微调模板细节和/或选择不同的模板选项。"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:67
 msgid ""
@@ -123,6 +126,7 @@ msgid ""
 "section](@@monitor-section), connection to a Master Bus, etc.), and handle "
 "the creation of [tracks](@@adding-tracks-busses-and-vcas) of any kind."
 msgstr ""
+"在制作类似工程或常规工程时，模板可以节省大量时间，因为它允许预设并调整许多[会话属性](@@session-properties)（例如是否启用[监听区](@@monitor-section)、主总线连接等），并处理任意类型[音轨](@@adding-tracks-busses-and-vcas)的创建。"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:74
 #, python-brace-format
@@ -132,57 +136,58 @@ msgid ""
 "---albeit more tediously--- and the resulting sessions will not differ "
 "whatsoever."
 msgstr ""
+"[Empty Template]{.kbd .menu} 预设允许“从零开始”创建会话。会话模板能做的一切都可以手动完成——只是更繁琐而已——最终生成的会话没有任何区别。"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:79
 msgid ""
 "As of Ardour 5.12, which introduced the new template dialog, the factory "
 "templates are:"
-msgstr ""
+msgstr "自 Ardour 5.12 引入新模板对话框起，出厂模板包括："
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:82
 #, python-brace-format
 msgid "[Empty Template]{.kbd .menu}"
-msgstr ""
+msgstr "[Empty Template]{.kbd .menu}（空模板）"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:82
 msgid ""
 "Creates an empty session with no tracks and no monitoring. A stereo Master "
 "Bus is created, and any track created defaults to output on this bus."
-msgstr ""
+msgstr "创建一个没有音轨、没有监听区的空会话。会自动创建一个立体声主总线，之后新建的任何音轨默认输出到该总线。"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:82
 #, python-brace-format
 msgid "[Advanced Session]{.kbd .menu}"
-msgstr ""
+msgstr "[Advanced Session]{.kbd .menu}（高级会话）"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:82
 msgid ""
 "Like the Empty Template, but adds the ability to easily manage the Master "
 "bus (channels, hardware connection, and track autoconnection), and the "
 "creation of a monitoring section."
-msgstr ""
+msgstr "与空模板类似，但增加了便捷管理主总线（声道数、硬件连接和音轨自动连接）以及创建监听区的功能。"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:82
 #, python-brace-format
 msgid "[Recording Session]{.kbd .menu}"
-msgstr ""
+msgstr "[Recording Session]{.kbd .menu}（录音会话）"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:82
 msgid ""
 "Like the Empty Template, but allows the fast creation of a number of tracks,"
 " optionally ready to record."
-msgstr ""
+msgstr "与空模板类似，但可快速创建多条音轨，并可选择直接设为预备录音状态。"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:82
 #, python-brace-format
 msgid "[Live Band]{.kbd .menu}"
-msgstr ""
+msgstr "[Live Band]{.kbd .menu}（现场乐队）"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:82
 msgid ""
 "Fast tracks the creation of usual tracks for a band setup (vocals, guitars, "
 "piano, \\...), and optionally adds usual effects on these tracks."
-msgstr ""
+msgstr "快速创建乐队编制的常见音轨（人声、吉他、钢琴等），并可选择在这些音轨上添加常用效果。"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:89
 msgid ""
@@ -191,16 +196,17 @@ msgid ""
 "a factory template, or, if it is a user-created one, which version of Ardour"
 " was used to create it."
 msgstr ""
+"选中某个模板会在右侧面板显示其说明；将鼠标悬停在模板名称上则会显示工具提示，指明它是出厂模板还是用户自建模板（若是用户模板，还会显示创建它所用的 Ardour 版本）。"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:94
 msgid ""
 "Whether or not a template is used, and before the \\\"Template Setup\\\" "
 "dialog, the [Audio/MIDI Setup](@@audio-midi-setup) will be shown."
-msgstr ""
+msgstr "无论是否使用模板，在进入“Template Setup”对话框之前，都会先显示[音频/MIDI 设置](@@audio-midi-setup)对话框。"
 
 #: ../../../docs/source/working-with-sessions/the-new-session-dialog.md:97
 msgid ""
 "The New Session dialog also allows selecting session\\'s time domain --- "
 "either audio time or beat (musical) time. This defines the defaut selection "
 "of visible timeline rulers and units in which various markers operate in."
-msgstr ""
+msgstr "新建会话对话框还允许选择会话的时间域——音频时间或节拍（音乐）时间。这决定了可见时间线标尺的默认选择以及各种标记所使用的单位。"

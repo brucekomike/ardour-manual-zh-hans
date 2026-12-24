@@ -22,27 +22,27 @@ msgstr ""
 
 #: ../../../docs/source/adding-local-clip-libraries.md:1
 msgid "Adding Local Clip Libraries"
-msgstr ""
+msgstr "添加本地剪辑库"
 
 #: ../../../docs/source/adding-local-clip-libraries.md:2
 msgid ""
 "You can add as many sample library locations as you like and easily switch "
 "between them using the drop-down list at the top of the Clips browser."
-msgstr ""
+msgstr "你可以根据需要添加任意数量的采样库位置，并通过剪辑浏览器顶部的下拉列表在它们之间轻松切换。"
 
 #: ../../../docs/source/adding-local-clip-libraries.md:6
 #, python-brace-format
 msgid ""
 "There are two ways to add new library location. The first one is by using "
 "the [Edit Sample Library Path]{.kbd .window} window directly:"
-msgstr ""
+msgstr "有两种方式可以添加新的库位置。第一种是直接使用 [Edit Sample Library Path]{.kbd .window} 窗口："
 
 #: ../../../docs/source/adding-local-clip-libraries.md:9
 #, python-brace-format
 msgid ""
 "In the [Clips]{.dfn} tab of the sidebar, click the top drop-down list and "
 "choose [Edit]{.kbd .menu}."
-msgstr ""
+msgstr "在侧边栏的 [Clips]{.dfn} 选项卡中，单击顶部下拉列表并选择 [Edit]{.kbd .menu}。"
 
 #: ../../../docs/source/adding-local-clip-libraries.md:17
 #, python-brace-format
@@ -51,29 +51,30 @@ msgid ""
 "click [Add]{.kbd .button} and locate the folder that contains samples. If "
 "there are subfolders, choose the parent folder that contains all of them."
 msgstr ""
+"在新打开的 [Edit Sample Library Path]{.kbd .window} 对话框中，单击 [Add]{.kbd .button} 并定位包含采样的文件夹。如果存在子文件夹，请选择包含所有子文件夹的父文件夹。"
 
 #: ../../../docs/source/adding-local-clip-libraries.md:21
 msgid "Repeat for all other sample libraries."
-msgstr ""
+msgstr "对其余采样库重复上述步骤。"
 
 #: ../../../docs/source/adding-local-clip-libraries.md:22
 #, python-brace-format
 msgid "Click [OK]{.kbd .button} to apply changes."
-msgstr ""
+msgstr "单击 [OK]{.kbd .button} 应用更改。"
 
 #: ../../../docs/source/adding-local-clip-libraries.md:24
 msgid ""
 "Alternatively, you can drop a folder from a file manager into the list of "
 "clips in the Clips browser. This will add a new clip library location stored"
 " across sessions."
-msgstr ""
+msgstr "或者，你可以直接从文件管理器将一个文件夹拖放到剪辑浏览器的剪辑列表中。这会添加一个新的剪辑库位置并跨会话保存。"
 
 #: ../../../docs/source/adding-local-clip-libraries.md:28
 #, python-brace-format
 msgid ""
 "Now when you click the drop-down list at the top of [Clips]{.dfn}, you will "
 "see all the paths you added."
-msgstr ""
+msgstr "现在单击 [Clips]{.dfn} 顶部的下拉列表，就能看到你添加的所有路径。"
 
 #: ../../../docs/source/adding-local-clip-libraries.md:31
 #, python-brace-format
@@ -82,3 +83,4 @@ msgid ""
 "Sample Library Path]{.kbd .window} dialog again, select the path and click "
 "[Delete]{.kbd .button}."
 msgstr ""
+"如果需要删除此前添加的某个路径，再次打开 [Edit Sample Library Path]{.kbd .window} 对话框，选中该路径并单击 [Delete]{.kbd .button}。"

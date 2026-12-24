@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,23 +21,24 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/automation-midi.md:1
 msgid "Pitch Bend &amp; Aftertouch"
-msgstr ""
+msgstr "弯音与触后"
 
 #: ../../../docs/source/working-with-midi/automation-midi.md:2
 msgid ""
 "Adding pitch bending or aftertouch can add a lot of subtlety to an otherwise"
 " plain sounding midi region and help humanize it."
-msgstr ""
+msgstr "添加弯音或触后能为原本平淡的 MIDI 区域增添细腻的表现力，使其听起来更加人性化。"
 
 #: ../../../docs/source/working-with-midi/automation-midi.md:5
 msgid ""
 "![Automation: pitch "
 "bending](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/MIDI_pitch_bending.png)"
 msgstr ""
+"![自动化：弯音](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/MIDI_pitch_bending.png)"
 
 #: ../../../docs/source/working-with-midi/automation-midi.md:5
 msgid "Automation: pitch bending"
-msgstr ""
+msgstr "自动化：弯音"
 
 #: ../../../docs/source/working-with-midi/automation-midi.md:7
 #, python-brace-format
@@ -47,6 +47,7 @@ msgid ""
 "[right]{.kbd .mouse} clicking the MIDI track\\'s header [\\> Automation \\> "
 "Bender (or Pressure) \\> the channel to bend]{.kbd .menu}."
 msgstr ""
+"弯音和触后都以相同方式通过自动化实现：[右键]{.kbd .mouse}单击 MIDI 音轨标头，选择 [\\> Automation \\> Bender (or Pressure) \\> the channel to bend]{.kbd .menu}。"
 
 #: ../../../docs/source/working-with-midi/automation-midi.md:11
 msgid ""
@@ -56,6 +57,7 @@ msgid ""
 "higher note and a line going under the middle will bend the pitch to a lower"
 " note."
 msgstr ""
+"与所有自动化一样，使用绘制工具可以在绘制点之间创建渐变变化。居中的线条表示音高不变，位于中央上方的线条会将音高向上弯音，位于中央下方的线条会将音高向下弯音。"
 
 #: ../../../docs/source/working-with-midi/automation-midi.md:17
 msgid ""
@@ -64,6 +66,7 @@ msgid ""
 "range is usually defined by the soundfont for each instrument. A value of "
 "8192, which is also the default, means no pitch change."
 msgstr ""
+"音高变化幅度取决于所使用的合成器插件。对于 0 到 16383 的数值范围，常见范围为 ± 1、± 2 或 ± 4 个半音，通常由各乐器的音色库定义。默认值 8192 表示不改变音高。"
 
 #: ../../../docs/source/working-with-midi/automation-midi.md:22
 msgid ""
@@ -73,3 +76,4 @@ msgid ""
 "the power with which the note is played (e.g. on a keyboard, the key is "
 "hit)."
 msgstr ""
+"触后的工作方式非常相似，不过取值范围为 0 到 127。注意触后与力度不同：触后用于在音符持续期间微调音色或产生颤音，而力度决定演奏音符时的敲击强度（如按下琴键的力度）。"

@@ -22,1171 +22,1171 @@ msgstr ""
 
 #: ../../../docs/source/midi-notes-reference.md:1
 msgid "MIDI Notes Reference"
-msgstr ""
+msgstr "MIDI 音符参考"
 
 #: ../../../docs/source/midi-notes-reference.md:2
 msgid ""
 "The table below lists the MIDI notes, numbers and frequency. Ardour uses the"
 " *middle C = C4 (note 60)* convention, meaning that the first (lowest) "
 "octave is −1."
-msgstr ""
+msgstr "下表列出了 MIDI 音符、编号及频率。Ardour 采用*中央 C = C4（编号 60）*的惯例，即第一个（最低）八度为 −1。"
 
 #: ../../../docs/source/midi-notes-reference.md:6
 msgid "Frequency calculations are based on *A4 = 440 Hz*."
-msgstr ""
+msgstr "频率计算基于 *A4 = 440 Hz*。"
 
 #: ../../../docs/source/midi-notes-reference.md:8
 msgid "MIDI number"
-msgstr ""
+msgstr "MIDI 编号"
 
 #: ../../../docs/source/midi-notes-reference.md:8
 msgid "MIDI (english) Note Name"
-msgstr ""
+msgstr "MIDI（英文）音名"
 
 #: ../../../docs/source/midi-notes-reference.md:8
 msgid "German Note Name"
-msgstr ""
+msgstr "德文音名"
 
 #: ../../../docs/source/midi-notes-reference.md:8
 msgid "Neo-Latin Note Name"
-msgstr ""
+msgstr "新拉丁语（唱名）音名"
 
 #: ../../../docs/source/midi-notes-reference.md:8
 msgid "Octave"
-msgstr ""
+msgstr "八度"
 
 #: ../../../docs/source/midi-notes-reference.md:8
 msgid "Frequency (Hz) *Rounded at 10^-3^*"
-msgstr ""
+msgstr "频率（Hz）*精确到 10^-3^*"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "0"
-msgstr ""
+msgstr "0"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "C"
-msgstr ""
+msgstr "C"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "Do"
-msgstr ""
+msgstr "Do"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "-1"
-msgstr ""
+msgstr "-1"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "8.176"
-msgstr ""
+msgstr "8.176"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "1"
-msgstr ""
+msgstr "1"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "C#/D♭"
-msgstr ""
+msgstr "C#/D♭"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "Do#/Re♭"
-msgstr ""
+msgstr "Do#/Re♭"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "8.662"
-msgstr ""
+msgstr "8.662"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "2"
-msgstr ""
+msgstr "2"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "D"
-msgstr ""
+msgstr "D"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "Re"
-msgstr ""
+msgstr "Re"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "9.177"
-msgstr ""
+msgstr "9.177"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "3"
-msgstr ""
+msgstr "3"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "D#/E♭"
-msgstr ""
+msgstr "D#/E♭"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "Re#/Mi♭"
-msgstr ""
+msgstr "Re#/Mi♭"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "9.723"
-msgstr ""
+msgstr "9.723"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "4"
-msgstr ""
+msgstr "4"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "E"
-msgstr ""
+msgstr "E"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "Mi"
-msgstr ""
+msgstr "Mi"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "10.301"
-msgstr ""
+msgstr "10.301"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "5"
-msgstr ""
+msgstr "5"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "F"
-msgstr ""
+msgstr "F"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "Fa"
-msgstr ""
+msgstr "Fa"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "10.913"
-msgstr ""
+msgstr "10.913"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "6"
-msgstr ""
+msgstr "6"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "F#/G♭"
-msgstr ""
+msgstr "F#/G♭"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "Fa#/Sol♭"
-msgstr ""
+msgstr "Fa#/Sol♭"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "11.562"
-msgstr ""
+msgstr "11.562"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "7"
-msgstr ""
+msgstr "7"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "G"
-msgstr ""
+msgstr "G"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "Sol"
-msgstr ""
+msgstr "Sol"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "12.250"
-msgstr ""
+msgstr "12.250"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "8"
-msgstr ""
+msgstr "8"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "G#/A♭"
-msgstr ""
+msgstr "G#/A♭"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "Sol#/La♭"
-msgstr ""
+msgstr "Sol#/La♭"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "12.978"
-msgstr ""
+msgstr "12.978"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "9"
-msgstr ""
+msgstr "9"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "A"
-msgstr ""
+msgstr "A"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "La"
-msgstr ""
+msgstr "La"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "13.750"
-msgstr ""
+msgstr "13.750"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "10"
-msgstr ""
+msgstr "10"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "A#/B♭"
-msgstr ""
+msgstr "A#/B♭"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "A#/B"
-msgstr ""
+msgstr "A#/B"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "La#/Si♭"
-msgstr ""
+msgstr "La#/Si♭"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "14.568"
-msgstr ""
+msgstr "14.568"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "11"
-msgstr ""
+msgstr "11"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "B"
-msgstr ""
+msgstr "B"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "H"
-msgstr ""
+msgstr "H"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "Si"
-msgstr ""
+msgstr "Si"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "15.434"
-msgstr ""
+msgstr "15.434"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "12"
-msgstr ""
+msgstr "12"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "16.352"
-msgstr ""
+msgstr "16.352"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "13"
-msgstr ""
+msgstr "13"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "17.324"
-msgstr ""
+msgstr "17.324"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "14"
-msgstr ""
+msgstr "14"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "18.354"
-msgstr ""
+msgstr "18.354"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "15"
-msgstr ""
+msgstr "15"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "19.445"
-msgstr ""
+msgstr "19.445"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "16"
-msgstr ""
+msgstr "16"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "20.602"
-msgstr ""
+msgstr "20.602"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "17"
-msgstr ""
+msgstr "17"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "21.827"
-msgstr ""
+msgstr "21.827"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "18"
-msgstr ""
+msgstr "18"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "23.125"
-msgstr ""
+msgstr "23.125"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "19"
-msgstr ""
+msgstr "19"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "24.500"
-msgstr ""
+msgstr "24.500"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "20"
-msgstr ""
+msgstr "20"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "25.957"
-msgstr ""
+msgstr "25.957"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "21"
-msgstr ""
+msgstr "21"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "27.500"
-msgstr ""
+msgstr "27.500"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "22"
-msgstr ""
+msgstr "22"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "29.135"
-msgstr ""
+msgstr "29.135"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "23"
-msgstr ""
+msgstr "23"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "30.868"
-msgstr ""
+msgstr "30.868"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "24"
-msgstr ""
+msgstr "24"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "32.703"
-msgstr ""
+msgstr "32.703"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "25"
-msgstr ""
+msgstr "25"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "34.648"
-msgstr ""
+msgstr "34.648"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "26"
-msgstr ""
+msgstr "26"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "36.708"
-msgstr ""
+msgstr "36.708"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "27"
-msgstr ""
+msgstr "27"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "38.891"
-msgstr ""
+msgstr "38.891"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "28"
-msgstr ""
+msgstr "28"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "41.203"
-msgstr ""
+msgstr "41.203"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "29"
-msgstr ""
+msgstr "29"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "43.654"
-msgstr ""
+msgstr "43.654"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "30"
-msgstr ""
+msgstr "30"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "46.249"
-msgstr ""
+msgstr "46.249"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "31"
-msgstr ""
+msgstr "31"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "48.999"
-msgstr ""
+msgstr "48.999"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "32"
-msgstr ""
+msgstr "32"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "51.913"
-msgstr ""
+msgstr "51.913"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "33"
-msgstr ""
+msgstr "33"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "55.000"
-msgstr ""
+msgstr "55.000"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "34"
-msgstr ""
+msgstr "34"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "58.270"
-msgstr ""
+msgstr "58.270"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "35"
-msgstr ""
+msgstr "35"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "61.735"
-msgstr ""
+msgstr "61.735"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "36"
-msgstr ""
+msgstr "36"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "65.406"
-msgstr ""
+msgstr "65.406"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "37"
-msgstr ""
+msgstr "37"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "69.296"
-msgstr ""
+msgstr "69.296"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "38"
-msgstr ""
+msgstr "38"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "73.416"
-msgstr ""
+msgstr "73.416"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "39"
-msgstr ""
+msgstr "39"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "77.782"
-msgstr ""
+msgstr "77.782"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "40"
-msgstr ""
+msgstr "40"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "82.407"
-msgstr ""
+msgstr "82.407"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "41"
-msgstr ""
+msgstr "41"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "87.307"
-msgstr ""
+msgstr "87.307"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "42"
-msgstr ""
+msgstr "42"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "92.499"
-msgstr ""
+msgstr "92.499"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "43"
-msgstr ""
+msgstr "43"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "97.999"
-msgstr ""
+msgstr "97.999"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "44"
-msgstr ""
+msgstr "44"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "103.826"
-msgstr ""
+msgstr "103.826"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "45"
-msgstr ""
+msgstr "45"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "110.000"
-msgstr ""
+msgstr "110.000"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "46"
-msgstr ""
+msgstr "46"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "116.541"
-msgstr ""
+msgstr "116.541"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "47"
-msgstr ""
+msgstr "47"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "123.471"
-msgstr ""
+msgstr "123.471"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "48"
-msgstr ""
+msgstr "48"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "130.813"
-msgstr ""
+msgstr "130.813"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "49"
-msgstr ""
+msgstr "49"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "138.591"
-msgstr ""
+msgstr "138.591"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "50"
-msgstr ""
+msgstr "50"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "146.832"
-msgstr ""
+msgstr "146.832"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "51"
-msgstr ""
+msgstr "51"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "155.563"
-msgstr ""
+msgstr "155.563"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "52"
-msgstr ""
+msgstr "52"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "164.814"
-msgstr ""
+msgstr "164.814"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "53"
-msgstr ""
+msgstr "53"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "174.614"
-msgstr ""
+msgstr "174.614"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "54"
-msgstr ""
+msgstr "54"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "184.997"
-msgstr ""
+msgstr "184.997"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "55"
-msgstr ""
+msgstr "55"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "195.998"
-msgstr ""
+msgstr "195.998"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "56"
-msgstr ""
+msgstr "56"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "207.652"
-msgstr ""
+msgstr "207.652"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "57"
-msgstr ""
+msgstr "57"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "220.000"
-msgstr ""
+msgstr "220.000"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "58"
-msgstr ""
+msgstr "58"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "233.082"
-msgstr ""
+msgstr "233.082"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "59"
-msgstr ""
+msgstr "59"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "246.942"
-msgstr ""
+msgstr "246.942"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "60"
-msgstr ""
+msgstr "60"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "261.626"
-msgstr ""
+msgstr "261.626"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "61"
-msgstr ""
+msgstr "61"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "277.183"
-msgstr ""
+msgstr "277.183"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "62"
-msgstr ""
+msgstr "62"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "293.665"
-msgstr ""
+msgstr "293.665"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "63"
-msgstr ""
+msgstr "63"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "311.127"
-msgstr ""
+msgstr "311.127"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "64"
-msgstr ""
+msgstr "64"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "329.628"
-msgstr ""
+msgstr "329.628"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "65"
-msgstr ""
+msgstr "65"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "349.228"
-msgstr ""
+msgstr "349.228"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "66"
-msgstr ""
+msgstr "66"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "369.994"
-msgstr ""
+msgstr "369.994"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "67"
-msgstr ""
+msgstr "67"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "391.995"
-msgstr ""
+msgstr "391.995"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "68"
-msgstr ""
+msgstr "68"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "415.305"
-msgstr ""
+msgstr "415.305"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "69"
-msgstr ""
+msgstr "69"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "440.000"
-msgstr ""
+msgstr "440.000"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "70"
-msgstr ""
+msgstr "70"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "466.164"
-msgstr ""
+msgstr "466.164"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "71"
-msgstr ""
+msgstr "71"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "493.883"
-msgstr ""
+msgstr "493.883"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "72"
-msgstr ""
+msgstr "72"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "523.251"
-msgstr ""
+msgstr "523.251"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "73"
-msgstr ""
+msgstr "73"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "554.365"
-msgstr ""
+msgstr "554.365"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "74"
-msgstr ""
+msgstr "74"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "587.330"
-msgstr ""
+msgstr "587.330"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "75"
-msgstr ""
+msgstr "75"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "622.254"
-msgstr ""
+msgstr "622.254"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "76"
-msgstr ""
+msgstr "76"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "659.255"
-msgstr ""
+msgstr "659.255"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "77"
-msgstr ""
+msgstr "77"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "698.456"
-msgstr ""
+msgstr "698.456"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "78"
-msgstr ""
+msgstr "78"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "739.989"
-msgstr ""
+msgstr "739.989"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "79"
-msgstr ""
+msgstr "79"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "783.991"
-msgstr ""
+msgstr "783.991"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "80"
-msgstr ""
+msgstr "80"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "830.609"
-msgstr ""
+msgstr "830.609"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "81"
-msgstr ""
+msgstr "81"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "880.000"
-msgstr ""
+msgstr "880.000"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "82"
-msgstr ""
+msgstr "82"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "932.328"
-msgstr ""
+msgstr "932.328"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "83"
-msgstr ""
+msgstr "83"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "987.767"
-msgstr ""
+msgstr "987.767"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "84"
-msgstr ""
+msgstr "84"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "1 046.502"
-msgstr ""
+msgstr "1 046.502"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "85"
-msgstr ""
+msgstr "85"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "1 108.731"
-msgstr ""
+msgstr "1 108.731"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "86"
-msgstr ""
+msgstr "86"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "1 174.659"
-msgstr ""
+msgstr "1 174.659"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "87"
-msgstr ""
+msgstr "87"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "1 244.508"
-msgstr ""
+msgstr "1 244.508"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "88"
-msgstr ""
+msgstr "88"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "1 318.510"
-msgstr ""
+msgstr "1 318.510"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "89"
-msgstr ""
+msgstr "89"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "1 396.913"
-msgstr ""
+msgstr "1 396.913"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "90"
-msgstr ""
+msgstr "90"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "1 479.978"
-msgstr ""
+msgstr "1 479.978"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "91"
-msgstr ""
+msgstr "91"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "1 567.982"
-msgstr ""
+msgstr "1 567.982"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "92"
-msgstr ""
+msgstr "92"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "1 661.219"
-msgstr ""
+msgstr "1 661.219"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "93"
-msgstr ""
+msgstr "93"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "1 760.000"
-msgstr ""
+msgstr "1 760.000"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "94"
-msgstr ""
+msgstr "94"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "1 864.655"
-msgstr ""
+msgstr "1 864.655"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "95"
-msgstr ""
+msgstr "95"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "1 975.533"
-msgstr ""
+msgstr "1 975.533"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "96"
-msgstr ""
+msgstr "96"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "2 093.005"
-msgstr ""
+msgstr "2 093.005"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "97"
-msgstr ""
+msgstr "97"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "2 217.461"
-msgstr ""
+msgstr "2 217.461"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "98"
-msgstr ""
+msgstr "98"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "2 349.318"
-msgstr ""
+msgstr "2 349.318"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "99"
-msgstr ""
+msgstr "99"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "2 489.016"
-msgstr ""
+msgstr "2 489.016"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "100"
-msgstr ""
+msgstr "100"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "2 637.020"
-msgstr ""
+msgstr "2 637.020"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "101"
-msgstr ""
+msgstr "101"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "2 793.826"
-msgstr ""
+msgstr "2 793.826"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "102"
-msgstr ""
+msgstr "102"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "2 959.955"
-msgstr ""
+msgstr "2 959.955"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "103"
-msgstr ""
+msgstr "103"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "3 135.963"
-msgstr ""
+msgstr "3 135.963"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "104"
-msgstr ""
+msgstr "104"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "3 322.438"
-msgstr ""
+msgstr "3 322.438"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "105"
-msgstr ""
+msgstr "105"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "3 520.000"
-msgstr ""
+msgstr "3 520.000"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "106"
-msgstr ""
+msgstr "106"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "3 729.310"
-msgstr ""
+msgstr "3 729.310"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "107"
-msgstr ""
+msgstr "107"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "3 951.066"
-msgstr ""
+msgstr "3 951.066"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "108"
-msgstr ""
+msgstr "108"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "4 186.009"
-msgstr ""
+msgstr "4 186.009"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "109"
-msgstr ""
+msgstr "109"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "4 434.922"
-msgstr ""
+msgstr "4 434.922"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "110"
-msgstr ""
+msgstr "110"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "4 698.636"
-msgstr ""
+msgstr "4 698.636"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "111"
-msgstr ""
+msgstr "111"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "4 978.032"
-msgstr ""
+msgstr "4 978.032"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "112"
-msgstr ""
+msgstr "112"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "5 274.041"
-msgstr ""
+msgstr "5 274.041"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "113"
-msgstr ""
+msgstr "113"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "5 587.652"
-msgstr ""
+msgstr "5 587.652"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "114"
-msgstr ""
+msgstr "114"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "5 919.911"
-msgstr ""
+msgstr "5 919.911"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "115"
-msgstr ""
+msgstr "115"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "6 271.927"
-msgstr ""
+msgstr "6 271.927"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "116"
-msgstr ""
+msgstr "116"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "6 644.875"
-msgstr ""
+msgstr "6 644.875"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "117"
-msgstr ""
+msgstr "117"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "7 040.000"
-msgstr ""
+msgstr "7 040.000"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "118"
-msgstr ""
+msgstr "118"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "7 458.620"
-msgstr ""
+msgstr "7 458.620"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "119"
-msgstr ""
+msgstr "119"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "7 902.133"
-msgstr ""
+msgstr "7 902.133"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "120"
-msgstr ""
+msgstr "120"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "8 372.018"
-msgstr ""
+msgstr "8 372.018"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "121"
-msgstr ""
+msgstr "121"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "8 869.844"
-msgstr ""
+msgstr "8 869.844"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "122"
-msgstr ""
+msgstr "122"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "9 397.273"
-msgstr ""
+msgstr "9 397.273"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "123"
-msgstr ""
+msgstr "123"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "9 956.063"
-msgstr ""
+msgstr "9 956.063"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "124"
-msgstr ""
+msgstr "124"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "10 548.082"
-msgstr ""
+msgstr "10 548.082"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "125"
-msgstr ""
+msgstr "125"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "11 175.303"
-msgstr ""
+msgstr "11 175.303"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "126"
-msgstr ""
+msgstr "126"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "11 839.822"
-msgstr ""
+msgstr "11 839.822"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "127"
-msgstr ""
+msgstr "127"
 
 #: ../../../docs/source/midi-notes-reference.md:10
 msgid "12 543.854"
-msgstr ""
+msgstr "12 543.854"

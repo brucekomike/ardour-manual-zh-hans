@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/automation-curves.md:1
 msgid "Automation Curves"
-msgstr ""
+msgstr "自动化曲线"
 
 #: ../../../docs/source/automation-curves.md:7
 #, python-brace-format
@@ -31,7 +31,7 @@ msgid ""
 "points]{.dfn} that typically defines a continuous line. As the curve is "
 "traversed from left to right, the line defines the level of the parameter "
 "controlled by the automation lane."
-msgstr ""
+msgstr "[自动化曲线]{.dfn}是由[控制点]{.dfn}连接而成的一系列线段，通常构成一条连续折线。从左向右遍历曲线时，线条定义了该自动化通道所控制参数的电平。"
 
 #: ../../../docs/source/automation-curves.md:12
 #, python-brace-format
@@ -47,10 +47,11 @@ msgid ""
 " point, at which point it will give that value until the next control point,"
 " and so on until there are no more control points."
 msgstr ""
+"自动化曲线有两种类型：[Linear]{.kbd .menu} 和 [Discrete]{.kbd .menu}。最常见的是 [Linear]{.kbd .menu}（线性），其中任意两个相邻控制点之间会进行连续插值；换句话说，任意时刻两个相邻控制点之间的值由连接它们的直线给出。第二种类型是 [Discrete]{.kbd .menu}（离散），控制点之间不进行插值；控制点所设定的值将一直保持到下一个控制点，然后在下一个控制点处直接跳变到新值，依此类推直到没有更多控制点。"
 
 #: ../../../docs/source/automation-curves.md:24
 #, python-brace-format
 msgid ""
 "The curve by itself does nothing; it will *only* control playback if the "
 "lane it resides in is in [Play]{.kbd .menu} mode."
-msgstr ""
+msgstr "曲线本身不会产生任何效果；*只有*当其所在通道处于 [Play]{.kbd .menu} 模式时，它才会控制播放。"

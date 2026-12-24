@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,18 +21,18 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:1
 msgid "The Track Menu"
-msgstr ""
+msgstr "Track 菜单"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:2
 #, python-brace-format
 msgid ""
 "The [Track]{.kbd .menu} menu is where one can deal with the tracks, busses "
 "and control masters."
-msgstr ""
+msgstr "[Track]{.kbd .menu} 菜单用于管理音轨、总线和控制主控。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:7
 msgid "Add Track, Bus or VCA..."
-msgstr ""
+msgstr "Add Track, Bus or VCA..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:7
 #, python-brace-format
@@ -41,224 +40,224 @@ msgid ""
 "Shows the [[Add Track, Bus or VCA...]{.kbd .menu} window](@@adding-tracks-"
 "busses-and-vcas), where one can add one or more tracks, busses or control "
 "masters to the session and define its parameters"
-msgstr ""
+msgstr "显示 [[Add Track, Bus or VCA...]{.kbd .menu} 窗口](@@adding-tracks-busses-and-vcas)，可在会话中添加一条或多条音轨、总线或控制主控并设置其参数"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:14
 msgid "Duplicate Tracks/Busses..."
-msgstr ""
+msgstr "Duplicate Tracks/Busses..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:14
 #, python-brace-format
 msgid ""
 "Shows the [Duplicate Tracks and Busses]{.kbd .menu} window, allowing to "
 "duplicate the selected track(s) and optionally, its playlist"
-msgstr ""
+msgstr "显示 [Duplicate Tracks and Busses]{.kbd .menu} 窗口，可复制所选音轨及其播放列表（可选）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:19
 msgid "Toggle Record Enable"
-msgstr ""
+msgstr "Toggle Record Enable"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:19
 msgid ""
 "Sets the Record Enable mode On on the selected track(s). These tracks will "
 "record audio/midi next time the global record is active and playback is "
 "started."
-msgstr ""
+msgstr "为所选音轨开启预备录音模式。下次启用全局录音并开始播放时，这些音轨将录制音频/MIDI。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:24
 msgid "Toggle Solo"
-msgstr ""
+msgstr "Toggle Solo"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:24
 msgid ""
 "Sets the solo On on the selected tracks, so only these tracks will play"
-msgstr ""
+msgstr "为所选音轨开启独奏，使仅这些音轨发声"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:27
 msgid "Toggle Mute"
-msgstr ""
+msgstr "Toggle Mute"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:27
 msgid "Mutes the selected tracks, they won\\'t play until unmuted"
-msgstr ""
+msgstr "静音所选音轨，取消静音前不会发声"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:30
 msgid "Playlists"
-msgstr ""
+msgstr "Playlists"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:32
 msgid "Show Playlist Selector"
-msgstr ""
+msgstr "Show Playlist Selector"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:32
 msgid ""
 "Opens the dialog where you can create new playlists or copy existing ones, "
 "as well as switch between playlists immediately"
-msgstr ""
+msgstr "打开播放列表选择对话框，可新建播放列表、复制现有播放列表或立即切换播放列表"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:36
 msgid "New Playlist For All Tracks"
-msgstr ""
+msgstr "New Playlist For All Tracks"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:36
 msgid "Creates a new playlist that includes all tracks"
-msgstr ""
+msgstr "为所有音轨创建新播放列表"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:39
 msgid "New Playlist For Rec-Armed Tracks"
-msgstr ""
+msgstr "New Playlist For Rec-Armed Tracks"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:39
 msgid ""
 "Creates a new playlist that includes only the tracks armed for recording"
-msgstr ""
+msgstr "仅为已预备录音的音轨创建新播放列表"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:42
 msgid "New Playlist For Selected Tracks"
-msgstr ""
+msgstr "New Playlist For Selected Tracks"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:42
 msgid "Creates a new playlist that includes only the selected tracks"
-msgstr ""
+msgstr "仅为所选音轨创建新播放列表"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:45
 msgid "Copy Playlist For All Tracks"
-msgstr ""
+msgstr "Copy Playlist For All Tracks"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:45
 msgid "Creates a copy of the current playlist that includes all tracks"
-msgstr ""
+msgstr "为所有音轨创建当前播放列表的副本"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:48
 msgid "Copy Playlist For Rec-Armed Tracks"
-msgstr ""
+msgstr "Copy Playlist For Rec-Armed Tracks"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:48
 msgid ""
 "Creates a copy of the current playlist that includes only the tracks armed "
 "for recording"
-msgstr ""
+msgstr "仅为已预备录音的音轨创建当前播放列表的副本"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:52
 msgid "Copy Playlist For Selected Tracks"
-msgstr ""
+msgstr "Copy Playlist For Selected Tracks"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:52
 msgid ""
 "Creates a copy of the current playlist that includes only the selected "
 "tracks"
-msgstr ""
+msgstr "仅为所选音轨创建当前播放列表的副本"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:55
 msgid "Insert Time"
-msgstr ""
+msgstr "Insert Time"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:55
 #, python-brace-format
 msgid ""
 "Shows the [[Insert Time]{.kbd .menu} window](@@insert-remove-time), allowing"
 " to insert a blank time in the selected tracks\\' playlist"
-msgstr ""
+msgstr "显示 [[Insert Time]{.kbd .menu} 窗口](@@insert-remove-time)，可在所选音轨的播放列表中插入一段空白时间"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:60
 msgid "Remove Time"
-msgstr ""
+msgstr "Remove Time"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:60
 msgid "Same as [above](@@insert-remove-time), but to remove time"
-msgstr ""
+msgstr "与[上项](@@insert-remove-time)相同，但用于移除时间"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:63
 msgid "Remove Gaps"
-msgstr ""
+msgstr "Remove Gaps"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:63
 msgid ""
 "Locates gaps between regions and minimizes them, both original and final gap"
 " lengths are user-defined"
-msgstr ""
+msgstr "查找区域之间的间隙并将其缩短，原始和最终间隙长度均可由用户设定"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:67
 msgid "Move Selected Tracks Up"
-msgstr ""
+msgstr "Move Selected Tracks Up"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:67
 msgid ""
 "Changes the position of the selected tracks one track up towards the top. In"
 " the mixer, the tracks will be moved to the left."
-msgstr ""
+msgstr "将所选音轨向上移动一位。在混音器中，对应声道条会向左移动。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:72
 msgid "Move Selected Tracks Down"
-msgstr ""
+msgstr "Move Selected Tracks Down"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:72
 msgid "Same as above, towards the bottom"
-msgstr ""
+msgstr "同上，向下移动一位"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:74
 msgid "Height"
-msgstr ""
+msgstr "Height"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:76
 msgid "Fit Selection (Vertical)"
-msgstr ""
+msgstr "Fit Selection (Vertical)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:76
 msgid ""
 "Will fit the selected track(s) in the window. If too many tracks are "
 "selected, they\\'ll be reduced to their minimum height."
-msgstr ""
+msgstr "缩放所选音轨以适配窗口垂直高度。如果选中的音轨过多，它们会被缩至最小高度。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:81
 msgid "Largest"
-msgstr ""
+msgstr "Largest"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:81
 msgid ""
 "Sets the selected tracks height to a very high value, hence making the "
 "tracks wide on screen"
-msgstr ""
+msgstr "将所选音轨高度设为极大值，使其在屏幕上非常宽大"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:85
 msgid "Larger"
-msgstr ""
+msgstr "Larger"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:85
 msgid "Same as above, but a little less high"
-msgstr ""
+msgstr "同上，高度略小"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:87
 msgid "Large"
-msgstr ""
+msgstr "Large"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:87
 msgid "Same as above, but again less high"
-msgstr ""
+msgstr "同上，高度再次略小"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:89
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:89
 msgid ""
 "Sets the height of the track to its default value which is a trade-off "
 "between readability and number of tracks displayed"
-msgstr ""
+msgstr "将音轨高度设为默认值，在可读性与显示音轨数量之间取得平衡"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:94
 msgid "Small"
-msgstr ""
+msgstr "Small"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:94
 msgid ""
 "Reduces the size of the tracks to a low value, increasing the number of on "
 "screen tracks"
-msgstr ""
+msgstr "将音轨高度调小，以便在屏幕上显示更多音轨"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:98
 msgid "Toggle Active"
-msgstr ""
+msgstr "Toggle Active"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:98
 #, python-brace-format
@@ -266,14 +265,14 @@ msgid ""
 "Toggles the active state of a track. An inactive track will be grayed and "
 "won\\'t play any sound. That can be seen in the [A]{.kbd .menu} column of "
 "the [Tracks and Busses List](@@the-tracks-and-busses-list)"
-msgstr ""
+msgstr "切换音轨的活动状态。非活动音轨会变灰且不发出任何声音，可在[音轨与总线列表](@@the-tracks-and-busses-list)的 [A]{.kbd .menu} 列中看到"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:105
 msgid "Remove"
-msgstr ""
+msgstr "Remove"
 
 #: ../../../docs/source/ardours-interface/main-menu/Track-menu.md:105
 msgid ""
 "Deletes this track and its playlist (no file is harmed in the process, and "
 "the regions from the playlist stay in the Editor for later use)"
-msgstr ""
+msgstr "删除此音轨及其播放列表（此操作不会损坏任何文件，播放列表中的区域仍保留在编辑器中供日后使用）"

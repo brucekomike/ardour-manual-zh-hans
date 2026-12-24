@@ -22,14 +22,14 @@ msgstr ""
 
 #: ../../../docs/source/mini-timeline.md:1
 msgid "Mini-Timeline"
-msgstr ""
+msgstr "迷你时间线"
 
 #: ../../../docs/source/mini-timeline.md:7
 msgid ""
 "The mini-timeline allows, as the [Summary](@@summary) does, navigating a "
 "session. Its main advantage, though, is that it stays visible even when in "
 "Mixer mode."
-msgstr ""
+msgstr "迷你时间线与[概览](@@summary)一样用于浏览会话。但它的主要优势在于，即使处于混音器模式下也始终可见。"
 
 #: ../../../docs/source/mini-timeline.md:11
 #, python-brace-format
@@ -37,7 +37,7 @@ msgid ""
 "The range of time covered by the mini-timeline is set by [right]{.kbd "
 ".mouse} clicking the timeline, and choosing a time span from 30 seconds up "
 "to 20 minutes."
-msgstr ""
+msgstr "在迷你时间线上[右键]{.kbd .mouse}单击，选择 30 秒到 20 分钟之间的时间跨度，即可设置迷你时间线覆盖的时间范围。"
 
 #: ../../../docs/source/mini-timeline.md:15
 msgid ""
@@ -47,41 +47,42 @@ msgid ""
 "out of the mini-timeline range are indicated by arrows, as the *end* marker "
 "in the screenshot above."
 msgstr ""
+"迷你时间线会显示所有标记（*start*、*end* 以及用户自定义的标记）。单击标记即可跳至时间线上的该位置，方便快速定位会话中的关键时间点。超出迷你时间线范围的下一个和上一个标记会用箭头标示，如上图中 *end* 标记所示。"
 
 #: ../../../docs/source/mini-timeline.md:21
 msgid ""
 "[Cue markers](@@mixing-linear-nonlinear-workflows) are also displayed, with "
 "their play time duration shown by a line."
-msgstr ""
+msgstr "[乐段标记](@@mixing-linear-nonlinear-workflows)也会一并显示，其播放时长通过一条线条表示。"
 
 #: ../../../docs/source/mini-timeline.md:24
 msgid "While hovering with the mouse over the mini-timeline:"
-msgstr ""
+msgstr "当鼠标悬停在迷你时间线上时："
 
 #: ../../../docs/source/mini-timeline.md:26
 #, python-brace-format
 msgid ""
 "[left]{.kbd .mouse} clicking moves the playhead to the time under the mouse "
 "cursor"
-msgstr ""
+msgstr "[左键]{.kbd .mouse}单击会将播放头移至鼠标光标所在时间"
 
 #: ../../../docs/source/mini-timeline.md:28
 #, python-brace-format
 msgid ""
 "using the [scroll wheel]{.kbd .mouse} scrolls the playhead back and forth "
 "inside the session"
-msgstr ""
+msgstr "使用[滚轮]{.kbd .mouse}可在会话内前后滚动播放头"
 
 #: ../../../docs/source/mini-timeline.md:30
 #, python-brace-format
 msgid ""
 "using []{.kbd .mod1}[scroll wheel]{.kbd .mouse} scrolls more finely inside "
 "the session"
-msgstr ""
+msgstr "使用 []{.kbd .mod1}[滚轮]{.kbd .mouse}可在会话内更精细地滚动"
 
 #: ../../../docs/source/mini-timeline.md:32
 #, python-brace-format
 msgid ""
 "using []{.kbd .mod1}[]{.kbd .mod2}[scroll wheel]{.kbd .mouse} scrolls even "
 "more finely inside the session"
-msgstr ""
+msgstr "使用 []{.kbd .mod1}[]{.kbd .mod2}[滚轮]{.kbd .mouse}可在会话内进行更加精细的滚动"

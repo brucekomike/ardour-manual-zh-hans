@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:1
 msgid "Configuring MIDI"
-msgstr ""
+msgstr "配置 MIDI"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:2
 #, python-brace-format
@@ -31,17 +31,18 @@ msgid ""
 "way to describe musical performances and to control music hardware and "
 "software."
 msgstr ""
+"[[MIDI]{.abbr title=\"Musical Instrument Digital Interface\"}]{.dfn} 是一种用于描述音乐演奏以及控制音乐硬件和软件的方式。"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:6
 msgid ""
 "Ardour can import and record MIDI data, and perform a variety of editing "
 "operations on it. Furthermore, MIDI can be used to control various functions"
 " of Ardour."
-msgstr ""
+msgstr "Ardour 可以导入和录制 MIDI 数据，并对其执行各种编辑操作。此外，MIDI 还可以用于控制 Ardour 的各种功能。"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:10
 msgid "MIDI-handling Frameworks"
-msgstr ""
+msgstr "MIDI 处理框架"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:12
 msgid ""
@@ -50,19 +51,20 @@ msgid ""
 "as many MIDI devices as the system can see as there are no syncing "
 "difficulties as there would be with audio."
 msgstr ""
+"Ardour 的 MIDI 输入和输出在内部由处理音频输入和输出的同一个“引擎”负责。不过，由于不像音频那样存在同步难题，Ardour 可以使用系统所能识别的任意数量的 MIDI 设备。"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:17
 msgid "OS X"
-msgstr ""
+msgstr "OS X"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:17
 #, python-brace-format
 msgid "[CoreMIDI]{.dfn} is the standard MIDI framework on OSX systems."
-msgstr ""
+msgstr "[CoreMIDI]{.dfn} 是 OSX 系统上的标准 MIDI 框架。"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:17
 msgid "Linux"
-msgstr ""
+msgstr "Linux"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:17
 #, python-brace-format
@@ -70,10 +72,11 @@ msgid ""
 "[[ALSA]{.abbr title=\"Advanced Linux Sound API\"} MIDI]{.dfn} is the "
 "standard MIDI framework on Linux systems."
 msgstr ""
+"[[ALSA]{.abbr title=\"Advanced Linux Sound API\"} MIDI]{.dfn} 是 Linux 系统上的标准 MIDI 框架。"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:17
 msgid "Windows"
-msgstr ""
+msgstr "Windows"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:17
 #, python-brace-format
@@ -81,6 +84,7 @@ msgid ""
 "[[MME]{.abbr title=\"Microsoft Multimedia Environment\"}]{.dfn} is the "
 "standard MIDI framework on Windows systems."
 msgstr ""
+"[[MME]{.abbr title=\"Microsoft Multimedia Environment\"}]{.dfn} 是 Windows 系统上的标准 MIDI 框架。"
 
 #: ../../../docs/source/setting-up-your-system/setting-up-midi/index.md:23
 #, python-brace-format
@@ -92,3 +96,4 @@ msgid ""
 " to use JACK for audio routing should consult the latest documentation at "
 "the [JACK website](https://jackaudio.org/)."
 msgstr ""
+"[[JACK]{.abbr title=\"JACK Audio Connection Kit\"}]{.dfn} 是另一套音频系统，Ardour 可将其同时用于音频和 MIDI。JACK 用于在独立应用程序之间路由音频，目前被视为高级用例，不建议大多数用户使用。确实需要使用 JACK 进行音频路由的用户请参阅 [JACK 网站](https://jackaudio.org/)上的最新文档。"

@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,36 +21,36 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:1
 msgid "Bottom pane"
-msgstr ""
+msgstr "底部窗格"
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:2
 msgid ""
 "The bottom pane is available on the Editor and Cue windows and can be "
 "toggled from the application bar on the right. The functionality it provides"
 " depends on which window you are on."
-msgstr ""
+msgstr "底部窗格在编辑器和乐段窗口中可用，可从右侧的应用栏切换显示。其提供的功能取决于当前所在的窗口。"
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:6
 msgid "Bottom pane in the Editor window"
-msgstr ""
+msgstr "编辑器窗口中的底部窗格"
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:7
 #, python-brace-format
 msgid "{#editor-window}"
-msgstr ""
+msgstr "{#editor-window}"
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:9
 msgid ""
 "The bottom pane of the Editor window can display one of the two things:"
-msgstr ""
+msgstr "编辑器窗口的底部窗格可显示以下两种内容之一："
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:11
 msgid "Pianoroll editor for a selected MIDI region"
-msgstr ""
+msgstr "所选 MIDI 区域的钢琴卷帘编辑器"
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:12
 msgid "Generic plugin UI for all plugins in the selected track"
-msgstr ""
+msgstr "所选音轨中所有插件的通用插件 UI"
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:14
 #, python-brace-format
@@ -59,40 +58,40 @@ msgid ""
 "![The bottom pane in the Editor "
 "window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bottom-"
 "pane-editor.png){style=\"width:75%\"}"
-msgstr ""
+msgstr "![编辑器窗口中的底部窗格](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bottom-pane-editor.png){style=\"width:75%\"}"
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:14
 msgid "The bottom pane in the Editorwindow"
-msgstr ""
+msgstr "编辑器窗口中的底部窗格"
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:17
 msgid ""
 "For documentation on using the bottom MIDI region editor, please refer to "
 "the [Pianoroll Window](@@pianoroll-window) chapter that covers the user "
 "interface and functionality."
-msgstr ""
+msgstr "关于底部 MIDI 区域编辑器的使用文档，请参阅介绍其界面和功能的[钢琴卷帘窗口](@@pianoroll-window)章节。"
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:21
 msgid ""
 "For documentation on using the bottom pane plugin views, please refer to the"
 " [Working with Ardour-built Plugin Editors](@@working-with-ardour-built-"
 "plugin-editors) chapter."
-msgstr ""
+msgstr "关于底部窗格插件视图的使用文档，请参阅[使用 Ardour 内置插件编辑器](@@working-with-ardour-built-plugin-editors)章节。"
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:25
 msgid "Bottom pane in the Cue window"
-msgstr ""
+msgstr "乐段窗口中的底部窗格"
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:26
 #, python-brace-format
 msgid "{#cue-window}"
-msgstr ""
+msgstr "{#cue-window}"
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:28
 msgid ""
 "The bottom pane in the Cue window always displays clip properties and the "
 "editor for the selected audio or MIDI clip:"
-msgstr ""
+msgstr "乐段窗口中的底部窗格始终显示所选音频或 MIDI 剪辑的属性及编辑器："
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:31
 #, python-brace-format
@@ -100,20 +99,20 @@ msgid ""
 "![The bottom pane in the Cue "
 "window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bottom-"
 "pane-cue.png){style=\"width:75%\"}"
-msgstr ""
+msgstr "![乐段窗口中的底部窗格](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/bottom-pane-cue.png){style=\"width:75%\"}"
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:31
 msgid "The bottom pane in the Cuewindow"
-msgstr ""
+msgstr "乐段窗口中的底部窗格"
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:34
 msgid ""
 "For details on setting clip properties, launch styles, etc., please read "
 "[the relevant documentation section](@@cue-window-elements)."
-msgstr ""
+msgstr "关于设置剪辑属性、启动方式等详情，请阅读[相关文档章节](@@cue-window-elements)。"
 
 #: ../../../docs/source/ardours-interface/bottom-pane.md:37
 msgid ""
 "For details on editing clip contents, please read [Editing Cues](@@cue-"
 "editing)."
-msgstr ""
+msgstr "关于编辑剪辑内容的详情，请阅读[编辑乐段](@@cue-editing)。"

@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,13 +21,13 @@ msgstr ""
 
 #: ../../../docs/source/reference/ui-string-locator.md:1
 msgid "UI String Locator / 界面字符串定位"
-msgstr ""
+msgstr "界面字符串定位 / UI String Locator"
 
 #: ../../../docs/source/reference/ui-string-locator.md:3
 msgid ""
 "Use the workflow toolkit to search Ardour's current PO overlay, see the C++ "
 "source references/snippet, and find the corresponding manual context:"
-msgstr ""
+msgstr "使用工作流工具包搜索 Ardour 当前的 PO 覆盖目录、查看 C++ 源码引用/片段并查找对应的手册上下文："
 
 #: ../../../docs/source/reference/ui-string-locator.md:13
 msgid ""
@@ -37,39 +36,40 @@ msgid ""
 "and manual location. Verify these against the running application when "
 "changing labels."
 msgstr ""
+"源码检出提供类似 `rc_option_editor.cc:3006` 的 gettext 引用；下方维护的界面条目补充了界面位置和手册路径。修改标签时请在运行中的应用程序中核实。"
 
 #: ../../../docs/source/reference/ui-string-locator.md:17
 msgid "Maintained UI entries"
-msgstr ""
+msgstr "已维护的界面条目"
 
 #: ../../../docs/source/reference/ui-string-locator.md:19
 msgid "`Apply region gain envelope to waveforms`"
-msgstr ""
+msgstr "`Apply region gain envelope to waveforms`"
 
 #: ../../../docs/source/reference/ui-string-locator.md:21
 msgid ""
 "**Context:** Preference checkbox controlling whether region gain envelopes "
 "are drawn on waveforms."
-msgstr ""
+msgstr "**语境：**控制是否在波形上绘制区域增益包络的首选项复选框。"
 
 #: ../../../docs/source/reference/ui-string-locator.md:22
 msgid "**UI area:** Preferences → Appearance → Waveform."
-msgstr ""
+msgstr "**界面位置：**Preferences → Appearance → Waveform。"
 
 #: ../../../docs/source/reference/ui-string-locator.md:23
 msgid "**Manual page:** `docs/source/region-gain.md`"
-msgstr ""
+msgstr "**手册页面：**`docs/source/region-gain.md`"
 
 #: ../../../docs/source/reference/ui-string-locator.md:24
 msgid "**Source locations:** `gtk2_ardour/rc_option_editor.cc:3006`"
-msgstr ""
+msgstr "**源码位置：**`gtk2_ardour/rc_option_editor.cc:3006`"
 
 #: ../../../docs/source/reference/ui-string-locator.md:25
 msgid "**Status:** verified in Ardour source revision `51dec6e3a7`"
-msgstr ""
+msgstr "**状态：**已在 Ardour 源码修订 `51dec6e3a7` 中核实"
 
 #: ../../../docs/source/reference/ui-string-locator.md:26
 msgid ""
 "**Notes:** Keep “region” consistent with the project glossary; do not infer "
 "wording from a code symbol alone."
-msgstr ""
+msgstr "**说明：**保持 `region`（区域）与项目术语表一致；切勿仅凭代码符号推断译文。"

@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,13 +21,13 @@ msgstr ""
 
 #: ../../../docs/source/cue/cue-window-elements.md:1
 msgid "Cue window elements"
-msgstr ""
+msgstr "乐段窗口元素"
 
 #: ../../../docs/source/cue/cue-window-elements.md:2
 msgid ""
 "For cues, Ardour generally follows the design pattern of other applications "
 "that support a grid-based non-linear workflow."
-msgstr ""
+msgstr "在乐段功能上，Ardour 总体上遵循了其他支持基于网格的非线性工作流应用程序的设计模式。"
 
 #: ../../../docs/source/cue/cue-window-elements.md:5
 #, python-brace-format
@@ -37,46 +36,47 @@ msgid ""
 "elements](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-"
 "window-elements.png){style=\"width:75%;\"}"
 msgstr ""
+"![乐段窗口元素](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-window-elements.png){style=\"width:75%;\"}"
 
 #: ../../../docs/source/cue/cue-window-elements.md:5
 msgid "The Cue windowelements"
-msgstr ""
+msgstr "乐段窗口元素"
 
 #: ../../../docs/source/cue/cue-window-elements.md:8
 #, python-brace-format
 msgid "The main elements of the [Cue]{.dfn} window are:"
-msgstr ""
+msgstr "[Cue]{.dfn}（乐段）窗口的主要元素包括："
 
 #: ../../../docs/source/cue/cue-window-elements.md:10
 msgid "Grid of tracks and cues, playback indicators"
-msgstr ""
+msgstr "音轨与乐段网格、回放指示器"
 
 #: ../../../docs/source/cue/cue-window-elements.md:11
 #: ../../../docs/source/cue/cue-window-elements.md:53
 msgid "Mixer channel section"
-msgstr ""
+msgstr "混音器声道区域"
 
 #: ../../../docs/source/cue/cue-window-elements.md:12
 #: ../../../docs/source/cue/cue-window-elements.md:62
 msgid "Clip and trigger slot options"
-msgstr ""
+msgstr "剪辑与触发槽位选项"
 
 #: ../../../docs/source/cue/cue-window-elements.md:13
 msgid "Clip editor"
-msgstr ""
+msgstr "剪辑编辑器"
 
 #: ../../../docs/source/cue/cue-window-elements.md:14
 msgid "Sidebar: Clips, Tracks, Sources, and Regions"
-msgstr ""
+msgstr "侧边栏：剪辑、音轨、源和区域"
 
 #: ../../../docs/source/cue/cue-window-elements.md:16
 msgid "Grid"
-msgstr ""
+msgstr "网格"
 
 #: ../../../docs/source/cue/cue-window-elements.md:17
 #, python-brace-format
 msgid "{#cue_window_grid}"
-msgstr ""
+msgstr "{#cue_window_grid}"
 
 #: ../../../docs/source/cue/cue-window-elements.md:19
 #, python-brace-format
@@ -86,13 +86,14 @@ msgid ""
 "same instrument (or set of instruments, in case of drums and percussion). "
 "Cues group clips that will be played simultaneously."
 msgstr ""
+"触发槽位[网格]{.dfn}由音轨（横向排列）和乐段（纵向排列）组成。音轨将大致由同一乐器（或一组乐器，如鼓和打击乐）演奏的剪辑归为一组；乐段将同时播放的剪辑归为一组。"
 
 #: ../../../docs/source/cue/cue-window-elements.md:24
 #, python-brace-format
 msgid ""
 "Every [trigger slot]{.dfn} with a clip inside contains three elements: "
 "launch button/indicator, clip title, and follow action selector/indicator."
-msgstr ""
+msgstr "每个包含剪辑的[触发槽位]{.dfn}都包含三个元素：启动按钮/指示器、剪辑标题以及后续动作选择器/指示器。"
 
 #: ../../../docs/source/cue/cue-window-elements.md:28
 #, python-brace-format
@@ -100,65 +101,65 @@ msgid ""
 "[Cue buttons]{.dfn} (A to P) to the left of the grid initiate the playback "
 "of an entire cue. Right-clicking on them opens a menu where it\\'s possible "
 "to set the same options for all clips and trigger slots in that cue:"
-msgstr ""
+msgstr "网格左侧的[乐段按钮]{.dfn}（A 到 P）用于启动整个乐段的播放。右键单击这些按钮可打开菜单，为该乐段中的所有剪辑和触发槽位统一设置相同选项："
 
 #: ../../../docs/source/cue/cue-window-elements.md:33
 msgid "Follow action"
-msgstr ""
+msgstr "后续动作"
 
 #: ../../../docs/source/cue/cue-window-elements.md:34
 msgid "Launch style"
-msgstr ""
+msgstr "启动方式"
 
 #: ../../../docs/source/cue/cue-window-elements.md:35
 msgid "Quantization"
-msgstr ""
+msgstr "量化"
 
 #: ../../../docs/source/cue/cue-window-elements.md:36
 msgid "Color"
-msgstr ""
+msgstr "颜色"
 
 #: ../../../docs/source/cue/cue-window-elements.md:38
 #, python-brace-format
 msgid ""
 "The [playback indication area]{.dfn} displays four pieces of data for each "
 "track:"
-msgstr ""
+msgstr "[回放指示区域]{.dfn}为每条音轨显示四项数据："
 
 #: ../../../docs/source/cue/cue-window-elements.md:41
 msgid "Clip playback progress"
-msgstr ""
+msgstr "剪辑回放进度"
 
 #: ../../../docs/source/cue/cue-window-elements.md:42
 msgid "Which cue the playing clip belongs to"
-msgstr ""
+msgstr "正在播放的剪辑所属的乐段"
 
 #: ../../../docs/source/cue/cue-window-elements.md:43
 msgid "MIDI clip indication"
-msgstr ""
+msgstr "MIDI 剪辑指示"
 
 #: ../../../docs/source/cue/cue-window-elements.md:44
 msgid "Follow count"
-msgstr ""
+msgstr "后续计数"
 
 #: ../../../docs/source/cue/cue-window-elements.md:46
 msgid ""
 "Similarly to cue playback buttons, the playback indication area has a right-"
 "click menu where it\\'s possible to set the same options for all clips and "
 "trigger slots in a track of choice."
-msgstr ""
+msgstr "与乐段播放按钮类似，回放指示区域也有右键菜单，可为所选音轨中的所有剪辑和触发槽位统一设置相同选项。"
 
 #: ../../../docs/source/cue/cue-window-elements.md:50
 #, python-brace-format
 msgid ""
 "[This chapter](@@playing-back-the-cues) provides more information on "
 "playback in the [Cue]{.dfn} window."
-msgstr ""
+msgstr "有关 [Cue]{.dfn} 窗口中回放的更多信息，请参阅[本章](@@playing-back-the-cues)。"
 
 #: ../../../docs/source/cue/cue-window-elements.md:54
 #, python-brace-format
 msgid "{#cue_window_mixer_channels}"
-msgstr ""
+msgstr "{#cue_window_mixer_channels}"
 
 #: ../../../docs/source/cue/cue-window-elements.md:56
 #, python-brace-format
@@ -169,78 +170,79 @@ msgid ""
 "soloing) buttons. Both the fader and the meter are horizontal, there is no "
 "choice for a type of meter."
 msgstr ""
+"混音器声道区域与[混音器](@@mixer)窗口中的内容非常相似：包含[处理器框](@@processor-box)、相同的[声像器](@@panning)，以及[静音和独奏](@@muting-and-soloing)按钮。推子和电平表均为水平方向，不提供电平表类型选择。"
 
 #: ../../../docs/source/cue/cue-window-elements.md:63
 #, python-brace-format
 msgid "{#cue_window_clip_options}"
-msgstr ""
+msgstr "{#cue_window_clip_options}"
 
 #: ../../../docs/source/cue/cue-window-elements.md:65
 msgid "The bottom section contains several groups of controls:"
-msgstr ""
+msgstr "底部区域包含几组控件："
 
 #: ../../../docs/source/cue/cue-window-elements.md:67
 msgid ""
 "[Clip Properties](@@clip-properties): full name of a clip in the selected "
 "trigger slot, loading a different clip, gain control"
-msgstr ""
+msgstr "[剪辑属性](@@clip-properties)：所选触发槽位中剪辑的完整名称、载入其他剪辑、增益控制"
 
 #: ../../../docs/source/cue/cue-window-elements.md:69
 msgid ""
 "[Launch Options](@@clip-launch-options): how the clips\\' playback is "
 "triggered and within what musical time unit it is quantized"
-msgstr ""
+msgstr "[启动选项](@@clip-launch-options)：如何触发剪辑回放，以及按何种音乐时间单位进行量化"
 
 #: ../../../docs/source/cue/cue-window-elements.md:71
 msgid ""
 "[Follow Actions](@@clip-follow-actions): how many times one clip is played "
 "and what other clip\\'s playback is triggered next"
-msgstr ""
+msgstr "[后续动作](@@clip-follow-actions)：一个剪辑播放多少次，以及接下来触发哪个剪辑的回放"
 
 #: ../../../docs/source/cue/cue-window-elements.md:73
 msgid ""
 "[Stretch Options](@@clip-stretch-options) (audio-only): stretching the "
 "original audio data to match current session tempo, adjusting assumed "
 "original tempo for creative purposes"
-msgstr ""
+msgstr "[拉伸选项](@@clip-stretch-options)（仅限音频）：拉伸原始音频数据以匹配当前会话速度，或为创意目的调整假设的原始速度"
 
 #: ../../../docs/source/cue/cue-window-elements.md:77
 msgid "Sidebar"
-msgstr ""
+msgstr "侧边栏"
 
 #: ../../../docs/source/cue/cue-window-elements.md:78
 #, python-brace-format
 msgid "{#cue_window_sidebar}"
-msgstr ""
+msgstr "{#cue_window_sidebar}"
 
 #: ../../../docs/source/cue/cue-window-elements.md:80
 msgid ""
 "Ardour defaults to displaying the [Clips](@@clips-overview) tab as the clips"
 " browser is commonly used for pulling reusable clips into the project."
-msgstr ""
+msgstr "Ardour 默认显示 [Clips](@@clips-overview) 标签页，因为剪辑浏览器常用于将可复用剪辑拖入工程。"
 
 #: ../../../docs/source/cue/cue-window-elements.md:84
 #, python-brace-format
 msgid ""
 "In the Cue context, the [Tracks]{.dfn} tab is mostly useful for marking a "
 "track as visible or not visible in the Cue window."
-msgstr ""
+msgstr "在乐段语境中，[Tracks]{.dfn} 标签页主要用于控制音轨在乐段窗口中是否可见。"
 
 #: ../../../docs/source/cue/cue-window-elements.md:87
 #, python-brace-format
 msgid ""
 "Both the [Sources]{.dfn} and the [Regions]{.dfn} tabs can work as drag-and-"
 "drop sources for:"
-msgstr ""
+msgstr "[Sources]{.dfn} 和 [Regions]{.dfn} 两个标签页都可以作为拖放源，用于："
 
 #: ../../../docs/source/cue/cue-window-elements.md:90
 msgid "Placing audio and MIDI data to trigger slots"
-msgstr ""
+msgstr "将音频和 MIDI 数据放入触发槽位"
 
 #: ../../../docs/source/cue/cue-window-elements.md:91
 msgid "Creating new tracks"
-msgstr ""
+msgstr "创建新音轨"
 
 #: ../../../docs/source/cue/cue-window-elements.md:92
 msgid "Creating new reusable clips available from the Clips browser"
-msgstr ""
+msgstr "创建可在剪辑浏览器中使用的新可复用剪辑"

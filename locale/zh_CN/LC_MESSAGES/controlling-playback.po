@@ -22,54 +22,54 @@ msgstr ""
 
 #: ../../../docs/source/controlling-playback.md:1
 msgid "Controlling Playback"
-msgstr ""
+msgstr "控制播放"
 
 #: ../../../docs/source/controlling-playback.md:7
 #, python-brace-format
 msgid ""
 "The [playhead]{.dfn} is a red vertical line that indicates the current "
 "position of playback."
-msgstr ""
+msgstr "[播放头]{.dfn}是一条红色竖线，用于指示当前的播放位置。"
 
 #: ../../../docs/source/controlling-playback.md:10
 msgid "Positioning the Playhead"
-msgstr ""
+msgstr "定位播放头"
 
 #: ../../../docs/source/controlling-playback.md:12
 msgid "Positioning the playhead at the current pointer position"
-msgstr ""
+msgstr "将播放头定位到当前指针位置"
 
 #: ../../../docs/source/controlling-playback.md:14
 #, python-brace-format
 msgid ""
 "Pressing [P]{.kbd} will set the playhead to the current position of the "
 "mouse pointer, if it is within the editor track area."
-msgstr ""
+msgstr "如果鼠标指针位于编辑器音轨区域内，按 [P]{.kbd} 会将播放头移至鼠标指针当前位置。"
 
 #: ../../../docs/source/controlling-playback.md:17
 msgid "Positioning the playhead on the timeline"
-msgstr ""
+msgstr "在时间线上定位播放头"
 
 #: ../../../docs/source/controlling-playback.md:19
 #, python-brace-format
 msgid ""
 "A [Left]{.kbd .mouse} click anywhere on the [Ruler](@@ruler) will move the "
 "playhead to that position."
-msgstr ""
+msgstr "在[标尺](@@ruler)上的任意位置单击[左键]{.kbd .mouse}，即可将播放头移至该位置。"
 
 #: ../../../docs/source/controlling-playback.md:22
 msgid "Positioning the playhead with the transport clocks"
-msgstr ""
+msgstr "使用走带时钟定位播放头"
 
 #: ../../../docs/source/controlling-playback.md:24
 msgid ""
 "Clicking on either the primary or secondary transport clock and [editing "
 "their value](@@editing-clocks) moves the playhead to a specific position."
-msgstr ""
+msgstr "单击主走带时钟或副走带时钟并[编辑其数值](@@editing-clocks)，即可将播放头移至指定位置。"
 
 #: ../../../docs/source/controlling-playback.md:28
 msgid "Positioning the playhead at a marker"
-msgstr ""
+msgstr "将播放头定位到标记"
 
 #: ../../../docs/source/controlling-playback.md:30
 #, python-brace-format
@@ -78,32 +78,33 @@ msgid ""
 "Here]{.kbd .menu} or [Play from Here]{.kbd .menu} will place the playhead at"
 " the marker\\'s position."
 msgstr ""
+"[右键]{.kbd .mouse}单击标记并选择 [Locate to Here]{.kbd .menu} 或 [Play from Here]{.kbd .menu}，即可将播放头置于该标记位置。"
 
 #: ../../../docs/source/controlling-playback.md:34
 #, python-brace-format
 msgid ""
 "Alternatively, placing the mouse pointer on the marker and pressing "
 "[P]{.kbd} sets the playhead precisely on the marker location."
-msgstr ""
+msgstr "或者，将鼠标指针悬停在标记上并按 [P]{.kbd}，可将播放头精确定位到标记位置。"
 
 #: ../../../docs/source/controlling-playback.md:37
 msgid "Looping the Transport"
-msgstr ""
+msgstr "循环走带"
 
 #: ../../../docs/source/controlling-playback.md:39
 msgid ""
 "When the [loop transport](@@the-loop-range) button is pressed, the playhead "
 "will jump the start of the loop range, and continue to the end of that range"
 " before returning to the start and repeating."
-msgstr ""
+msgstr "按下[循环走带](@@the-loop-range)按钮后，播放头会跳至循环范围起点，播放至该范围终点后返回起点并重复播放。"
 
 #: ../../../docs/source/controlling-playback.md:43
 msgid ""
 "While looping, a light green area is displayed in the Ruler over the tracks "
 "to show the loop range."
-msgstr ""
+msgstr "循环期间，音轨上方的标尺中会显示一段浅绿色区域以指示循环范围。"
 
 #: ../../../docs/source/controlling-playback.md:46
 #, python-brace-format
 msgid "By default, looping is bound to the [l]{.kbd} key."
-msgstr ""
+msgstr "默认情况下，循环功能绑定到 [l]{.kbd} 键。"

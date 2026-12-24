@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/editing-and-arranging/edit-point.md:1
 msgid "Edit Point Control"
-msgstr ""
+msgstr "编辑点控制"
 
 #: ../../../docs/source/editing-and-arranging/edit-point.md:8
 msgid ""
@@ -33,32 +33,33 @@ msgid ""
 "range requires two positions, one for the start of the cut and one for the "
 "end."
 msgstr ""
+"在 Ardour 这样的数字音频工作站中，编辑操作可以按执行时所需的时间线点数来划分。例如，分割区域只需要时间线上的一个位置——即执行分割的位置；剪切一个时间范围则需要两个位置，分别是剪切起点和终点。"
 
 #: ../../../docs/source/editing-and-arranging/edit-point.md:15
 #, python-brace-format
 msgid ""
 "In Ardour the [Edit Point]{.dfn} is the location where most single-point "
 "editing operations take place. It can be set to any of the following:"
-msgstr ""
+msgstr "在 Ardour 中，[编辑点]{.dfn}是大多数单点编辑操作发生的位置，可设为以下任意一项："
 
 #: ../../../docs/source/editing-and-arranging/edit-point.md:18
 #, python-brace-format
 msgid "the [Playhead]{.dfn} position"
-msgstr ""
+msgstr "[播放头]{.dfn}位置"
 
 #: ../../../docs/source/editing-and-arranging/edit-point.md:19
 #, python-brace-format
 msgid "the selected (or \\\"active\\\") [Marker]{.dfn}"
-msgstr ""
+msgstr "所选（或“活动”）的[标记]{.dfn}"
 
 #: ../../../docs/source/editing-and-arranging/edit-point.md:20
 #, python-brace-format
 msgid "the position of the [Mouse]{.dfn} (or touch) pointer"
-msgstr ""
+msgstr "[鼠标]{.dfn}（或触控）指针位置"
 
 #: ../../../docs/source/editing-and-arranging/edit-point.md:22
 msgid "The default edit point is the location of the mouse pointer."
-msgstr ""
+msgstr "默认编辑点是鼠标指针的位置。"
 
 #: ../../../docs/source/editing-and-arranging/edit-point.md:24
 #, python-brace-format
@@ -71,3 +72,4 @@ msgid ""
 "can also be switched using the combo-selector just right of the snap/grid "
 "unit selector."
 msgstr ""
+"有两个快捷键可用于在编辑点选项之间循环切换。最常见的工作流是在播放头和鼠标之间来回切换作为编辑点：按反引号键 [\\`]{.kbd} 可在这两者之间切换；使用 [\\`]{.kbd .mod1} 则会在全部三个选项（含所选标记）之间循环。也可以使用吸附/网格单位选择器右侧的下拉选择器切换编辑点。"

@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/video-timeline/setup.md:1
 msgid "Video Timeline Setup"
-msgstr ""
+msgstr "视频时间线设置"
 
 #: ../../../docs/source/video-timeline/setup.md:2
 msgid ""
@@ -30,17 +29,18 @@ msgid ""
 "machine, and the version of Ardour comes from <http://www.ardour.org>. "
 "Everything is pre-configured and included with the download/install."
 msgstr ""
+"如果一切都在单台计算机上运行，且 Ardour 来自 <http://www.ardour.org>，则无需任何配置。所有组件均已预配置并随安装包一同提供。"
 
 #: ../../../docs/source/video-timeline/setup.md:7
 msgid "Single Machine"
-msgstr ""
+msgstr "单机环境"
 
 #: ../../../docs/source/video-timeline/setup.md:9
 msgid ""
 "If Ardour is compiled from source, or installed from a 3rd party repository,"
 " three additional tools will need to be installed manually, which are used "
 "by Ardour to provide video features:"
-msgstr ""
+msgstr "如果 Ardour 是从源码编译，或从第三方软件源安装，则需要手动安装以下三个额外工具，Ardour 依赖它们提供视频功能："
 
 #: ../../../docs/source/video-timeline/setup.md:13
 #, python-brace-format
@@ -49,6 +49,7 @@ msgid ""
 "[http://xjadeo.sf.net](http://xjadeo.sourceforge.net/ "
 "\"http://xjadeo.sourceforge.net/\"){rel=\"nofollow\"}"
 msgstr ""
+"xjadeo（视频监视器应用程序）：[http://xjadeo.sf.net](http://xjadeo.sourceforge.net/ \"http://xjadeo.sourceforge.net/\"){rel=\"nofollow\"}"
 
 #: ../../../docs/source/video-timeline/setup.md:15
 #, python-brace-format
@@ -57,6 +58,7 @@ msgid ""
 "[http://x42.github.com/harvid/](http://x42.github.io/harvid/ "
 "\"http://x42.github.io/harvid/\"){rel=\"nofollow\"}"
 msgstr ""
+"harvid（用于缩略图时间线的视频解码器）：[http://x42.github.com/harvid/](http://x42.github.io/harvid/ \"http://x42.github.io/harvid/\"){rel=\"nofollow\"}"
 
 #: ../../../docs/source/video-timeline/setup.md:17
 #, python-brace-format
@@ -66,12 +68,13 @@ msgid ""
 "[http://ffmpeg.org](http://ffmpeg.org "
 "\"http://ffmpeg.org\"){rel=\"nofollow\"}"
 msgstr ""
+"ffmpeg、ffprobe（用于导入/导出视频、提取音轨、查询视频信息及导出时编码 mp3）：[http://ffmpeg.org](http://ffmpeg.org \"http://ffmpeg.org\"){rel=\"nofollow\"}"
 
 #: ../../../docs/source/video-timeline/setup.md:21
 msgid ""
 "Ardour requires xjadeo ≥ version 0.6.4, harvid ≥ version 0.7.0 and ffmpeg "
 "(known to work versions: 1.2, 2.8.2, 5.0)"
-msgstr ""
+msgstr "Ardour 要求 xjadeo ≥ 0.6.4、harvid ≥ 0.7.0 以及 ffmpeg（已知可用版本：1.2、2.8.2、5.0）。"
 
 #: ../../../docs/source/video-timeline/setup.md:24
 msgid ""
@@ -80,6 +83,7 @@ msgid ""
 "distribution packages, Ardour looks for `ffmpeg_harvid` and "
 "`ffprobe_harvid`."
 msgstr ""
+"前两个应用程序由 Ardour 开发团队维护；ffmpeg 则可能带来一些兼容性问题。为避免与发行版软件包冲突，Ardour 会查找 `ffmpeg_harvid` 和 `ffprobe_harvid`。"
 
 #: ../../../docs/source/video-timeline/setup.md:29
 msgid ""
@@ -88,6 +92,7 @@ msgid ""
 "ffmpeg_harvid and ffprobe_harvid. Ardour binaries from ardour.org do include"
 " all relevant tools and most GNU/Linux distributions also provide those."
 msgstr ""
+"这四个应用程序都必须位于 `$PATH` 中（例如 `$HOME/bin` 或 `/usr/local/bin`）。为方便起见，harvid 的二进制发行版已包含 ffmpeg_harvid 和 ffprobe_harvid。来自 ardour.org 的 Ardour 二进制包已包含全部相关工具，大多数 GNU/Linux 发行版也提供这些包。"
 
 #: ../../../docs/source/video-timeline/setup.md:35
 #, python-brace-format
@@ -98,21 +103,22 @@ msgid ""
 " "
 "\"https://github.com/Ardour/ardour/blob/master/tools/videotimeline/install_video_tools.sh\"){rel=\"nofollow\"}."
 msgstr ""
+"可从 ardour.org 通过专用安装脚本获取视频工具的二进制发行版：[install_video_tools.sh](https://github.com/Ardour/ardour/blob/master/tools/videotimeline/install_video_tools.sh \"https://github.com/Ardour/ardour/blob/master/tools/videotimeline/install_video_tools.sh\"){rel=\"nofollow\"}。"
 
 #: ../../../docs/source/video-timeline/setup.md:39
 msgid ""
 "The easiest way to install the video-utilities on Linux is by running the "
 "following line in a terminal:"
-msgstr ""
+msgstr "在 Linux 上安装视频实用程序最简单的方法是在终端运行以下命令："
 
 #: ../../../docs/source/video-timeline/setup.md:42
 #, python-brace-format
 msgid "[sh -c \\\"\\$(curl -s -L http://git.io/tVUCkw)\\\"]{.kbd .cmd .lin}"
-msgstr ""
+msgstr "[sh -c \\\"\\$(curl -s -L http://git.io/tVUCkw)\\\"]{.kbd .cmd .lin}"
 
 #: ../../../docs/source/video-timeline/setup.md:44
 msgid "Studio Setup"
-msgstr ""
+msgstr "录音室设置"
 
 #: ../../../docs/source/video-timeline/setup.md:46
 #, python-brace-format
@@ -123,10 +129,11 @@ msgid ""
 "simplifies the *single machine* setup, the [studio setup]{.dfn} is focused "
 "on modularity."
 msgstr ""
+"搭建完整的音视频后期制作工作室可能较为复杂，建议先阅读上一节内容以熟悉相关工具。Ardour 团队极力简化了*单机*设置，而[录音室设置]{.dfn}则更侧重模块化。"
 
 #: ../../../docs/source/video-timeline/setup.md:52
 msgid "TODO:"
-msgstr ""
+msgstr "待办："
 
 #: ../../../docs/source/video-timeline/setup.md:53
 #, python-brace-format
@@ -136,12 +143,13 @@ msgid ""
 "Sound Control—\\\"postmodern MIDI\\\"\"} and/or ssh-pipe work but introduce "
 "additional latency + jitter)"
 msgstr ""
+"Ardour 到视频显示主机的同步应通过外部方式完成，例如 Jack-transport（netjack）、MTC、LTC（[OSC]{.abbr title=\"Open Sound Control—\\\"postmodern MIDI\\\"\"} 和/或 ssh-pipe 也可用，但会引入额外延迟和抖动）。"
 
 #: ../../../docs/source/video-timeline/setup.md:57
 msgid ""
 "Ardour launches `XJREMOTE` (environment variable, default \\'xjremote\\' "
 "which comes with xjadeo)."
-msgstr ""
+msgstr "Ardour 会启动 `XJREMOTE`（环境变量，默认为 xjadeo 自带的 \\'xjremote\\'）。"
 
 #: ../../../docs/source/video-timeline/setup.md:59
 msgid ""
@@ -150,6 +158,7 @@ msgid ""
 "communication between ardour ⇔ xjadeo via ssh (xjadeo is launched stopped "
 "with the session)."
 msgstr ""
+"可以使用自定义 shell 脚本通过 ssh 登录远程主机并在其中启动/控制 xjadeo、选择同步源，并经由 ssh 传递 Ardour 与 xjadeo 之间的通信（xjadeo 随会话启动并处于停止状态）。"
 
 #: ../../../docs/source/video-timeline/setup.md:63
 #, python-brace-format
@@ -164,12 +173,13 @@ msgid ""
 "\"http://xjadeo.git.sourceforge.net/git/gitweb.cgi?p=xjadeo/xjadeo;a=blob_plain;f=contrib/xjremote-"
 "osc\"){rel=\"nofollow\"} example script."
 msgstr ""
+"...或覆盖 xjremote 的行为——例如不使用与本地 xjadeo 进程的 IPC，而是使用 [OSC]{.abbr title=\"Open Sound     Control—\\\"postmodern MIDI\\\"\"}。此时 xjadeo 常驻运行，Ardour 只需通过 OSC 通知它载入文件和设置偏移。参见 [xjremote-osc](http://xjadeo.git.sourceforge.net/git/gitweb.cgi?p=xjadeo/xjadeo;a=blob_plain;f=contrib/xjremote-osc \"http://xjadeo.git.sourceforge.net/git/gitweb.cgi?p=xjadeo/xjadeo;a=blob_plain;f=contrib/xjremote-osc\"){rel=\"nofollow\"} 示例脚本。"
 
 #: ../../../docs/source/video-timeline/setup.md:70
 msgid ""
 "If the video server runs remotely, Ardour needs to be configured in Ardour "
 "\\> Preference \\> Video (hostname of the video-server)."
-msgstr ""
+msgstr "如果视频服务器运行在远程主机上，需要在 Ardour \\> Preference \\> Video 中配置视频服务器主机名。"
 
 #: ../../../docs/source/video-timeline/setup.md:72
 msgid ""
@@ -179,3 +189,4 @@ msgid ""
 " file into a suitable proxy-format that allows reliable seeking to any "
 "frame..."
 msgstr ""
+"理想情况下，各台计算机应有共享文件夹（NFS 或类似方案）。Ardour 的导入（音频提取）和导出（混流）功能依赖于对视频文件的访问权限。此外，Ardour 的视频导入会将文件转码为适合可靠定位任意帧的代理格式……"

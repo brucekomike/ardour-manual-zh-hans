@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:1
 msgid "Cue Markers"
-msgstr ""
+msgstr "乐段标记"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:2
 #, python-brace-format
@@ -32,11 +31,11 @@ msgid ""
 "a cue marker on the timeline to launch a cue of choice at a particular point"
 " in time. The workflow is explained in more details in the [Mixing Linear "
 "and Non-Linear Workflows](@@mixing-linear-nonlinear-workflows) section."
-msgstr ""
+msgstr "[乐段标记]{.dfn}可将线性与非线性音乐创作方式结合起来。用户先设置完整的乐段，然后在时间线上放置乐段标记，以便在特定时间点触发所选乐段。该工作流程在[混合线性与非线性工作流程](@@mixing-linear-nonlinear-workflows)一节中有更详细的说明。"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:9
 msgid "Cue markers are displayed in the Location Markers ruler."
-msgstr ""
+msgstr "乐段标记显示在位置标记标尺中。"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:11
 #, python-brace-format
@@ -44,20 +43,20 @@ msgid ""
 "![Cue Markers on the Location Markers "
 "ruler](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-"
 "markers-ruler-example.png){alt=\"Cue Markers Ruler\" style=\"width:75%;\"}"
-msgstr ""
+msgstr "![位置标记标尺上的乐段标记](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-markers-ruler-example.png){alt=\"Cue Markers Ruler\" style=\"width:75%;\"}"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:11
 msgid "Cue Markers on the Location Markersruler"
-msgstr ""
+msgstr "位置标记标尺上的乐段标记"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:15
 msgid "Adding Cue Markers"
-msgstr ""
+msgstr "添加乐段标记"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:16
 #, python-brace-format
 msgid "{#adding-cure-markers}"
-msgstr ""
+msgstr "{#adding-cure-markers}"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:18
 #, python-brace-format
@@ -65,7 +64,7 @@ msgid ""
 "To add a cue marker, right-click on the Location Markers ruler, then "
 "selecting [Add \\> Cue Marker]{.kbd .menu}, and then selecting a marker "
 "between A and P in the submenu."
-msgstr ""
+msgstr "要添加乐段标记，请右键单击位置标记标尺，选择 [Add \\> Cue Marker]{.kbd .menu}，然后在子菜单中选择 A 到 P 之间的标记。"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:22
 #, python-brace-format
@@ -74,20 +73,20 @@ msgid ""
 "marker](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-"
 "marker-ruler-right-click-menu.png){.hdimage alt=\"Right-click menu for the "
 "Cue Markers ruler\"}"
-msgstr ""
+msgstr "![创建乐段标记的右键菜单](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue-marker-ruler-right-click-menu.png){.hdimage alt=\"Right-click menu for the Cue Markers ruler\"}"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:22
 msgid "Right-click menu for creating a cuemarker"
-msgstr ""
+msgstr "创建乐段标记的右键菜单"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:26
 msgid "Moving Cue Markers"
-msgstr ""
+msgstr "移动乐段标记"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:27
 #, python-brace-format
 msgid "{#moving-cure-markers}"
-msgstr ""
+msgstr "{#moving-cure-markers}"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:29
 #: ../../../docs/source/working-with-markers/cue-markers.md:39
@@ -95,7 +94,7 @@ msgstr ""
 msgid ""
 "[Left]{.kbd .mouse}-clicking and dragging moves a single marker to a new "
 "location on the timeline."
-msgstr ""
+msgstr "[Left]{.kbd .mouse} 单击并拖动可将单个标记移至时间线上的新位置。"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:32
 #, python-brace-format
@@ -103,25 +102,25 @@ msgid ""
 "It is possible to move multiple markers by the same distance. [Left]{.kbd "
 ".mouse .mod1}-clicking each marker creates a selection of markers that can "
 "be dragged left or right together."
-msgstr ""
+msgstr "也可以将多个标记同时移动相同的距离。使用 [Left]{.kbd .mouse .mod1} 单击每个标记可创建标记选区，随后可将其一起向左或向右拖动。"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:36
 msgid "Single marker"
-msgstr ""
+msgstr "单个标记"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:37
 #, python-brace-format
 msgid "{#moving-single-marker}"
-msgstr ""
+msgstr "{#moving-single-marker}"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:42
 msgid "Multiple markers"
-msgstr ""
+msgstr "多个标记"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:43
 #, python-brace-format
 msgid "{#moving--multiple-markers}"
-msgstr ""
+msgstr "{#moving--multiple-markers}"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:45
 #, python-brace-format
@@ -131,11 +130,11 @@ msgid ""
 ".mod3}-clicking the first and last markers of a range of markers selects "
 "them, then dragging one to a new location will move all selected markers "
 "together."
-msgstr ""
+msgstr "也可以将多个标记同时移动相同的距离。使用 [Left]{.kbd .mouse .mod1} 逐个单击离散的标记，或使用 [Left]{.kbd .mouse .mod3} 单击一组标记中的首尾标记即可选中它们，随后拖动其中任意一个到新位置，所有选中的标记都会一起移动。"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:51
 msgid "Stopping All Cues"
-msgstr ""
+msgstr "停止所有乐段"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:53
 #, python-brace-format
@@ -143,16 +142,16 @@ msgid ""
 "Ardour has a special kind of a marker that immediately stops all playing "
 "cues. This marker ([Stop All Cues]{.kbd .menu}) can be added via the right-"
 "click menu on the Cue Markers ruler."
-msgstr ""
+msgstr "Ardour 提供了一种特殊标记，可立即停止所有正在播放的乐段。该标记（[Stop All Cues]{.kbd .menu}）可通过乐段标记标尺上的右键菜单添加。"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:57
 msgid "Removing Cue Markers"
-msgstr ""
+msgstr "移除乐段标记"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:58
 #, python-brace-format
 msgid "{#removing-cure-markers}"
-msgstr ""
+msgstr "{#removing-cure-markers}"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:60
 #, python-brace-format
@@ -160,7 +159,7 @@ msgid ""
 "Right-clicking on an existing cue marker opens the context menu with a "
 "number of options. Choosing [Remove]{.kbd .menu} will delete the cue marker "
 "of choice."
-msgstr ""
+msgstr "右键单击现有乐段标记会打开包含多个选项的上下文菜单。选择 [Remove]{.kbd .menu} 将删除所选乐段标记。"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:64
 #, python-brace-format
@@ -169,50 +168,50 @@ msgid ""
 "right-click on the Cue Markers ruler (any place except an existing marker) "
 "and choose [Clear All Cues]{.kbd .menu}. This will delete all cue markers in"
 " the session."
-msgstr ""
+msgstr "需要删除所有现有乐段标记时，最便捷的方法是在乐段标记标尺的空白处（非已有标记位置）右键单击并选择 [Clear All Cues]{.kbd .menu}。这将删除会话中的所有乐段标记。"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:69
 msgid "More Options"
-msgstr ""
+msgstr "更多选项"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:71
 msgid "The context menu for existing markers provides several more options:"
-msgstr ""
+msgstr "现有标记的上下文菜单还提供以下选项："
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:73
 msgid "Set Cue:"
-msgstr ""
+msgstr "设置乐段："
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:73
 msgid ""
 "Picking a cue from the list here will replace the selected marker with a "
 "marker for a different cue."
-msgstr ""
+msgstr "从此列表中选择一个乐段，可将所选标记替换为另一个乐段的标记。"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:73
 msgid "Locate to Here"
-msgstr ""
+msgstr "定位到此处"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:73
 msgid "This will move the playhead to the cue marker\\'s position."
-msgstr ""
+msgstr "将播放头移动至该乐段标记的位置。"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:73
 msgid "Play from Here"
-msgstr ""
+msgstr "从此处播放"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:73
 msgid ""
 "This will move the playhead to the cue marker\\'s position and start "
 "playback."
-msgstr ""
+msgstr "将播放头移动至该乐段标记的位置并开始播放。"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:73
 msgid "Move Mark to Playhead"
-msgstr ""
+msgstr "将标记移动至播放头"
 
 #: ../../../docs/source/working-with-markers/cue-markers.md:73
 msgid ""
 "This will move the selected cue marker to the current position of the "
 "Playhead."
-msgstr ""
+msgstr "将所选乐段标记移动至当前播放头位置。"

@@ -22,18 +22,18 @@ msgstr ""
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-coloring.md:1
 msgid "Track Color"
-msgstr ""
+msgstr "音轨颜色"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-coloring.md:2
 msgid ""
 "New tracks in Ardour are assigned a random color from a pastel color "
 "palette, so they should never end up being particularly bright or "
 "particularly dark."
-msgstr ""
+msgstr "Ardour 会从柔和的配色板中为新建音轨随机分配一种颜色，以避免颜色过于刺眼或过于暗沉。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-coloring.md:6
 msgid "Changing the color of specific tracks"
-msgstr ""
+msgstr "修改特定音轨的颜色"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-coloring.md:8
 #, python-brace-format
@@ -43,17 +43,18 @@ msgid ""
 "the context menu, selecting [Color]{.kbd .menu} and picking a hue in the "
 "color dialog. Every selected track will be re-colored."
 msgstr ""
+"要修改音轨的颜色，先选中目标音轨，在其中一条音轨的音轨头上 [right]{.kbd .mouse} 单击，从上下文菜单中选择 [Color]{.kbd .menu}，然后在颜色对话框中挑选色调。所有选中的音轨都会随之变色。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-coloring.md:13
 #, python-brace-format
 msgid ""
 "If only one track is changed, [right]{.kbd .mouse} clicking on that "
 "track\\'s header will be enough to select it, saving the extra mouse click."
-msgstr ""
+msgstr "如果只修改单条音轨，直接在该音轨头上 [right]{.kbd .mouse} 单击即可同时选中它，省去一次额外点击。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-coloring.md:17
 msgid "Changing the color of all tracks in a group"
-msgstr ""
+msgstr "修改编组内所有音轨的颜色"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-coloring.md:19
 #, python-brace-format
@@ -63,6 +64,7 @@ msgid ""
 "the group. With this enabled, any color change will be propagated to all "
 "group members."
 msgstr ""
+"属于同一[音轨/总线编组](@@the-track-and-bus-group-list)的音轨可以通过启用编组的 [Color]{.kbd .option} 选项来共享同一颜色。启用后，任何颜色更改都会同步传播到编组中的所有成员。"
 
 #: ../../../docs/source/working-with-tracks/controlling-track-appearance/track-coloring.md:24
 #, python-brace-format
@@ -71,3 +73,4 @@ msgid ""
 "group tab in the Mixer, selecting [Edit Group...]{.kbd .menu} and then "
 "clicking on the Color selector in the displayed dialog."
 msgstr ""
+"也可以在混音器中右键单击编组选项卡，选择 [Edit Group...]{.kbd .menu}，然后在弹出的对话框中点击颜色选择器来显式修改编组颜色。"

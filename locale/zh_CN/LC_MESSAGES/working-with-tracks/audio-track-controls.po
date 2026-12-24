@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:1
 msgid "Audio Track Controls"
-msgstr ""
+msgstr "音频音轨控件"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:2
 #, python-brace-format
@@ -31,21 +31,22 @@ msgid ""
 "section](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/typical-"
 "audio-track-controls.png){alt=\"audio track controls\"}"
 msgstr ""
+"![音频音轨头区域](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/typical-audio-track-controls.png){alt=\"audio track controls\"}"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:2
 msgid "An audio track headersection"
-msgstr ""
+msgstr "音频音轨头区域"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:5
 #, python-brace-format
 msgid ""
 "Each track shows a [header section]{.dfn}, for settings relevant to this "
 "track only."
-msgstr ""
+msgstr "每条音轨都显示一个[音轨头区域]{.dfn}，用于调整仅针对该音轨的设置。"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:8
 msgid "Changing the height of the track can be done either:"
-msgstr ""
+msgstr "可以通过以下任一方式调整音轨高度："
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:10
 #, python-brace-format
@@ -53,67 +54,68 @@ msgid ""
 "By using the [Track \\> Height]{.kbd .menu} menu. The [Fit selection "
 "(Vertical)]{.kbd .menu} (default: [F]{.kbd}) is particularly useful."
 msgstr ""
+"使用 [Track \\> Height]{.kbd .menu} 菜单。其中的 [Fit selection (Vertical)]{.kbd .menu}（默认：[F]{.kbd}）尤为实用。"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:12
 msgid ""
 "By double-clicking an empty space in the track header, to toggle the "
 "track\\'s height between the *Normal* and *Largest* track heights from this "
 "menu."
-msgstr ""
+msgstr "双击音轨头的空白处，在菜单预设的 *Normal* 和 *Largest* 高度之间切换。"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:15
 #, python-brace-format
 msgid ""
 "Or by grabbing the bottom of the track header with a [ left]{.kbd .mouse} "
 "click and drag."
-msgstr ""
+msgstr "或者用 [ left]{.kbd .mouse} 按住音轨头底部边缘并拖动。"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:18
 msgid ""
 "At the top-left of the controls is the name of the track, which can be "
 "edited by double-clicking on it. The new name must be unique within the "
 "session."
-msgstr ""
+msgstr "控件左上角是音轨名称，双击即可编辑。新名称在会话内必须唯一。"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:22
 msgid ""
 "Underneath the name is the track\\'s main level fader. Changing it will "
 "affect the whole track :"
-msgstr ""
+msgstr "名称下方是音轨的主电平推子，调整它会影响整条音轨："
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:25
 #, python-brace-format
 msgid ""
 "[dragging]{.kbd .mouse} will change the fader\\'s value as per the mouse\\'s"
 " position"
-msgstr ""
+msgstr "[拖动]{.kbd .mouse} 会随鼠标位置改变推子值"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:27
 #, python-brace-format
 msgid "[clicking]{.kbd .mod1 .mouse} will set the fader to −∞"
-msgstr ""
+msgstr "[单击]{.kbd .mod1 .mouse} 会将推子设为 −∞"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:28
 #, python-brace-format
 msgid ""
 "[clicking]{.kbd .mod3 .mouse} will reset the fader to its original 0dB "
 "position."
-msgstr ""
+msgstr "[单击]{.kbd .mod3 .mouse} 会将推子重置为默认的 0 dB 位置。"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:31
 msgid ""
 "On the right-hand side of the headers are level meters for the outputs of "
 "the track (1 level per output)."
-msgstr ""
+msgstr "音轨头右侧是该音轨各输出的电平表（每个输出一条电平表）。"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:34
 msgid "The control buttons are:"
-msgstr ""
+msgstr "控制按钮包括："
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:36
 #, python-brace-format
 msgid "[●]{.kbd style=\"color:red;\"} (Record)"
-msgstr ""
+msgstr "[●]{.kbd style=\"color:red;\"}（录音）"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:36
 #, python-brace-format
@@ -124,23 +126,24 @@ msgid ""
 "clicking will allow to en/disable Rec-safe, protecting the track against "
 "accidental recording."
 msgstr ""
+"带粉色圆点的按钮用于将音轨预备录音。预备录音后，整个按钮变为粉色；一旦走带开始走动且音轨进入录音状态，按钮会变为鲜红色。[Right]{.kbd .mouse} 单击可启用/禁用录音安全保护（Rec-safe），防止误录音。"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:36
 #, python-brace-format
 msgid "[M]{.kbd} (Mute)"
-msgstr ""
+msgstr "[M]{.kbd}（静音）"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:36
 #, python-brace-format
 msgid ""
 "Mutes the track. [Right]{.kbd .mouse} clicking displays a menu which "
 "dictates what particular parts of the track should be muted."
-msgstr ""
+msgstr "将音轨静音。[Right]{.kbd .mouse} 单击会显示菜单，用于指定音轨中哪些特定部分被静音。"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:36
 #, python-brace-format
 msgid "[S]{.kbd} (Solo)"
-msgstr ""
+msgstr "[S]{.kbd}（独奏）"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:36
 #, python-brace-format
@@ -149,36 +152,37 @@ msgid ""
 " the section [Muting and Soloing](@@muting-and-soloing). [Right]{.kbd "
 ".mouse} clicking will allow to en/disable Solo isolate and Solo safe."
 msgstr ""
+"将音轨独奏。独奏系统的具体行为详见[静音与独奏](@@muting-and-soloing)一节。[Right]{.kbd .mouse} 单击可启用/禁用独奏隔离（Solo isolate）和独奏安全（Solo safe）。"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:40
 #, python-brace-format
 msgid "[P]{.kbd} (Playlist)"
-msgstr ""
+msgstr "[P]{.kbd}（播放列表）"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:40
 msgid ""
 "Opens a playlist menu when clicked. The menu offers various operations "
 "related to the track\\'s [playlist](@@playlists)."
-msgstr ""
+msgstr "单击后打开播放列表菜单，提供与该音轨[播放列表](@@playlists)相关的各种操作。"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:41
 #, python-brace-format
 msgid "[A]{.kbd} (Automation)"
-msgstr ""
+msgstr "[A]{.kbd}（自动化）"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:41
 msgid ""
 "Opens the automation menu for the track. For details see "
 "[Automation](@@automation)."
-msgstr ""
+msgstr "打开该音轨的自动化菜单。详情参阅[自动化](@@automation)。"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:42
 #, python-brace-format
 msgid "[G]{.kbd} (Group)"
-msgstr ""
+msgstr "[G]{.kbd}（编组）"
 
 #: ../../../docs/source/working-with-tracks/audio-track-controls.md:42
 msgid ""
 "Allows to assign the track to an existing or a new group. For details see "
 "[Track and bus groups](@@track-and-bus-groups)."
-msgstr ""
+msgstr "允许将该音轨分配到现有编组或新建编组。详情参阅[音轨与总线编组](@@track-and-bus-groups)。"

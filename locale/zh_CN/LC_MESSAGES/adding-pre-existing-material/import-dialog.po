@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:1
 msgid "Import Dialog"
-msgstr ""
+msgstr "导入对话框"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:8
 #, python-brace-format
@@ -32,6 +32,7 @@ msgid ""
 "from files stored on the system can be the basis for a new session, or a way"
 " to deepen and improve one that is already underway."
 msgstr ""
+"许多会话都需要使用[现有素材]{.dfn}，无论是音频还是 MIDI 数据。利用系统中存储的现有采样、循环和乐句，既可以作为新会话的基础，也可以用来丰富和完善正在进行的会话。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:13
 #, python-brace-format
@@ -42,172 +43,173 @@ msgid ""
 "right-clicking on the canvas of the [Editor]{.dfn} window and choosing "
 "[Insert Existing Media]{.kbd .menu}."
 msgstr ""
+"将音频和 MIDI 数据导入会话是通过 [Add Existing Media]{.dfn} 对话框完成的：可以通过 [ Session \\> Import]{.kbd .menu} 菜单打开；如果已经添加了音轨，也可以右键单击[编辑器]{.dfn}窗口的画布并选择 [Insert Existing Media]{.kbd .menu}。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:19
 msgid "The Soundfile Information Box"
-msgstr ""
+msgstr "声音文件信息框"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:21
 msgid "This box will display information about the currently selected file:"
-msgstr ""
+msgstr "该信息框会显示当前选中文件的相关信息："
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:23
 msgid "number of channels,"
-msgstr ""
+msgstr "声道数，"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:24
 msgid "sample rate,"
-msgstr ""
+msgstr "采样率，"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:25
 msgid "file format,"
-msgstr ""
+msgstr "文件格式，"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:26
 msgid "length,"
-msgstr ""
+msgstr "长度，"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:27
 msgid ""
 "embedded timestamp (applies to some professional formats such as Broadcast "
 "WAVE), and"
-msgstr ""
+msgstr "内嵌时间戳（适用于 Broadcast WAVE 等某些专业格式），以及"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:29
 msgid ""
 "[tags](@@searching-for-files-using-tags) (attached metadata to help "
 "categorize files in a library)."
-msgstr ""
+msgstr "[标签](@@searching-for-files-using-tags)（用于帮助对库中文件进行分类的附加元数据）。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:32
 msgid ""
 "If the sample rate differs from the current session rate, it is displayed in"
 " red, which indicates that the file must be resampled before importing."
-msgstr ""
+msgstr "如果文件采样率与当前会话采样率不同，会以红色显示，表示导入前必须进行重采样。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:36
 #, python-brace-format
 msgid ""
 "Resampling is controlled by the [Conversion quality]{.kbd .menu} option "
 "described below."
-msgstr ""
+msgstr "重采样质量由下文介绍的 [Conversion quality]{.kbd .menu} 选项控制。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:39
 msgid "Auditioner"
-msgstr ""
+msgstr "试听器"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:41
 msgid ""
 "Files can be auditioned before importing. The slider under the play and stop"
 " buttons allows to scrub around, a fader on the right side allows to control"
 " the playback volume."
-msgstr ""
+msgstr "文件在导入前可以先进行试听。播放和停止按钮下方的滑块可用于拖动定位，右侧的推子用于控制回放音量。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:45
 #, python-brace-format
 msgid ""
 "Auditioning MIDI files requires a MIDI instrument to be chosen in the [ "
 "Instrument]{.kbd .menu} dropdown list."
-msgstr ""
+msgstr "试听 MIDI 文件时，需要在 [ Instrument]{.kbd .menu} 下拉列表中选择一款 MIDI 乐器。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:48
 msgid "Importing options"
-msgstr ""
+msgstr "导入选项"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:50
 #, python-brace-format
 msgid ""
 "Through the [Add files...]{.kbd .menu} option, imported files can be "
 "inserted in the session:"
-msgstr ""
+msgstr "通过 [Add files...]{.kbd .menu} 选项，可将导入的文件以下列方式插入会话："
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:53
 msgid "as new tracks"
-msgstr ""
+msgstr "as new tracks（作为新音轨）"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:53
 msgid "automatically creates new tracks and import the files in it"
-msgstr ""
+msgstr "自动创建新音轨并将文件导入其中"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:53
 msgid "to region list"
-msgstr ""
+msgstr "to region list（添加到区域列表）"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:53
 msgid ""
 "adds the files to the [region list](@@the-region-list), from where then can "
 "be manually dragged into a track"
-msgstr ""
+msgstr "将文件添加到[区域列表](@@the-region-list)，之后可从那里手动拖入音轨"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:56
 msgid "as new tape tracks"
-msgstr ""
+msgstr "as new tape tracks（作为新磁带音轨）"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:56
 msgid "adds the files as [Tape tracks.](@@track-types)"
-msgstr ""
+msgstr "将文件作为[磁带音轨](@@track-types)添加"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:59
 #, python-brace-format
 msgid ""
 "The [Insert at]{.kbd .menu} option chooses where in time the file will be "
 "imported, amongst:"
-msgstr ""
+msgstr "[Insert at]{.kbd .menu} 选项用于选择文件导入到时间线上的位置，可选："
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:62
 #, python-brace-format
 msgid "the [file timestamp]{.dfn} (if available, zero by default)"
-msgstr ""
+msgstr "[文件时间戳]{.dfn}（如果可用，默认为零）"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:63
 #, python-brace-format
 msgid "at the [[edit point]{.dfn}](@@edit-point-control)"
-msgstr ""
+msgstr "[[编辑点]{.dfn}](@@edit-point-control)处"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:64
 #, python-brace-format
 msgid "at the [playhead]{.dfn}"
-msgstr ""
+msgstr "[播放头]{.dfn}处"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:65
 #, python-brace-format
 msgid "at the [session start]{.dfn}."
-msgstr ""
+msgstr "[会话起点]{.dfn}处。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:67
 #, python-brace-format
 msgid ""
 "The Channel [Mapping]{.kbd .menu} option is only available for multi-channel"
 " files (i.e. all but mono ones). It is either"
-msgstr ""
+msgstr "声道 [Mapping]{.kbd .menu}（映射）选项仅对多声道文件（即除单声道外的所有文件）可用，可选："
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:70
 msgid "one track/region per file"
-msgstr ""
+msgstr "one track/region per file（每个文件一条音轨/区域）"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:70
 msgid "Creates a multi channel track for each imported file"
-msgstr ""
+msgstr "为每个导入的文件创建一条多声道音轨"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:70
 msgid "one track/region per channel"
-msgstr ""
+msgstr "one track/region per channel（每个声道一条音轨/区域）"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:70
 msgid ""
 "Creates only mono channels, as many as there are channels in the imported "
 "files"
-msgstr ""
+msgstr "仅创建单声道音轨，数量与导入文件的声道数相同"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:70
 msgid "sequence files"
-msgstr ""
+msgstr "sequence files（顺序排列文件）"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:70
 msgid ""
 "If multiple files are imported, they can be sequenced into a single track in"
 " the order of selection"
-msgstr ""
+msgstr "如果导入多个文件，可按选择顺序将它们依次排入同一条音轨"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:76
 #, python-brace-format
@@ -215,43 +217,43 @@ msgid ""
 "The [Conversion quality]{.kbd .menu} drop-down controls the quality of the "
 "resampling process, if the sampling rate of the source file differs from the"
 " session rate."
-msgstr ""
+msgstr "当源文件的采样率与会话采样率不同时，[Conversion quality]{.kbd .menu} 下拉菜单用于控制重采样质量。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:80
 msgid ""
 "There are three MIDI-specific options as well. First off, you can set a "
 "track naming scheme:"
-msgstr ""
+msgstr "此外还有三个 MIDI 专用选项。首先，可以设置音轨命名方案："
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:83
 msgid "by track number"
-msgstr ""
+msgstr "by track number（按音轨编号）"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:83
 msgid ""
 "will automatically assign every track a name that consists of the imported "
 "file name and a track number"
-msgstr ""
+msgstr "自动为每条音轨分配由导入文件名和音轨编号组成的名称"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:83
 msgid "by track name"
-msgstr ""
+msgstr "by track name（按音轨名称）"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:83
 msgid ""
 "will automatically assign every track a name that consists of the imported "
 "track\\'s name and number"
-msgstr ""
+msgstr "自动为每条音轨分配由导入音轨名称和编号组成的名称"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:83
 msgid "by instrument name"
-msgstr ""
+msgstr "by instrument name（按乐器名称）"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:83
 msgid ""
 "will automatically assign every track a name that consists of the imported "
 "instrument\\'s name and a track number"
-msgstr ""
+msgstr "自动为每条音轨分配由导入乐器名称和音轨编号组成的名称"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:89
 #, python-brace-format
@@ -260,6 +262,7 @@ msgid ""
 "Tempo Map]{.kbd .menu} option appears when a MIDI file is selected in the "
 "file selection dialog."
 msgstr ""
+"还可以选择从 MIDI 文件导入速度映射。在文件选择对话框中选中 MIDI 文件后，会出现 [Use MIDI Tempo Map]{.kbd .menu} 选项。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:93
 #, python-brace-format
@@ -270,6 +273,7 @@ msgid ""
 "lyrics is available in the file, it was also be imported as region markers "
 "(that can be later promoted to location markers)."
 msgstr ""
+"最后一个 MIDI 专用选项是 [Import MIDI Markers]{.kbd .menu}。如果 MIDI 文件中包含标记，它们会被渲染在画布上 MIDI 剪辑的正上方。目前尚不支持编辑 MIDI 标记。如果文件中包含 MIDI 歌词，也会作为区域标记导入（稍后可提升为位置标记）。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:106
 #, python-brace-format
@@ -278,27 +282,28 @@ msgid ""
 "session with the [Copy files to session]{.kbd .option} checkbox. Please read"
 " [Copying versus Linking](@@copying-versus-linking) for details."
 msgstr ""
+"最后也是最重要的一点：可以通过 [Copy files to session]{.kbd .option} 复选框选择将文件链接还是复制到会话中。详见[复制与链接](@@copying-versus-linking)。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:110
 msgid "Importing from FreeSound.org"
-msgstr ""
+msgstr "从 FreeSound.org 导入"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:112
 msgid ""
 "Ardour can import sounds from the public library at FreeSound.org. This "
 "feature requires an account with the online service."
-msgstr ""
+msgstr "Ardour 可以从 FreeSound.org 的公共声音库导入音频。此功能需要该在线服务的账号。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:115
 msgid ""
 "Sound clips on FreeSound.org typically have metadata in form of tags that "
 "give a general idea what sound is recorded in a clip. Ardour will use that "
 "metadata to find sound clips that match your request."
-msgstr ""
+msgstr "FreeSound.org 上的声音剪辑通常带有标签形式的元数据，概括剪辑中录制的声音内容。Ardour 会利用这些元数据查找符合你要求的声音剪辑。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:126
 msgid "There are two more options for the search:"
-msgstr ""
+msgstr "搜索还有另外两个选项："
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:128
 #, python-brace-format
@@ -306,14 +311,14 @@ msgid ""
 "[Sort]{.dfn}: allows sorting all sound clips that match your request in a "
 "particular order. Changing the type of sorting requires running the search "
 "again."
-msgstr ""
+msgstr "[Sort]{.dfn}：允许按特定顺序排列所有匹配的声音剪辑。更改排序方式后需要重新运行搜索。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:131
 #, python-brace-format
 msgid ""
 "[License]{.dfn}: allows limiting your search by choosing a particular "
 "license depending on how you license your own work."
-msgstr ""
+msgstr "[License]{.dfn}：允许根据你自己的作品授权方式，选择特定许可证来筛选搜索结果。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:134
 #, python-brace-format
@@ -321,30 +326,30 @@ msgid ""
 "Ardour will list all sounds clips that match your request right in the "
 "window. If there are a lot of option, click the [More]{.kbd .button} button "
 "to load the next page with results."
-msgstr ""
+msgstr "Ardour 会在窗口内直接列出所有匹配的声音剪辑。如果结果很多，点击 [More]{.kbd .button} 按钮可载入下一页结果。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:138
 msgid ""
 "When you click on any sound clip in the list for the first time, a "
 "FreeSound.org login page will open in your preferred web browser."
-msgstr ""
+msgstr "首次单击列表中的任意声音剪辑时，首选 Web 浏览器会打开 FreeSound.org 登录页面。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:147
 msgid "You will then be asked to grant access to Ardour."
-msgstr ""
+msgstr "随后会要求你授予 Ardour 访问权限。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:155
 msgid ""
 "Once you do that, FreeSound.org will generate authorization code that you "
 "need to select and copy to the clipboard."
-msgstr ""
+msgstr "完成授权后，FreeSound.org 会生成一段授权码，你需要选中并将其复制到剪贴板。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:164
 #, python-brace-format
 msgid ""
 "Finally, insert the code into the entry box here and click [OK]{.kbd "
 ".button}."
-msgstr ""
+msgstr "最后，将该授权码粘贴到此处的输入框中，并点击 [OK]{.kbd .button}。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:173
 #, python-brace-format
@@ -353,16 +358,17 @@ msgid ""
 "for temporary files that you can select in the [Preferences]{.kbd .window} "
 "dialog on the [General]{.kbd .windows} page."
 msgstr ""
+"此后，Ardour 即可将剪辑下载到临时文件夹中供预览，临时文件夹可在 [Preferences]{.kbd .window} 对话框的 [General]{.kbd .windows} 页面中选择。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:177
 msgid ""
 "You can preview and insert clips from FreeSound.org like any other sound "
 "files."
-msgstr ""
+msgstr "你可以像操作其他声音文件一样预览和插入来自 FreeSound.org 的剪辑。"
 
 #: ../../../docs/source/adding-pre-existing-material/import-dialog.md:180
 msgid ""
 "Please note that authorization code only works as long as Ardour is running."
 " The next time you start Ardour, you will need to authorize it again. This "
 "is implementation specifics of FreeSound.org."
-msgstr ""
+msgstr "请注意，授权码仅在本次 Ardour 运行期间有效。下次启动 Ardour 时，需要重新授权。这是 FreeSound.org 的实现特性。"

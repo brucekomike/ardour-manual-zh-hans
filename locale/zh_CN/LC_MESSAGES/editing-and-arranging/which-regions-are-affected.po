@@ -22,14 +22,14 @@ msgstr ""
 
 #: ../../../docs/source/editing-and-arranging/which-regions-are-affected.md:1
 msgid "Which Regions Are Affected?"
-msgstr ""
+msgstr "哪些区域会受到影响？"
 
 #: ../../../docs/source/editing-and-arranging/which-regions-are-affected.md:2
 msgid ""
 "This section explains the rules used to decide which regions are affected by"
 " editing operations. They don\\'t really have to be understood---hopefully "
 "things will Just Work---but it may be useful eventually."
-msgstr ""
+msgstr "本节说明用于决定编辑操作作用于哪些区域的规则。你不必刻意去背诵这些规则——理想情况下一切都会符合直觉——但在需要时它们可能会有所帮助。"
 
 #: ../../../docs/source/editing-and-arranging/which-regions-are-affected.md:7
 #, python-brace-format
@@ -39,6 +39,7 @@ msgid ""
 "also be considered to be a range of sorts), [Separate]{.kbd .menu} is a good"
 " example of this."
 msgstr ""
+"Ardour 中的编辑操作要么作用于单个时间点（最典型的例子是 [Split]{.kbd .menu}），要么作用于两个时间点（也可视为某种范围，例如 [Separate]{.kbd .menu}）。"
 
 #: ../../../docs/source/editing-and-arranging/which-regions-are-affected.md:12
 msgid ""
@@ -46,33 +47,33 @@ msgid ""
 "regions are selected, the region that the mouse is in will be used instead. "
 "Single-point operations will generally pick a set of regions to use based on"
 " the following rules:"
-msgstr ""
+msgstr "大多数操作会作用于当前选中的区域；但如果未选中任何区域，则会改用鼠标所在的区域。单点操作通常按以下规则选取要作用的区域："
 
 #: ../../../docs/source/editing-and-arranging/which-regions-are-affected.md:17
 #, python-brace-format
 msgid "If the [Edit Point](@@edit-point-control) is [mouse]{.kbd .menu}, then"
-msgstr ""
+msgstr "如果[编辑点](@@edit-point-control)是 [mouse]{.kbd .menu}："
 
 #: ../../../docs/source/editing-and-arranging/which-regions-are-affected.md:18
 msgid ""
 "if the mouse is over a selected region, or no region, use all selected "
 "regions, or"
-msgstr ""
+msgstr "若鼠标位于某个已选中区域上方或不在任何区域上方，则作用于所有已选中区域；"
 
 #: ../../../docs/source/editing-and-arranging/which-regions-are-affected.md:20
 msgid "if the mouse is over an unselected region, use just that region."
-msgstr ""
+msgstr "若鼠标位于某个未选中区域上方，则仅作用于该区域。"
 
 #: ../../../docs/source/editing-and-arranging/which-regions-are-affected.md:21
 msgid "For all other Edit Points"
-msgstr ""
+msgstr "对于所有其他编辑点："
 
 #: ../../../docs/source/editing-and-arranging/which-regions-are-affected.md:22
 msgid ""
 "use the selected regions *and* those that are both under the edit position "
 "*and* on a selected track, or on a track which is in the same active edit-"
 "enabled route group as a selected region."
-msgstr ""
+msgstr "作用于已选中的区域*以及*满足以下条件的区域：既位于编辑位置下方，又位于已选中音轨上（或与已选中区域处于同一已启用编辑功能的活动路由编组中的音轨上）。"
 
 #: ../../../docs/source/editing-and-arranging/which-regions-are-affected.md:26
 #, python-brace-format
@@ -82,3 +83,4 @@ msgid ""
 " edit points ([Playhead]{.kbd .menu},[Marker]{.kbd .menu}) indicate a time "
 "only."
 msgstr ""
+"采取这两套不同规则的原因在于：鼠标编辑点比较特殊，其位置同时指示了时间和音轨；而其他编辑点（[Playhead]{.kbd .menu}、[Marker]{.kbd .menu}）仅指示时间。"

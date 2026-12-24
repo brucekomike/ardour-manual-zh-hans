@@ -22,95 +22,95 @@ msgstr ""
 
 #: ../../../docs/source/using-key-bindings.md:1
 msgid "Using Key Bindings"
-msgstr ""
+msgstr "使用按键绑定"
 
 #: ../../../docs/source/using-key-bindings.md:2
 msgid ""
 "Ardour has many available commands for playback control that can be bound to"
 " keys. Many of them have [default bindings](@@keyboard-shortcuts), Some of "
 "the most used are found below."
-msgstr ""
+msgstr "Ardour 提供了许多可绑定到按键的播放控制命令，其中许多都设有[默认绑定](@@keyboard-shortcuts)。下方列出了一些最常用的快捷键。"
 
 #: ../../../docs/source/using-key-bindings.md:6
 msgid ""
 "Those keybindings are shown in the corresponding menus. Memorizing at least "
 "the most frequently used can be a great time saver."
-msgstr ""
+msgstr "这些按键绑定也会显示在对应的菜单中。记住至少最常用的几个可以大大节省时间。"
 
 #: ../../../docs/source/using-key-bindings.md:9
 #, python-brace-format
 msgid "[Space]{.kbd}"
-msgstr ""
+msgstr "[Space]{.kbd}"
 
 #: ../../../docs/source/using-key-bindings.md:9
 msgid "switch between playback and stop."
-msgstr ""
+msgstr "在播放和停止之间切换。"
 
 #: ../../../docs/source/using-key-bindings.md:9
 #, python-brace-format
 msgid "[Home]{.kbd}"
-msgstr ""
+msgstr "[Home]{.kbd}"
 
 #: ../../../docs/source/using-key-bindings.md:9
 msgid "Move playhead to session start marker"
-msgstr ""
+msgstr "将播放头移至会话起点标记"
 
 #: ../../../docs/source/using-key-bindings.md:9
 #, python-brace-format
 msgid "[End]{.kbd}"
-msgstr ""
+msgstr "[End]{.kbd}"
 
 #: ../../../docs/source/using-key-bindings.md:9
 msgid "Move playhead to session end marker"
-msgstr ""
+msgstr "将播放头移至会话终点标记"
 
 #: ../../../docs/source/using-key-bindings.md:9
 #, python-brace-format
 msgid "[→]{.kbd}"
-msgstr ""
+msgstr "[→]{.kbd}"
 
 #: ../../../docs/source/using-key-bindings.md:9
 msgid "Playhead to Next Grid"
-msgstr ""
+msgstr "播放头移至下一网格线"
 
 #: ../../../docs/source/using-key-bindings.md:9
 #, python-brace-format
 msgid "[←]{.kbd}"
-msgstr ""
+msgstr "[←]{.kbd}"
 
 #: ../../../docs/source/using-key-bindings.md:9
 msgid "Playhead to Previous Grid"
-msgstr ""
+msgstr "播放头移至上一网格线"
 
 #: ../../../docs/source/using-key-bindings.md:9
 #, python-brace-format
 msgid "[0]{.kbd}"
-msgstr ""
+msgstr "[0]{.kbd}"
 
 #: ../../../docs/source/using-key-bindings.md:9
 msgid "Move playhead to start of the timeline"
-msgstr ""
+msgstr "将播放头移至时间线起点"
 
 #: ../../../docs/source/using-key-bindings.md:9
 #, python-brace-format
 msgid "[space]{.kbd .mod3}"
-msgstr ""
+msgstr "[space]{.kbd .mod3}"
 
 #: ../../../docs/source/using-key-bindings.md:9
 msgid "Start recording"
-msgstr ""
+msgstr "开始录音"
 
 #: ../../../docs/source/using-key-bindings.md:9
 #, python-brace-format
 msgid "[space]{.kbd .mod1}"
-msgstr ""
+msgstr "[space]{.kbd .mod1}"
 
 #: ../../../docs/source/using-key-bindings.md:9
 msgid "Stop and forget capture"
-msgstr ""
+msgstr "停止并丢弃录音"
 
 #: ../../../docs/source/using-key-bindings.md:20
 msgid ""
 "An exhaustive list of the default keyboard bindings can be found in the "
 "[Appendix](@@default-shortcuts)."
-msgstr ""
+msgstr "完整的默认按键绑定列表见[附录](@@default-shortcuts)。"

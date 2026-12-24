@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:1
 msgid "The Right Computer System for Digital Audio"
-msgstr ""
+msgstr "适用于数字音频的合适计算机系统"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:2
 msgid ""
@@ -35,6 +35,7 @@ msgid ""
 "microphones and/or electrical instruments; it will have a disk with a huge "
 "amount of space for storing audio files."
 msgstr ""
+"很多人觉得随便买一台计算机，装点软件就能开始录音和创作音乐。这个想法未必错，但它忽略了一些重要细节。如今（自 2012 年底左右起）能买到的任何计算机，都足以录制和处理大量音频数据；它配有可接收麦克风和/或电声乐器输入的内置音频接口，也配有容量充裕的磁盘用于存储音频文件。"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:11
 #, python-brace-format
@@ -48,6 +49,7 @@ msgid ""
 "because it is **absolutely not** the case that *any* computer can do it "
 "well."
 msgstr ""
+"然而，在录制、编辑和混音时，通常希望从声音产生到能够听到之间的[延迟]{.dfn}尽可能低。当音频信号流经计算机时，这意味着计算机必须能尽快接收信号、完成处理并重新输出。正因如此，使用*什么样的*计算机系统变得非常重要——**绝不是***随便哪台*计算机都能胜任。"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:20
 msgid ""
@@ -56,6 +58,7 @@ msgid ""
 "which the delay does not matter at all (for example, not sending the output "
 "from the computer to speakers)."
 msgstr ""
+"将音频路由经过计算机总会带来一定延迟，但如果延迟很小，通常根本不会被察觉。也存在一些工作方式使得延迟完全无关紧要（例如，不将计算机的输出发送到扬声器）。"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:25
 msgid ""
@@ -67,37 +70,38 @@ msgid ""
 "to reduce the latency on a computer that cannot physically do it will cause "
 "clicks and glitches in the audio, which is clearly undesirable."
 msgstr ""
+"数字音频工作通常需要的延迟在 1--5 ms 范围内。作为对比，如果人坐在距离扬声器 1 m（3 ft）处，声音传到耳朵大约需要 3 ms。任何现代计算机都能将延迟控制在 100 ms 以内；大多数能控制在 50 ms 以下；许多甚至不费力气就能降到 10 ms。如果在硬件能力不允许的计算机上强行降低延迟，会导致音频中出现咔嗒声和爆音，这显然是不可取的。"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:34
 msgid "Hardware-related Considerations"
-msgstr ""
+msgstr "硬件相关考量"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 msgid "Video interface"
-msgstr ""
+msgstr "显卡接口"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 msgid ""
 "Poorly engineered video interfaces (and/or their device drivers) can "
 "\\\"steal\\\" computer resources for a long time, preventing the audio "
 "interface from keeping up with the flow of data."
-msgstr ""
+msgstr "设计不佳的显卡接口（和/或其驱动程序）可能会长时间“抢占”计算机资源，导致音频接口无法跟上数据流。"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 msgid "Wireless interface"
-msgstr ""
+msgstr "无线网卡"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 msgid ""
 "Poorly engineered wireless networking interfaces (and/or their device "
 "drivers) can also block the audio interface from keeping up with the flow of"
 " data."
-msgstr ""
+msgstr "设计不佳的无线网络接口（和/或其驱动程序）同样可能阻塞音频接口，使其无法跟上数据流。"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 #, python-brace-format
 msgid "[USB]{.abbr title=\"Universal Serial Bus\"} ports"
-msgstr ""
+msgstr "[USB]{.abbr title=\"Universal Serial Bus\"} 端口"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 msgid ""
@@ -107,10 +111,11 @@ msgid ""
 "will work, but using different USB port results in much worse performance. "
 "This has been seen even on Apple systems."
 msgstr ""
+"使用通过 USB 连接的音频接口时（有时即使不使用也是如此），系统 USB 端口的具体配置可能带来很大差异。许多情况下，把接口插在某个端口上能正常工作，换到另一个 USB 端口性能却差很多。这种情况甚至在 Apple 系统上也出现过。"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 msgid "Internal USB Hubs"
-msgstr ""
+msgstr "内部 USB 集线器"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 msgid ""
@@ -121,11 +126,12 @@ msgid ""
 "models of audio interfaces. It is very difficult to discover whether this is"
 " true or not, without simply trying it out."
 msgstr ""
+"理想情况下，所有 USB 端口都应直接连接到计算机内部的主总线。有些笔记本电脑（以及可能的部分台式机）在端口与系统总线之间内置了 USB 集线器，这可能会给各种外部 USB 设备（包括某些型号的音频接口）带来问题。不亲自测试的话，很难判断系统是否存在这种情况。"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 #, python-brace-format
 msgid "[CPU]{.abbr title=\"Central Processing Unit\"} speed control"
-msgstr ""
+msgstr "[CPU]{.abbr title=\"Central Processing Unit\"} 调速控制"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 msgid ""
@@ -134,10 +140,11 @@ msgid ""
 "processor speed in order to save power---for low latency audio, this should "
 "be totally disabled, either in the BIOS or at the OS level."
 msgstr ""
+"低延迟处理音频要求处理器始终以最高速度运行。许多便携式系统会为了省电而动态调整处理器速度——对于低延迟音频工作，应在 BIOS 或操作系统层面完全禁用该功能。"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 msgid "Excessive Interrupt Sharing"
-msgstr ""
+msgstr "过度中断共享"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 msgid ""
@@ -149,11 +156,12 @@ msgid ""
 "possible at the BIOS level to reassign interrupts to work around the "
 "problem."
 msgstr ""
+"如果计算机强行让音频接口与过多（或不合适的）其他设备共享一条中断线（本质上是通知 CPU 某事需要处理的机制），也可能导致音频接口无法跟上数据流。在笔记本电脑上通常无法解决这一问题；在许多台式机上，可以在 BIOS 层面重新分配中断以规避该问题。"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 #, python-brace-format
 msgid "[SMI]{.abbr title=\"System Management Interrupt\"}s"
-msgstr ""
+msgstr "[SMI]{.abbr title=\"System Management Interrupt\"} 中断"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 msgid ""
@@ -163,10 +171,11 @@ msgid ""
 " never sends SMIs at all---this is also a requirement for realtime stock "
 "trading systems, which have similar issues with latency."
 msgstr ""
+"SMI 是主板发出的中断，用于向计算机报告各种硬件状态。它无法安全禁用，且处理耗时可能较长。最好选用完全不发出 SMI 的主板——实时股票交易系统也有同样要求，因为它面临类似的延迟问题。"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 msgid "Hyperthreading"
-msgstr ""
+msgstr "超线程"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 msgid ""
@@ -176,10 +185,11 @@ msgid ""
 "cannot. A processor that uses hyperthreading will be less stable in very low"
 " latency situations than one without."
 msgstr ""
+"随着真正的多核 CPU 成为主流，这项技术已不再像以前那样常见，但它依然存在，且通常不利于实时性能。有时可以在 BIOS 中禁用超线程，有时则不行。在极低延迟场景下，启用超线程的处理器通常不如未启用的处理器稳定。"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 msgid "Excessive vibration"
-msgstr ""
+msgstr "过度振动"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:36
 msgid ""
@@ -196,6 +206,7 @@ msgid ""
 "of merely shouting at your drives. This is likely not an issue with "
 "contemporary SSD drives, which have no spinning/head mechanisms."
 msgstr ""
+"这不会直接影响音频接口的数据流，但会导致机械硬盘的数据读写速度变得*慢得多*。如果计算机要在音量很大的现场扩声环境（尤其是低频音量很大时）中使用，请确保放置位置避免磁盘受到明显振动。振动会使磁盘读写磁头发生物理偏移，引发读取错误并迫使磁盘重试。反复重试会大幅降低磁盘读取速率，务必避免。如果你觉得难以置信，可以看看[这段视频](https://www.youtube.com/watch?v=tDacjrSCeq4)，它展示了仅仅对着硬盘大喊造成的影响。对于没有旋转盘片和磁头结构的现代 SSD 固态硬盘，通常不存在此问题。"
 
 #: ../../../docs/source/setting-up-your-system/the-right-computer-system-for-digital-audio.md:48
 msgid ""
@@ -205,3 +216,4 @@ msgid ""
 "Windows-centric, but the explanations apply to all types of computers and "
 "operating systems."
 msgstr ""
+"Richard Ames 制作了一段较长（28 分钟）的[视频](https://www.youtube.com/watch?v=GUsLLEkswzE)，如果你想更深入地了解这些问题，它非常有帮助。内容略偏重 Windows，但其中的解释适用于所有类型的计算机和操作系统。"

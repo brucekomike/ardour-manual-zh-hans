@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:1
 msgid "Basics"
-msgstr ""
+msgstr "基础"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:2
 #, python-brace-format
@@ -32,6 +32,8 @@ msgid ""
 "relating to playback (such as play or stop), performance (such as volume, "
 "play, stop), and almost any other function (such as Edit, or Undo)."
 msgstr ""
+"[[OSC]{.dfn}]{.abbr title=\"Open Sound Control\"} 允许合成器和其他设备与 Ardour 通信。OSC 设备"
+"可以发送与播放（如播放或停止）、演奏（如音量、播放、停止）以及几乎所有其他功能（如编辑或撤销）相关的命令。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:8
 msgid ""
@@ -40,50 +42,52 @@ msgid ""
 "controller is now able to tell Ardour what kind of feedback it can work with"
 " (including bank size) and the gain controls have new math calculations."
 msgstr ""
+"*注意：* 自 Ardour 4.7 起，OSC 控制机制发生了重大变化：路径结构完全重做，引入了切库（Banking），控制器现在可以告知 Ardou"
+"r 其支持的反馈类型（包括库大小），增益控制也采用了新的计算方式。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:14
 msgid "[Control Surface Set](#osc_set-up)"
-msgstr ""
+msgstr "[控制面设置](#osc_set-up)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:15
 msgid "[Master or Global messages](#osc_global)"
-msgstr ""
+msgstr "[主控或全局消息](#osc_global)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:16
 msgid "[Transport Control](#osc_transport)"
-msgstr ""
+msgstr "[走带控制](#osc_transport)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:17
 msgid "[Recording control](#osc_recording)"
-msgstr ""
+msgstr "[录音控制](#osc_recording)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:18
 msgid "[Transport Information](#osc_information)"
-msgstr ""
+msgstr "[走带信息](#osc_information)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:19
 msgid "[Editing-related](#osc_editing)"
-msgstr ""
+msgstr "[编辑相关](#osc_editing)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:20
 msgid "[Master and Monitor strip control](#osc_Master-strip)"
-msgstr ""
+msgstr "[主总线与监听声道条控制](#osc_Master-strip)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:21
 msgid "[Track specific operations](#osc_strips)"
-msgstr ""
+msgstr "[音轨专用操作](#osc_strips)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:22
 msgid "[Selected Strip Operations](#osc_select)"
-msgstr ""
+msgstr "[所选声道条操作](#osc_select)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:23
 msgid "[Selected Plugin Operations](#osc_plugins)"
-msgstr ""
+msgstr "[所选插件操作](#osc_plugins)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:24
 msgid "[Menu actions](#osc_menu)"
-msgstr ""
+msgstr "[菜单动作](#osc_menu)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:26
 #, python-brace-format
@@ -95,10 +99,13 @@ msgid ""
 "change, particularly the \\\"Actions\\\" part below, since this relates to "
 "the GTK GUI for Ardour rather than the backend."
 msgstr ""
+"Ardour 可能是目前最适合通过 OSC 控制的音频应用之一，但与所有支持 OSC 的应用一样，不了解可发送哪些[消息]{.dfn}就难以充分发挥作用"
+"。本文档介绍 Ardour 支持的各类消息。具体内容可能会有变动，尤其是下文的\\\"动作（Actions）\\\"部分，因为它对应 Ardour 的 GTK "
+"GUI 而非后端。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:33
 msgid "Connecting to Ardour via OSC"
-msgstr ""
+msgstr "通过 OSC 连接 Ardour"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:35
 #, python-brace-format
@@ -108,11 +115,13 @@ msgid ""
 "listen on port `3819` by default. This port number can be changed by editing"
 " `$ARDOUR_CONFIG` and adding this line within the `<Config>` section:"
 msgstr ""
+"OSC 支持默认未启用，可在 [Edit \\> Preferences \\> Control Surfaces]{.kbd .menu} 中开启。启用后"
+"，Ardour 默认监听 `3819` 端口。可在 `$ARDOUR_CONFIG` 的 `<Config>` 节中添加以下行来修改端口号："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:41
 #, python-brace-format
 msgid "[\\<Option name=\\\"osc-port\\\" value=\\\"*Your choice here*\\\"/\\>]{.kbd .input}"
-msgstr ""
+msgstr "[\\<Option name=\\\"osc-port\\\" value=\\\"*你的端口*\\\"/\\>]{.kbd .input}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:44
 msgid ""
@@ -126,15 +135,18 @@ msgid ""
 "Ardour\\'s feedback works please read [OSC feedback In "
 "Ardour.](@@osc58-feedback)"
 msgstr ""
+"Ardour 会将反馈发送至发起反馈请求的端口和地址，或发送至设置对话框中手动指定的端口。该端口无需（最好也不要）与 Ardour 的端口相同，这样 A"
+"rdour 就能同时与多个控制器通信：不同控制器可以独立切库，甚至对推子使用不同的计算方式（例如让演奏者用运行 OSC 控制器的平板或手机调整个人监听混"
+"音）。关于反馈机制的完整说明，请阅读 [Ardour 中的 OSC 反馈。](@@osc58-feedback)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:54
 msgid "Control Surface Set Up"
-msgstr ""
+msgstr "控制面设置"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:55
 #, python-brace-format
 msgid "{#osc_set-up}"
-msgstr ""
+msgstr "{#osc_set-up}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:57
 msgid ""
@@ -143,6 +155,8 @@ msgid ""
 " banking, if it is capable of setting its faders or buttons to values set by"
 " Ardour\\'s GUI or automation, What kind of math the faders use and more."
 msgstr ""
+"控制面设置允许控制器向 Ardour 声明自身能力，例如无切库时支持多少条声道条、能否根据 Ardour GUI 或自动化更新推子/按钮状态、推子使用哪"
+"种计算方式等。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:63
 msgid ""
@@ -151,6 +165,7 @@ msgid ""
 "controls are sent (or refreshed) as well. This will also refresh the Master "
 "feedback setup."
 msgstr ""
+"每次发送 */set_surface* 命令时，都会重新计算当前库；若已开启反馈，还会发送（或刷新）各声道条控件的数值，并刷新主控区反馈设置。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:68
 msgid ""
@@ -160,53 +175,56 @@ msgid ""
 "for set_surface. For more information about Ardour\\'s OSC configuration GUI"
 " please read [Ardour\\'s Setup Dialog.](@@osc58-using-the-setup-dialog)"
 msgstr ""
+"自 Ardour 5.1 起，提供了 GUI 设置界面，方便使用 touchOSC 或 AndrOSC 等平板应用的用户手动指定 Ardour 的发送端"
+"口，也可修改 set_surface 的默认设置。详情请阅读 [Ardour 设置对话框。](@@osc58-using-the-setup-dialo"
+"g)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:75
 msgid "If /set_surface is not sent, the default values are used:"
-msgstr ""
+msgstr "如果未发送 /set_surface，将使用以下默认值："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:77
 msgid "*Bank Size*: 0 --- No banking (or infinite bank size)."
-msgstr ""
+msgstr "*Bank Size*：0 --- 不切库（或无限库大小）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:78
 msgid "*Strip Types*: 159 --- All strip types except hidden and special."
-msgstr ""
+msgstr "*Strip Types*：159 --- 除隐藏和特殊声道条外的所有类型。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:79
 msgid "*Feedback*: 0 --- All off."
-msgstr ""
+msgstr "*Feedback*：0 --- 全部关闭。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:80
 msgid "*Fader Mode*: 0 --- gain in dB (not relevant with feedback off)"
-msgstr ""
+msgstr "*Fader Mode*：0 --- 以 dB 表示增益（关闭反馈时无影响）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:81
 msgid "*Send Page Size*: 0 --- No Send Paging."
-msgstr ""
+msgstr "*Send Page Size*：0 --- 发送不分页。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:82
 msgid "*Plugin Page Size*: 0 --- No Plugin (parameter) Paging."
-msgstr ""
+msgstr "*Plugin Page Size*：0 --- 插件（参数）不分页。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:83
 msgid ""
 "*reply port*: 8000 --- control surface will receive feedback on port 8000"
-msgstr ""
+msgstr "*reply port*：8000 --- 控制面在 8000 端口接收反馈。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:85
 msgid "*Link set*: 0 --- no linking for this control surface"
-msgstr ""
+msgstr "*Link set*：0 --- 此控制面未加入链接组。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:86
 msgid "*Link ID*: 0 --- no link ID"
-msgstr ""
+msgstr "*Link ID*：0 --- 无链接 ID。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:88
 msgid ""
 "These values give the same behaviour as prior versions of Ardour. (or the "
 "closest possible)"
-msgstr ""
+msgstr "这些默认值保持了与早期版本 Ardour 相同（或尽可能接近）的行为。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:91
 #, python-brace-format
@@ -214,10 +232,12 @@ msgid ""
 "[/set_surface *bank_size* *strip_types* *feedback* *fadermode* "
 "*send_page_size* *plugin_page_size* *port* *linkset* *linkid*]{.kbd .osc}"
 msgstr ""
+"[/set_surface *bank_size* *strip_types* *feedback* *fadermode* *send_page_si"
+"ze* *plugin_page_size* *port* *linkset* *linkid*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:95
 msgid "See below for an explanation of each parameter."
-msgstr ""
+msgstr "各参数说明见下文。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:97
 msgid ""
@@ -226,6 +246,8 @@ msgid ""
 "switches which send a 0 on release, it may be necessary to set the value as "
 "the release value rather than the press value."
 msgstr ""
+"/set_surface 消息可以将除最后一个参数外的所有参数内联写在路径中，例如 `/set_surface/8/31/8403/0/8 i 16` "
+"是合法的。注意那些在松开时发送 0 的开关，可能需要将参数设为松开值而非按下值。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:102
 msgid ""
@@ -239,25 +261,29 @@ msgid ""
 "iiii b st fb gm as was the case in versions of Ardour older than 5.10 will "
 "continue to work."
 msgstr ""
+"/set_surface 消息也可以只传入部分参数，省略的参数将保持原值，但所有传入的参数必须有效。例如，要设置 send_page_size，必须同时"
+"传入 bank_size、strip_types、feedback 和 gainmode；只传两个参数会设置 bank_size 和 strip_typ"
+"es。发送不带参数的 /set_surface 会让 Ardour 返回一条包含当前设置的 /set_surface 消息。旧版（早于 5.10）使用的"
+" `/set_surface iiii b st fb gm` 形式仍可继续使用。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:112
 msgid "bank_size"
-msgstr ""
+msgstr "bank_size"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:114
 msgid ""
 "Bank Size is the number of channel strips the controller supports without "
 "banking. Setting this to 0 turns banking off by setting the bank size to "
 "infinite."
-msgstr ""
+msgstr "Bank Size 是控制器在不切库的情况下支持的声道条数量。设为 0 表示将库大小设为无限，从而关闭切库。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:118
 msgid "Bank size can also be set with */set_surface/bank_size size.*"
-msgstr ""
+msgstr "也可以通过 */set_surface/bank_size size* 设置库大小。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:120
 msgid "strip_types"
-msgstr ""
+msgstr "strip_types"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:122
 msgid ""
@@ -267,6 +293,8 @@ msgid ""
 "kind of strips will be included in bank. This would include: Audio, MIDI, "
 "busses, VCAs, Master, Monitor and hidden or selected strips."
 msgstr ""
+"strip_types 是由多个位组成的整数。最简单的理解方式是把每个 strip_types 项看作一个数值，然后相加作为要发送的值。Strip Ty"
+"pes 决定库中包含哪些类型的声道条：音频、MIDI、总线、VCA、主总线、监听，以及隐藏或选中声道条。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:129
 msgid ""
@@ -276,6 +304,8 @@ msgid ""
 "only, hidden only, by having the buttons send values of: 3, 12, 256, 512. A "
 "full mix button might have a value 31."
 msgstr ""
+"除了用于主混音分配外，还可以为多个按钮配置不同的 /set_surface/strip_types 值来切换显示模式，例如仅输入、仅总线、仅选中、仅隐藏"
+"分别发送 3、12、256、512；完整混音按钮可设为 31。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:135
 msgid ""
@@ -284,45 +314,49 @@ msgid ""
 " where there are no master or monitor fader strips on the surface, it may be"
 " necessary to include them in the banked strips."
 msgstr ""
+"虽然 Master 和 Monitor 列为可选项，但大多数控制面不会将其放入库中，使用 /master 和 /monitor 更合理。不过对于没有专用"
+"主总线或监听推子条的控制面，将其纳入切库声道条可能更有必要。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:140
 msgid ""
 "Please see: [Calculating Feedback and Strip-types Values.](@@osc58-feedback-"
 "and-strip-types-values)"
-msgstr ""
+msgstr "请参阅：[计算反馈与 strip-types 数值。](@@osc58-feedback-and-strip-types-values)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:143
 msgid "Strip types can also be set with */set_surface/strip_types types.*"
-msgstr ""
+msgstr "也可以通过 */set_surface/strip_types types* 设置声道条类型。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:145
 msgid "feedback"
-msgstr ""
+msgstr "feedback"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:147
 msgid ""
 "Feedback is an integer made up of bits. The easy way to deal with this is to"
 " think of feedback items being worth a number and then adding all those "
 "numbers together for a value to send."
-msgstr ""
+msgstr "Feedback 是由多个位组成的整数。最简单的理解方式是把每个 feedback 项看作一个数值，然后相加作为要发送的值。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:151
 msgid ""
 "Please see: [Calculating Feedback and Strip-types Values.](@@osc58-feedback-"
 "and-strip-types-values#feedback)"
 msgstr ""
+"请参阅：[计算反馈与 strip-types 数值。](@@osc58-feedback-and-strip-types-values#feedback"
+")"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:154
 msgid "Feedback can also be set with */set_surface/feedback feedback.*"
-msgstr ""
+msgstr "也可以通过 */set_surface/feedback feedback* 设置反馈。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:156
 msgid "gainmode"
-msgstr ""
+msgstr "gainmode"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:158
 msgid "Gainmode is an int:"
-msgstr ""
+msgstr "Gainmode 是一个整数："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:160
 #, python-brace-format
@@ -330,6 +364,8 @@ msgid ""
 "*0:* dB value as a float from -193 to +6. Sent as [/strip/gain SSID "
 "value]{.kbd .osc}. (-193 or below are the same as −∞)"
 msgstr ""
+"*0:* -193 到 +6 之间的浮点 dB 值，通过 [/strip/gain SSID value]{.kbd .osc} 发送。（-193 及以"
+"下等同于 −∞）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:162
 #, python-brace-format
@@ -339,6 +375,8 @@ msgid ""
 "the gain value in dB is sent to the channel name as text. The name will be "
 "restored after a short timeout."
 msgstr ""
+"*1:* 与 Ardour GUI 相同计算方式的位置推子（0 到 1 之间的浮点数），通过 [/strip/fader SSID value]{.kb"
+"d .osc} 发送。同时将 dB 增益值作为文本发送到声道名称，短暂超时后恢复名称。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:166
 #, python-brace-format
@@ -347,6 +385,8 @@ msgid ""
 "from 0 to 1. Sent as [/strip/fader SSID value]{.kbd .osc}. At the same time "
 "the gain value in dB is sent as [/strip/gain SSID value]{.kbd .osc}."
 msgstr ""
+"*2:* 与 Ardour GUI 相同计算方式的位置推子（0 到 1 之间的浮点数），通过 [/strip/fader SSID value]{.kb"
+"d .osc} 发送。同时通过 [/strip/gain SSID value]{.kbd .osc} 发送 dB 增益值。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:170
 #, python-brace-format
@@ -354,6 +394,8 @@ msgid ""
 "*3:* A positional fader based on the same math as Ardour\\'s GUI. A Float "
 "from 0 to 1. Sent as [/strip/fader SSID value]{.kbd .osc}."
 msgstr ""
+"*3:* 与 Ardour GUI 相同计算方式的位置推子（0 到 1 之间的浮点数），通过 [/strip/fader SSID value]{.kb"
+"d .osc} 发送。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:173
 msgid ""
@@ -364,31 +406,34 @@ msgid ""
 " path Ardour uses for feedback so that the feedback messages match the "
 "control messages."
 msgstr ""
+"Gainmode 仅影响反馈值。控制器发往 Ardour 时，可通过选择 /\\*/gain 或 /\\*/fader 路径来自由决定使用哪种计算方式，因此"
+"即便未配置 Ardour OSC 的控制器也能使用任一方式。反馈的 gainmode 也决定了 Ardour 返回反馈时使用的路径，使反馈消息与控制消息"
+"一致。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:180
 msgid "Gain mode can also be set with */set_surface/gainmode gainmode.*"
-msgstr ""
+msgstr "也可以通过 */set_surface/gainmode gainmode* 设置增益模式。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:182
 msgid "send_page_size"
-msgstr ""
+msgstr "send_page_size"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:184
 msgid ""
 "Send_page_size is an int for the number of send channels that can be "
 "controlled at one time. Each channel has a name, level and enable control. "
 "(added in Ardour 5.10)"
-msgstr ""
+msgstr "Send_page_size 是整数，表示一次可控制的发送通道数。每个通道包含名称、电平和启用控制。（Ardour 5.10 新增）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:188
 msgid ""
 "Send page size can also be set with */set_surface/send_page_size "
 "send_page_size.*"
-msgstr ""
+msgstr "也可以通过 */set_surface/send_page_size send_page_size* 设置发送分页大小。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:191
 msgid "plugin_page_size"
-msgstr ""
+msgstr "plugin_page_size"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:193
 msgid ""
@@ -398,23 +443,25 @@ msgid ""
 "plugin parameters with a variable control (pot or slider) with a float value"
 " from 0 to 1 (even on/off switches). (added in Ardour 5.10)"
 msgstr ""
+"plugin_page_size 是整数，表示一次可控制的插件控件数。每个控件包含名称和电平值。由于不同插件及其参数各异，控制面应使用范围 0 到 1 "
+"的浮点可变控件（电位器或滑块）来控制插件参数（包括开关）。（Ardour 5.10 新增）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:200
 msgid ""
 "Plugin page size can also be set with */set_surface/plugin_page_size "
 "plugin_page_size.*"
-msgstr ""
+msgstr "也可以通过 */set_surface/plugin_page_size plugin_page_size* 设置插件分页大小。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:203
 msgid "port"
-msgstr ""
+msgstr "port"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:205
 msgid ""
 "The port the controller would like to receive it\\'s feedback on. Starting "
 "with Ardour 6.0, the surface can directly set the manual port or set it\\'s "
 "host to `auto` port mode."
-msgstr ""
+msgstr "控制器希望接收反馈的端口。自 Ardour 6.0 起，控制面可以直接设置手动端口，或将其主机设为 `auto` 端口模式。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:209
 msgid ""
@@ -422,6 +469,8 @@ msgid ""
 "1024. It is suggested not to use Ardour\\'s port number of 3819 as "
 "controllers on the same machine that try to use the same port will fail."
 msgstr ""
+"`port` 的值可为 0（`auto` 端口模式）或任意大于 1024 的端口号。建议不要使用 Ardour 自身的 3819 端口，否则同一台机器上"
+"尝试使用该端口的控制器会失败。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:213
 msgid ""
@@ -435,30 +484,33 @@ msgid ""
 "ports on the same ip while a smartphone set up as a personal monitor control"
 " can use the default manual port."
 msgstr ""
+"如果控制面未告知 Ardour 使用哪个端口，默认使用 8000 或 OSC 设置 GUI 中的配置。每台主机只能有一个端口设置：若为 `auto`，该"
+"主机上可运行多个控制器；若为手动端口，则只能运行一个。在 `auto` 模式下，控制面必须将接收端口设为与发送端口相同；若做不到，则必须使用手动端口模式"
+"。这样，智能控制器可以在同一 IP 上使用多个端口，而作为个人监听控制的智能手机则可以使用默认手动端口。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:223
 msgid "The host\\'s port can also be set with */set_surface/port port.*"
-msgstr ""
+msgstr "也可以通过 */set_surface/port port* 设置主机端口。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:225
 msgid ""
 "Changing the port will remove feedback from a device on the same host using "
 "a different port."
-msgstr ""
+msgstr "更改端口会移除同一主机上使用其他端口的设备的反馈。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:228
 msgid "Link set and Link ID"
-msgstr ""
+msgstr "Link set 与 Link ID"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:230
 msgid ""
 "Please see [Linking Surfaces](@@osc58-linking-surfaces) For more "
 "information."
-msgstr ""
+msgstr "详情请参阅 [链接控制面](@@osc58-linking-surfaces)。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:233
 msgid "Querying Ardour for information"
-msgstr ""
+msgstr "向 Ardour 查询信息"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:235
 msgid ""
@@ -466,10 +518,12 @@ msgid ""
 "receives. It can do this with querying commands. See: [Querying Ardour with "
 "OSC.](@@osc58-querying-ardour)"
 msgstr ""
+"控制面可能希望自行控制接收更新的类型和频率，可通过查询命令实现。参见：[使用 OSC 查询 Ardour。](@@osc58-querying-ardo"
+"ur)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:239
 msgid "Using more than one surface"
-msgstr ""
+msgstr "使用多个控制面"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:241
 msgid ""
@@ -478,10 +532,12 @@ msgid ""
 "each other. See: [Linking Surfaces](@@osc58-linking-surfaces) for more "
 "information."
 msgstr ""
+"Ardour 可以同时使用多个控制面来操作相同控件，也可以将两个控制面协同使用。详情请参阅：[链接控制面](@@osc58-linking-surfac"
+"es)。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:246
 msgid "List of OSC messages"
-msgstr ""
+msgstr "OSC 消息列表"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:248
 msgid ""
@@ -489,6 +545,7 @@ msgid ""
 "as a different type if needed, see: [Parameter Types in "
 "OSC.](@@osc58-parameter-types)"
 msgstr ""
+"参数类型表明该值将如何被使用。不过如有需要也可以发送其他类型，参见：[OSC 中的参数类型。](@@osc58-parameter-types)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:252
 msgid ""
@@ -497,137 +554,139 @@ msgid ""
 "value changes. There exist additional feedback-only messages, see: "
 "[Feedback](@@osc58-feedback) for more information."
 msgstr ""
+"本列表展示可发往 Ardour 进行控制的所有消息。其中大多数在对应值变化时也会作为反馈发回。另有仅限反馈的消息，详情请参阅：[反馈](@@osc58-"
+"feedback)。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:257
 msgid "Master or Global messages"
-msgstr ""
+msgstr "主控或全局消息"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:258
 #, python-brace-format
 msgid "{#osc_global}"
-msgstr ""
+msgstr "{#osc_global}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:260
 msgid "Transport Control"
-msgstr ""
+msgstr "走带控制"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:261
 #, python-brace-format
 msgid "{#osc_transport}"
-msgstr ""
+msgstr "{#osc_transport}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
 #, python-brace-format
 msgid "[/transport_stop]{.kbd .osc}"
-msgstr ""
+msgstr "[/transport_stop]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
 msgid "Stops a rolling transport"
-msgstr ""
+msgstr "停止正在运行的走带"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
 #, python-brace-format
 msgid "[/transport_play]{.kbd .osc}"
-msgstr ""
+msgstr "[/transport_play]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
 msgid "Puts transport in play mode"
-msgstr ""
+msgstr "将走带置于播放模式"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
 #, python-brace-format
 msgid "[/toggle_roll]{.kbd .osc}"
-msgstr ""
+msgstr "[/toggle_roll]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
 msgid "Toggles between play and stop"
-msgstr ""
+msgstr "在播放与停止之间切换"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
 #, python-brace-format
 msgid "[/stop_forget]{.kbd .osc}"
-msgstr ""
+msgstr "[/stop_forget]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
 msgid "Stop transport and delete/forget last take"
-msgstr ""
+msgstr "停止走带并删除/丢弃上一段录音条"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:263
 #, python-brace-format
 msgid "[/set_transport_speed *speed*]{.kbd .osc}"
-msgstr ""
+msgstr "[/set_transport_speed *speed*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
 msgid "where *speed* is a float ranging from -8.0f to 8.0f"
-msgstr ""
+msgstr "其中 *speed* 是范围为 -8.0f 到 8.0f 的浮点数"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
 #, python-brace-format
 msgid "[/ffwd]{.kbd .osc}"
-msgstr ""
+msgstr "[/ffwd]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
 msgid "Adds 1.5 times to transport speed to maximum +8 times normal speed"
-msgstr ""
+msgstr "走带速度增加 1.5 倍，最高 +8 倍正常速度"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
 #, python-brace-format
 msgid "[/rewind]{.kbd .osc}"
-msgstr ""
+msgstr "[/rewind]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
 msgid "Adds -1.5 times to transport speed to maximum -8 times normal speed"
-msgstr ""
+msgstr "走带速度增加 -1.5 倍，最低 -8 倍正常速度"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
 #, python-brace-format
 msgid "[/goto_start]{.kbd .osc}"
-msgstr ""
+msgstr "[/goto_start]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
 msgid "Move playhead to start of session"
-msgstr ""
+msgstr "将播放头移至会话起点"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
 #, python-brace-format
 msgid "[/goto_end]{.kbd .osc}"
-msgstr ""
+msgstr "[/goto_end]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
 msgid "Move playhead to end of session"
-msgstr ""
+msgstr "将播放头移至会话终点"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:269
 #, python-brace-format
 msgid "[/jump_bars *bars*]{.kbd .osc}"
-msgstr ""
+msgstr "[/jump_bars *bars*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:274
 msgid "Where *bars* is a float (+/-) of the number of bars to jump"
-msgstr ""
+msgstr "其中 *bars* 是浮点数（+/-），表示要跳转的小节数"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:274
 #, python-brace-format
 msgid "[/jump_seconds *seconds*]{.kbd .osc}"
-msgstr ""
+msgstr "[/jump_seconds *seconds*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:275
 msgid "Where *seconds* is a float (+/-) of the number of seconds to jump"
-msgstr ""
+msgstr "其中 *seconds* 是浮点数（+/-），表示要跳转的秒数"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:275
 #, python-brace-format
 msgid "[/toggle_click]{.kbd .osc}"
-msgstr ""
+msgstr "[/toggle_click]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:275
 msgid "Toggle metronome click on and off"
-msgstr ""
+msgstr "开关节拍器"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:275
 #, python-brace-format
 msgid "[/marker *marker*]{.kbd .osc}"
-msgstr ""
+msgstr "[/marker *marker*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
 msgid ""
@@ -636,374 +695,378 @@ msgid ""
 "and the *marker* is unique, the marker at the playhead will be renamed to "
 "the string sent"
 msgstr ""
+"其中 *marker* 可以是第 n 个标记的浮点/整数，或是要定位的标记名称字符串（Ardour 6.0 新增）。如果播放头正位于某标记处且 *mar"
+"ker* 名称唯一，该标记将被重命名为所发送的字符串"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
 #, python-brace-format
 msgid "[/add_marker]{.kbd .osc}"
-msgstr ""
+msgstr "[/add_marker]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
 msgid "(adds marker to the current transport position)"
-msgstr ""
+msgstr "（在当前走带位置添加标记）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
 #, python-brace-format
 msgid "[/remove_marker]{.kbd .osc}"
-msgstr ""
+msgstr "[/remove_marker]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
 msgid "Removes marker at the current transport position (if there is one)"
-msgstr ""
+msgstr "移除当前走带位置的标记（如果存在）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
 #, python-brace-format
 msgid "[/next_marker]{.kbd .osc}"
-msgstr ""
+msgstr "[/next_marker]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
 msgid "Move playhead to next marker"
-msgstr ""
+msgstr "将播放头移至下一个标记"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
 #, python-brace-format
 msgid "[/prev_marker]{.kbd .osc}"
-msgstr ""
+msgstr "[/prev_marker]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
 msgid "Move playhead to previous marker"
-msgstr ""
+msgstr "将播放头移至上一个标记"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:277
 #, python-brace-format
 msgid "[/locate *spos* *roll*]{.kbd .osc}"
-msgstr ""
+msgstr "[/locate *spos* *roll*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:282
 msgid ""
 "where *spos* is the target position in samples and *roll* is a bool/integer "
 "defining whether you want transport to be kept rolling or not"
-msgstr ""
+msgstr "其中 *spos* 是以采样为单位的目标位置，*roll* 是布尔/整数值，指定是否保持走带运行"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:282
 #, python-brace-format
 msgid "[/loop_toggle]{.kbd .osc}"
-msgstr ""
+msgstr "[/loop_toggle]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:282
 msgid "Toggle loop mode on and off"
-msgstr ""
+msgstr "开关循环模式"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:282
 #, python-brace-format
 msgid "[/loop_location *start* *end*]{.kbd .osc}"
-msgstr ""
+msgstr "[/loop_location *start* *end*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:284
 msgid ""
 "*start* is the beginning of a loop and *end* is the end of a loop both are "
 "integer frame positions."
-msgstr ""
+msgstr "*start* 是循环起点，*end* 是循环终点，两者均为整数帧位置。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:284
 #, python-brace-format
 msgid "[/midi_panic]{.kbd .osc}"
-msgstr ""
+msgstr "[/midi_panic]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:284
 msgid "Ardour will send an all notes off to all midi tracks"
-msgstr ""
+msgstr "Ardour 会向所有 MIDI 音轨发送全音符关闭（All Notes Off）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:284
 #, python-brace-format
 msgid "[/cancel_all_solos]{.kbd .osc}"
-msgstr ""
+msgstr "[/cancel_all_solos]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:284
 msgid "Cancel All Solos/PFLs/AFLs"
-msgstr ""
+msgstr "取消所有独奏/PFL/AFL"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:288
 msgid "New for Ardour 5.9."
-msgstr ""
+msgstr "Ardour 5.9 新增。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:290
 #, python-brace-format
 msgid "[/scrub *delta*]{.kbd .osc}"
-msgstr ""
+msgstr "[/scrub *delta*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:292
 msgid ""
 "Where *delta* is a float indicating forward or reverse movement. See [OSC "
 "Scrub Modes](@@osc58-jog-modes#scrub)"
-msgstr ""
+msgstr "其中 *delta* 是指示前进或后退量的浮点数。参见 [OSC Scrub 模式](@@osc58-jog-modes#scrub)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:292
 #, python-brace-format
 msgid "[/jog *delta*]{.kbd .osc}"
-msgstr ""
+msgstr "[/jog *delta*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:293
 msgid "Where *delta* is a float indicating forward or reverse movement"
-msgstr ""
+msgstr "其中 *delta* 是指示前进或后退量的浮点数"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:293
 #, python-brace-format
 msgid "[/jog/mode *mode*]{.kbd .osc}"
-msgstr ""
+msgstr "[/jog/mode *mode*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:294
 msgid ""
 "Where *mode* is an int from 0 to 7 indicating what the */jog* command "
 "controls. See [OSC Jog Modes](@@osc58-jog-modes)"
 msgstr ""
+"其中 *mode* 是 0 到 7 的整数，指定 */jog* 命令控制的行为。参见 [OSC 微调模式](@@osc58-jog-modes)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:296
 msgid "Recording control"
-msgstr ""
+msgstr "录音控制"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:297
 #, python-brace-format
 msgid "{#osc_recording}"
-msgstr ""
+msgstr "{#osc_recording}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:299
 #, python-brace-format
 msgid "[/toggle_punch_in]{.kbd .osc}"
-msgstr ""
+msgstr "[/toggle_punch_in]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:299
 #, python-brace-format
 msgid "[/toggle_punch_out]{.kbd .osc}"
-msgstr ""
+msgstr "[/toggle_punch_out]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:299
 #, python-brace-format
 msgid "[/rec_enable_toggle]{.kbd .osc}"
-msgstr ""
+msgstr "[/rec_enable_toggle]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:299
 msgid "Toggles master record enable"
-msgstr ""
+msgstr "切换全局预备录音"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:305
 msgid "Transport Information"
-msgstr ""
+msgstr "走带信息"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:306
 #, python-brace-format
 msgid "{#osc_information}"
-msgstr ""
+msgstr "{#osc_information}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:308
 #, python-brace-format
 msgid "[/transport_frame]{.kbd .osc}"
-msgstr ""
+msgstr "[/transport_frame]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:308
 msgid "Ardour sends /transport_frame *current_frame*"
-msgstr ""
+msgstr "Ardour 返回 /transport_frame *current_frame*"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:310
 #, python-brace-format
 msgid "[/transport_speed]{.kbd .osc}"
-msgstr ""
+msgstr "[/transport_speed]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:310
 msgid "Ardour sends /transport_speed *speed*"
-msgstr ""
+msgstr "Ardour 返回 /transport_speed *speed*"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:311
 #, python-brace-format
 msgid "[/record_enabled]{.kbd .osc}"
-msgstr ""
+msgstr "[/record_enabled]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:311
 msgid "Ardour sends /record_enabled *recordenable_status*"
-msgstr ""
+msgstr "Ardour 返回 /record_enabled *recordenable_status*"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:314
 msgid "Editing-related"
-msgstr ""
+msgstr "编辑相关"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:315
 #, python-brace-format
 msgid "{#osc_editing}"
-msgstr ""
+msgstr "{#osc_editing}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:317
 #, python-brace-format
 msgid "[/undo]{.kbd .osc}"
-msgstr ""
+msgstr "[/undo]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:317
 #, python-brace-format
 msgid "[/redo]{.kbd .osc}"
-msgstr ""
+msgstr "[/redo]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:317
 #, python-brace-format
 msgid "[/save_state]{.kbd .osc}"
-msgstr ""
+msgstr "[/save_state]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:317
 #, python-brace-format
 msgid "(this is the regular [Session \\> Save]{.kbd .menu} operation)"
-msgstr ""
+msgstr "（即常规的 [Session \\> Save]{.kbd .menu} 操作）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:317
 #, python-brace-format
 msgid "[/session_name *new_name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/session_name *new_name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:322
 msgid "Set session name to *new_name* (if new_name is legal and unique)"
-msgstr ""
+msgstr "将会话名称设为 *new_name*（若 new_name 合法且唯一）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:324
 msgid "Master and Monitor strip control"
-msgstr ""
+msgstr "主总线与监听声道条控制"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:325
 #, python-brace-format
 msgid "{#osc_Master-strip}"
-msgstr ""
+msgstr "{#osc_Master-strip}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:327
 #, python-brace-format
 msgid "[/master/gain *dB*]{.kbd .osc}"
-msgstr ""
+msgstr "[/master/gain *dB*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:329
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:336
 msgid "dB is a float indicating the desired gain in dB"
-msgstr ""
+msgstr "dB 是表示目标增益（dB）的浮点数"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:329
 #, python-brace-format
 msgid "[/master/fader *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/master/fader *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:330
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:337
 msgid ""
 "position is a float between 0 and 1 setting the desired position of the "
 "fader"
-msgstr ""
+msgstr "position 是 0 到 1 的浮点数，用于设置推子目标位置"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:330
 #, python-brace-format
 msgid "[/master/db_delta *delta*]{.kbd .osc}"
-msgstr ""
+msgstr "[/master/db_delta *delta*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:331
 msgid ""
 "where *delta* is a float that will increase or decrease the gain of master "
 "by the amount of the delta. (Ardour 5.11+)"
-msgstr ""
+msgstr "其中 *delta* 是浮点数，按 delta 值增减主总线增益。（Ardour 5.11+）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:331
 #, python-brace-format
 msgid "[/master/trimdB *dB*]{.kbd .osc}"
-msgstr ""
+msgstr "[/master/trimdB *dB*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:332
 msgid "dB is a float from -20 to +20 representing the desired trim gain in dB"
-msgstr ""
+msgstr "dB 是 -20 到 +20 的浮点数，表示目标微调增益（dB）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:332
 #, python-brace-format
 msgid "[/master/pan_stereo_position *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/master/pan_stereo_position *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:333
 msgid "position is a float from 0 to 1 representing the desired pan position"
-msgstr ""
+msgstr "position 是 0 到 1 的浮点数，表示目标声像位置"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:333
 #, python-brace-format
 msgid "[/master/mute *key*]{.kbd .osc}"
-msgstr ""
+msgstr "[/master/mute *key*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:334
 msgid "key is an optional float 1 representing a master bus select"
-msgstr ""
+msgstr "key 是可选的浮点数 1，表示主总线选择"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:334
 #, python-brace-format
 msgid "[/master/select *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/master/select *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:335
 msgid "state is an int of o or 1 representing the desired mute state"
-msgstr ""
+msgstr "state 是 0 或 1 的整数，表示目标静音状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:335
 #, python-brace-format
 msgid "[/monitor/gain *dB*]{.kbd .osc}"
-msgstr ""
+msgstr "[/monitor/gain *dB*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:336
 #, python-brace-format
 msgid "[/monitor/fader *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/monitor/fader *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:337
 #, python-brace-format
 msgid "[/monitor/db_delta *delta*]{.kbd .osc}"
-msgstr ""
+msgstr "[/monitor/db_delta *delta*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:338
 msgid ""
 "where *delta* is a float that will increase or decrease the gain of monitor "
 "by the amount of the delta. (Ardour 5.11+)"
-msgstr ""
+msgstr "其中 *delta* 是浮点数，按 delta 值增减监听区增益。（Ardour 5.11+）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:338
 #, python-brace-format
 msgid "[/monitor/mute *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/monitor/mute *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:339
 msgid "state is an int of 0 or 1 where 1 is muted"
-msgstr ""
+msgstr "state 是 0 或 1 的整数，1 表示静音"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:339
 #, python-brace-format
 msgid "[/monitor/dim *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/monitor/dim *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:340
 msgid "state is an int of 0 or 1 where 1 is dimmed"
-msgstr ""
+msgstr "state 是 0 或 1 的整数，1 表示衰减（dim）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:340
 #, python-brace-format
 msgid "[/monitor/mono *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/monitor/mono *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:341
 msgid "state is an int of 0 or 1 where 1 is mono mode"
-msgstr ""
+msgstr "state 是 0 或 1 的整数，1 表示单声道模式"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:343
 msgid "Track specific operations"
-msgstr ""
+msgstr "音轨专用操作"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:344
 #, python-brace-format
 msgid "{#osc_strips}"
-msgstr ""
+msgstr "{#osc_strips}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:346
 msgid ""
 "For each of the following, *ssid* is the Surface Strip ID for the track"
-msgstr ""
+msgstr "对于以下命令，*ssid* 是音轨的控制面声道条 ID"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:348
 msgid ""
 "As of Ardour 6.0, the user may use a subset all available strips. See: "
 "[Making a user selected strip list.](@@osc58-custom-strips)"
 msgstr ""
+"自 Ardour 6.0 起，用户可以仅使用全部可用声道条的子集。参见：[创建用户选择的声道条列表。](@@osc58-custom-strips)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:351
 msgid ""
@@ -1014,6 +1077,9 @@ msgid ""
 "value of strip_types sent to Ardour, Master and Monitor, may be included in "
 "the list of SSIDs or not as set in */set_surface*."
 msgstr ""
+"SSID 与 Ardour 4.7 及更早版本中的 RID 含义不同。实质上切库始终处于启用状态，SSID 动态生成，是声道条在当前库中的位置（1 到 "
+"bank size 的整数），不再像以前那样存在空隙。根据发送给 Ardour 的 strip_types 值，Master 和 Monitor 可能包"
+"含在 SSID 列表中（按 */set_surface* 设定）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:359
 msgid ""
@@ -1022,51 +1088,55 @@ msgid ""
 "be sent as /strip/command/ssid param. In this case the param should be a "
 "float even if an int is required below."
 msgstr ""
+"某些控制面（如许多 Android 应用）无法在一条命令中处理多个参数。上述双参数命令也可以写作 /strip/command/ssid param。此"
+"时即便下文要求整数，参数也应发送为浮点数。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:364
 #, python-brace-format
 msgid "[/bank_up]{.kbd .osc}"
-msgstr ""
+msgstr "[/bank_up]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:364
 msgid "Change bank to the next higher bank."
-msgstr ""
+msgstr "切换到下一库。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:364
 #, python-brace-format
 msgid "[/bank_up *delta*]{.kbd .osc}"
-msgstr ""
+msgstr "[/bank_up *delta*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:367
 msgid ""
 "Where *delta* is a float of 1 to bank up and -1 is bank down for use with an"
 " encoder (Ardour 5.11+)"
-msgstr ""
+msgstr "其中 *delta* 是浮点数：1 表示向后切库，-1 表示向前切库，便于配合编码器使用（Ardour 5.11+）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:367
 #, python-brace-format
 msgid "[/bank_down ]{.kbd .osc}"
-msgstr ""
+msgstr "[/bank_down ]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:367
 msgid "Change bank to the next lower bank."
-msgstr ""
+msgstr "切换到上一库。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:367
 #, python-brace-format
 msgid "[/use_group *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/use_group *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:369
 msgid ""
 "Where *state* is a float of 1 to use group or 0 to not use group. [more info"
 " on use_group](@@osc58-feedback-and-strip-types-values#use-group)"
 msgstr ""
+"其中 *state* 是浮点数：1 表示使用编组，0 表示不使用编组。[关于 use_group 的更多信息](@@osc58-feedback-and"
+"-strip-types-values#use-group)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:369
 #, python-brace-format
 msgid "[/strip/spill *ssid*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/spill *ssid*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:370
 msgid ""
@@ -1074,11 +1144,13 @@ msgid ""
 "strip is a bus) or that this vca (if this is a VCA) controls. See [Spill "
 "Strips](#osc_spill) for more details"
 msgstr ""
+"仅显示与该声道条同组的声道条，或向该总线发送信号的声道条（若为总线），或受该 VCA 控制的声道条（若为 VCA）。详情见 [展开声道条（Spill S"
+"trips）](#osc_spill)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:370
 #, python-brace-format
 msgid "[/strip/hide *ssid* *y/n*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/hide *ssid* *y/n*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:371
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:435
@@ -1086,259 +1158,261 @@ msgid ""
 "Where *y/n* = 1 hide this strip, 0 for show this track. [Hiding "
 "strips.](@@osc58-feedback-and-strip-types-values#hidden)"
 msgstr ""
+"其中 *y/n* = 1 隐藏此声道条，0 显示此音轨。[隐藏声道条。](@@osc58-feedback-and-strip-types-values"
+"#hidden)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:371
 #, python-brace-format
 msgid "[/strip/name *ssid* *strip_name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/name *ssid* *strip_name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:372
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:436
 msgid ""
 "where *strip_name* is a string representing the desired name for the strip"
-msgstr ""
+msgstr "其中 *strip_name* 是表示目标声道条名称的字符串"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:372
 #, python-brace-format
 msgid "[/strip/group *ssid* *group_name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/group *ssid* *group_name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:373
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:438
 msgid ""
 "where *group_name* is a string representing the name of the group desired. "
 "See [groups](#osc_groups) for more details"
-msgstr ""
+msgstr "其中 *group_name* 是表示目标编组名称的字符串。详情见 [编组](#osc_groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:373
 #, python-brace-format
 msgid "[/strip/mute *ssid* *mute_st*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/mute *ssid* *mute_st*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:374
 msgid ""
 "where *mute_st* is a bool/int representing the desired mute state of the "
 "track"
-msgstr ""
+msgstr "其中 *mute_st* 是布尔/整数值，表示音轨的目标静音状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:374
 #, python-brace-format
 msgid "[/strip/solo *ssid* *solo_st*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/solo *ssid* *solo_st*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:375
 msgid ""
 "where *solo_st* is a bool/int representing the desired solo state of the "
 "track"
-msgstr ""
+msgstr "其中 *solo_st* 是布尔/整数值，表示音轨的目标独奏状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:375
 #, python-brace-format
 msgid "[/strip/solo_iso *ssid* *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/solo_iso *ssid* *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:376
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:453
 msgid ""
 "where *state* is a bool/int representing the desired solo isolate state of "
 "the track"
-msgstr ""
+msgstr "其中 *state* 是布尔/整数值，表示音轨的目标独奏隔离状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:376
 #, python-brace-format
 msgid "[/strip/solo_safe *ssid* *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/solo_safe *ssid* *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:377
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:454
 msgid ""
 "where *state* is a bool/int representing the desired solo safe/lock state of"
 " the track"
-msgstr ""
+msgstr "其中 *state* 是布尔/整数值，表示音轨的目标独奏保护/锁定状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:377
 #, python-brace-format
 msgid "[/strip/monitor_input *ssid* *monitor_st*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/monitor_input *ssid* *monitor_st*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:378
 msgid "where *monitor_st* is a bool/int where 1 is forced input monitoring."
-msgstr ""
+msgstr "其中 *monitor_st* 是布尔/整数值，1 表示强制监听输入。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:378
 #, python-brace-format
 msgid "[/strip/monitor_disk *ssid* *monitor_st*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/monitor_disk *ssid* *monitor_st*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:379
 msgid ""
 "where *monitor_st* is a bool/int where 1 is forced disk monitoring. When "
 "input and disk are both off, Auto monitoring is enabled."
-msgstr ""
+msgstr "其中 *monitor_st* 是布尔/整数值，1 表示强制监听磁盘。输入与磁盘均关闭时启用自动监听。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:379
 #, python-brace-format
 msgid "[/strip/recenable *ssid* *rec_st*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/recenable *ssid* *rec_st*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:380
 msgid ""
 "where *rec_st* is a bool/int representing the desired rec state of the track"
-msgstr ""
+msgstr "其中 *rec_st* 是布尔/整数值，表示音轨的目标预备录音状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:380
 #, python-brace-format
 msgid "[/strip/record_safe *ssid* *rec_st*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/record_safe *ssid* *rec_st*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:381
 msgid ""
 "where *rec_st* is a bool/int representing the desired record safe state of "
 "the track"
-msgstr ""
+msgstr "其中 *rec_st* 是布尔/整数值，表示音轨的目标录音保护状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:381
 #, python-brace-format
 msgid "[/strip/polarity *ssid* *invert*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/polarity *ssid* *invert*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:382
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:457
 msgid ""
 "where *invert* is a bool/int representing the desired polarity of the track"
-msgstr ""
+msgstr "其中 *invert* 是布尔/整数值，表示音轨的目标极性状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:382
 #, python-brace-format
 msgid "[/strip/gain *ssid* *gain*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/gain *ssid* *gain*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:383
 msgid ""
 "where *gain* is a float ranging from -193 to 6 representing the desired gain"
 " of the track in dB."
-msgstr ""
+msgstr "其中 *gain* 是 -193 到 6 的浮点数，表示音轨的目标增益（dB）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:383
 #, python-brace-format
 msgid "[/strip/fader *ssid* *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/fader *ssid* *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:384
 msgid ""
 "where *position* is a float ranging from 0 to 1 representing the fader "
 "control position."
-msgstr ""
+msgstr "其中 *position* 是 0 到 1 的浮点数，表示推子控制位置。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:384
 #, python-brace-format
 msgid "[/strip/db_delta *ssid* *delta*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/db_delta *ssid* *delta*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:385
 msgid ""
 "where *delta* is a float that will increase or decrease the gain of a track "
 "by the amount of the delta. (Ardour 5.11+)"
-msgstr ""
+msgstr "其中 *delta* 是浮点数，按 delta 值增减音轨增益。（Ardour 5.11+）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:385
 #, python-brace-format
 msgid "[/strip/\\*/automation *ssid* *mode*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/\\*/automation *ssid* *mode*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:386
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:464
 msgid ""
 "where *mode* is an int ranging from 0 to 3 representing the desired "
 "automation mode for the control. [See OSC Automation.](@@osc58-automation)"
-msgstr ""
+msgstr "其中 *mode* 是 0 到 3 的整数，表示该控件的目标自动化模式。[参见 OSC 自动化。](@@osc58-automation)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:386
 #, python-brace-format
 msgid "[/strip/\\*/touch *ssid* *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/\\*/touch *ssid* *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:387
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:465
 msgid ""
 "where *state* is an int of 1 for touched and 0 for released. [See OSC "
 "Automation.](@@osc58-automation)"
-msgstr ""
+msgstr "其中 *state* 是整数：1 表示触摸按下，0 表示释放。[参见 OSC 自动化。](@@osc58-automation)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:387
 #, python-brace-format
 msgid "[/strip/trimdB *ssid* *trim_db*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/trimdB *ssid* *trim_db*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:388
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:466
 msgid ""
 "where *trim_db* is a float ranging from -20 to 20 representing the desired "
 "trim of the track in dB."
-msgstr ""
+msgstr "其中 *trim_db* 是 -20 到 20 的浮点数，表示音轨的目标输入微调（dB）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:388
 #, python-brace-format
 msgid "[/strip/pan_stereo_position *ssid* *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/pan_stereo_position *ssid* *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:389
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:467
 msgid ""
 "where *position* is a float ranging from 0 to 1 representing the desired pan"
 " position of the track"
-msgstr ""
+msgstr "其中 *position* 是 0 到 1 的浮点数，表示音轨的目标声像位置"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:389
 #, python-brace-format
 msgid "[/strip/pan_stereo_width *ssid* *width*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/pan_stereo_width *ssid* *width*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:390
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:468
 msgid ""
 "where *width* is a float ranging from 0 to 1 representing the desired pan "
 "width of the track"
-msgstr ""
+msgstr "其中 *width* 是 0 到 1 的浮点数，表示音轨的目标声像宽度"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:390
 #, python-brace-format
 msgid "[/strip/send/gain *ssid* *sendid* *send_gain*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/send/gain *ssid* *sendid* *send_gain*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:391
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:472
 msgid ""
 "where *sendid* = nth_send, *send_gain* is a float ranging from -193 to +6 "
 "representing the desired gain in dB for the send"
-msgstr ""
+msgstr "其中 *sendid* = 第 n 个发送，*send_gain* 是 -193 到 +6 的浮点数，表示发送的目标增益（dB）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:391
 #, python-brace-format
 msgid "[/strip/send/fader *ssid* *sendid* *send_gain*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/send/fader *ssid* *sendid* *send_gain*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:392
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:473
 msgid ""
 "where *sendid* = nth_send, *send_gain* is a float ranging from 0 to 1 "
 "representing the desired position for the send as a fader"
-msgstr ""
+msgstr "其中 *sendid* = 第 n 个发送，*send_gain* 是 0 到 1 的浮点数，表示发送的目标推子位置"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:392
 #, python-brace-format
 msgid "[/strip/send/enable *ssid* *sendid* *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/send/enable *ssid* *sendid* *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:393
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:474
 msgid "where *sendid* = nth_send, *state* is 1 for enabled and 0 for disabled"
-msgstr ""
+msgstr "其中 *sendid* = 第 n 个发送，*state* 为 1 表示启用，0 表示禁用"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:393
 #, python-brace-format
 msgid "[/strip/list ]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/list ]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:393
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:395
@@ -1346,91 +1420,91 @@ msgstr ""
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:397
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:398
 msgid "see: [Querying Ardour with OSC.](@@osc58-querying-ardour)"
-msgstr ""
+msgstr "参见：[使用 OSC 查询 Ardour。](@@osc58-querying-ardour)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:394
 #, python-brace-format
 msgid "[/strip/sends *ssid*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/sends *ssid*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:395
 #, python-brace-format
 msgid "[/strip/receives *ssid*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/receives *ssid*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:396
 #, python-brace-format
 msgid "[/strip/plugin/list *ssid*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/plugin/list *ssid*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:397
 #, python-brace-format
 msgid "[/strip/plugin/descriptor *ssid*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/plugin/descriptor *ssid*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:398
 #, python-brace-format
 msgid "[/strip/plugin/reset *ssid* *piid* ]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/plugin/reset *ssid* *piid* ]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:399
 msgid ""
 "where *piid* = nth Plugin, will reset all values to the plugin\\'s original "
 "values"
-msgstr ""
+msgstr "其中 *piid* = 第 n 个插件，将所有参数重置为插件初始值"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:399
 #, python-brace-format
 msgid "[/strip/plugin/activate *ssid* *piid* ]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/plugin/activate *ssid* *piid* ]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:400
 msgid "where *piid* = nth Plugin, will set the plugin\\'s state to active"
-msgstr ""
+msgstr "其中 *piid* = 第 n 个插件，将插件设为激活状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:400
 #, python-brace-format
 msgid "[/strip/plugin/deactivate *ssid* *piid* ]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/plugin/deactivate *ssid* *piid* ]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:401
 msgid "where *piid* = nth Plugin, will set the plugin\\'s state to inactive"
-msgstr ""
+msgstr "其中 *piid* = 第 n 个插件，将插件设为未激活状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:401
 #, python-brace-format
 msgid "[/strip/plugin/parameter *ssid* *piid* *param* *value*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/plugin/parameter *ssid* *piid* *param* *value*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:402
 msgid ""
 "where *piid* = nth Plugin, *param* = nth param, *value* is a float ranging "
 "from 0 to 1 representing the desired parameter value"
-msgstr ""
+msgstr "其中 *piid* = 第 n 个插件，*param* = 第 n 个参数，*value* 是 0 到 1 的浮点数，表示目标参数值"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:402
 #, python-brace-format
 msgid "[/strip/name *ssid* *name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/name *ssid* *name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:403
 msgid "where *name* is a string for the desired name of the track"
-msgstr ""
+msgstr "其中 *name* 是表示目标音轨名称的字符串"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:405
 msgid "Selected Strip Operations"
-msgstr ""
+msgstr "所选声道条操作"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:406
 #, python-brace-format
 msgid "{#osc_select}"
-msgstr ""
+msgstr "{#osc_select}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:408
 msgid ""
 "New for Ardour 5, A whole set of operations that work on the selected or "
 "expanded strip."
-msgstr ""
+msgstr "Ardour 5 新增了整套作用于所选或扩展声道条的操作。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:411
 msgid ""
@@ -1439,18 +1513,20 @@ msgid ""
 "considerations) This is most important if more than one OSC surface is being"
 " used with Ardour."
 msgstr ""
+"所选声道条操作足够复杂，拥有独立说明页面。请阅读：[OSC 中的选择注意事项。](@@osc58-selection-and-expansion-con"
+"siderations) 在同时使用多个 OSC 控制面时尤为重要。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:416
 msgid ""
 "There are two kinds of selection in OSC. GUI selection and local expansion. "
 "By default expansion follows selection."
-msgstr ""
+msgstr "OSC 中有两种选择：GUI 选择和本地扩展。默认情况下扩展跟随选择。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:419
 msgid ""
 "GUI selection: Use */strip/select* to set. Selecting a strip in the GUI will"
 " set OSC surface select and the surface will set GUI selection as well."
-msgstr ""
+msgstr "GUI 选择：使用 */strip/select* 设置。在 GUI 中选择声道条会同步 OSC 控制面的选择，反之亦然。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:422
 msgid ""
@@ -1461,293 +1537,296 @@ msgid ""
 "Sending a /strip/select message will override the expand as if it had been "
 "set to false. Good for more than one OSC controller at a time."
 msgstr ""
+"本地扩展：使用 */strip/expand* 扩展某声道条而不改变全局选择。将 /strip/expand 设为 0 或 false 时，select"
+" 声道会恢复为跟随 GUI 选中的声道条。开启 expand 期间，在 GUI 中选择声道条不会改变 OSC 控制面。发送 /strip/select "
+"会覆盖 expand（效果如同将其设为 false）。非常适合同时使用多个 OSC 控制器的场景。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:430
 #, python-brace-format
 msgid "[/strip/select *ssid* *y/n*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/select *ssid* *y/n*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:432
 msgid ""
 "Where *y/n* = 1 for select. Sets both GUI select and strip to expanded mode."
 " (0 is ignored)"
-msgstr ""
+msgstr "其中 *y/n* = 1 表示选中，同时设置 GUI 选择和声道条扩展模式。（0 会被忽略）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:432
 #, python-brace-format
 msgid "[/strip/expand *ssid* *y/n*]{.kbd .osc}"
-msgstr ""
+msgstr "[/strip/expand *ssid* *y/n*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:433
 msgid ""
 "Where *y/n* = 1 for expanded mode. Sets only local strip to Expanded. "
 "Setting to 0 resets the expansion to follow selection."
-msgstr ""
+msgstr "其中 *y/n* = 1 表示扩展模式，仅将本地声道条设为扩展；设为 0 则恢复扩展跟随选择。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:433
 #, python-brace-format
 msgid "[/select/expand *y/n*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/expand *y/n*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:434
 msgid "Where *y/n* = 1 for expanded mode, 0 for Select mode."
-msgstr ""
+msgstr "其中 *y/n* = 1 表示扩展模式，0 表示选择模式。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:434
 #, python-brace-format
 msgid "[/select/hide *y/n*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/hide *y/n*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:435
 #, python-brace-format
 msgid "[/select/name *strip_name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/name *strip_name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:436
 #, python-brace-format
 msgid "[/select/comment *comment*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/comment *comment*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:437
 msgid ""
 "where *comment* is a string representing the desired comment for the strip"
-msgstr ""
+msgstr "其中 *comment* 是表示目标声道条备注的字符串"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:437
 #, python-brace-format
 msgid "[/select/group *group_name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group *group_name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:438
 #, python-brace-format
 msgid "[/select/group/enable *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/enable *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:439
 msgid ""
 "where *state* is an int representing the desired enable state of the group "
 "the selected strip is a part of"
-msgstr ""
+msgstr "其中 *state* 是整数，表示所选声道条所属编组的目标启用状态"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:439
 #, python-brace-format
 msgid "[/select/group/gain *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/gain *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:440
 msgid ""
 "where *state* is an int which sets the gain sharing of the group the strip "
 "belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
 "details"
-msgstr ""
+msgstr "其中 *state* 是整数，设置声道条所属编组的增益共享。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:440
 #, python-brace-format
 msgid "[/select/group/relative *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/relative *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:441
 msgid ""
 "where *state* is an int which sets relative state of thew group the strip "
 "belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
 "details"
-msgstr ""
+msgstr "其中 *state* 是整数，设置声道条所属编组的相对模式状态。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:441
 #, python-brace-format
 msgid "[/select/group/mute *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/mute *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:442
 msgid ""
 "where *state* is an int which sets the mute sharing of the group the strip "
 "belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
 "details"
-msgstr ""
+msgstr "其中 *state* 是整数，设置声道条所属编组的静音共享。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:442
 #, python-brace-format
 msgid "[/select/group/solo *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/solo *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:443
 msgid ""
 "where *state* is an int which sets the solo sharing of the group the strip "
 "belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
 "details"
-msgstr ""
+msgstr "其中 *state* 是整数，设置声道条所属编组的独奏共享。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:443
 #, python-brace-format
 msgid "[/select/group/recenable *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/recenable *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:444
 msgid ""
 "where *state* is an int which sets the recenable sharing of the group the "
 "strip belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for "
 "more details"
-msgstr ""
+msgstr "其中 *state* 是整数，设置声道条所属编组的预备录音共享。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:444
 #, python-brace-format
 msgid "[/select/group/select *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/select *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:445
 msgid ""
 "where *state* is an int which sets the select sharing of the group the strip"
 " belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
 "details"
-msgstr ""
+msgstr "其中 *state* 是整数，设置声道条所属编组的选择共享。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:445
 #, python-brace-format
 msgid "[/select/group/active *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/active *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:446
 msgid ""
 "where *state* is an int which sets the route active sharing of the group the"
 " strip belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for "
 "more details"
-msgstr ""
+msgstr "其中 *state* 是整数，设置声道条所属编组的路由激活共享。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:446
 #, python-brace-format
 msgid "[/select/group/color *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/color *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:447
 msgid ""
 "where *state* is an int which sets the color sharing of the group the strip "
 "belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for more "
 "details"
-msgstr ""
+msgstr "其中 *state* 是整数，设置声道条所属编组的颜色共享。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:447
 #, python-brace-format
 msgid "[/select/group/monitoring *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/group/monitoring *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:448
 msgid ""
 "where *state* is an int which sets the monitoring sharing of the group the "
 "strip belongs to. See [Track and Bus Groups](@@track-and-bus-groups) for "
 "more details"
-msgstr ""
+msgstr "其中 *state* 是整数，设置声道条所属编组的监听共享。详情见 [音轨与总线编组](@@track-and-bus-groups)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:448
 #, python-brace-format
 msgid "[/select/recenable *y/n*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/recenable *y/n*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:449
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:451
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:452
 msgid "Where *y/n* is 1 for enabled and 0 for disabled"
-msgstr ""
+msgstr "其中 *y/n* 为 1 表示启用，0 表示禁用"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:449
 #, python-brace-format
 msgid "[/select/record_safe *y/n*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/record_safe *y/n*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:450
 msgid "Where *y/n* is 1 for safe and 0 for unlocked"
-msgstr ""
+msgstr "其中 *y/n* 为 1 表示保护，0 表示解锁"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:450
 #, python-brace-format
 msgid "[/select/mute *y/n*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/mute *y/n*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:451
 #, python-brace-format
 msgid "[/select/solo *y/n*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/solo *y/n*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:452
 #, python-brace-format
 msgid "[/select/solo_iso *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/solo_iso *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:453
 #, python-brace-format
 msgid "[/select/solo_safe *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/solo_safe *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:454
 #, python-brace-format
 msgid "[/select/monitor_input *y/n*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/monitor_input *y/n*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:455
 msgid "Where *y/n* is 1 for monitor from input and 0 for auto"
-msgstr ""
+msgstr "其中 *y/n* 为 1 表示从输入监听，0 表示自动"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:455
 #, python-brace-format
 msgid "[/select/monitor_disk *y/n*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/monitor_disk *y/n*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:456
 msgid "Where *y/n* is 1 for monitor from disk and 0 for auto"
-msgstr ""
+msgstr "其中 *y/n* 为 1 表示从磁盘监听，0 表示自动"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:456
 #, python-brace-format
 msgid "[/select/polarity *invert*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/polarity *invert*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:457
 #, python-brace-format
 msgid "[/select/gain *gain*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/gain *gain*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:458
 msgid ""
 "Where *gain* is a float ranging from -193 to 6 representing the desired gain"
 " of the track in dB."
-msgstr ""
+msgstr "其中 *gain* 是 -193 到 6 的浮点数，表示音轨的目标增益（dB）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:458
 #, python-brace-format
 msgid "[/select/fader *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/fader *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:459
 msgid ""
 "Where *position* is an float ranging from 0 to 1 representing the fader "
 "control position."
-msgstr ""
+msgstr "其中 *position* 是 0 到 1 的浮点数，表示推子控制位置。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:459
 #, python-brace-format
 msgid "[/select/db_delta *delta*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/db_delta *delta*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:460
 msgid ""
 "where *delta* is a float that will increase or decrease the gain of the "
 "selected track by the amount of the delta. (Ardour 5.11+)"
-msgstr ""
+msgstr "其中 *delta* 是浮点数，按 delta 值增减所选音轨增益。（Ardour 5.11+）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:460
 #, python-brace-format
 msgid "[/select/vca *name* *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/vca *name* *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:461
 msgid ""
 "where *name* is a string with the name of the VCA, and *state* is an int "
 "that determines if the named VCA will control this strip. (Ardour 6.0)"
-msgstr ""
+msgstr "其中 *name* 是 VCA 名称字符串，*state* 是指示该 VCA 是否控制当前声道条的整数。（Ardour 6.0）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:461
 #, python-brace-format
 msgid "[/select/vca/toggle *name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/vca/toggle *name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:462
 msgid ""
@@ -1755,101 +1834,104 @@ msgid ""
 "the named vca with this strip. Any trailing \\\"\\[\\_\\]\\\" will be "
 "ignored. (Ardour 6.0)"
 msgstr ""
+"其中 *name* 是 VCA 名称字符串。切换当前声道条是否受该 VCA 控制，任何末尾的\\\"\\[\\_\\]\\\"都会被忽略。（Ardour 6.0）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:462
 #, python-brace-format
 msgid "[/select/spill]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/spill]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:462
 msgid ""
 "show only strips this strip is grouped with or those that feed this bus or "
 "that this vca controls. See [Spill Strips](#osc_spill) for more details"
 msgstr ""
+"仅显示与该声道条同组的声道条，或向该总线发送信号的声道条，或受该 VCA 控制的声道条。详情见 [展开声道条（Spill Strips）](#osc_s"
+"pill)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:463
 #, python-brace-format
 msgid "[/select/\\*/automation *mode*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/\\*/automation *mode*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:464
 #, python-brace-format
 msgid "[/select/\\*/touch *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/\\*/touch *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:465
 #, python-brace-format
 msgid "[/select/trimdB *trim_db*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/trimdB *trim_db*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:466
 #, python-brace-format
 msgid "[/select/pan_stereo_position *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/pan_stereo_position *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:467
 #, python-brace-format
 msgid "[/select/pan_stereo_width *width*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/pan_stereo_width *width*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:468
 #, python-brace-format
 msgid "[/select/pan_elevation_position *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/pan_elevation_position *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:469
 msgid ""
 "where *position* is a float ranging from 0 to 1 representing the desired pan"
 " elevation of the track"
-msgstr ""
+msgstr "其中 *position* 是 0 到 1 的浮点数，表示音轨的目标声像仰角"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:469
 #, python-brace-format
 msgid "[/select/pan_frontback_position *position*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/pan_frontback_position *position*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:470
 msgid ""
 "where *position* is a float ranging from 0 to 1 representing the desired "
 "front to back position of the track"
-msgstr ""
+msgstr "其中 *position* 是 0 到 1 的浮点数，表示音轨的目标前后声像位置"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:470
 #, python-brace-format
 msgid "[/select/pan_lfe_control *value*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/pan_lfe_control *value*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:471
 msgid ""
 "where *value* is a float ranging from 0 to 1 representing the desired LFE "
 "control value for the track"
-msgstr ""
+msgstr "其中 *value* 是 0 到 1 的浮点数，表示音轨的目标 LFE 控制值"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:471
 #, python-brace-format
 msgid "[/select/send_gain *sendid* *send_gain*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/send_gain *sendid* *send_gain*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:472
 #, python-brace-format
 msgid "[/select/send_fader *sendid* *send_gain*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/send_fader *sendid* *send_gain*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:473
 #, python-brace-format
 msgid "[/select/send_enable *sendid* *state*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/send_enable *sendid* *state*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:474
 #, python-brace-format
 msgid "[/select/send_page *delta*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/send_page *delta*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:475
 msgid ""
 "where *delta* is an int or float selecting another send as a delta from the "
 "current send."
-msgstr ""
+msgstr "其中 *delta* 是整数或浮点数，以当前发送为基准按偏移选择另一个发送。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:477
 msgid ""
@@ -1858,15 +1940,17 @@ msgid ""
 "switch with a value of `-1` for page down. An encoder can be used as well. "
 "(these commands were added in Ardour version 5.10)"
 msgstr ""
+"`/select/send_page` 和 `/select/plugin_page` 可配合上下翻页开关使用：值为 `1` 表示上一页，`-1` 表示"
+"下一页，也可使用编码器。（Ardour 5.10 新增）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:482
 msgid "Selected Plugin Operations"
-msgstr ""
+msgstr "所选插件操作"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:483
 #, python-brace-format
 msgid "{#osc_plugins}"
-msgstr ""
+msgstr "{#osc_plugins}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:485
 #, python-brace-format
@@ -1877,6 +1961,8 @@ msgid ""
 "parameters on a surface with limited inputs, the plugin (parameter) page "
 "size is configured with [/set_surface]{.kbd .osc}."
 msgstr ""
+"这些操作控制所选声道条上的所选插件。插件与参数按各自在插件列表和可控制参数列表中的位置指定。参数可分页以便在输入有限的控制面上访问全部参数，分页大小通过"
+" [/set_surface]{.kbd .osc} 配置。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:491
 msgid ""
@@ -1885,38 +1971,40 @@ msgid ""
 "type of plugin). If the new strip has fewer plugins, the last plugin is "
 "selected. If the new strip has no plugins, no plugin is selected."
 msgstr ""
+"切换所选声道条时，新声道条上相同位置的插件会自动成为所选插件（即使插件类型不同）。如果新声道条的插件数量较少，则选中最后一个插件；如果没有插件，则不选中"
+"任何插件。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:499
 #, python-brace-format
 msgid "[/select/plugin *delta*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/plugin *delta*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:499
 msgid ""
 "where *delta* is an int or float selecting another plugin as a delta from "
 "the currently selected plugin index."
-msgstr ""
+msgstr "其中 *delta* 是整数或浮点数，以当前选中插件索引为基准按偏移选择另一个插件。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:502
 #, python-brace-format
 msgid "[/select/plug_page *up_or_down*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/plug_page *up_or_down*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:502
 msgid ""
 "where *up_or_down* is 1 for page up or -1 for page down (0 is ignored)."
-msgstr ""
+msgstr "其中 *up_or_down* 为 1 表示上一页，-1 表示下一页（0 会被忽略）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:505
 #, python-brace-format
 msgid "[/select/plugin/activate *y/n*]{.kbd .osc}"
-msgstr ""
+msgstr "[/select/plugin/activate *y/n*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:505
 msgid ""
 "where *y/n* is 1 for activating and 0 for deactivating the selected plugin. "
 "(new Ardour 6.0)"
-msgstr ""
+msgstr "其中 *y/n* 为 1 表示激活所选插件，0 表示停用。（Ardour 6.0 新增）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:508
 #, python-brace-format
@@ -1926,6 +2014,9 @@ msgid ""
 "[/select/plugin/parameter/*piid*/*paid* *value*]{.kbd .osc} "
 "[/select/plugin/parameter/*paid* *value*]{.kbd .osc}"
 msgstr ""
+"[/select/plugin/parameter *piid* *paid* *value*]{.kbd .osc} [/select/plugin/"
+"parameter *paid* *value*]{.kbd .osc} [/select/plugin/parameter/*piid*/*paid*"
+" *value*]{.kbd .osc} [/select/plugin/parameter/*paid* *value*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:508
 msgid ""
@@ -1938,6 +2029,10 @@ msgid ""
 "Feedback and Strip-types Values.](@@osc58-feedback-and-strip-types-"
 "values#feedback)"
 msgstr ""
+"其中 *piid* = 第 n 个插件，*paid* = 第 n 个参数，*value* 是 0 到 1 的浮点数。如果省略 *piid*，则使用当前所"
+"选插件；否则将指定插件设为所选插件并修改其参数。反馈消息省略 *piid* 参数。*paid* 通常作为参数传入（第二种形式），但也可通过 /set_s"
+"urface/feedback state 命令放入路径（最后一种形式）。参见：[计算反馈与 strip-types 数值。](@@osc58-feed"
+"back-and-strip-types-values#feedback)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:522
 #, python-brace-format
@@ -1947,15 +2042,17 @@ msgid ""
 " [[/strip/plugin/descriptor]{.kbd .osc} query message](@@osc58-querying-"
 "ardour), skipping non-controllable-only parameters)."
 msgstr ""
+"*paid* 参数是从 1 开始的索引，仅针对*可控制*参数列表（由 [[/strip/plugin/descriptor]{.kbd .osc} 查询"
+"消息](@@osc58-querying-ardour) 中的 controllable 标志指定，跳过仅不可控制的参数）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:528
 msgid "Using groups with strip and select (new for Ardour 6.0)"
-msgstr ""
+msgstr "将编组用于 strip 和 select（Ardour 6.0 新增）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:529
 #, python-brace-format
 msgid "{#osc_groups}"
-msgstr ""
+msgstr "{#osc_groups}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:531
 #, python-brace-format
@@ -1964,6 +2061,8 @@ msgid ""
 "[/set_surface/strip_types]{.kbd .osc} with the use groups bit set or by "
 "using [/use_group i 1]{.kbd .osc}."
 msgstr ""
+"除非通过带 use groups 位的 [/set_surface/strip_types]{.kbd .osc} 或通过 [/use_group i "
+"1]{.kbd .osc} 启用 `use_group`，否则不会执行编组操作。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:535
 #, python-brace-format
@@ -1972,6 +2071,8 @@ msgid ""
 "determined by the parameter passed in the command and the current group and "
 "available list of groups. The group name the control surface sends may be:"
 msgstr ""
+"[/strip/group]{.kbd .osc} 或 [/select/group]{.kbd .osc} 的结果取决于传入参数、当前编组以及可用编组"
+"列表。控制面发送的编组名可以是："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:540
 msgid ""
@@ -1981,51 +2082,53 @@ msgid ""
 "contains \\\"none\\\" as well so a dropdown can just send a text item and "
 "work."
 msgstr ""
+"\\\"none\\\"、\\\"\\\" 或 \\\" \\\" 会将该声道条从当前编组移除。如果这是该组唯一的声道条，编组将被删除。由于某些 OSC 控制器难以发送空字符串"
+"，编组列表中也包含 \\\"none\\\"，方便下拉框直接发送文本。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:545
 msgid ""
 "The name of a group this strip does not belong to will remove this strip "
 "from it\\'s current group and add it to the named group. If this strip was "
 "the only strip in the group it was removed from, that group will be deleted."
-msgstr ""
+msgstr "如果传入该声道条当前不属于的已有编组名，会将其从当前组移出并加入目标组。如果它是原组的唯一成员，原组将被删除。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:549
 msgid ""
 "An unused name when this strip is not part of a group will create a new "
 "group with the group name sent and add this strip to that group"
-msgstr ""
+msgstr "如果该声道条不属于任何编组且传入一个未使用的名称，则会创建同名新编组并将该声道条加入其中。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:551
 msgid ""
 "An unused name when this strip is already a part of a group will rename this"
 " group to the name sent."
-msgstr ""
+msgstr "如果该声道条已属于某编组且传入一个未使用的名称，则会将当前编组重命名为该名称。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:554
 msgid ""
 "To create a new group from a strip that is already joined to a group, the "
 "strip must first remove itself from the current group."
-msgstr ""
+msgstr "要让已加入编组的声道条创建新编组，必须先将其从当前编组移除。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:557
 msgid "Spill Strips"
-msgstr ""
+msgstr "展开声道条（Spill Strips）"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:558
 #, python-brace-format
 msgid "{#osc_spill}"
-msgstr ""
+msgstr "{#osc_spill}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:560
 #, python-brace-format
 msgid "[/select/spill]{.kbd .osc} or [/strip/spill]{.kbd .osc} will:"
-msgstr ""
+msgstr "[/select/spill]{.kbd .osc} 或 [/strip/spill]{.kbd .osc} 会："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:562
 msgid ""
 "set the current set of strips in use to include only the strips that are a "
 "part of the group the strip is a part of so long as that strip is a track."
-msgstr ""
+msgstr "若该声道条是音轨，将当前使用的声道条集合设为仅包含该音轨所属编组中的声道条。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:565
 msgid ""
@@ -2040,12 +2143,15 @@ msgid ""
 "This can be useful for a group that uses \\\"Add New Aux Bus\\\" to switch "
 "from sends to faders."
 msgstr ""
+"若该声道条是总线，将当前声道条集合设为向该总线发送信号的声道条。如果信号通过发送而非声道条输出传入，这些声道条的名称会追加 *-send* 后缀，推子、"
+"声像和静音将控制对应的发送而非声道条本身，其他控件在此模式下会被禁用。这仅在由总线调用 spill 时发生；如果选择了同组且共同发送到某总线的音轨，则不"
+"会发生。这对使用\\\"Add New Aux Bus\\\"的编组在发送与推子间切换很有用。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:576
 msgid ""
 "set the current set of strips to the set of strips that are controlled by "
 "the VCA if this strip is a VCA."
-msgstr ""
+msgstr "若该声道条是 VCA，将当前声道条集合设为受该 VCA 控制的声道条。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:579
 msgid ""
@@ -2053,12 +2159,14 @@ msgid ""
 "spilling that is done. This may be useful if the strip is a bus that is a "
 "part of a group and the group variation is required."
 msgstr ""
+"也可以使用 spill/group、spill/bus 或 spill/vca 强制指定展开类型。例如当某总线同时属于一个编组且希望按编组展开时，这会非"
+"常有用。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:583
 msgid ""
 "In all cases, if there is a bus or VCA attached to the group of strips it "
 "will be included as well."
-msgstr ""
+msgstr "在所有情况下，如果该组声道条关联了总线或 VCA，也会一并包含进来。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:586
 #, python-brace-format
@@ -2071,36 +2179,39 @@ msgid ""
 "etc and of course one to give a full mix. Another option is to reselect the "
 "custom set of strips with [/strip/custom/mode *mode*]{.kbd .osc}."
 msgstr ""
+"不那么直观的是如何返回普通声道条集合。可根据需要选择以下方式：最直接的是使用 [/set_surface/strip_types]{.kbd .osc}"
+" 重新设置声道条列表（控制面通常本就会配备多个 strip_types 按钮用于仅看输入、仅看总线或完整混音）；另一种方式是使用 [/strip/cus"
+"tom/mode *mode*]{.kbd .osc} 重新选择自定义声道条集合。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:595
 msgid "Controlling plugins"
-msgstr ""
+msgstr "控制插件"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:596
 #, python-brace-format
 msgid "{#osc_plugins_details}"
-msgstr ""
+msgstr "{#osc_plugins_details}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:598
 msgid "Menu actions"
-msgstr ""
+msgstr "菜单动作"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:599
 #, python-brace-format
 msgid "{#osc_menu}"
-msgstr ""
+msgstr "{#osc_menu}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:601
 msgid ""
 "Every single menu item in Ardour\\'s GUI is accessible via OSC. There is a "
 "single common syntax to trigger the action as if it was selected with the "
 "mouse (or keyboard):"
-msgstr ""
+msgstr "Ardour GUI 中的每一个菜单项都可以通过 OSC 访问，使用统一的通用语法即可像鼠标（或键盘）选择一样触发动作："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:605
 #, python-brace-format
 msgid "[/access_action *action_name*]{.kbd .osc}"
-msgstr ""
+msgstr "[/access_action *action_name*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:607
 msgid ""
@@ -2109,27 +2220,29 @@ msgid ""
 "group and an action in the form of *Group/action* which fits very well as an"
 " OSC path extension:"
 msgstr ""
+"自 Ardour 5.9 起，对于无法发送字符串参数的控制面，可以将 *access_action* 内联。*action_name* 由组名和动作名构"
+"成（形如 *Group/action*），非常适合作为 OSC 路径扩展："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:612
 #, python-brace-format
 msgid "[/access_action/*Group/action* *key_pressed*]{.kbd .osc}"
-msgstr ""
+msgstr "[/access_action/*Group/action* *key_pressed*]{.kbd .osc}"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:614
 msgid ""
 "The key_pressed is optional, but if present is a float 1 or 0 where the "
 "command is ignored if key_pressed is 0."
-msgstr ""
+msgstr "key_pressed 是可选参数；若提供，应为浮点数 1 或 0（为 0 时命令会被忽略）。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:617
 msgid ""
 "Some of the Menu Actions duplicate other OSC commands. In all cases it is "
 "better to use the OSC commands rather than the Menu Actions if possible as "
 "the OSC commands are more direct."
-msgstr ""
+msgstr "部分菜单动作与其他 OSC 命令重复。在任何情况下，如果存在对应的 OSC 命令，都应优先使用 OSC 命令而非菜单动作，因为前者更为直接。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/osc-control.md:621
 msgid ""
 "The [list of actions](@@list-of-menu-actions) shows all available values of "
 "*action-name* for Ardour."
-msgstr ""
+msgstr "[动作列表](@@list-of-menu-actions)列出了 Ardour 所有可用的 *action-name* 值。"

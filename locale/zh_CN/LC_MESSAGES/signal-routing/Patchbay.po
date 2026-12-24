@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,21 +21,21 @@ msgstr ""
 
 #: ../../../docs/source/signal-routing/Patchbay.md:1
 msgid "Patchbay"
-msgstr ""
+msgstr "跳线盘"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:8
 #, python-brace-format
 msgid ""
 "The [patchbay]{.dfn} is the main way to make connections to, from and within"
 " Ardour\\'s mixer."
-msgstr ""
+msgstr "[跳线盘]{.dfn}是在 Ardour 混音器内以及与外部之间建立连接的主要方式。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:11
 msgid ""
 "Notable exceptions are internal aux sends and connections to the monitor bus"
 " (when using one): these cannot be controlled from a patchbay, and are "
 "basically not under manual control at all."
-msgstr ""
+msgstr "显着的例外是内部辅助发送以及到监听总线（如使用）的连接：这些无法通过跳线盘控制，基本上也不受手动控制。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:15
 #, python-brace-format
@@ -48,76 +47,77 @@ msgid ""
 "bottom. Thus, in general, signal flow is from top or left to right or "
 "bottom."
 msgstr ""
+"跳线盘显示两组端口：一组是[源]{.dfn}（产生数据），另一组是[目标]{.dfn}（接收数据）。根据两者的相对数量，源会放置在对话框的左侧或顶部，目标放置在右侧或底部。因此，总体上信号流是从上/左流向下/右。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:22
 msgid ""
 "Both sources and destinations are divided up into groups, with each group "
 "being given a tab:"
-msgstr ""
+msgstr "源和目标都划分为多个分组，每个分组对应一个标签页："
 
 #: ../../../docs/source/signal-routing/Patchbay.md:25
 msgid "Hardware"
-msgstr ""
+msgstr "硬件"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:25
 msgid ""
 "These are ports which are connected to a physical piece of hardware (a sound"
 " card or MIDI interface)."
-msgstr ""
+msgstr "这些是连接到物理硬件（声卡或 MIDI 接口）的端口。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:25
 msgid "Ardour Misc"
-msgstr ""
+msgstr "Ardour 其他"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:25
 msgid ""
 "These are other ports that do not fit into the previous two categories; for "
 "example, the ports on which the metronome click is output, and MIDI ports "
 "for things like control surfaces and timecode."
-msgstr ""
+msgstr "这些是不属于上述类别的其他端口；例如，输出节拍器滴答声的端口，以及用于控制面和时间码等的 MIDI 端口。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:25
 msgid "I/O Pre"
-msgstr ""
+msgstr "I/O Pre"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:25
 msgid "All ports of I/O Pre-Process Plugins."
-msgstr ""
+msgstr "所有 I/O 预处理插件的端口。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:25
 msgid "I/O Post"
-msgstr ""
+msgstr "I/O Post"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:25
 msgid "All ports of I/O Post-Process Plugins."
-msgstr ""
+msgstr "所有 I/O 后处理插件的端口。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:25
 msgid "Tracks"
-msgstr ""
+msgstr "音轨"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:25
 msgid "All ports belonging to tracks."
-msgstr ""
+msgstr "属于音轨的所有端口。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:25
 msgid "Busses"
-msgstr ""
+msgstr "总线"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:25
 msgid "All ports belonging to busses."
-msgstr ""
+msgstr "属于总线的所有端口。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:25
 msgid "Other"
-msgstr ""
+msgstr "其他"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:25
 msgid ""
 "If the Jack backend is being used and if there are other JACK clients "
 "running, their ports will be found here. If there are no such ports, the tab"
 " will not exist (on one or both axes of the grid)."
-msgstr ""
+msgstr "如果使用 JACK 后端且有其他正在运行的 JACK 客户端，它们的端口会显示在这里。如果没有此类端口，则该标签页不会出现（在网格的一个或两个轴上）。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:35
 #, python-brace-format
@@ -127,6 +127,7 @@ msgid ""
 "to make or break connections. Clicking and dragging draws a line of "
 "connections, which is sometimes useful for making many connections at once."
 msgstr ""
+"跳线盘的主体是一个[矩阵网格]{.dfn}。在此网格中，绿点代表已建立的连接，单击任意方格即可建立或断开连接。单击并拖动可以绘制一条连接线，这在需要一次建立多个连接时非常有用。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:41
 #, python-brace-format
@@ -141,16 +142,17 @@ msgid ""
 "indicate that no connection can be made between Foo (a MIDI output) and our "
 "busses (which are all audio-input)."
 msgstr ""
+"在上方所示的跳线盘示例中，我们可以看到以下几点：当前使用的是 [Ardour Tracks]{.kbd .menu} 源标签页，因此显示会话中三条音轨的输出端口：Fred、Jim 和 Foo。目标来自 [Ardour Busses]{.kbd .menu} 标签页，因此显示一条会话总线 Sheila 以及主总线的输入端口。Fred 和 Jim 为立体声输出，具有 L 和 R 连接。Foo 是 MIDI 音轨，只有一个连接，其在网格中的方格显示为浅灰色，表示 Foo（MIDI 输出）与各总线（均为音频输入）之间无法建立连接。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:51
 msgid ""
 "The green dots in the example show that both Fred and Jim are connected to "
 "the master bus, left to left and right to right."
-msgstr ""
+msgstr "示例中的绿点表明 Fred 和 Jim 都已连接到主总线，左声道接左声道，右声道接右声道。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:54
 msgid "Variants on the Patchbay"
-msgstr ""
+msgstr "跳线盘的不同形式"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:56
 #, python-brace-format
@@ -161,6 +163,7 @@ msgid ""
 "A corresponding MIDI Connection Manager can be opened using [P]{.kbd "
 ".mod23}."
 msgstr ""
+"Ardour 的不同位置提供了略有不同的跳线盘版本。可以通过 [Window \\> Audio Connections]{.kbd .menu} 或按 [P]{.kbd .mod2} 打开所有音频连接的全局视图。相应的 MIDI 连接管理器可通过 [P]{.kbd .mod23} 打开。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:62
 msgid ""
@@ -170,55 +173,56 @@ msgid ""
 "only destination or source, with all other ports available for connection to"
 " it."
 msgstr ""
+"连接单个音轨时也有跳线盘可用；单击混音器声道条的输入或输出按钮会打开一个连接管理器，其中以对应音轨的输入或输出作为唯一目标或源，并列出其他所有可与之连接的端口。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:68
 msgid "Other patchbay features"
-msgstr ""
+msgstr "其他跳线盘功能"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:70
 #, python-brace-format
 msgid ""
 "[right]{.kbd .mouse}-clicking on a port name in the connection manager opens"
 " a context menu which provides a few handy options:"
-msgstr ""
+msgstr "在连接管理器中[右键]{.kbd .mouse}单击端口名称会打开右键菜单，其中提供了一些实用选项："
 
 #: ../../../docs/source/signal-routing/Patchbay.md:75
 #, python-brace-format
 msgid "[Add audio port]{.kbd .menu} and [Add MIDI port]{.kbd .menu}"
-msgstr ""
+msgstr "[Add audio port]{.kbd .menu} 和 [Add MIDI port]{.kbd .menu}"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:75
 msgid ""
 "These options add audio or MIDI ports to the clicked source, if this is "
 "possible. In this way, for example, tracks and busses can be extended to "
 "have more inputs or outputs."
-msgstr ""
+msgstr "如果允许，这些选项会为所单击的源添加音频或 MIDI 端口。例如，可以通过这种方式为音轨和总线扩展更多输入或输出。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:82
 #, python-brace-format
 msgid "[Remove *port_name*]{.kbd .menu}"
-msgstr ""
+msgstr "[Remove *port_name*]{.kbd .menu}"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:82
 #, python-brace-format
 msgid ""
 "Removes the given port, if possible. [Right]{.kbd .mouse .mod3}-clicking a "
 "port will do the same."
-msgstr ""
+msgstr "如果允许，移除指定端口。对端口执行 [Right]{.kbd .mouse .mod3} 单击也会执行相同操作。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:87
 #, python-brace-format
 msgid "[Disconnect all from *port_name*]{.kbd .menu}"
-msgstr ""
+msgstr "[Disconnect all from *port_name*]{.kbd .menu}"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:87
 msgid "Disconnects everything from the given port."
-msgstr ""
+msgstr "断开指定端口的所有连接。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:90
 #, python-brace-format
 msgid "[Rescan]{.kbd .menu}"
-msgstr ""
+msgstr "[Rescan]{.kbd .menu}"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:90
 msgid ""
@@ -227,11 +231,12 @@ msgid ""
 "managers which are open. If for some reason this fails, this can be used to "
 "re-scan the list of ports and update the manager."
 msgstr ""
+"如果 Ardour 使用 JACK 后端，它会尽量实时跟踪系统中 JACK 端口的任何变更，并反映在已打开的连接管理器中。如果出于某种原因未能及时同步，可使用此项重新扫描端口列表并更新管理器。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:100
 #, python-brace-format
 msgid "[Show individual ports]{.kbd .menu}"
-msgstr ""
+msgstr "[Show individual ports]{.kbd .menu}"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:100
 msgid ""
@@ -247,11 +252,12 @@ msgid ""
 "indicates that some (but not all) of the source\\'s ports are connected to "
 "the destination."
 msgstr ""
+"如果会话包含大量多声道音轨或总线，每次连接都要手动将左接左、右接右会显得繁琐；声道数越多（如 5.1 或 Ambisonics）越明显。为了简化这类会话的操作，可以取消勾选 Show individual ports。此后，音轨和总线的各个声道将被隐藏，在连接管理器中添加的绿点会自动将源的每个声道连接到目标的对应声道（左对左、右对右，依此类推）。在此模式下，连接网格中的半圆表示源的部分（而非全部）端口已连接到目标。"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:126
 #, python-brace-format
 msgid "[Flip]{.kbd .menu}"
-msgstr ""
+msgstr "[Flip]{.kbd .menu}"
 
 #: ../../../docs/source/signal-routing/Patchbay.md:126
 #, python-brace-format
@@ -263,3 +269,4 @@ msgid ""
 "pressing [f]{.kbd}. Note that if there are no matching tabs on both axes, "
 "flipping will be impossible."
 msgstr ""
+"此操作会互换垂直轴与水平轴上显示的端口。例如，如果连接管理器顶部显示 [Ardour Busses]{.kbd .menu} 而右侧显示 [Hardware]{.kbd .menu}，翻转后两者视图会互换。也可以按 [f]{.kbd} 执行翻转。注意，如果两个轴上没有匹配的标签页，则无法翻转。"

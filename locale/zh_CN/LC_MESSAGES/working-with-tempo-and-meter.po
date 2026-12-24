@@ -22,13 +22,13 @@ msgstr ""
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:1
 msgid "Tempo and Time Signature"
-msgstr ""
+msgstr "速度与拍号"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:2
 msgid ""
 "Tempo and time signature belong together. Without both, there is no way to "
 "know where a beat lies in time."
-msgstr ""
+msgstr "速度与拍号密不可分。缺少任何一项，就无法确定每一拍在时间上的位置。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:5
 msgid ""
@@ -36,7 +36,7 @@ msgid ""
 "time signature. When tempo is changed or an audio-locked time signature is "
 "moved, all objects on the timeline that are glued to bars and beats "
 "(locations, regions) will move in sympathy."
-msgstr ""
+msgstr "速度提供音乐脉冲，拍号将其划分为拍和小节。当速度改变或音频锁定的拍号被移动时，时间线上所有绑定到小节和拍的对象（位置标记、区域）都会随之移动。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:10
 #, python-brace-format
@@ -50,20 +50,21 @@ msgid ""
 "Beginning a Drag\\\" heading. One viable setting is []{.kbd .mod1n}[]{.kbd "
 ".mod3n}."
 msgstr ""
+"执行拍号或速度操作时，建议使用 BBT 标尺（右键单击现有标记或标尺名称即可显示），并确保已设置约束修饰键（默认为 []{.kbd .mod3n}，可在 [Preferences \\> Editor \\> Modifiers]{.kbd .menu} 中修改）且不与其他修饰键冲突。约束修饰键即“When Beginning a Drag”标题下的“Constrain drags using:”设置，一种可行组合是 []{.kbd .mod1n}[]{.kbd .mod3n}。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:19
 msgid "Tempo"
-msgstr ""
+msgstr "速度"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:21
 msgid "Tempo can be adjusted in several ways:"
-msgstr ""
+msgstr "可以通过以下几种方式调整速度："
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:23
 msgid ""
 "By double clicking on a tempo marker. This opens the tempo dialog which "
 "allows entering the tempo directly into an entry box."
-msgstr ""
+msgstr "双击速度标记。这会打开速度对话框，可在输入框中直接输入速度值。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:26
 #, python-brace-format
@@ -73,6 +74,7 @@ msgid ""
 "beat/bars in the BBT ruler or the tempo/time signature lines. This is the "
 "preferred way to match the tempo to previously recorded material."
 msgstr ""
+"使用约束修饰键（默认为 []{.kbd .mod3n}，可在 [Preferences \\> Editor \\> Modifiers]{.kbd .menu} 中修改）拖动 BBT 标尺上的拍/小节或速度/拍号线。这是将速度匹配到已录素材的首选方法。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:32
 msgid ""
@@ -82,6 +84,7 @@ msgid ""
 "video frame however is an incredibly useful way to ensure a soundtrack is "
 "punchy and synchronized to the sample."
 msgstr ""
+"拖动 BBT 标尺时，音乐吸附不会生效，但请注意如果启用了非音乐吸附，它仍然有效。拖动一拍时吸附到分钟可能会导致速度变得极慢。不过，将一拍吸附到视频帧是确保配乐紧凑并与采样同步的极佳方式。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:38
 msgid ""
@@ -89,7 +92,7 @@ msgid ""
 "This is used for more complex tempo solving, as it allows changing of the "
 "position and tempo of a tempo marker in the same drag; it is, however, a "
 "useful way to adjust the first tempo for a quick result."
-msgstr ""
+msgstr "按住约束修饰键的同时垂直拖动速度标记。这用于更复杂的速度求解，因为可以在同一次拖动中同时改变速度标记的位置和速度值；不过它也很适合用来快速调整第一个速度。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:44
 #, python-brace-format
@@ -100,6 +103,7 @@ msgid ""
 " may be locked to music by [right]{.kbd .mouse}-clicking it and selecting "
 "the \\\"Lock to Music\\\" entry."
 msgstr ""
+"速度可以锁定到音频时间或音乐时间。在速度标记上[右键]{.kbd .mouse}单击即可更改。如果速度当前锁定到音乐时间，菜单会提供锁定到音频的选项；同样，锁定到音频的速度也可以通过[右键]{.kbd .mouse}单击并选择“Lock to Music”锁定回音乐时间。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:50
 msgid ""
@@ -109,10 +113,11 @@ msgid ""
 "neighbors are moved, but keep their pulse position (they will move as the "
 "music is moved)."
 msgstr ""
+"锁定到音频的速度标记在邻近标记位置变化时保持其帧位置不变，而其脉冲（音乐）位置会随之改变。锁定到音乐的速度标记在邻近标记移动时会改变帧位置，但保持其脉冲位置不变（会随音乐移动）。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:56
 msgid "A tempo may be constant or ramped:"
-msgstr ""
+msgstr "速度可以是恒定的（constant）或渐变的（ramped）："
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:58
 msgid ""
@@ -120,7 +125,7 @@ msgid ""
 "section, at which time it will jump instantly to the next tempo. These are "
 "mostly useful abrupt changes, and is the way in which traditional DAWs deal "
 "with tempo changes (abrupt jumps in tempo)."
-msgstr ""
+msgstr "恒定速度会使会话速度一直保持不变，直到下一个速度段才瞬时跳变到新速度。这主要用于突然变速，也是传统 DAW 处理速度变化的方式（速度阶跃跳变）。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:62
 msgid ""
@@ -135,6 +140,7 @@ msgid ""
 "the last tempo in the session---it will always appear to be constant until a"
 " new last tempo is added and changed."
 msgstr ""
+"渐变速度会随时间线性变化，在到达下一个速度段时恰好等于第二段的速度。这非常适合将会话速度匹配到未开节拍器录制的音乐。渐变也可用作作曲工具，下文会详述。注意，渐变需要两个点——起点和终点速度。新会话中的第一个速度虽然是渐变类型，但由于没有下一个目标速度，因此表现为恒定；只有在添加新速度并调整其中之一后，才能听到渐变效果。会话中的最后一个速度同样如此。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:74
 #, python-brace-format
@@ -145,12 +151,13 @@ msgid ""
 "tempo.png){alt=\"A constant tempo displaying the tempo at the playhead in "
 "the audio clock\"}"
 msgstr ""
+"![一系列恒定速度标记。播放头位置处的速度与前一个速度相同。](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/constant-tempo.png){alt=\"A constant tempo displaying the tempo at the playhead in the audio clock\"}"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:74
 msgid ""
 "A series of constant tempo markers. The tempo at the playhead positionis the"
 " same as the previoustempo."
-msgstr ""
+msgstr "一系列恒定速度标记。播放头位置处的速度与前一个速度相同。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:78
 #, python-brace-format
@@ -162,13 +169,14 @@ msgid ""
 "tempo.png){alt=\"A ramped tempo displaying the tempo at the playhead in the "
 "audio clock\"}"
 msgstr ""
+"![渐变速度标记。播放头位置处的速度正逐渐接近第二个速度。由于播放头在两个标记之间（按拍计）居中，此处速度为二者的平均值。](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/ramped-tempo.png){alt=\"A ramped tempo displaying the tempo at the playhead in the audio clock\"}"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:78
 msgid ""
 "A ramped tempo marker. The tempo at the playhead position isapproaching the "
 "second tempo. Because the playhead is equidistant (inbeats) between the two "
 "markers, the tempo at the playhead is the averageof thetwo."
-msgstr ""
+msgstr "渐变速度标记。播放头位置处的速度正逐渐接近第二个速度。由于播放头在两个标记之间（按拍计）居中，此处速度为二者的平均值。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:84
 #, python-brace-format
@@ -176,44 +184,44 @@ msgid ""
 "To add a new tempo, [right]{.kbd .mod1 .mouse}-click on the tempo line at "
 "the desired position. The new tempo will be the same as the tempo at the "
 "position of the mouse click (it will not change the shape of the ramp)."
-msgstr ""
+msgstr "要添加新速度，在速度线的目标位置按住修饰键[右键]{.kbd .mod1 .mouse}单击。新速度的值等于鼠标点击位置处的当前速度（不会改变渐变形状）。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:89
 #, python-brace-format
 msgid ""
 "To copy a tempo, use [right]{.kbd .mod1 .mouse} button to drag the tempo to "
 "be copied."
-msgstr ""
+msgstr "要复制速度，使用 [right]{.kbd .mod1 .mouse} 键拖动要复制的速度标记。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:92
 msgid "Time signature"
-msgstr ""
+msgstr "拍号"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:94
 msgid ""
 "Time signature positions beats using the musical pulse of a tempo, and "
 "groups them into bars using its number of divisions per bar."
-msgstr ""
+msgstr "拍号利用速度的音乐脉冲来定位每一拍，并根据每小节拍数将拍分组为小节。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:97
 msgid ""
 "The first time signature in a new session may be moved freely. It has an "
 "associated tempo which cannot be dragged by itself (although all others "
 "can). It can be moved freely and is locked to audio."
-msgstr ""
+msgstr "新会话中的第一个拍号可以自由移动。它关联着一个无法单独拖动的初始速度（其他速度标记均可单独拖动）。它可以自由移动且锁定到音频。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:101
 msgid ""
 "New time signatures are locked to music. They may only occur on a bar line "
 "if music locked."
-msgstr ""
+msgstr "新建的拍号默认锁定到音乐时间。锁定到音乐的拍号只能位于小节线上。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:104
 msgid ""
 "An audio locked time signature provides a way to cope with musical passages "
 "which have no time signature (rubato, pause), or to allow a film composer to"
 " insert a break in music which cannot be counted in beats."
-msgstr ""
+msgstr "锁定到音频的拍号可用于处理没有固定拍号的乐段（如自由速度、休止），或让电影配乐作曲者在无法按拍计数的音乐中插入间歇。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:109
 #, python-brace-format
@@ -225,12 +233,13 @@ msgid ""
 "Music]{.kbd .menu}), drag the time signature to the desired bar and re-lock "
 "to audio. The new bar can be freely dragged again."
 msgstr ""
+"拍号锁定到音频后，其小节号从脱离主谱表的位置起固定不变。该小节号无法更改，速度移动也不会导致前一拍号重叠。如果需要另一个小节，可将该拍号重新锁定到音乐（[右键]{.kbd .mouse} \\> [Lock to Music]{.kbd .menu}），拖到目标小节后再重新锁定到音频，之后又可以自由拖动该小节。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:117
 msgid "To change a time signature, double-click it. A dialog will appear."
-msgstr ""
+msgstr "要更改拍号，双击它即可弹出对话框。"
 
 #: ../../../docs/source/working-with-tempo-and-meter.md:118
 #, python-brace-format
 msgid "To copy a time signature, hold down []{.kbd .mod1n} and drag it."
-msgstr ""
+msgstr "要复制拍号，按住 []{.kbd .mod1n} 并拖动它。"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/the-recorder.md:1
 msgid "The Recorder"
-msgstr ""
+msgstr "录音器"
 
 #: ../../../docs/source/the-recorder.md:9
 #, python-brace-format
@@ -32,13 +32,14 @@ msgid ""
 "parameters and actions related to capturing this performance, hence giving "
 "more confidence in the final result."
 msgstr ""
+"尽管可以在任意模式下录制音频或 MIDI 演奏，[录音器]{.dfn}（Recorder）为录音相关的大多数参数和操作提供了全景视图，让你在录音过程中更有把握。"
 
 #: ../../../docs/source/the-recorder.md:14
 msgid ""
 "The Recorder is another view on settings, parameters, and actions that can "
 "be set or called in other modes. Any change done in the Recorder is "
 "instantly reflected in e.g. the Editor, and vice versa."
-msgstr ""
+msgstr "录音器只是其他模式中各项设置、参数和操作的另一种视图。在录音器中所做的任何更改都会立即反映在编辑器等界面中，反之亦然。"
 
 #: ../../../docs/source/the-recorder.md:18
 msgid ""
@@ -47,28 +48,29 @@ msgid ""
 " Mixer. It adds a secondary toolbar, a simplified session view, reminiscent "
 "of the Editor, and a global input panel."
 msgstr ""
+"作为一种视图模式，录音器具有与编辑器和混音器相同的[主菜单](@@main-menu)、[状态栏](@@status-bar)和[工具栏](@@transport-bar)，并额外增加了辅助工具栏、类似编辑器的简化会话视图以及全局输入面板。"
 
 #: ../../../docs/source/the-recorder.md:23
 msgid "The Secondary Toolbar"
-msgstr ""
+msgstr "辅助工具栏"
 
 #: ../../../docs/source/the-recorder.md:25
 msgid ""
 "The subsections below describe the secondary toolbar from left to right."
-msgstr ""
+msgstr "以下小节从左到右介绍辅助工具栏。"
 
 #: ../../../docs/source/the-recorder.md:27
 msgid "Last Take Manager"
-msgstr ""
+msgstr "上一录音条管理器"
 
 #: ../../../docs/source/the-recorder.md:28
 #, python-brace-format
 msgid "{#recorder_last_take_manager}"
-msgstr ""
+msgstr "{#recorder_last_take_manager}"
 
 #: ../../../docs/source/the-recorder.md:35
 msgid "This manager displays information about the last (or current) take :"
-msgstr ""
+msgstr "此管理器显示上一条（或当前）录音条的信息："
 
 #: ../../../docs/source/the-recorder.md:37
 #, python-brace-format
@@ -78,13 +80,14 @@ msgid ""
 "`hours:minutes:seconds:tenths`{.sample}, regardless of the [Transport "
 "clocks](@@transport-clocks) display settings."
 msgstr ""
+"*时长显示*：显示上一条（或当前）录音的持续时间。无论[走带时钟](@@transport-clocks)如何设置，始终显示为 `hours:minutes:seconds:tenths`{.sample}。"
 
 #: ../../../docs/source/the-recorder.md:41
 msgid ""
 "An x-run counter, an x-run being a buffer under(or over)flow. Each time such"
 " an x-run occurs, an artifact is recording, that can be audible or not, but "
 "is a red flag for the recording quality."
-msgstr ""
+msgstr "x-run 计数器：x-run 指缓冲区欠载或溢出。每次发生 x-run，录音中都会出现异常杂音（可能听得见也可能听不见），是录音质量的警示信号。"
 
 #: ../../../docs/source/the-recorder.md:44
 #, python-brace-format
@@ -92,7 +95,7 @@ msgid ""
 "A [Discard Last Take]{.kbd} button, that deletes the last finished "
 "recording(s), effectively removing the audio file(s) from the hard drive, "
 "hence destructive."
-msgstr ""
+msgstr "[Discard Last Take]{.kbd} 按钮：删除上一条已完成的录音，直接从硬盘移除音频文件，因此属于破坏性操作。"
 
 #: ../../../docs/source/the-recorder.md:48
 #, python-brace-format
@@ -103,56 +106,57 @@ msgid ""
 "good takes. Lastly, it does not reset the playhead position, as the "
 "[Transport \\> Stop and Forget Capture]{.kbd .menu} menu would."
 msgstr ""
+"最后一个按钮在录音期间不可用，必须先停止走带。它也没有历史记录概念，为防止误删优秀录音条，连续单击不会从后向前逐条丢弃之前的录音条。最后，与 [Transport \\> Stop and Forget Capture]{.kbd .menu} 菜单不同，它不会重置播放头位置。"
 
 #: ../../../docs/source/the-recorder.md:54
 msgid "Global Arm"
-msgstr ""
+msgstr "全局预备录音"
 
 #: ../../../docs/source/the-recorder.md:55
 #, python-brace-format
 msgid "{#recorder_global_arm}"
-msgstr ""
+msgstr "{#recorder_global_arm}"
 
 #: ../../../docs/source/the-recorder.md:63
 msgid ""
 "Like the *Monitor Options* below, these buttons apply to all the tracks at "
 "once."
-msgstr ""
+msgstr "与下方的 *监听选项* 一样，这些按钮同时作用于所有音轨。"
 
 #: ../../../docs/source/the-recorder.md:66
 #, python-brace-format
 msgid ""
 "It is a convenient shortcut to arm ([All]{.kbd})/disarm ([None]{.kbd}) all "
 "the tracks for recording."
-msgstr ""
+msgstr "它是用于一键预备录音（[All]{.kbd}）或取消预备录音（[None]{.kbd}）所有音轨的便捷快捷键。"
 
 #: ../../../docs/source/the-recorder.md:69
 msgid "Monitoring Options"
-msgstr ""
+msgstr "监听选项"
 
 #: ../../../docs/source/the-recorder.md:70
 #, python-brace-format
 msgid "{#recorder_monitoring_options .clear}"
-msgstr ""
+msgstr "{#recorder_monitoring_options .clear}"
 
 #: ../../../docs/source/the-recorder.md:78
 msgid ""
 "These buttons allow switching the monitoring mode globally, for all the "
 "tracks at once. The monitoring mode allows to decide what the user wants to "
 "be listening to, between:"
-msgstr ""
+msgstr "这些按钮允许全局切换所有音轨的监听模式。监听模式决定你想听到的声音来源："
 
 #: ../../../docs/source/the-recorder.md:82
 #, python-brace-format
 msgid "[All In]{.dfn}: all the tracks play what is on their *In*puts,"
-msgstr ""
+msgstr "[All In]{.dfn}：所有音轨播放各自的*输入*（In）信号，"
 
 #: ../../../docs/source/the-recorder.md:83
 #, python-brace-format
 msgid ""
 "[All Disk]{.dfn}: all the tracks play the actual content of the playlist on "
 "*Disk*,"
-msgstr ""
+msgstr "[All Disk]{.dfn}：所有音轨播放*磁盘*（Disk）上播放列表中的实际内容，"
 
 #: ../../../docs/source/the-recorder.md:85
 #, python-brace-format
@@ -163,30 +167,31 @@ msgid ""
 "particularly useful for MIDI tracks, where one can hear a performance/new "
 "material while listening to the playback of existing material in the track."
 msgstr ""
+"或[两者兼有]{.dfn}：同时按下两个按钮时也称为“cue 监听”，组合了上述两种模式，所有音轨既播放磁盘上的现有数据，也监听输入信号。这对 MIDI 音轨尤其有用，可以一边听音轨已有内容一边演奏新素材。"
 
 #: ../../../docs/source/the-recorder.md:92
 #, python-brace-format
 msgid ""
 "The [Auto Input]{.kbd .menu} switch allows Ardour to auto-select what is "
 "played, which is:"
-msgstr ""
+msgstr "[Auto Input]{.kbd .menu} 开关允许 Ardour 自动选择播放内容："
 
 #: ../../../docs/source/the-recorder.md:95
 msgid ""
 "When not playing: all tracks are on *In* (to listen to any connected source)"
-msgstr ""
+msgstr "停止播放时：所有音轨监听 *In*（可听到任意已连接信号源）"
 
 #: ../../../docs/source/the-recorder.md:97
 msgid ""
 "When playing, all tracks are on *Disk* (to play whatever was recorded on "
 "those tracks)"
-msgstr ""
+msgstr "播放时：所有音轨监听 *Disk*（播放这些音轨上已录内容）"
 
 #: ../../../docs/source/the-recorder.md:99
 msgid ""
 "When recording, on rec-enabled tracks: *In* and on non rec-enabled ones: "
 "*Disk*"
-msgstr ""
+msgstr "录音时：已预备录音的音轨监听 *In*，未预备录音的音轨监听 *Disk*"
 
 #: ../../../docs/source/the-recorder.md:102
 msgid ""
@@ -196,15 +201,16 @@ msgid ""
 "rolling, and the tracks will only switch to Input when the master-record arm"
 " is engaged (so you are actually recording)."
 msgstr ""
+"如果禁用 Auto Input，只要音轨处于预备录音状态（即使尚未实际录音），就会始终监听输入信号。如果启用 Auto Input，走带播放时会听到回放，只有在开启主录音预备并实际录音时，音轨才会切换到监听输入。"
 
 #: ../../../docs/source/the-recorder.md:108
 msgid "\\'New Playlist\\' buttons"
-msgstr ""
+msgstr "“New Playlist”按钮"
 
 #: ../../../docs/source/the-recorder.md:109
 #, python-brace-format
 msgid "{#recorder_new_playlist}"
-msgstr ""
+msgstr "{#recorder_new_playlist}"
 
 #: ../../../docs/source/the-recorder.md:117
 msgid ""
@@ -213,17 +219,18 @@ msgid ""
 "playlists and it is easy to [switch](@@playlist-operations) from one to "
 "another."
 msgstr ""
+"借助[播放列表](@@understanding-playlists)，在 Ardour 中可以轻松录制多条录音条：每条音轨可以拥有多个播放列表，且能轻松在它们之间[切换](@@playlist-operations)。"
 
 #: ../../../docs/source/the-recorder.md:122
 msgid "The two buttons create new, \\\"blank\\\", playlists to record on:"
-msgstr ""
+msgstr "这两个按钮用于创建新的“空白”播放列表以供录音："
 
 #: ../../../docs/source/the-recorder.md:124
 #, python-brace-format
 msgid ""
 "[New Playlist for All Tracks]{.kbd .menu} creates a new playlist for each "
 "visible track, while"
-msgstr ""
+msgstr "[New Playlist for All Tracks]{.kbd .menu} 为每条可见音轨创建一个新播放列表，而"
 
 #: ../../../docs/source/the-recorder.md:126
 #, python-brace-format
@@ -232,6 +239,7 @@ msgid ""
 "style=\"color:red;\"} recording status of each track to generate new "
 "playlists."
 msgstr ""
+"[New Playlist for Rec-Armed]{.kbd .menu} 则根据各音轨的 [●]{.kbd style=\"color:red;\"} 预备录音状态生成新播放列表。"
 
 #: ../../../docs/source/the-recorder.md:130
 msgid ""
@@ -241,15 +249,16 @@ msgid ""
 "better workflow when recording: Ardour suggests *Take.*#n** as the name for "
 "each playlist, so that they stay somewhat correlated."
 msgstr ""
+"创建新播放列表几乎不消耗 CPU 和内存，且随时可以切换回之前的播放列表进行回退。不同音轨上的播放列表还可以共享相同名称，便于录音工作流管理：Ardour 会为每个播放列表建议 *Take.*#n** 作为名称，以保持对应关系。"
 
 #: ../../../docs/source/the-recorder.md:137
 msgid "Disk space and Reset Peaks"
-msgstr ""
+msgstr "磁盘空间与重置峰值"
 
 #: ../../../docs/source/the-recorder.md:138
 #, python-brace-format
 msgid "{#recorder_disk_space}"
-msgstr ""
+msgstr "{#recorder_disk_space}"
 
 #: ../../../docs/source/the-recorder.md:146
 #, python-brace-format
@@ -259,44 +268,45 @@ msgid ""
 " the bit depth, sampling rate, and number of armed tracks. The result is "
 "either a duration, or `>24h`{.sample} if it exceeds 24 hours."
 msgstr ""
+"*Disk space* 会根据位深、采样率和已预备录音的音轨数，显示当前硬盘（会话所在磁盘）还可录制的时长，显示为具体时长或 `>24h`{.sample}（若超过 24 小时）。"
 
 #: ../../../docs/source/the-recorder.md:151
 msgid ""
 "*Reset Peak Hold* clears the memory of the highest recording level in the "
 "meters located in the bottom input panel, and displayed with a green line."
-msgstr ""
+msgstr "*Reset Peak Hold* 会清除底部输入面板中电平表记录的最高录音电平（以绿线标示）。"
 
 #: ../../../docs/source/the-recorder.md:155
 msgid "Tracks"
-msgstr ""
+msgstr "音轨"
 
 #: ../../../docs/source/the-recorder.md:156
 #, python-brace-format
 msgid "{#recorder_tracks}"
-msgstr ""
+msgstr "{#recorder_tracks}"
 
 #: ../../../docs/source/the-recorder.md:158
 msgid ""
 "The Simplified Session View is a view of the session, specifically tailored "
 "for the purpose of recording, that is similar to the Editor (or the "
 "[Summary](@@summary)) with notable differences, among which:"
-msgstr ""
+msgstr "简化会话视图是专为录音场景设计的会话视图，类似于编辑器（或[概览](@@summary)），但有若干显著差异，包括："
 
 #: ../../../docs/source/the-recorder.md:162
 msgid "it always encompasses the whole session in the time axis,"
-msgstr ""
+msgstr "时间轴始终涵盖整个会话，"
 
 #: ../../../docs/source/the-recorder.md:163
 msgid "the regions are displayed as blocks, not waveforms,"
-msgstr ""
+msgstr "区域显示为色块而非波形，"
 
 #: ../../../docs/source/the-recorder.md:164
 msgid "no editing, like moving or resizing regions, is possible"
-msgstr ""
+msgstr "不支持移动或调整区域大小等编辑操作，"
 
 #: ../../../docs/source/the-recorder.md:165
 msgid "each track (or lane) has a fixed and narrow height"
-msgstr ""
+msgstr "每条音轨（或通道）具有固定且较窄的高度"
 
 #: ../../../docs/source/the-recorder.md:167
 msgid ""
@@ -304,36 +314,37 @@ msgid ""
 "keep thing not too busy and clear in a recording context. The most important"
 " settings related to the recording process are easily available and to "
 "facilitate the work of the operator."
-msgstr ""
+msgstr "这些差异都是为了让界面在录音环境下保持简洁清晰，使最关键的录音设置触手可及，方便录音师操作。"
 
 #: ../../../docs/source/the-recorder.md:172
 msgid "Simplified Session View"
-msgstr ""
+msgstr "简化会话视图"
 
 #: ../../../docs/source/the-recorder.md:173
 #, python-brace-format
 msgid "{#recorder_simplified_session}"
-msgstr ""
+msgstr "{#recorder_simplified_session}"
 
 #: ../../../docs/source/the-recorder.md:175
 msgid ""
 "![A track in the "
 "Recorder](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/recorder_lane.png)"
 msgstr ""
+"![录音器中的音轨](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/recorder_lane.png)"
 
 #: ../../../docs/source/the-recorder.md:175
 msgid "A track in the Recorder"
-msgstr ""
+msgstr "录音器中的音轨"
 
 #: ../../../docs/source/the-recorder.md:177
 msgid "Each lane is made of (from left to right):"
-msgstr ""
+msgstr "每条通道从左到右包含："
 
 #: ../../../docs/source/the-recorder.md:179
 msgid ""
 "A zone showing [grouping](@@track-and-bus-groups), as in the Editor, with "
 "the same functions and menus."
-msgstr ""
+msgstr "显示[编组](@@track-and-bus-groups)的区域，与编辑器中相同，功能和菜单一致。"
 
 #: ../../../docs/source/the-recorder.md:181
 #, python-brace-format
@@ -344,6 +355,7 @@ msgid ""
 " to en/disable *Rec-safe*, protecting the track against accidental "
 "recording."
 msgstr ""
+"[●]{.kbd style=\"color:red;\"} 预备录音按钮。预备录音时按钮变为粉红色，走带开始录音后变为亮红色。[右键]{.kbd .mouse}单击可启用/禁用 *Rec-safe*，防止误录。"
 
 #: ../../../docs/source/the-recorder.md:186
 #, python-brace-format
@@ -354,6 +366,7 @@ msgid ""
 "([Left]{.kbd .mouse}-clicking to show the input menu, [Right]{.kbd "
 ".mouse}-clicking shows the input connection matrix)."
 msgstr ""
+"[Input]{.kbd} 按钮，显示音轨已连接的输入。与[混音器声道条](@@audiomidi-mixer-strips)中的 *Input* 按钮相同，操作方式也完全一致（[左键]{.kbd .mouse}单击打开输入菜单，[右键]{.kbd .mouse}单击打开输入连接矩阵）。"
 
 #: ../../../docs/source/the-recorder.md:191
 #, python-brace-format
@@ -363,27 +376,28 @@ msgid ""
 "header](@@audio-track-controls), and behaves exactly the same way "
 "([Left]{.kbd .mouse}-clicking to show the playlist menu)."
 msgstr ""
+"[P]{.kbd} 播放列表按钮。同样与[编辑器音轨标题栏](@@audio-track-controls)中的按钮相同，操作方式一致（[左键]{.kbd .mouse}单击打开播放列表菜单）。"
 
 #: ../../../docs/source/the-recorder.md:195
 #, python-brace-format
 msgid ""
 "A [Track Name]{.kbd} label, displaying the track\\'s name.[Double]{.kbd "
 ".mouse}-clicking allows to edit (rename) the track."
-msgstr ""
+msgstr "[Track Name]{.kbd} 标签，显示音轨名称。[双击]{.kbd .mouse}可编辑（重命名）音轨。"
 
 #: ../../../docs/source/the-recorder.md:197
 #, python-brace-format
 msgid ""
 "Two [In]{.kbd} and [Disk]{.kbd} buttons allowing to set this particular "
 "track\\'s monitoring option, as described above."
-msgstr ""
+msgstr "[In]{.kbd} 和 [Disk]{.kbd} 两个按钮，用于按上文所述设置该音轨的监听选项。"
 
 #: ../../../docs/source/the-recorder.md:199
 msgid ""
 "*N* level meters showing the input level of the track, as in the [Editor\\'s"
 " track header](@@audio-track-controls), *N* being the number of input "
 "channels of the track."
-msgstr ""
+msgstr "*N* 个电平表，显示音轨输入电平，与[编辑器音轨标题栏](@@audio-track-controls)中相同，*N* 为音轨的输入声道数。"
 
 #: ../../../docs/source/the-recorder.md:202
 #, python-brace-format
@@ -393,13 +407,14 @@ msgid ""
 "useful when using OSC, a MIDI controller, or when recording multiple "
 "performances at once."
 msgstr ""
+"带[音轨颜色](@@track-color)背景的 [*n*]{.kbd style=\"background:yellow;\"} 编号按钮。使用 OSC、MIDI 控制器或同时录制多组演奏时，编号非常有用。"
 
 #: ../../../docs/source/the-recorder.md:206
 msgid ""
 "An overview of the track\\'s content, with solid blocks representing "
 "regions. The region\\'s color is the track color, except while recording "
 "where the recorded regions are displayed in red."
-msgstr ""
+msgstr "音轨内容概览，用实心色块表示区域。区域颜色为音轨颜色，但在录音过程中正在录制的区域会显示为红色。"
 
 #: ../../../docs/source/the-recorder.md:210
 #, python-brace-format
@@ -408,19 +423,20 @@ msgid ""
 "busses-and-vcas) can be created by either [double]{.kbd .mouse} or "
 "[right]{.kbd .mouse}-clicking on an empty place in the track list."
 msgstr ""
+"与编辑器或混音器一样，在音轨列表空白处[双击]{.kbd .mouse}或[右键]{.kbd .mouse}单击即可创建[新音轨、总线或 VCA](@@adding-tracks-busses-and-vcas)。"
 
 #: ../../../docs/source/the-recorder.md:215
 msgid "The Global Input Panel"
-msgstr ""
+msgstr "全局输入面板"
 
 #: ../../../docs/source/the-recorder.md:216
 #, python-brace-format
 msgid "{#recorder_global_input_channel}"
-msgstr ""
+msgstr "{#recorder_global_input_channel}"
 
 #: ../../../docs/source/the-recorder.md:218
 msgid "This panel lists all the audio and MIDI system inputs."
-msgstr ""
+msgstr "此面板列出所有音频和 MIDI 系统输入。"
 
 #: ../../../docs/source/the-recorder.md:220
 msgid ""
@@ -428,33 +444,34 @@ msgid ""
 "input](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/recorder_input-"
 "panel.png)"
 msgstr ""
+"![音频输入](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/recorder_input-panel.png)"
 
 #: ../../../docs/source/the-recorder.md:220
 msgid "An audio input"
-msgstr ""
+msgstr "音频输入"
 
 #: ../../../docs/source/the-recorder.md:222
 msgid ""
 "The inputs are displayed either vertically or horizontally based on the "
 "[Preferences](@@preferences#preferences-appearance-recorder)."
-msgstr ""
+msgstr "输入可根据[首选项](@@preferences#preferences-appearance-recorder)垂直或水平排列显示。"
 
 #: ../../../docs/source/the-recorder.md:225
 msgid ""
 "If an input is used by a track that is armed for recording, it sports a red "
 "frame."
-msgstr ""
+msgstr "如果某个输入正被已预备录音的音轨使用，它会带有红色边框。"
 
 #: ../../../docs/source/the-recorder.md:228
 msgid "The controls on each input are:"
-msgstr ""
+msgstr "每个输入上的控件包括："
 
 #: ../../../docs/source/the-recorder.md:230
 #, python-brace-format
 msgid ""
 "a [(1)]{.kbd} button indicating how many tracks are fed by this input. "
 "Clicking this button will show only those tracks."
-msgstr ""
+msgstr "[(1)]{.kbd} 按钮，表示有多少条音轨正在使用该输入。单击该按钮将仅显示这些音轨。"
 
 #: ../../../docs/source/the-recorder.md:232
 #, python-brace-format
@@ -462,7 +479,7 @@ msgid ""
 "a [+]{.kbd} button, allowing to create a track that will be automatically "
 "connected to this input. The type of track (MIDI or aurio) depends on the "
 "input type."
-msgstr ""
+msgstr "[+]{.kbd} 按钮，用于创建自动连接到此输入的新音轨。音轨类型（MIDI 或音频）取决于输入类型。"
 
 #: ../../../docs/source/the-recorder.md:235
 #, python-brace-format
@@ -472,6 +489,7 @@ msgid ""
 "Properties](@@session-properties#properties-monitoring). When active, sends "
 "the soloed signal to the [Monitor](@@monitor-section)."
 msgstr ""
+"[PFL]{.kbd} 按钮（推子前试听，*Pre-Fader Listen*），仅在[会话属性](@@session-properties#properties-monitoring)中勾选 [Use monitor section in this session]{.kbd .option} 时可用。启用后会将独奏信号送入[监听区](@@monitor-section)。"
 
 #: ../../../docs/source/the-recorder.md:239
 #, python-brace-format
@@ -482,35 +500,36 @@ msgid ""
 "this name for the device, so any later session using this input will show "
 "this label."
 msgstr ""
+"[Input's Name]{.kbd} 按钮。单击即可随意命名或重命名输入，以便在多轨录音（例如多乐手演奏）中轻松识别某支麦克风。Ardour 会为该设备保存此名称，之后的任何会话使用该输入时都会显示此标签。"
 
 #: ../../../docs/source/the-recorder.md:245
 msgid ""
 "The right hand side of the input depends on the kind of input, either audio "
 "or MIDI. For an audio track:"
-msgstr ""
+msgstr "输入面板右侧内容取决于输入类型（音频或 MIDI）。对于音频音轨："
 
 #: ../../../docs/source/the-recorder.md:248
 msgid ""
 "a live level-meter for this input that shows the current level of the audio "
 "signal. A green line marks the *Peak Hold*, i.e. the maximum level reached "
 "on this input."
-msgstr ""
+msgstr "该输入的实时电平表，显示音频信号的当前电平。绿线标示 *峰值保持*（Peak Hold），即该输入达到的最大电平。"
 
 #: ../../../docs/source/the-recorder.md:251
 msgid ""
 "a continuous waveform, showing the input state during the last 5 seconds."
-msgstr ""
+msgstr "连续波形，显示最近 5 秒的输入状态。"
 
 #: ../../../docs/source/the-recorder.md:254
 msgid "For an MIDI track:"
-msgstr ""
+msgstr "对于 MIDI 音轨："
 
 #: ../../../docs/source/the-recorder.md:256
 msgid ""
 "a channel indicator, the channel numbers lighting up as events come in to "
 "show channel activity."
-msgstr ""
+msgstr "声道指示器，有事件传入时对应声道编号会点亮以显示声道活动。"
 
 #: ../../../docs/source/the-recorder.md:258
 msgid "a MIDI monitor, showing the last four MIDI events."
-msgstr ""
+msgstr "MIDI 监视器，显示最近四个 MIDI 事件。"

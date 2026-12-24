@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-regions/corresponding-regions-selection.md:1
 msgid "Corresponding Regions Selection"
-msgstr ""
+msgstr "对应区域选择"
 
 #: ../../../docs/source/working-with-regions/corresponding-regions-selection.md:2
 #, python-brace-format
@@ -32,6 +32,7 @@ msgid ""
 " selection in one track of a group to the [corresponding regions]{.dfn} of "
 "the other tracks in that group."
 msgstr ""
+"[音轨编组](@@the-track-and-bus-group-list)中有一个名为 [Select]{.kbd .option} 的属性。启用后，当在编组内某条音轨上选中一个区域时，Ardour 会将该选择传播到编组内其他音轨上的[对应区域]{.dfn}。"
 
 #: ../../../docs/source/working-with-regions/corresponding-regions-selection.md:7
 #, python-brace-format
@@ -43,10 +44,11 @@ msgid ""
 "group, which in turn means that a subsequent edit operation will affect all "
 "the tracks together."
 msgstr ""
+"在使用多支麦克风录制同一乐器（例如鼓组）时，这一功能尤为有用：为编组启用 [Select]{.kbd .option} 属性后，只需在其中一条音轨上选中某个区域，Ardour 就会同时选中编组内其余每条音轨上的对应区域，从而让随后的编辑操作统一作用于所有音轨。"
 
 #: ../../../docs/source/working-with-regions/corresponding-regions-selection.md:14
 msgid "How Ardour Decides Which Regions are \\\"Corresponding\\\""
-msgstr ""
+msgstr "Ardour 如何判定哪些区域“对应”"
 
 #: ../../../docs/source/working-with-regions/corresponding-regions-selection.md:16
 #, python-brace-format
@@ -54,27 +56,27 @@ msgid ""
 "Regions in different tracks are considered to be corresponding for the "
 "purposes of sharing [selection]{.dfn} if they satisfy *all* the following "
 "criteria:"
-msgstr ""
+msgstr "不同音轨上的区域若同时满足以下*全部*条件，则在共享[选择]{.dfn}时被视为对应区域："
 
 #: ../../../docs/source/working-with-regions/corresponding-regions-selection.md:20
 #, python-brace-format
 msgid "each region starts at the [same offset]{.dfn} within its source file,"
-msgstr ""
+msgstr "每个区域在其源文件中具有[相同的起始偏移量]{.dfn}，"
 
 #: ../../../docs/source/working-with-regions/corresponding-regions-selection.md:22
 #, python-brace-format
 msgid ""
 "each region is located at the [same position]{.dfn} on the timeline, and"
-msgstr ""
+msgstr "每个区域在时间线上位于[相同的位置]{.dfn}，且"
 
 #: ../../../docs/source/working-with-regions/corresponding-regions-selection.md:24
 #, python-brace-format
 msgid "each region has the [same length]{.dfn}."
-msgstr ""
+msgstr "每个区域具有[相同的长度]{.dfn}。"
 
 #: ../../../docs/source/working-with-regions/corresponding-regions-selection.md:26
 msgid "Overlap Correspondence"
-msgstr ""
+msgstr "重叠对应"
 
 #: ../../../docs/source/working-with-regions/corresponding-regions-selection.md:28
 msgid ""
@@ -83,6 +85,7 @@ msgid ""
 "different lengths, or positioned slightly differently, and this will cause "
 "Ardour to not select regions in other grouped tracks."
 msgstr ""
+"有时上述规则过于严格，导致 Ardour 无法将区域判定为对应区域。区域可能被裁剪为略有差异的长度，或者位置略有偏移，这会导致 Ardour 不会选中编组中其他音轨上的区域。"
 
 #: ../../../docs/source/working-with-regions/corresponding-regions-selection.md:33
 #, python-brace-format
@@ -94,3 +97,4 @@ msgid ""
 " This is much more flexible and will cover almost all of the cases that the "
 "fixed rules above might make cumbersome."
 msgstr ""
+"这种情况下，将 [Edit \\> Preferences \\> Editor \\> Regions in active edit groups are edited together:]{.kbd .menu} 改为 [whenever they overlap in time]{.kbd .menu}，即可让不同音轨上存在[重叠]{.dfn}的区域在选择时被视为等效。这更加灵活，可以覆盖上述固定规则显得繁琐的几乎所有场景。"

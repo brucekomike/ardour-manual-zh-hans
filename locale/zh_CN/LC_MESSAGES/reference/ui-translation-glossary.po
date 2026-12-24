@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:1
 msgid "Ardour 简体中文术语表"
-msgstr ""
+msgstr "Ardour 简体中文术语表"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:3
 #, python-format
@@ -30,868 +30,868 @@ msgid ""
 "本术语表适用于仓库中的 `zh.po` "
 "文件。界面文本使用简洁、自然的简体中文；代码名称、协议名称和格式名称保持原文大小写。除非上下文明确要求，否则不要翻译占位符（例如 "
 "`%1`、`%s`、`%n`）或 XML/HTML 标记。"
-msgstr ""
+msgstr "本术语表适用于仓库中的 `zh.po` 文件。界面文本使用简洁、自然的简体中文；代码名称、协议名称和格式名称保持原文大小写。除非上下文明确要求，否则不要翻译占位符（例如 `%1`、`%s`、`%n`）或 XML/HTML 标记。"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:5
 msgid "翻译规则"
-msgstr ""
+msgstr "翻译规则"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:7
 msgid "**人名和专有名称保持原样。** About、致谢和版权信息中的人名不音译、不翻译。乐器、硬件、插件、发行版和厂商名称同样保持原文。"
-msgstr ""
+msgstr "**人名和专有名称保持原样。** About、致谢和版权信息中的人名不音译、不翻译。乐器、硬件、插件、发行版和厂商名称同样保持原文。"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:8
 msgid ""
 "**保留键盘快捷键。** "
 "`Ctrl`、`Alt`、`Shift`、`Cmd`、`Win`、`Esc`、`Tab`、`Enter`、`Space`、`Backspace` "
 "等按键名称保持原文；组合键使用原有顺序和 `+`，例如 `Ctrl+Alt+单击`。带 GTK 助记符的下划线标记和 `(_X)` 标记不得删除。"
-msgstr ""
+msgstr "**保留键盘快捷键。** `Ctrl`、`Alt`、`Shift`、`Cmd`、`Win`、`Esc`、`Tab`、`Enter`、`Space`、`Backspace` 等按键名称保持原文；组合键使用原有顺序和 `+`，例如 `Ctrl+Alt+单击`。带 GTK 助记符的下划线标记和 `(_X)` 标记不得删除。"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:9
 msgid ""
 "**单个字母保持原样。** 作为按钮、音符、声道或快捷键标签的单个英文字母（例如 "
 "`A`、`L`、`R`、`M`、`P`、`S`）直接显示原文。相关含义由鼠标悬停提示或周边说明提供，不要把字母翻译成单个汉字。"
-msgstr ""
+msgstr "**单个字母保持原样。** 作为按钮、音符、声道或快捷键标签的单个英文字母（例如 `A`、`L`、`R`、`M`、`P`、`S`）直接显示原文。相关含义由鼠标悬停提示或周边说明提供，不要把字母翻译成单个汉字。"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:10
 msgid ""
 "**处理背景|词汇格式。** `背景|词汇` 中竖线前的内容是给翻译者的背景提示，不是界面文字。`msgstr` 只能翻译或保留竖线后的词汇，不得保留 "
 "`|` 或前面的背景内容；例如 `Panner|L` 的 `msgstr` 应为 `L`，`MIDI|Ch:` 应为“声道：”。"
-msgstr ""
+msgstr "**处理背景|词汇格式。** `背景|词汇` 中竖线前的内容是给翻译者的背景提示，不是界面文字。`msgstr` 只能翻译或保留竖线后的词汇，不得保留 `|` 或前面的背景内容；例如 `Panner|L` 的 `msgstr` 应为 `L`，`MIDI|Ch:` 应为“声道：”。"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:11
 msgid ""
 "**IO 缩写保持原文。** `IO`、`I/O` 以及 IO 标签中的 `In`、`Out`、`Pre`、`Post` "
 "保持原文，不翻译成“输入输出”或其他中文。自然语言描述中可以翻译周围的文字，但缩写本身仍写作 `IO` 或 `I/O`。"
-msgstr ""
+msgstr "**IO 缩写保持原文。** `IO`、`I/O` 以及 IO 标签中的 `In`、`Out`、`Pre`、`Post` 保持原文，不翻译成“输入输出”或其他中文。自然语言描述中可以翻译周围的文字，但缩写本身仍写作 `IO` 或 `I/O`。"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:12
 #, python-format
 msgid ""
 "**保护格式化占位符。** `%1`、`%2`、`%s`、`%d`、`%f`、`%n`、`%PRIu32` "
 "等占位符必须逐字保留，不能翻译、重排、删除或添加空格。带 `c-format` 标记的条目尤其要检查占位符数量。"
-msgstr ""
+msgstr "**保护格式化占位符。** `%1`、`%2`、`%s`、`%d`、`%f`、`%n`、`%PRIu32` 等占位符必须逐字保留，不能翻译、重排、删除或添加空格。带 `c-format` 标记的条目尤其要检查占位符数量。"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:13
 msgid ""
 "**保护标记和转义。** XML/HTML 标签（例如 `<span>`）、属性、实体（例如 `&gt;`）和反斜杠转义（例如 "
 "`\\n`、`\\t`）必须保留。翻译只修改标签之外的可见文本。"
-msgstr ""
+msgstr "**保护标记和转义。** XML/HTML 标签（例如 `<span>`）、属性、实体（例如 `&gt;`）和反斜杠转义（例如 `\\n`、`\\t`）必须保留。翻译只修改标签之外的可见文本。"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:14
 msgid ""
 "**保留技术名称和大小写。** "
 "`Ardour`、MIDI、JACK、VST、LV2、VAMP、Lua、DSP、CPU、XML、JSON、FLAC、WAV、AIFF、MP3、VCA、BBT、BPM"
 " 等不翻译。必要时在完整说明中补充中文释义，但按钮、菜单和短标签优先保持简洁。"
-msgstr ""
+msgstr "**保留技术名称和大小写。** `Ardour`、MIDI、JACK、VST、LV2、VAMP、Lua、DSP、CPU、XML、JSON、FLAC、WAV、AIFF、MP3、VCA、BBT、BPM 等不翻译。必要时在完整说明中补充中文释义，但按钮、菜单和短标签优先保持简洁。"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:15
 msgid ""
 "**按界面语境选择词义。** `track` 统一译为“音轨”，`region` 统一译为“区域”，`monitor` "
 "在音频语境中译为“监听”，`meter` 译为“电平表”，不要根据普通英语词典逐字翻译。"
-msgstr ""
+msgstr "**按界面语境选择词义。** `track` 统一译为“音轨”，`region` 统一译为“区域”，`monitor` 在音频语境中译为“监听”，`meter` 译为“电平表”，不要根据普通英语词典逐字翻译。"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:16
 msgid ""
 "**保持界面动作的一致性。** "
 "使用“启用/禁用”“显示/隐藏”“导入/导出”“保存/载入”“添加/删除”“打开/关闭”等固定动词。菜单项保留原有省略号语义，中文省略号统一使用 "
 "`…`。"
-msgstr ""
+msgstr "**保持界面动作的一致性。** 使用“启用/禁用”“显示/隐藏”“导入/导出”“保存/载入”“添加/删除”“打开/关闭”等固定动词。菜单项保留原有省略号语义，中文省略号统一使用 `…`。"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:17
 msgid ""
 "**保持占位符周围的标点自然。** "
 "中文句子使用全角标点；英文标识符、路径、URL、文件名和占位符内部的半角标点不得改动。不要在数字、单位、技术名称和占位符中插入不必要的空格。"
-msgstr ""
+msgstr "**保持占位符周围的标点自然。** 中文句子使用全角标点；英文标识符、路径、URL、文件名和占位符内部的半角标点不得改动。不要在数字、单位、技术名称和占位符中插入不必要的空格。"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:18
 msgid ""
 "**标签和缩写不添加句末标点。** 按钮、菜单项、状态标签和短缩写（例如 "
 "`Int.`）翻译成中文后不强行添加中文句号；只有完整句子才使用句末标点。`SyncSource|Int.` 使用“中断”，不用“中断。”。"
-msgstr ""
+msgstr "**标签和缩写不添加句末标点。** 按钮、菜单项、状态标签和短缩写（例如 `Int.`）翻译成中文后不强行添加中文句号；只有完整句子才使用句末标点。`SyncSource|Int.` 使用“内部”（Internal，非 Interrupt），不用“内部。”。"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:19
 msgid ""
 "**不要翻译仅用于程序匹配的字符串。** 仅作为枚举值、协议值、文件扩展名、命令名或脚本 API "
 "名称使用的文本应保持原文；若条目同时用于用户界面，应以界面可读性为准并保留其程序标识部分。"
-msgstr ""
+msgstr "**不要翻译仅用于程序匹配的字符串。** 仅作为枚举值、协议值、文件扩展名、命令名或脚本 API 名称使用的文本应保持原文；若条目同时用于用户界面，应以界面可读性为准并保留其程序标识部分。"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:20
 msgid ""
 "**保持多行消息结构。** 多行 `msgid` 应作为一个完整内容理解和翻译，`msgstr` 使用 `msgstr \"\"` "
 "加连续的带引号行重新排版；不要把多行消息保留为单行，也不要逐行割裂翻译。翻译完成后使用 `msgfmt --check --check-format` "
 "检查语法、格式化字符串和引号。"
-msgstr ""
+msgstr "**保持多行消息结构。** 多行 `msgid` 应作为一个完整内容理解和翻译，`msgstr` 使用 `msgstr \"\"` 加连续的带引号行重新排版；不要把多行消息保留为单行，也不要逐行割裂翻译。翻译完成后使用 `msgfmt --check --check-format` 检查语法、格式化字符串和引号。"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:22
 msgid "核心音频术语"
-msgstr ""
+msgstr "核心音频术语"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:24
 msgid "常用句式"
-msgstr ""
+msgstr "常用句式"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:26
 msgid "English pattern"
-msgstr ""
+msgstr "英文句式"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:26
 msgid "简体中文 pattern"
-msgstr ""
+msgstr "简体中文句式"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:26
 msgid "`Could not ...` / `Cannot ...`"
-msgstr ""
+msgstr "`Could not ...` / `Cannot ...`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:28
 #: ../../../docs/source/reference/ui-translation-glossary.md:30
 msgid "`无法……`"
-msgstr ""
+msgstr "`无法……`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:28
 msgid "`Failed to ...`"
-msgstr ""
+msgstr "`Failed to ...`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:29
 msgid "`……失败`"
-msgstr ""
+msgstr "`……失败`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:29
 msgid "`Unable to ...`"
-msgstr ""
+msgstr "`Unable to ...`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:30
 msgid "`... not found`"
-msgstr ""
+msgstr "`... not found`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:31
 msgid "`找不到……`"
-msgstr ""
+msgstr "`找不到……`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:31
 msgid "`... is not available`"
-msgstr ""
+msgstr "`... is not available`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:32
 msgid "`……不可用`"
-msgstr ""
+msgstr "`……不可用`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:32
 msgid "`... is not supported`"
-msgstr ""
+msgstr "`... is not supported`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:33
 msgid "`……不受支持`"
-msgstr ""
+msgstr "`……不受支持`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:33
 msgid "`Please ...`"
-msgstr ""
+msgstr "`Please ...`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:34
 msgid "`请……`"
-msgstr ""
+msgstr "`请……`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:34
 msgid "`Select ...`"
-msgstr ""
+msgstr "`Select ...`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:35
 msgid "`选择……`"
-msgstr ""
+msgstr "`选择……`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:35
 msgid "`Show/Hide ...`"
-msgstr ""
+msgstr "`Show/Hide ...`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:36
 msgid "`显示/隐藏……`"
-msgstr ""
+msgstr "`显示/隐藏……`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:36
 msgid "`Enable/Disable ...`"
-msgstr ""
+msgstr "`Enable/Disable ...`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:37
 msgid "`启用/禁用……`"
-msgstr ""
+msgstr "`启用/禁用……`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:37
 msgid "`Save ...` / `Load ...`"
-msgstr ""
+msgstr "`Save ...` / `Load ...`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:38
 msgid "`保存……` / `载入……`"
-msgstr ""
+msgstr "`保存……` / `载入……`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:38
 msgid "`Add ...` / `Remove ...`"
-msgstr ""
+msgstr "`Add ...` / `Remove ...`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:39
 msgid "`添加……` / `移除……`"
-msgstr ""
+msgstr "`添加……` / `移除……`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:39
 msgid "`No ...`"
-msgstr ""
+msgstr "`No ...`"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:40
 msgid "`无……` or `没有……`，按界面语境选择"
-msgstr ""
+msgstr "`无……` 或 `没有……`，按界面语境选择"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:42
 msgid "短句和菜单标签优先使用自然、简洁的中文；完整错误消息使用完整句子和句末标点。不要为了逐字对应英文而添加“一个”“被”“的”等不必要成分。"
-msgstr ""
+msgstr "短句和菜单标签优先使用自然、简洁的中文；完整错误消息使用完整句子和句末标点。不要为了逐字对应英文而添加“一个”“被”“的”等不必要成分。"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:44
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "English"
-msgstr ""
+msgstr "英文"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:44
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "简体中文"
-msgstr ""
+msgstr "简体中文"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:44
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "用法说明"
-msgstr ""
+msgstr "用法说明"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:44
 msgid "audio"
-msgstr ""
+msgstr "audio"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:44
 msgid "音频"
-msgstr ""
+msgstr "音频"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:44
 msgid "`audio track` 为“音频音轨”"
-msgstr ""
+msgstr "`audio track` 为“音频音轨”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:46
 msgid "MIDI"
-msgstr ""
+msgstr "MIDI"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:46
 msgid "保持大写"
-msgstr ""
+msgstr "保持大写"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:46
 msgid "track"
-msgstr ""
+msgstr "track"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:46
 msgid "音轨"
-msgstr ""
+msgstr "音轨"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:46
 msgid "不使用“轨道”表示 Ardour 音轨"
-msgstr ""
+msgstr "不使用“轨道”表示 Ardour 音轨"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:46
 msgid "bus"
-msgstr ""
+msgstr "bus"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:46
 msgid "总线"
-msgstr ""
+msgstr "总线"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:46
 msgid "复数仍为“总线”"
-msgstr ""
+msgstr "复数仍为“总线”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:46
 msgid "VCA"
-msgstr ""
+msgstr "VCA"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:46
 msgid "保持原文，不添加括号解释"
-msgstr ""
+msgstr "保持原文，不添加括号解释"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:46
 msgid "foldback"
-msgstr ""
+msgstr "foldback"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:46
 #: ../../../docs/source/reference/ui-translation-glossary.md:59
 msgid "监听"
-msgstr ""
+msgstr "监听"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:46
 msgid "`foldback bus` 为“监听总线”"
-msgstr ""
+msgstr "`foldback bus` 为“监听总线”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:51
 msgid "channel"
-msgstr ""
+msgstr "channel"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:51
 msgid "声道"
-msgstr ""
+msgstr "声道"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:51
 msgid "`channel strip` 为“声道条”"
-msgstr ""
+msgstr "`channel strip` 为“声道条”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:52
 msgid "port"
-msgstr ""
+msgstr "port"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:52
 msgid "端口"
-msgstr ""
+msgstr "端口"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:52
 msgid "JACK/音频连接中的 port"
-msgstr ""
+msgstr "JACK/音频连接中的 port"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:52
 msgid "input / output"
-msgstr ""
+msgstr "input / output"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:52
 msgid "输入 / 输出"
-msgstr ""
+msgstr "输入 / 输出"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:52
 msgid "组合词写作“输入/输出”"
-msgstr ""
+msgstr "组合词写作“输入/输出”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:52
 msgid "send / return"
-msgstr ""
+msgstr "send / return"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:52
 msgid "发送 / 返回"
-msgstr ""
+msgstr "发送 / 返回"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:52
 msgid "不译为“发送器/返回器”"
-msgstr ""
+msgstr "不译为“发送器/返回器”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:52
 msgid "fader"
-msgstr ""
+msgstr "fader"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:52
 msgid "推子"
-msgstr ""
+msgstr "推子"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:52
 msgid "不使用“淡化器”"
-msgstr ""
+msgstr "不使用“淡化器”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:52
 msgid "gain"
-msgstr ""
+msgstr "gain"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:52
 msgid "增益"
-msgstr ""
+msgstr "增益"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:52
 msgid "`gain trim` 为“增益微调”"
-msgstr ""
+msgstr "`gain trim` 为“增益微调”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:57
 msgid "pan"
-msgstr ""
+msgstr "pan"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:57
 msgid "声像"
-msgstr ""
+msgstr "声像"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:57
 msgid "`panner` 为“声像器”"
-msgstr ""
+msgstr "`panner` 为“声像器”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:58
 msgid "mute / solo"
-msgstr ""
+msgstr "mute / solo"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:58
 msgid "静音 / 独奏"
-msgstr ""
+msgstr "静音 / 独奏"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:58
 msgid "`cancel solo` 为“取消独奏”"
-msgstr ""
+msgstr "`cancel solo` 为“取消独奏”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:59
 msgid "monitor"
-msgstr ""
+msgstr "monitor"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:59
 msgid "`monitor section` 为“监听区”"
-msgstr ""
+msgstr "`monitor section` 为“监听区”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:60
 msgid "metering"
-msgstr ""
+msgstr "metering"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:60
 msgid "电平表"
-msgstr ""
+msgstr "电平表"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:60
 msgid "音频电平显示相关设置"
-msgstr ""
+msgstr "音频电平显示相关设置"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:60
 msgid "sample / sample rate"
-msgstr ""
+msgstr "sample / sample rate"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:60
 msgid "采样 / 采样率"
-msgstr ""
+msgstr "采样 / 采样率"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:60
 msgid "不使用“样本”表示音频采样"
-msgstr ""
+msgstr "不使用“样本”表示音频采样"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:60
 msgid "latency"
-msgstr ""
+msgstr "latency"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:60
 msgid "延迟"
-msgstr ""
+msgstr "延迟"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:60
 msgid "`latency compensation` 为“延迟补偿”"
-msgstr ""
+msgstr "`latency compensation` 为“延迟补偿”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:63
 msgid "dropout"
-msgstr ""
+msgstr "dropout"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:63
 msgid "掉音"
-msgstr ""
+msgstr "掉音"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:63
 msgid "不使用“音频崩溃”"
-msgstr ""
+msgstr "不使用“音频崩溃”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:66
 msgid "编辑与时间"
-msgstr ""
+msgstr "编辑与时间"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "session"
-msgstr ""
+msgstr "session"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "会话"
-msgstr ""
+msgstr "会话"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "Ardour 工程的工作会话"
-msgstr ""
+msgstr "Ardour 工程的工作会话"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "region"
-msgstr ""
+msgstr "region"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "区域"
-msgstr ""
+msgstr "区域"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "不使用“片段”作为统一术语"
-msgstr ""
+msgstr "不使用“片段”作为统一术语"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "clip"
-msgstr ""
+msgstr "clip"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "剪辑"
-msgstr ""
+msgstr "剪辑"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "Clip Library 为“剪辑库”"
-msgstr ""
+msgstr "Clip Library 为“剪辑库”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "playlist"
-msgstr ""
+msgstr "playlist"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "播放列表"
-msgstr ""
+msgstr "播放列表"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "waveform"
-msgstr ""
+msgstr "waveform"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "波形"
-msgstr ""
+msgstr "波形"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "transient"
-msgstr ""
+msgstr "transient"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "瞬态"
-msgstr ""
+msgstr "瞬态"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "transient detection 为“瞬态检测”"
-msgstr ""
+msgstr "transient detection 为“瞬态检测”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "crossfade"
-msgstr ""
+msgstr "crossfade"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "交叉淡化"
-msgstr ""
+msgstr "交叉淡化"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "不重复添加“淡入淡出”"
-msgstr ""
+msgstr "不重复添加“淡入淡出”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "automation"
-msgstr ""
+msgstr "automation"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "自动化"
-msgstr ""
+msgstr "自动化"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "automation lane 为“自动化通道”"
-msgstr ""
+msgstr "automation lane 为“自动化通道”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "marker"
-msgstr ""
+msgstr "marker"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "标记"
-msgstr ""
+msgstr "标记"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "不使用“标记点”除非上下文需要"
-msgstr ""
+msgstr "不使用“标记点”除非上下文需要"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "cue / cues"
-msgstr ""
+msgstr "cue / cues"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "乐段"
-msgstr ""
+msgstr "乐段"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:68
 msgid "Ardour 中可触发、可循环的音乐内容；`Cue Page` 为“乐段页”，`Cue Marker` 为“乐段标记”"
-msgstr ""
+msgstr "Ardour 中可触发、可循环的音乐内容；`Cue Page` 为“乐段页”，`Cue Marker` 为“乐段标记”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:79
 msgid "playhead"
-msgstr ""
+msgstr "playhead"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:79
 msgid "播放头"
-msgstr ""
+msgstr "播放头"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:79
 msgid "timeline"
-msgstr ""
+msgstr "timeline"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:79
 msgid "时间线"
-msgstr ""
+msgstr "时间线"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:79
 msgid "tempo"
-msgstr ""
+msgstr "tempo"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:79
 msgid "速度"
-msgstr ""
+msgstr "速度"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:79
 msgid "音乐速度设置；BPM 保持不变"
-msgstr ""
+msgstr "音乐速度设置；BPM 保持不变"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:79
 msgid "timecode"
-msgstr ""
+msgstr "timecode"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:79
 msgid "时间码"
-msgstr ""
+msgstr "时间码"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:79
 msgid "beat / bar"
-msgstr ""
+msgstr "beat / bar"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:79
 msgid "拍 / 小节"
-msgstr ""
+msgstr "拍 / 小节"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:79
 msgid "snap"
-msgstr ""
+msgstr "snap"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:79
 msgid "吸附"
-msgstr ""
+msgstr "吸附"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:79
 msgid "`snap mode` 为“吸附模式”"
-msgstr ""
+msgstr "`snap mode` 为“吸附模式”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:85
 msgid "grid"
-msgstr ""
+msgstr "grid"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:85
 msgid "网格"
-msgstr ""
+msgstr "网格"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:85
 msgid "`snap/grid` 为“吸附/网格”"
-msgstr ""
+msgstr "`snap/grid` 为“吸附/网格”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:86
 msgid "edit"
-msgstr ""
+msgstr "edit"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:86
 msgid "编辑"
-msgstr ""
+msgstr "编辑"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:86
 msgid "`Editor` 为“编辑器”"
-msgstr ""
+msgstr "`Editor` 为“编辑器”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:89
 msgid "工程与界面"
-msgstr ""
+msgstr "工程与界面"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "mixer"
-msgstr ""
+msgstr "mixer"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "混音器"
-msgstr ""
+msgstr "混音器"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "editor"
-msgstr ""
+msgstr "editor"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "编辑器"
-msgstr ""
+msgstr "编辑器"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "recorder"
-msgstr ""
+msgstr "recorder"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "录音器"
-msgstr ""
+msgstr "录音器"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "plugin"
-msgstr ""
+msgstr "plugin"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "插件"
-msgstr ""
+msgstr "插件"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "不使用“外挂”"
-msgstr ""
+msgstr "不使用“外挂”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "processor"
-msgstr ""
+msgstr "processor"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "处理器"
-msgstr ""
+msgstr "处理器"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "effect processor 为“效果处理器”"
-msgstr ""
+msgstr "effect processor 为“效果处理器”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "backend"
-msgstr ""
+msgstr "backend"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "后端"
-msgstr ""
+msgstr "后端"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "engine"
-msgstr ""
+msgstr "engine"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "引擎"
-msgstr ""
+msgstr "引擎"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "audio engine 为“音频引擎”"
-msgstr ""
+msgstr "audio engine 为“音频引擎”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "device"
-msgstr ""
+msgstr "device"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "设备"
-msgstr ""
+msgstr "设备"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 #: ../../../docs/source/reference/ui-translation-glossary.md:108
 msgid "preferences"
-msgstr ""
+msgstr "preferences"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 #: ../../../docs/source/reference/ui-translation-glossary.md:108
 msgid "首选项"
-msgstr ""
+msgstr "首选项"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "configuration / config"
-msgstr ""
+msgstr "configuration / config"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "配置"
-msgstr ""
+msgstr "配置"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "metadata"
-msgstr ""
+msgstr "metadata"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "元数据"
-msgstr ""
+msgstr "元数据"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "template"
-msgstr ""
+msgstr "template"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "模板"
-msgstr ""
+msgstr "模板"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "不使用“模版”"
-msgstr ""
+msgstr "不使用“模版”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "snapshot"
-msgstr ""
+msgstr "snapshot"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "快照"
-msgstr ""
+msgstr "快照"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "archive"
-msgstr ""
+msgstr "archive"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "归档"
-msgstr ""
+msgstr "归档"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "import / export"
-msgstr ""
+msgstr "import / export"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "导入 / 导出"
-msgstr ""
+msgstr "导入 / 导出"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "bounce"
-msgstr ""
+msgstr "bounce"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "并轨"
-msgstr ""
+msgstr "并轨"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:91
 msgid "音频语境中指将处理结果渲染并合成为新的音频内容；与 `export`（导出）区分"
-msgstr ""
+msgstr "音频语境中指将处理结果渲染并合成为新的音频内容；与 `export`（导出）区分"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:108
 msgid "save / load"
-msgstr ""
+msgstr "save / load"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:108
 msgid "保存 / 载入"
-msgstr ""
+msgstr "保存 / 载入"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:108
 msgid "统一使用“载入”，不用“加载”"
-msgstr ""
+msgstr "统一使用“载入”，不用“加载”"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:108
 msgid "enable / disable"
-msgstr ""
+msgstr "enable / disable"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:108
 msgid "启用 / 禁用"
-msgstr ""
+msgstr "启用 / 禁用"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:108
 msgid "show / hide"
-msgstr ""
+msgstr "show / hide"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:108
 msgid "显示 / 隐藏"
-msgstr ""
+msgstr "显示 / 隐藏"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:108
 msgid "shortcut"
-msgstr ""
+msgstr "shortcut"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:108
 msgid "快捷键"
-msgstr ""
+msgstr "快捷键"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:108
 msgid "dialog"
-msgstr ""
+msgstr "dialog"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:108
 msgid "对话框"
-msgstr ""
+msgstr "对话框"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:108
 msgid "control surface"
-msgstr ""
+msgstr "control surface"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:108
 msgid "控制界面"
-msgstr ""
+msgstr "控制界面"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:108
 msgid "硬件控制器集成"
-msgstr ""
+msgstr "硬件控制器集成"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:117
 msgid "保留原文"
-msgstr ""
+msgstr "保留原文"
 
 #: ../../../docs/source/reference/ui-translation-glossary.md:119
 #, python-format
 msgid ""
 "`Ardour`、`MIDI`、`JACK`、`VST`、`LV2`、`VAMP`、`Lua`、`DSP`、`CPU`、`XML`、`JSON`、`FLAC`、`WAV`、`AIFF`、`MP3`、`VCA`、`BBT`、`BPM`"
 " 以及插件和硬件名称保持原文。快捷键中的 `<Primary>`、`%1`、`%2`、`%s`、`%d`、`%n` 等格式化标记不得翻译、删除或改动。"
-msgstr ""
+msgstr "`Ardour`、`MIDI`、`JACK`、`VST`、`LV2`、`VAMP`、`Lua`、`DSP`、`CPU`、`XML`、`JSON`、`FLAC`、`WAV`、`AIFF`、`MP3`、`VCA`、`BBT`、`BPM` 以及插件和硬件名称保持原文。快捷键中的 `<Primary>`、`%1`、`%2`、`%s`、`%d`、`%n` 等格式化标记不得翻译、删除或改动。"

@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/index.md:1
 msgid "MIDI Editing"
-msgstr ""
+msgstr "MIDI 编辑"
 
 #: ../../../docs/source/working-with-midi/index.md:2
 msgid ""
@@ -31,16 +30,17 @@ msgid ""
 "its handling of audio data, the editing of MIDI data in Ardour is "
 "necessarily *destructive* by nature."
 msgstr ""
+"Ardour 处理和编辑 MIDI 数据的方式与大多数其他 DAW 和 MIDI 音序器在关键方面有所不同。此外，与音频数据处理不同，Ardour 中的 MIDI 数据编辑本质上是*破坏性*的。"
 
 #: ../../../docs/source/working-with-midi/index.md:7
 msgid "Key features of Ardour MIDI editing"
-msgstr ""
+msgstr "Ardour MIDI 编辑的核心特性"
 
 #: ../../../docs/source/working-with-midi/index.md:9
 msgid ""
 "Editing is done either in-place and in-window, in a separate pianoroll "
 "window, or a bottom panel editor. Notes are edited right where they appear."
-msgstr ""
+msgstr "编辑可以直接在主窗口原地进行，也可以在独立的钢琴卷帘窗或底部面板编辑器中进行。音符就在其显示位置直接编辑。"
 
 #: ../../../docs/source/working-with-midi/index.md:12
 msgid ""
@@ -50,29 +50,30 @@ msgid ""
 "then all deleted. However they can be copied and pasted from one region to "
 "another."
 msgstr ""
+"在 Ardour 中，音符信息的编辑一次仅在单个区域内进行。目前无法同时编辑多个区域的音符数据，例如无法在多个区域中同时选中音符并一次性删除；不过可以从一个区域复制并粘贴到另一个区域。"
 
 #: ../../../docs/source/working-with-midi/index.md:17
 msgid ""
 "Every MIDI track has its own MIDI port for input; it may have an arbitrary "
 "combination of audio and MIDI outputs, depending on the signal processing in"
 " the track."
-msgstr ""
+msgstr "每条 MIDI 音轨都有自己的 MIDI 输入端口；根据音轨中的信号处理方式，它可以拥有音频和 MIDI 输出的任意组合。"
 
 #: ../../../docs/source/working-with-midi/index.md:20
 msgid ""
 "Full automation for MIDI tracks, integrated with the handling of all MIDI CC"
 " data for each track."
-msgstr ""
+msgstr "为 MIDI 音轨提供完整的自动化支持，并与每条音轨的所有 MIDI CC 数据处理集成。"
 
 #: ../../../docs/source/working-with-midi/index.md:22
 msgid ""
 "Controllers (CC data) can be set to discrete or continuous modes (the latter"
 " will interpolate between control points and send additional data)."
-msgstr ""
+msgstr "控制器（CC 数据）可设置为离散模式或连续模式（后者会在控制点之间插值并发送额外数据）。"
 
 #: ../../../docs/source/working-with-midi/index.md:25
 msgid "There is a Normal and a Percussive mode for note data editing."
-msgstr ""
+msgstr "音符数据编辑提供 Normal（普通）和 Percussive（打击乐）两种模式。"
 
 #: ../../../docs/source/working-with-midi/index.md:26
 #, python-brace-format
@@ -82,3 +83,4 @@ msgid ""
 "visible MIDI data. When in internal edit mode, you can also use scroll "
 "operations to adjust the visible range in various ways."
 msgstr ""
+"可见音符范围由 [scroomer]{.dfn} 控件控制，这是一个集滚动和缩放于一体的工具，用于调整可见 MIDI 数据的缩放级别和范围。在内部编辑模式下，也可以使用滚动操作以多种方式调整可见范围。"

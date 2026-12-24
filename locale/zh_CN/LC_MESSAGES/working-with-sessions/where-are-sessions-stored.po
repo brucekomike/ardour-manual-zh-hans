@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-sessions/where-are-sessions-stored.md:1
 msgid "Where Are Sessions Stored?"
-msgstr ""
+msgstr "会话保存在哪里？"
 
 #: ../../../docs/source/working-with-sessions/where-are-sessions-stored.md:2
 #, python-brace-format
@@ -31,7 +31,7 @@ msgid ""
 "filesystem. The first time Ardour is run, it will ask for the default "
 "location for this folder, with the initial choice being the current user\\'s"
 " home folder."
-msgstr ""
+msgstr "[会话]{.dfn}存储在计算机文件系统上的单个文件夹中。首次运行 Ardour 时，它会询问该文件夹的默认位置，初始选项为当前用户的主目录。"
 
 #: ../../../docs/source/working-with-sessions/where-are-sessions-stored.md:7
 #, python-brace-format
@@ -42,3 +42,4 @@ msgid ""
 "specified when creating it, in the [New Session dialog](@@newopen-session-"
 "dialog)."
 msgstr ""
+"完成首次运行对话框后，仍可随时通过 [Edit \\> Preferences \\> Misc \\> Session Management]{.kbd .menu} 修改默认位置。也可以在[新建会话对话框](@@newopen-session-dialog)创建会话时为其单独指定其他位置。"

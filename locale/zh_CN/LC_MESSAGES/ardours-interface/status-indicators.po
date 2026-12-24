@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,16 +21,16 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:1
 msgid "Other Toolbar Items"
-msgstr ""
+msgstr "其他工具栏项"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:2
 msgid "Plugin Delay Compensation"
-msgstr ""
+msgstr "插件延迟补偿"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:3
 #, python-brace-format
 msgid "{#latency-compensation-info}"
-msgstr ""
+msgstr "{#latency-compensation-info}"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:5
 #, python-brace-format
@@ -39,17 +38,17 @@ msgid ""
 "![Latency Compensation "
 "Info](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/latency-"
 "compensation-info.png){alt=\"The Latency Compensation Info\"}"
-msgstr ""
+msgstr "![延迟补偿信息](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/latency-compensation-info.png){alt=\"The Latency Compensation Info\"}"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:5
 msgid "Latency CompensationInfo"
-msgstr ""
+msgstr "延迟补偿信息"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:8
 msgid ""
 "This section shows information about the latency compensation Ardour sets to"
 " align all signals in time whatever their route (and processing applied)."
-msgstr ""
+msgstr "此部分显示 Ardour 为使所有信号在时间上对齐而设置的延迟补偿信息，无论信号经过哪条路由或应用了什么处理。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:12
 #, python-brace-format
@@ -59,30 +58,30 @@ msgid ""
 "aligned, while disabling it will reduce the delay, at the expense of "
 "slightly misaligned signals for tracks that have plugins introducing "
 "latency."
-msgstr ""
+msgstr "唯一的按钮 [Disable PDC]{.kbd .menu} 用于启用/禁用插件延迟补偿（PDC）。启用后所有信号完全对齐；禁用后会降低延迟，但代价是包含延迟插件的音轨信号会出现轻微错位。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:18
 msgid "The two infos are:"
-msgstr ""
+msgstr "显示的两项信息为："
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:20
 msgid "the maxium reported latency by a plugin chain (worst route latency)"
-msgstr ""
+msgstr "插件链报告的最大延迟（最坏路由延迟）"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:21
 msgid ""
 "the I/O latency, i.e. how long does it take for a signal arriving at any "
 "physical input to be played back again."
-msgstr ""
+msgstr "I/O 延迟，即信号从任意物理输入到达后到再次播放输出所需的时间。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:24
 msgid "The Cue Options"
-msgstr ""
+msgstr "乐段选项"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:25
 #, python-brace-format
 msgid "{#cue_options}"
-msgstr ""
+msgstr "{#cue_options}"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:27
 #, python-brace-format
@@ -90,15 +89,15 @@ msgid ""
 "![The cue "
 "options](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue_options.png){alt=\"The"
 " Cue options\"}"
-msgstr ""
+msgstr "![乐段选项](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/cue_options.png){alt=\"The Cue options\"}"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:27
 msgid "The cue options"
-msgstr ""
+msgstr "乐段选项"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:29
 msgid "Those two buttons control how Ardour deals with cue markers:"
-msgstr ""
+msgstr "这两个按钮控制 Ardour 如何处理乐段标记："
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:31
 #, python-brace-format
@@ -107,7 +106,7 @@ msgid ""
 "window during playback, Ardour will insert the correspinding cue marker at "
 "the current playhead position. Only use it when programming cue sequences to"
 " align with timeline content."
-msgstr ""
+msgstr "[Rec Cues]{.dfn}：启用后，在播放期间每次于乐段窗口单击某个乐段，Ardour 都会在当前播放头位置插入对应的乐段标记。仅在编排乐段序列以与时间线内容对齐时使用。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:35
 #, python-brace-format
@@ -115,24 +114,24 @@ msgid ""
 "[Play Cues]{.dfn}: when enabled, Ardour will play the corresponding cue "
 "every time the playhead passes its cue marker. This option is useful to be "
 "on by default."
-msgstr ""
+msgstr "[Play Cues]{.dfn}：启用后，播放头每次经过乐段标记时都会播放对应的乐段。通常建议默认保持开启。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:39
 #: ../../../docs/source/ardours-interface/status-indicators.md:42
 msgid "The Master Level Meter"
-msgstr ""
+msgstr "主电平表"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:40
 #, python-brace-format
 msgid "{#tb_master_level_meter}"
-msgstr ""
+msgstr "{#tb_master_level_meter}"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:42
 msgid ""
 "![The Master Level "
 "Meter](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/master-"
 "level-meter.png)"
-msgstr ""
+msgstr "![主电平表](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/master-level-meter.png)"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:44
 #, python-brace-format
@@ -141,27 +140,27 @@ msgid ""
 "meter that sits in the [Master\\'s Mixer strip](@@master-bus-strip), and "
 "also shows a peak indicator, that turns red when any level exceeds 0dB. It "
 "can be reset by a [Left]{.kbd .mouse} click."
-msgstr ""
+msgstr "全局电平表显示主总线的输出电平。它与[主总线混音器声道条](@@master-bus-strip)中的电平表相同，并带有一个峰值指示器，任何电平超过 0dB 时会变为红色。[Left]{.kbd .mouse}击可重置。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:49
 msgid "The Monitor Section Info"
-msgstr ""
+msgstr "监听区信息"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:50
 #, python-brace-format
 msgid "{#monitor_section_info}"
-msgstr ""
+msgstr "{#monitor_section_info}"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:52
 msgid ""
 "![Monitor Section "
 "Info](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/monitor-"
 "section-info.png)"
-msgstr ""
+msgstr "![监听区信息](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/monitor-section-info.png)"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:52
 msgid "Monitor Section Info"
-msgstr ""
+msgstr "监听区信息"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:54
 msgid ""
@@ -169,69 +168,69 @@ msgid ""
 "section](@@monitor-section). The three buttons are exactly linked to their "
 "counterparts in the Monitor slice of the mixer, but as they sit in the "
 "toolbar, remain visible even in Editor mode."
-msgstr ""
+msgstr "仅当会话启用了[监听区](@@monitor-section)时，此部分才可用并处于活动状态。这三个按钮与混音器中监听区里的对应按钮完全联动，但由于位于工具栏中，即使在编辑器模式下也始终可见。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:59
 msgid "The three buttons are:"
-msgstr ""
+msgstr "这三个按钮是："
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:61
 #, python-brace-format
 msgid ""
 "[Mono]{.dfn}: sums all of the paths to a single mono signal and applies it "
 "to all Monitor Section outputs."
-msgstr ""
+msgstr "[Mono]{.dfn}：将所有通路合并为单个单声道信号并应用到所有监听区输出。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:63
 #, python-brace-format
 msgid ""
 "[Dim All]{.dfn}: Reduces overall monitor level by the amount set with the "
 "Dim level control."
-msgstr ""
+msgstr "[Dim All]{.dfn}：按 Dim 电平控件设定的量降低整体监听电平。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:65
 #, python-brace-format
 msgid "[Mute All]{.dfn}: Mutes all monitoring."
-msgstr ""
+msgstr "[Mute All]{.dfn}：静音所有监听输出。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:67
 msgid "The Status Indicators"
-msgstr ""
+msgstr "状态指示器"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:68
 #, python-brace-format
 msgid "{#status_indicators}"
-msgstr ""
+msgstr "{#status_indicators}"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:70
 msgid ""
 "![The Status "
 "buttons](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/status_buttons.png)"
-msgstr ""
+msgstr "![状态按钮](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/status_buttons.png)"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:70
 msgid "The Status buttons"
-msgstr ""
+msgstr "状态按钮"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:72
 #, python-brace-format
 msgid "The [Status]{.dfn} buttons show the current session state:"
-msgstr ""
+msgstr "[状态]{.dfn}按钮显示当前会话状态："
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:74
 msgid "Solo"
-msgstr ""
+msgstr "Solo"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:74
 msgid ""
 "Blinks when one or more tracks are being soloed, see [Muting and "
 "Soloing](@@muting-and-soloing). Clicking this button disables any active "
 "explicit and implicit solo on all tracks and busses."
-msgstr ""
+msgstr "当一条或多条音轨正在独奏时闪烁，请参阅[静音与独奏](@@muting-and-soloing)。单击此按钮会取消所有音轨和总线上已启用的显式和隐式独奏。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:76
 msgid "Audition"
-msgstr ""
+msgstr "Audition"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:76
 #, python-brace-format
@@ -239,11 +238,11 @@ msgid ""
 "Blinks when some audio is auditioned, e.g. by using the import dialog, or "
 "using the [Audition]{.kbd .menu} context menu in the [Regions List](@@the-"
 "region-list). Clicking this button stops the auditioning."
-msgstr ""
+msgstr "正在试听音频时闪烁，例如通过导入对话框或[区域列表](@@the-region-list)中的 [Audition]{.kbd .menu} 右键菜单。单击此按钮可停止试听。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:77
 msgid "Feedback"
-msgstr ""
+msgstr "Feedback"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:77
 #, python-brace-format
@@ -251,16 +250,16 @@ msgid ""
 "Blinks when Ardour detects a [feedback loop]{.dfn}, which happens when the "
 "output of an audio signal chain is plugged back to its input. This is "
 "probably not wanted and can be dangerous for the hardware and the listener."
-msgstr ""
+msgstr "当 Ardour 检测到[反馈回路]{.dfn}（音频信号链的输出被重新接回其输入）时闪烁。这通常不是期望的行为，且可能危害硬件和听力。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:80
 msgid "Script/Shortcut buttons"
-msgstr ""
+msgstr "脚本/快捷方式按钮"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:81
 #, python-brace-format
 msgid "{#tb_script_buttons}"
-msgstr ""
+msgstr "{#tb_script_buttons}"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:83
 #, python-brace-format
@@ -268,11 +267,11 @@ msgid ""
 "![The script / shortcuts "
 "buttons](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/script-"
 "buttons.png){alt=\"The Script buttons\"}"
-msgstr ""
+msgstr "![脚本/快捷方式按钮](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/script-buttons.png){alt=\"The Script buttons\"}"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:83
 msgid "The script / shortcutsbuttons"
-msgstr ""
+msgstr "脚本/快捷方式按钮"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:86
 msgid ""
@@ -280,13 +279,13 @@ msgid ""
 "script or shortcuts buttons, which are user-definable buttons to attach any "
 "session [lua-script](@@lua-scripting) to, or any action shortcut (e.g. for "
 "tasks that are used often and buried deep inside nested menus)."
-msgstr ""
+msgstr "位于模式选择器与主电平表之间的按钮是脚本或快捷方式按钮，用户可自定义将任意会话 [Lua 脚本](@@lua-scripting)或任意操作快捷键（例如深埋在多层菜单中的常用任务）绑定到这些按钮上。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:92
 msgid ""
 "The number of buttons (precisely, the number of columns of two buttons) can "
 "be set in the [Preferences](@@preferences#preferences-appearance-toolbar)."
-msgstr ""
+msgstr "按钮数量（准确地说是每列两个按钮的列数）可在[首选项](@@preferences#preferences-appearance-toolbar)中设置。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:96
 #, python-brace-format
@@ -294,65 +293,65 @@ msgid ""
 "[Left]{.kbd .mouse}-clicking an affected button launches the script or "
 "shortcut, while [right]{.kbd .mouse}-clicking or clicking an unaffected "
 "button allows change the script/shortcut the button should execute."
-msgstr ""
+msgstr "[Left]{.kbd .mouse}击已绑定的按钮可启动对应的脚本或快捷键；[right]{.kbd .mouse}击或单击未绑定的按钮可更改该按钮要执行的脚本/快捷键。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:100
 #: ../../../docs/source/ardours-interface/status-indicators.md:103
 msgid "Pane controls"
-msgstr ""
+msgstr "窗格控制"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:101
 #, python-brace-format
 msgid "{#appbar-pane-controls}"
-msgstr ""
+msgstr "{#appbar-pane-controls}"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:103
 msgid ""
 "![Pane "
 "controls](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/pane-"
 "controls.png)"
-msgstr ""
+msgstr "![窗格控制](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/pane-controls.png)"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:105
 msgid "These buttons control the visibility of panes in Ardour windows:"
-msgstr ""
+msgstr "这些按钮控制 Ardour 各窗口中窗格的可见性："
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:107
 msgid ""
 "The right sidebar (Editor list) and the bottom pane in the Editor window"
-msgstr ""
+msgstr "编辑器窗口中的右侧边栏（编辑器列表）和底部窗格"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:109
 msgid "The bottom pane and the right sidebar (Cue list) in the Cue window"
-msgstr ""
+msgstr "乐段窗口中的底部窗格和右侧边栏（乐段列表）"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:110
 msgid "The left sidebar in the Mixer window"
-msgstr ""
+msgstr "混音器窗口中的左侧边栏"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:112
 msgid "The Recorder window currrently has no panes to control."
-msgstr ""
+msgstr "录音器窗口目前没有可控制的窗格。"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:114
 #: ../../../docs/source/ardours-interface/status-indicators.md:117
 msgid "The Mode Selector"
-msgstr ""
+msgstr "模式选择器"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:115
 #, python-brace-format
 msgid "{#mode_selector}"
-msgstr ""
+msgstr "{#mode_selector}"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:117
 msgid ""
 "![The Mode "
 "Selector](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/mode_selector.png)"
-msgstr ""
+msgstr "![模式选择器](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/mode_selector.png)"
 
 #: ../../../docs/source/ardours-interface/status-indicators.md:119
 msgid ""
 "The Mode Selector allows switching between the Editor, Mixer, Cue, and "
 "Recording windows. If a window is detached, the corresponding button is lit."
 " Clicking the button switches the detached window visibility."
-msgstr ""
+msgstr "模式选择器用于在编辑器、混音器、乐段和录音器窗口之间切换。如果某个窗口已分离为独立窗口，其对应按钮会点亮。单击该按钮可切换已分离窗口的可见性。"

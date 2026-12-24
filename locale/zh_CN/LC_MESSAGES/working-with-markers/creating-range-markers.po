@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:1
 msgid "Range Markers"
-msgstr ""
+msgstr "范围标记"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:2
 #, python-brace-format
@@ -31,26 +30,26 @@ msgid ""
 "location-markers) that appear in the [Range Markers](@@ruler) ruler, and are"
 " grouped together to mark the beginning and end of a section on the "
 "timeline."
-msgstr ""
+msgstr "[范围标记]{.dfn}本质上是显示在[范围标记](@@ruler)标尺中的两个[位置标记](@@creating-location-markers)，它们成组用于标示时间线上某一段落的开始与结束。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:7
 msgid ""
 "Ardour combines regular range markers, loop ranges, and punch ranges in the "
 "same Range Markers ruler."
-msgstr ""
+msgstr "Ardour 将普通范围标记、循环范围和插录范围整合在同一个范围标记标尺中。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:10
 msgid "Creating a Range on the Timeline"
-msgstr ""
+msgstr "在时间线上创建范围"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:11
 #, python-brace-format
 msgid "{#creating-range-on-timeline}"
-msgstr ""
+msgstr "{#creating-range-on-timeline}"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:13
 msgid "There are multiple ways to create range markers:"
-msgstr ""
+msgstr "有多种方式可以创建范围标记："
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:15
 #, python-brace-format
@@ -59,7 +58,7 @@ msgid ""
 "timeline, then selecting [Add \\> Range]{.kbd .menu}. For loop ranges and "
 "punch ranges, please select [Add \\> Loop Range]{.kbd .menu} and [Add \\> "
 "Punch Range]{.kbd .menu} respectively."
-msgstr ""
+msgstr "在时间线顶部的范围标记标尺上 [Right]{.kbd .mouse} 单击，然后选择 [Add \\> Range]{.kbd .menu}。对于循环范围和插录范围，请分别选择 [Add \\> Loop Range]{.kbd .menu} 和 [Add \\> Punch Range]{.kbd .menu}。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:19
 #, python-brace-format
@@ -67,7 +66,7 @@ msgid ""
 "Selecting a range in the Editor window, then [right]{.kbd .mouse}-clicking "
 "and selecting [Add Range Markers]{.kbd .menu}, [Set Loop from "
 "Selection]{.kbd .menu} or [Set Punch from Selection]{.kbd .menu}."
-msgstr ""
+msgstr "在编辑器窗口中选择一个范围，然后 [right]{.kbd .mouse} 单击并选择 [Add Range Markers]{.kbd .menu}、[Set Loop from Selection]{.kbd .menu} 或 [Set Punch from Selection]{.kbd .menu}。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:23
 #, python-brace-format
@@ -76,7 +75,7 @@ msgid ""
 "Marks]{.kbd .window} sidebar. The markers will be created around the "
 "playhead position, unless the playhead in at the time origin (in which case "
 "the markers will be placed at the time origin position)."
-msgstr ""
+msgstr "单击 [Ranges & Marks]{.kbd .window} 侧边栏底部的 [New Range]{.kbd .button} 按钮。标记将在播放头位置周围创建，除非播放头位于时间原点处（此时标记将放置在时间原点位置）。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:28
 #, python-brace-format
@@ -85,16 +84,16 @@ msgid ""
 "[Create Range to Next Marker]{.kbd .menu}. This will create a pair of range "
 "markers that start at the selected marked and end at the position of the "
 "next location or CD marker (both rulers are taken into account)."
-msgstr ""
+msgstr "在位置标记或 CD 标记上 [Right]{.kbd .mouse} 单击并选择 [Create Range to Next Marker]{.kbd .menu}。这会创建一对范围标记，起始于所选标记，结束于下一个位置标记或 CD 标记的位置（同时考虑这两个标尺）。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:34
 msgid "Editing a Range"
-msgstr ""
+msgstr "编辑范围"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:35
 #, python-brace-format
 msgid "{#editing-range}"
-msgstr ""
+msgstr "{#editing-range}"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:37
 #, python-brace-format
@@ -102,7 +101,7 @@ msgid ""
 "Both markers of a range can be independently moved along the timeline by "
 "clicking and dragging them to the desired location. They can also be moved "
 "together by []{.kbd .mod2n}-dragging one of the markers."
-msgstr ""
+msgstr "范围的两个标记均可分别单击并拖动至时间线上的所需位置。也可以按住 []{.kbd .mod2n} 拖动其中一个标记来同时移动两个标记。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:41
 #, python-brace-format
@@ -111,63 +110,63 @@ msgid ""
 "repositioned to the extents of an existing range selection on the timeline "
 "by [right]{.kbd .mouse}-clicking on either of the markers and selecting [Set"
 " Range from Selection]{.kbd .menu} in the menu."
-msgstr ""
+msgstr "任何一对范围标记（包括会话起始/结束标记）都可以通过在其中任一标记上 [right]{.kbd .mouse} 单击并在菜单中选择 [Set Range from Selection]{.kbd .menu}，重新定位到时间线上已有范围选区的起止位置。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:46
 msgid "Renaming Range Markers"
-msgstr ""
+msgstr "重命名范围标记"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:48
 msgid ""
 "Ardour provides several ways to rename an existing pair of range markers:"
-msgstr ""
+msgstr "Ardour 提供了多种方式来重命名现有的一对范围标记："
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:51
 msgid ""
 "Double-clicking either of the two range markers will show a dialog for "
 "setting a new caption for the markers."
-msgstr ""
+msgstr "双击两个范围标记中的任意一个，将弹出用于设置新名称的对话框。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:53
 #, python-brace-format
 msgid ""
 "The same can be achieved by right-clicking on either of the markers and "
 "selecting the [Rename Range...]{.kbd .menu} menu item."
-msgstr ""
+msgstr "右键单击任一标记并选择 [Rename Range...]{.kbd .menu} 菜单项也可以实现相同操作。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:55
 #, python-brace-format
 msgid ""
 "Additionally, the name can be edited in the [Ranges & Marks]{.kbd .window} "
 "sidebar."
-msgstr ""
+msgstr "此外，也可以在 [Ranges & Marks]{.kbd .window} 侧边栏中编辑名称。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:58
 msgid "Removing Range Markers"
-msgstr ""
+msgstr "移除范围标记"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:60
 msgid "Range markers can be deleted in several ways:"
-msgstr ""
+msgstr "有多种方式可以删除范围标记："
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:62
 #, python-brace-format
 msgid "By clicking on one of the markers and pressing the [Del]{.kbd} key."
-msgstr ""
+msgstr "单击其中一个标记并按 [Del]{.kbd} 键。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:63
 #, python-brace-format
 msgid ""
 "By right-clicking on one of the markers and selecting [Remove Range]{.kbd "
 ".menu}."
-msgstr ""
+msgstr "右键单击其中一个标记并选择 [Remove Range]{.kbd .menu}。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:65
 #, python-brace-format
 msgid ""
 "By clicking the markers\\' [x]{.kbd .button} button in the *Ranges & Marks* "
 "sidebar."
-msgstr ""
+msgstr "在*范围与标记*侧边栏中单击标记对应的 [x]{.kbd .button} 按钮。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:68
 #, python-brace-format
@@ -175,93 +174,93 @@ msgid ""
 "Additionally, all ranges can be removed at once by [right]{.kbd "
 ".mouse}-clicking on an empty part of the Range Markers ruler and selecting "
 "the [Clear All Ranges]{.kbd .menu} menu item."
-msgstr ""
+msgstr "此外，还可以在范围标记标尺的空白处 [right]{.kbd .mouse} 单击并选择 [Clear All Ranges]{.kbd .menu} 菜单项，一次性移除所有范围。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:72
 msgid "More Options"
-msgstr ""
+msgstr "更多选项"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:74
 msgid ""
 "The context (right-click) menu for range markers has more options than the "
 "ones mentioned above:"
-msgstr ""
+msgstr "范围标记的上下文（右键）菜单还包含除上述选项外的更多操作："
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid "Play Range"
-msgstr ""
+msgstr "播放范围"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid ""
 "Starts playback at the left marker in the pair and stops at the right "
 "marker."
-msgstr ""
+msgstr "从成对标记中的左侧标记处开始播放，到右侧标记处停止。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid "Locate to Marker"
-msgstr ""
+msgstr "定位到标记"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid "Moves the playhead to the selected marker."
-msgstr ""
+msgstr "将播放头移动至所选标记处。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid "Play from Marker"
-msgstr ""
+msgstr "从标记处播放"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid "Moves the playhead to the selected marker and starts playback."
-msgstr ""
+msgstr "将播放头移动至所选标记处并开始播放。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid "Loop Range"
-msgstr ""
+msgstr "循环范围"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid ""
 "Creates a loop range off the selected range markers pair and starts "
 "playback."
-msgstr ""
+msgstr "根据所选的一对范围标记创建循环范围并开始播放。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid "Set Marker from Playhead"
-msgstr ""
+msgstr "从播放头设置标记"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid "Changes the position of the selected marker to that of the playhead."
-msgstr ""
+msgstr "将所选标记的位置更改为当前播放头的位置。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid "Zoom to Range"
-msgstr ""
+msgstr "缩放到范围"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid ""
 "Changes the zoom so that the area defined by the range markers would be "
 "maximized yet visible entirely within Ardour\\'s window."
-msgstr ""
+msgstr "调整缩放比例，使范围标记所界定的区域在 Ardour 窗口内尽可能大且完整显示。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid "Loudness Assistant..."
-msgstr ""
+msgstr "响度助手…"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid ""
 "Launches the Loudness Assistant to analyze the selection defined by the "
 "selected pair of range markers."
-msgstr ""
+msgstr "启动响度助手，分析所选一对范围标记界定的选区。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid "Export Range..."
-msgstr ""
+msgstr "导出范围…"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid "Exports the selection defined by the selected pair of range markers."
-msgstr ""
+msgstr "导出所选一对范围标记界定的选区。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid "Promote to Time Origin"
-msgstr ""
+msgstr "设为时间原点"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:77
 msgid ""
@@ -269,39 +268,39 @@ msgid ""
 "mostly useful when the *Display delta to origin marker* clock mode is "
 "enabled to display the difference between current playhead position and the "
 "origin time. Absolute time stays unaffected."
-msgstr ""
+msgstr "将所选范围标记的位置设为原点时间。启用*显示相对原点标记的差值*时钟模式时，这主要用于显示当前播放头位置与原点时间之间的差值。绝对时间不受影响。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:87
 msgid "Hide Range"
-msgstr ""
+msgstr "隐藏范围"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:87
 msgid ""
 "This hides the range from the Range Markers ruler. Marker\\'s visibility can"
 " be restored in the *Ranges & Marks* sidebar."
-msgstr ""
+msgstr "将此范围从范围标记标尺中隐藏。可以在*范围与标记*侧边栏中恢复标记的可见性。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:88
 msgid "Separate Regions in Range"
-msgstr ""
+msgstr "分离范围内的区域"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:88
 msgid "Cuts all regions crossing the positions of the range markers."
-msgstr ""
+msgstr "剪开所有跨越范围标记位置的区域。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:88
 msgid "Select All in Range"
-msgstr ""
+msgstr "选择范围内所有内容"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:88
 msgid "Select entire regions that cross the borders of the range markers."
-msgstr ""
+msgstr "选中跨越范围标记边界的整个区域。"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:88
 msgid "Select Range"
-msgstr ""
+msgstr "选择范围"
 
 #: ../../../docs/source/working-with-markers/creating-range-markers.md:88
 msgid ""
 "Create a selection from the range markers in all selected tracks and busses."
-msgstr ""
+msgstr "在所有已选音轨和总线上根据范围标记创建选区。"

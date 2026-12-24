@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -23,7 +22,7 @@ msgstr ""
 #: ../../../docs/source/working-with-markers/loop-range.md:1
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid "Loop Range"
-msgstr ""
+msgstr "循环范围"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:2
 #, python-brace-format
@@ -31,22 +30,22 @@ msgid ""
 "The [loop range]{.dfn} is a special range that defines the start and end "
 "points for loop play, which can be enabled in the transport bar. Loop range "
 "markers show up on the Region Markers ruler."
-msgstr ""
+msgstr "[循环范围]{.dfn}是一种特殊范围，用于定义循环播放的起点和终点；循环播放可在走带栏中启用。循环范围标记显示在区域标记标尺上。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:6
 msgid "Creating a Loop Range"
-msgstr ""
+msgstr "创建循环范围"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:8
 msgid "A loop range can be created in multiple ways."
-msgstr ""
+msgstr "有多种方式可以创建循环范围。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:10
 #, python-brace-format
 msgid ""
 "By [right]{.kbd .mouse}-clicking on the Range Markers ruler at the top of "
 "the timeline, then selecting [Add \\> Loop Range]{.kbd .menu}."
-msgstr ""
+msgstr "在时间线顶部的范围标记标尺上 [right]{.kbd .mouse} 单击，然后选择 [Add \\> Loop Range]{.kbd .menu}。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:12
 #, python-brace-format
@@ -55,7 +54,7 @@ msgid ""
 "selecting [\\[Region_Name\\] \\> Loop]{.kbd .menu}. This will create a loop "
 "range\\'s start and end markers matching the beginning and the end of the "
 "region, then start playback of the loop range immediately."
-msgstr ""
+msgstr "在时间线上选择一个区域，[right]{.kbd .mouse} 单击并选择 [\\[Region_Name\\] \\> Loop]{.kbd .menu}。这会创建与该区域起止位置对应的循环范围标记，并立即开始循环播放。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:16
 #, python-brace-format
@@ -64,7 +63,7 @@ msgid ""
 "selecting [Set Loop from Selection]{.kbd .menu}. This will create a loop "
 "range\\'s start and end markers matching the beginning and the end of the "
 "range selection respectively."
-msgstr ""
+msgstr "在时间线上选择一个范围，[right]{.kbd .mouse} 单击并选择 [Set Loop from Selection]{.kbd .menu}。这会分别在范围选区的起点和终点创建循环范围的起止标记。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:20
 #, python-brace-format
@@ -72,51 +71,51 @@ msgid ""
 "By selecting a range on the timeline, [right]{.kbd .mouse}-clicking, then "
 "selecting [Loop Range]{.kbd .menu}. This will create the same loop region "
 "and start loop playback immediately."
-msgstr ""
+msgstr "在时间线上选择一个范围，[right]{.kbd .mouse} 单击并选择 [Loop Range]{.kbd .menu}。这会创建相同的循环区域并立即开始循环播放。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:24
 msgid "Playing a Loop Range"
-msgstr ""
+msgstr "播放循环范围"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:25
 #, python-brace-format
 msgid "{#playing-loop-range}"
-msgstr ""
+msgstr "{#playing-loop-range}"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:27
 msgid "Playback of the loop range can be triggered the following ways:"
-msgstr ""
+msgstr "可通过以下方式触发循环范围播放："
 
 #: ../../../docs/source/working-with-markers/loop-range.md:29
 #, python-brace-format
 msgid ""
 "By clicking the [Play loop range]{.kbd} button in the Transport toolbar"
-msgstr ""
+msgstr "单击走带工具栏中的 [Play loop range]{.kbd} 按钮"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:31
 #, python-brace-format
 msgid "By pressing the [L]{.kbd .button} key."
-msgstr ""
+msgstr "按 [L]{.kbd .button} 键。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:32
 #, python-brace-format
 msgid ""
 "By [right]{.kbd .mouse}-clicking on either of the two loop markers and "
 "selecting the [Loop Range]{.kbd .menu} menu item."
-msgstr ""
+msgstr "在两个循环标记中的任一标记上 [right]{.kbd .mouse} 单击，并选择 [Loop Range]{.kbd .menu} 菜单项。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:35
 msgid "Editing a Loop Range"
-msgstr ""
+msgstr "编辑循环范围"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:36
 #, python-brace-format
 msgid "{#editing-loop-range}"
-msgstr ""
+msgstr "{#editing-loop-range}"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:38
 msgid "The loop range can be edited in multiple ways as well."
-msgstr ""
+msgstr "循环范围同样可以通过多种方式编辑。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:40
 #, python-brace-format
@@ -125,13 +124,13 @@ msgid ""
 ".mouse}-clicking and dragging. It is also possible to drag both the start "
 "and the end markers togother. [Left]{.kbd .mod3 .mouse}-click and select "
 "both markers, then drag them."
-msgstr ""
+msgstr "可以使用 [left]{.kbd .mod1 .mouse} 单击并拖动标尺上的单个标记。也可以同时拖动起点和终点标记：使用 [Left]{.kbd .mod3 .mouse} 单击选中两个标记，然后一起拖动。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:44
 msgid ""
 "Positions of the start and the end markers can be edited numerically in the "
 "[Ranges & Marks](@@the-ranges-and-marks-lists) sidebar."
-msgstr ""
+msgstr "可以在[范围与标记](@@the-ranges-and-marks-lists)侧边栏中以数值方式编辑起点和终点标记的位置。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:46
 #, python-brace-format
@@ -140,116 +139,116 @@ msgid ""
 "range selection by making that selection, then [right]{.kbd .mod1 "
 ".mouse}-clicking and selecting the [Set Range from Selection]{.kbd .menu} "
 "menu item."
-msgstr ""
+msgstr "也可以先创建另一个范围选区，然后 [right]{.kbd .mod1 .mouse} 单击并选择 [Set Range from Selection]{.kbd .menu} 菜单项，从而重置起点和终点标记的位置。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:51
 msgid "Removing a Loop Range"
-msgstr ""
+msgstr "移除循环范围"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:52
 #, python-brace-format
 msgid "{#removing-loop-range}"
-msgstr ""
+msgstr "{#removing-loop-range}"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:54
 msgid "There are two ways to delete a loop range:"
-msgstr ""
+msgstr "有两种方式可以删除循环范围："
 
 #: ../../../docs/source/working-with-markers/loop-range.md:56
 #, python-brace-format
 msgid ""
 "[Right]{.kbd .mod1 .mouse}-clicking and selecting the [Remove Range]{.kbd "
 ".menu} menu item."
-msgstr ""
+msgstr "[Right]{.kbd .mod1 .mouse} 单击并选择 [Remove Range]{.kbd .menu} 菜单项。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:58
 #, python-brace-format
 msgid ""
 "Click the [X]{.kbd} button in the list of ranges in the [Ranges & "
 "Marks](@@the-ranges-and-marks-lists) sidebar."
-msgstr ""
+msgstr "在[范围与标记](@@the-ranges-and-marks-lists)侧边栏的范围列表中单击 [X]{.kbd} 按钮。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:61
 msgid "More Options"
-msgstr ""
+msgstr "更多选项"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:63
 msgid ""
 "The right-click menu mostly copies that of a regular pair of range markers. "
 "The following options are available in addition to the ones mentioned above."
-msgstr ""
+msgstr "右键菜单与普通范围标记基本相同。除上述选项外，还提供以下选项。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid "Play Range"
-msgstr ""
+msgstr "播放范围"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid ""
 "Starts playback at the left marker in the pair and stops at the right "
 "marker."
-msgstr ""
+msgstr "从成对标记中的左侧标记处开始播放，到右侧标记处停止。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid "Locate to Marker"
-msgstr ""
+msgstr "定位到标记"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid "Moves the playhead to the selected marker."
-msgstr ""
+msgstr "将播放头移动至所选标记处。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid "Play from Marker"
-msgstr ""
+msgstr "从标记处播放"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid "Moves the playhead to the selected marker and starts playback."
-msgstr ""
+msgstr "将播放头移动至所选标记处并开始播放。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid ""
 "Creates a loop range off the selected range markers pair and starts "
 "playback."
-msgstr ""
+msgstr "根据所选的一对范围标记创建循环范围并开始播放。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid "Set Marker from Playhead"
-msgstr ""
+msgstr "从播放头设置标记"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid "Changes the position of the selected marker to that of the playhead."
-msgstr ""
+msgstr "将所选标记的位置更改为当前播放头的位置。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid "Zoom to Range"
-msgstr ""
+msgstr "缩放到范围"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid ""
 "Changes the zoom so that the area defined by the range markers would be "
 "maximized yet visible entirely within Ardour\\'s window."
-msgstr ""
+msgstr "调整缩放比例，使范围标记所界定的区域在 Ardour 窗口内尽可能大且完整显示。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid "Loudness Assistant..."
-msgstr ""
+msgstr "响度助手…"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid ""
 "Launches the Loudness Assistant to analyze the selection defined by the "
 "selected pair of range markers."
-msgstr ""
+msgstr "启动响度助手，分析所选一对范围标记界定的选区。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid "Export Range..."
-msgstr ""
+msgstr "导出范围…"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid "Exports the selection defined by the selected pair of range markers."
-msgstr ""
+msgstr "导出所选一对范围标记界定的选区。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid "Promote to Time Origin"
-msgstr ""
+msgstr "设为时间原点"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:67
 msgid ""
@@ -257,29 +256,29 @@ msgid ""
 "mostly useful when the *Display delta to origin marker* clock mode is "
 "enabled to display the difference between current playhead position and the "
 "origin time. Absolute time stays unaffected."
-msgstr ""
+msgstr "将所选范围标记的位置设为原点时间。启用*显示相对原点标记的差值*时钟模式时，这主要用于显示当前播放头位置与原点时间之间的差值。绝对时间不受影响。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:77
 msgid "Separate Regions in Range"
-msgstr ""
+msgstr "分离范围内的区域"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:77
 msgid "Cuts all regions crossing the positions of the range markers."
-msgstr ""
+msgstr "剪开所有跨越范围标记位置的区域。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:77
 msgid "Select All in Range"
-msgstr ""
+msgstr "选择范围内所有内容"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:77
 msgid "Select entire regions that cross the borders of the range markers."
-msgstr ""
+msgstr "选中跨越范围标记边界的整个区域。"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:77
 msgid "Select Range"
-msgstr ""
+msgstr "选择范围"
 
 #: ../../../docs/source/working-with-markers/loop-range.md:77
 msgid ""
 "Create a selection from the range markers in all selected tracks and busses."
-msgstr ""
+msgstr "在所有已选音轨和总线上根据范围标记创建选区。"

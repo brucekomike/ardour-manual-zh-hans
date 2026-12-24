@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:1
 msgid "Stereo Panner"
-msgstr ""
+msgstr "立体声声像器"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:2
 #, python-brace-format
@@ -31,6 +30,7 @@ msgid ""
 " behaviour is controlled by two parameters, [width]{.dfn} and "
 "[position]{.dfn}. By default, the panner is centered at full width."
 msgstr ""
+"默认的[立体声声像器]{.dfn}将两个输入分配到两个输出，其行为由两个参数控制：[宽度]{.dfn}和[位置]{.dfn}。默认情况下，声像器居中且处于全宽度。"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:6
 #, python-brace-format
@@ -41,17 +41,18 @@ msgid ""
 "recording, or a sound stage that has been created with pan "
 "pots.^[\\*](#caveat)^"
 msgstr ""
+"立体声声像器假设待分配的信号要么彼此不相关（即完全独立），要么包含[单声道兼容]{.dfn}的立体声声场，例如重合式话筒录音或用声像旋钮构建的声场。^[\\*](#caveat)^"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:12
 msgid ""
 "With the default values it is not possible to alter the position, since the "
 "width is already spread entirely across both outputs. To alter the position,"
 " the width must first be reduced."
-msgstr ""
+msgstr "在默认值下无法移动位置，因为宽度已经完全覆盖了左右两个输出。若要调整位置，必须先减小宽度。"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:16
 msgid "Stereo Panner User Interface"
-msgstr ""
+msgstr "立体声声像器界面"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:23
 #, python-brace-format
@@ -60,7 +61,7 @@ msgid ""
 "between the top and bottom half. Clicking and/or dragging in the top half "
 "controls position; clicking and/or dragging in the bottom half controls "
 "width (see below for details)."
-msgstr ""
+msgstr "[声像器界面]{.dfn}由三个元素组成，分为上下两半部分。在上半部分单击和/或拖动可控制位置；在下半部分单击和/或拖动可控制宽度（详情见下文）。"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:28
 msgid ""
@@ -69,7 +70,7 @@ msgid ""
 "middle of the panner, the stereo image is centered between the left and "
 "right outputs. When it all the way to the left, the stereo image collapses "
 "to just the left speaker."
-msgstr ""
+msgstr "上半部分是位置指示器，用于显示立体声声场中心相对于左右边界的位置。居中时，声场位于左右输出正中；移到最左侧时，声场会收拢至仅由左扬声器输出。"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:34
 #, python-brace-format
@@ -80,6 +81,7 @@ msgid ""
 "single signal indicator marked [M]{.kbd .menu} (for mono), whose color will "
 "change to indicate this special state."
 msgstr ""
+"下半部分有两个信号指示器，分别标有 [L]{.kbd .menu} 和 [R]{.kbd .menu}。两者之间的距离表示立体声声场的宽度。如果宽度减至零，只会显示一个标有 [M]{.kbd .menu}（单声道）的指示器，并且颜色会改变以表示该特殊状态。"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:40
 msgid ""
@@ -87,150 +89,155 @@ msgid ""
 " gone to the right channel goes to the left and vice versa. When this "
 "happens, the entire movable part of the panner changes color to indicate "
 "clearly that this is the case."
-msgstr ""
+msgstr "还可以反转输出（见下文），使原本去往右声道的信号改去左声道，反之亦然。此时，声像器的整个可移动部分都会变色以清晰指示该状态。"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:45
 msgid "Position vs. L/R"
-msgstr ""
+msgstr "位置与 L/R 对照"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:47
 msgid ""
 "Although the implementation of the panner uses the \\\"position\\\" "
 "parameter, when the user interface displays it numerically, it shows a pair "
 "of numbers that will be familiar to most audio engineers."
-msgstr ""
+msgstr "虽然声像器内部使用“position”参数，但界面上会以大多数音频工程师更熟悉的一对数字来显示。"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:51
 msgid "Position"
-msgstr ""
+msgstr "位置"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:51
 msgid "L/R"
-msgstr ""
+msgstr "L/R"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:51
 msgid "English"
-msgstr ""
+msgstr "含义"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:51
 msgid "0"
-msgstr ""
+msgstr "0"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:51
 msgid "L=50% R=50%"
-msgstr ""
+msgstr "L=50% R=50%"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:51
 msgid "signal image is midway between left and right speakers"
-msgstr ""
+msgstr "声场位于左右扬声器正中间"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:51
 msgid "-1"
-msgstr ""
+msgstr "-1"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:51
 msgid "L=100% R=0%"
-msgstr ""
+msgstr "L=100% R=0%"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:51
 msgid "signal image is entirely at the left speaker"
-msgstr ""
+msgstr "声场完全位于左扬声器"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:51
 msgid "1"
-msgstr ""
+msgstr "1"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:51
 msgid "L=0% R=100%"
-msgstr ""
+msgstr "L=0% R=100%"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:51
 msgid "signal image is entirely at the right speaker"
-msgstr ""
+msgstr "声场完全位于右扬声器"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:58
 msgid ""
 "One way to remember this sort of convention is that the middle of the USA is"
 " not Kansas, but \\\"Los Angeles: 50% New York: 50%\\\"."
-msgstr ""
+msgstr "一个便于记忆的类比是：美国的中心不是堪萨斯，而是“洛杉矶：50% 纽约：50%”。"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:61
 msgid "Examples In Use"
-msgstr ""
+msgstr "使用示例"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:63
 msgid "Appearance"
-msgstr ""
+msgstr "外观"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:63
 msgid "Settings"
-msgstr ""
+msgstr "设置"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:63
 msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/stereo-"
 "panner.png)"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/stereo-panner.png)"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:66
 msgid "Width=100%, L=50 R=50"
-msgstr ""
+msgstr "宽度=100%，L=50 R=50"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:66
 msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/stereo-"
 "panner-zero.png)"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/stereo-panner-zero.png)"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:67
 msgid "Width=0%, L=50 R=50"
-msgstr ""
+msgstr "宽度=0%，L=50 R=50"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:67
 msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/stereo-"
 "panner-inverted.png)"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/stereo-panner-inverted.png)"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:68
 msgid "Width=-100%, Position = 0 (center)"
-msgstr ""
+msgstr "宽度=-100%，位置 = 0（居中）"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:68
 msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/stereo-"
 "panner-right.png)"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/stereo-panner-right.png)"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:69
 msgid "Width=36%, L=44 R=56"
-msgstr ""
+msgstr "宽度=36%，L=44 R=56"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:69
 msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/stereo-"
 "panner-hard-right.png)"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/stereo-panner-hard-right.png)"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:70
 msgid "Width=0%, L=0 R=100"
-msgstr ""
+msgstr "宽度=0%，L=0 R=100"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:72
 msgid "Using the mouse"
-msgstr ""
+msgstr "使用鼠标"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:74
 msgid ""
 "Mouse operations in the upper half of the panner adjust the position "
 "parameter, constrained by the current width setting."
-msgstr ""
+msgstr "声像器上半部分的鼠标操作用于调整位置参数，受当前宽度设置限制。"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:77
 msgid ""
 "Mouse operations in the lower half of the panner adjust the width parameter,"
 " constrained by the current position setting."
-msgstr ""
+msgstr "声像器下半部分的鼠标操作用于调整宽度参数，受当前位置设置限制。"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:80
 msgid ""
@@ -238,7 +245,7 @@ msgid ""
 "dragging within the top half of the panner, then releasing. The position "
 "will be limited by the current width setting. *Note: it is not necessary to "
 "grab the position indicator in order to drag.*"
-msgstr ""
+msgstr "按住右键并在声像器上半部分拖动然后松开，即可平滑调整位置（受当前宽度限制）。*注意：拖动时无需抓住位置指示器。*"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:85
 msgid ""
@@ -246,198 +253,198 @@ msgid ""
 "dragging within the lower half of the panner, then releasing. The width will"
 " be limited by the current position setting. *Note: it is not necessary to "
 "grab the L/R indicators in order to drag.*"
-msgstr ""
+msgstr "按住右键并在声像器下半部分拖动然后松开，即可平滑调整宽度（受当前位置限制）。*注意：拖动时无需抓住 L/R 指示器。*"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 msgid "Reset to defaults"
-msgstr ""
+msgstr "重置为默认值"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 #, python-brace-format
 msgid "Click [right]{.kbd .mod3 .mouse}"
-msgstr ""
+msgstr "单击 [right]{.kbd .mod3 .mouse}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 msgid "Change to hard left"
-msgstr ""
+msgstr "切换至极左"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 #, python-brace-format
 msgid ""
 "Double click [right]{.kbd .mod2 .mouse} in the upper left half of the panner"
-msgstr ""
+msgstr "在声像器左上半部分双击 [right]{.kbd .mod2 .mouse}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 msgid "Change to a hard right"
-msgstr ""
+msgstr "切换至极右"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 #, python-brace-format
 msgid ""
 "Double click [right]{.kbd .mod2 .mouse} in the upper right half of the "
 "panner"
-msgstr ""
+msgstr "在声像器右上半部分双击 [right]{.kbd .mod2 .mouse}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 msgid "Move position as far left as possible, given width"
-msgstr ""
+msgstr "在当前宽度允许范围内尽量向左移动"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 #, python-brace-format
 msgid "Double click [right]{.kbd .mouse} in the upper left half of the panner"
-msgstr ""
+msgstr "在声像器左上半部分双击 [right]{.kbd .mouse}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 msgid "Move position as far right as possible, given width"
-msgstr ""
+msgstr "在当前宽度允许范围内尽量向右移动"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 #, python-brace-format
 msgid ""
 "Double click [right]{.kbd .mouse} in the upper right half of the panner"
-msgstr ""
+msgstr "在声像器右上半部分双击 [right]{.kbd .mouse}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 msgid "Set the position to center"
-msgstr ""
+msgstr "将位置设为居中"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 #, python-brace-format
 msgid "Click [right]{.kbd .mouse} in the upper middle of the panner"
-msgstr ""
+msgstr "在声像器上部中间单击 [right]{.kbd .mouse}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 msgid "Reset to maximum possible width"
-msgstr ""
+msgstr "重置为最大可能宽度"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 #, python-brace-format
 msgid "Double click [right]{.kbd .mouse} on the lower left side"
-msgstr ""
+msgstr "在左下方双击 [right]{.kbd .mouse}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 msgid "Invert (flip channel assignments)"
-msgstr ""
+msgstr "反转（互换声道分配）"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 #, python-brace-format
 msgid "Double click [right]{.kbd .mouse} on the lower right side"
-msgstr ""
+msgstr "在右下方双击 [right]{.kbd .mouse}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 msgid "Set width to 0°"
-msgstr ""
+msgstr "将宽度设为 0°"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:90
 #, python-brace-format
 msgid "Double click [right]{.kbd .mouse} in the lower middle"
-msgstr ""
+msgstr "在下部中间双击 [right]{.kbd .mouse}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:102
 msgid "Keyboard bindings"
-msgstr ""
+msgstr "键盘快捷键"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:104
 msgid ""
 "When the pointer is within a stereo panner user interface, the following "
 "keybindings are available to operate on that panner:"
-msgstr ""
+msgstr "当指针位于立体声声像器界面内时，可使用以下快捷键操作："
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:107
 #, python-brace-format
 msgid "[↑]{.kbd} / [↑]{.kbd .mod1}"
-msgstr ""
+msgstr "[↑]{.kbd} / [↑]{.kbd .mod1}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:107
 #: ../../../docs/source/mixing/panning/stereo_panner.md:121
 msgid "increase width by 1° / 5°"
-msgstr ""
+msgstr "宽度增加 1° / 5°"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:107
 #, python-brace-format
 msgid "[↓]{.kbd} / [↓]{.kbd .mod1}"
-msgstr ""
+msgstr "[↓]{.kbd} / [↓]{.kbd .mod1}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:107
 #: ../../../docs/source/mixing/panning/stereo_panner.md:121
 msgid "decrease width by 1° / 5°"
-msgstr ""
+msgstr "宽度减少 1° / 5°"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:107
 #, python-brace-format
 msgid "[←]{.kbd} / [←]{.kbd .mod1}"
-msgstr ""
+msgstr "[←]{.kbd} / [←]{.kbd .mod1}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:107
 #: ../../../docs/source/mixing/panning/stereo_panner.md:121
 msgid "move position 1° / 5° to the left"
-msgstr ""
+msgstr "向左移动 1° / 5°"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:107
 #, python-brace-format
 msgid "[→]{.kbd} / [→]{.kbd .mod1}"
-msgstr ""
+msgstr "[→]{.kbd} / [→]{.kbd .mod1}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:107
 msgid "move position 1° / 5° to the right"
-msgstr ""
+msgstr "向右移动 1° / 5°"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:107
 #, python-brace-format
 msgid "[0]{.kbd}"
-msgstr ""
+msgstr "[0]{.kbd}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:107
 msgid "reset position to center"
-msgstr ""
+msgstr "将位置重置为居中"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:107
 #, python-brace-format
 msgid "[↑]{.kbd .mod2}"
-msgstr ""
+msgstr "[↑]{.kbd .mod2}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:107
 msgid "reset width to full (100%)"
-msgstr ""
+msgstr "将宽度重置为全宽（100%）"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:116
 msgid "Using the scroll wheel/touch scroll"
-msgstr ""
+msgstr "使用鼠标滚轮/触控滚动"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:118
 msgid ""
 "When the pointer is within a stereo panner user interface, the scroll wheel "
 "may be used as follows:"
-msgstr ""
+msgstr "当指针位于立体声声像器界面内时，可按以下方式使用滚轮："
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:121
 #, python-brace-format
 msgid "[⇐]{.kbd .mouse} / [⇐]{.kbd .mod1 .mouse}"
-msgstr ""
+msgstr "[⇐]{.kbd .mouse} / [⇐]{.kbd .mod1 .mouse}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:121
 #, python-brace-format
 msgid "[⇒]{.kbd .mouse} / [⇒]{.kbd .mod1 .mouse}"
-msgstr ""
+msgstr "[⇒]{.kbd .mouse} / [⇒]{.kbd .mod1 .mouse}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:121
 #, python-brace-format
 msgid "[⇑]{.kbd .mouse} / [⇑]{.kbd .mod1 .mouse}"
-msgstr ""
+msgstr "[⇑]{.kbd .mouse} / [⇑]{.kbd .mod1 .mouse}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:121
 #, python-brace-format
 msgid "[⇓]{.kbd .mouse} / [⇓]{.kbd .mod1 .mouse}"
-msgstr ""
+msgstr "[⇓]{.kbd .mouse} / [⇓]{.kbd .mod1 .mouse}"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:121
 msgid "move position 1° / 5°to the right"
-msgstr ""
+msgstr "向右移动 1° / 5°"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:128
 #, python-brace-format
 msgid "[]{#caveat}Stereo panning caveats"
-msgstr ""
+msgstr "[]{#caveat}立体声声像定位注意事项"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:130
 #, python-brace-format
@@ -448,13 +455,14 @@ msgid ""
 " highly correlated signals with a delay are effectively summed, which will "
 "cause [comb filtering]{.dfn}."
 msgstr ""
+"立体声声像器会对声道间存在时间差的素材（如 A/B、ORTF、NOS 立体声话筒录音或延迟声像混音）引入不良副作用。减小宽度时，两个具有延迟且高度相关的信号会被相加，从而产生[梳状滤波]{.dfn}。"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:136
 msgid ""
 "Let\\'s take a closer look at what happens when a source is recorded at 45° "
 "to the right side with an ORTF stereo microphone array and then the width "
 "manipulated."
-msgstr ""
+msgstr "下面具体看看使用 ORTF 立体声话筒阵列在右侧 45° 录制声源并调整宽度时会发生什么。"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:140
 #, python-brace-format
@@ -465,6 +473,7 @@ msgid ""
 "expected readout is a straight line, which would indicate that our signal "
 "chain does not color the sound:"
 msgstr ""
+"测试中，我们将[粉红噪声]{.dfn}信号同时送入带立体声声像器的 Ardour 立体声总线两个输入，并将总线输出送至双通道分析仪。由于粉红噪声在每个八度上的能量相等，预期读数应为一条直线，表示信号链未对声音染色："
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:152
 msgid ""
@@ -472,6 +481,7 @@ msgid ""
 " the level difference and time delay. The Trim/Gain can be ignored---its "
 "purpose is just to align the test signal with the 0dB line of the analyser."
 msgstr ""
+"使用 Robin Gareus 的 stereo balance control LV2 模拟 ORTF 的电平差和时间差。Trim/Gain 可忽略——其作用只是将测试信号对齐到分析仪的 0dB 线。"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:157
 #, python-brace-format
@@ -483,6 +493,7 @@ msgid ""
 "microphones is about 7.5 dB (indicated by the distance between the blue and "
 "red lines in the analyser)."
 msgstr ""
+"一对 [ORTF]{.dfn} 话筒由两支心形指向话筒组成，间距 17 cm，张角 110°。对于右侧 45° 处的远距声源，两支话筒拾音头之间的时间差为 350 μs（在 44.1 kHz 下约合 15 个采样）。话筒指向性导致的电平差约为 7.5 dB（分析仪中蓝线与红线之间的距离）。"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:164
 msgid ""
@@ -490,7 +501,7 @@ msgid ""
 "the time-delayed signals will be combined in the panner. What happens to the"
 " frequency response of the left and right outputs is shown in the following "
 "picture:"
-msgstr ""
+msgstr "关键部分来了：如果将信号宽度减至 50%，存在时间差的信号会在声像器中叠加。左右输出的频率响应变化如下图所示："
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:175
 msgid ""
@@ -502,6 +513,7 @@ msgid ""
 "inside a signal chain, this spatial separation is lost and the brain will no"
 " longer be able to sort out the timbral mess."
 msgstr ""
+"有人可能会说，所有间距式话筒录音在左右声道信号通过扬声器在空气中重新叠加时都会发生梳状滤波。但从听觉感知角度看，两者区别巨大：人耳非常擅长在真实空间中忽略来源分离的梳状滤波；但一旦在信号链内部将它们混合，这种空间分离就消失了，大脑再也无法分辨出音色畸变。"
 
 #: ../../../docs/source/mixing/panning/stereo_panner.md:183
 msgid ""
@@ -511,3 +523,4 @@ msgid ""
 "stereo signals---many orchestra sample libraries for example do contain "
 "time-delay components."
 msgstr ""
+"根据素材以及需要调整宽度的程度，一定程度的梳状滤波可能可以接受，也可能不可接受。建议在操作未知立体声信号时仔细试听是否有伪影——例如许多管弦乐采样库中都包含时间差成分。"

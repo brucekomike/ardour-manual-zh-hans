@@ -22,14 +22,14 @@ msgstr ""
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:1
 msgid "Loudness Analyzer and Normalizer"
-msgstr ""
+msgstr "响度分析与归一化器"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:2
 msgid ""
 "The *Loudness Analyzer and Normalizer* tool is useful at the end of the "
 "mixing process to make the final audio file comply with different specs "
 "regarding loudness."
-msgstr ""
+msgstr "*响度分析与归一化器*工具在混音收尾阶段非常有用，可使最终音频文件符合各种响度规范。"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:6
 #, python-brace-format
@@ -41,6 +41,7 @@ msgid ""
 "dialog](@@export-dialog). This can also produce results for multiple targets"
 " at the same time."
 msgstr ""
+"这是一种相对高级的模式。使用*响度分析与归一化器*（简称 [LAN]{.dfn}）时，必须确保导出时禁用了归一化。通常建议直接在[导出对话框](@@export-dialog)中使用[自动导出归一化](@@export-format-profiles)，那样还可以同时针对多个目标生成结果。"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:15
 #, python-brace-format
@@ -51,6 +52,7 @@ msgid ""
 " to start the analysis, and a volume slider that is the global gain that can"
 " be set either manually or by the loudness normalizer."
 msgstr ""
+"在[首选项](@@preferences#preferences-signal_flow)中勾选 [Enable master-bus output gain control]{.kbd .option} 即可启用。之后[主总线声道条](@@master-bus-strip)上会显示一个 [LAN]{.kbd .menu} 按钮用于启动分析，以及一个用于全局增益（可手动设置或由响度归一化器设置）的音量滑块。"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:22
 #, python-brace-format
@@ -59,10 +61,11 @@ msgid ""
 "assistant...]{.kbd .menu} menu. If the option above is not enabled, Ardour "
 "will link to the relevant page of the Preferences."
 msgstr ""
+"也可以从 [Session \\> Loudness assistant...]{.kbd .menu} 菜单启动 LAN。如果未启用上述选项，Ardour 会跳转至对应的首选项页面。"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:26
 msgid "Either method show the following window:"
-msgstr ""
+msgstr "两种方式都会显示以下窗口："
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:28
 #, python-brace-format
@@ -70,10 +73,11 @@ msgid ""
 "![The Loudness Analyzer realtime "
 "selector](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/pre_loudness.png){width=\"50%\"}"
 msgstr ""
+"![响度分析器实时模式选择器](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/pre_loudness.png){width=\"50%\"}"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:28
 msgid "The Loudness Analyzer realtimeselector"
-msgstr ""
+msgstr "响度分析器实时模式选择器"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:31
 #, python-brace-format
@@ -85,11 +89,12 @@ msgid ""
 "JACK effect is used in the session, by clicking on the [Realtime]{.kbd "
 ".menu} toggle button."
 msgstr ""
+"此窗口用于启动响度分析。默认使用自由运行（freewheeling，即 Ardour 以尽可能快的速度渲染会话以测量响度）；如果会话中使用了硬件或 JACK 效果器等导致自由运行无法准确渲染的情况，可单击 [Realtime]{.kbd .menu} 切换按钮改用实时模式。"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:38
 msgid ""
 "After the analysis is over, the Loudness Analyzer and Normalizer is shown:"
-msgstr ""
+msgstr "分析完成后，会显示响度分析与归一化器窗口："
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:41
 #, python-brace-format
@@ -97,19 +102,20 @@ msgid ""
 "![The Loudness Analyzer and "
 "Normalizer](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/loudness_analyzer.png){width=\"75%\"}"
 msgstr ""
+"![响度分析与归一化器](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/loudness_analyzer.png){width=\"75%\"}"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:41
 msgid "The Loudness Analyzer andNormalizer"
-msgstr ""
+msgstr "响度分析与归一化器"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:44
 msgid "The Loudness Graph"
-msgstr ""
+msgstr "响度图"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:45
 #, python-brace-format
 msgid "{#loudness-graph}"
-msgstr ""
+msgstr "{#loudness-graph}"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:47
 #, python-brace-format
@@ -119,43 +125,44 @@ msgid ""
 "loudness in [LUFS]{.abbr title=\"Loudness Units referenced to      Full "
 "Scale\"}:"
 msgstr ""
+"窗口顶部的响度图直观展示了分析结果。横轴表示时间，纵轴表示以 [LUFS]{.abbr title=\"Loudness Units referenced to      Full Scale\"} 为单位的感知响度："
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:52
 #, python-brace-format
 msgid ""
 "[Integrated loudness]{style=\"color:green;\"} averaging the loudness on the "
 "whole session"
-msgstr ""
+msgstr "[综合响度]{style=\"color:green;\"}（Integrated loudness）：整个会话的平均响度"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:54
 #, python-brace-format
 msgid ""
 "[Short loudness]{style=\"color:red;\"} using a sliding time window of 3 "
 "seconds"
-msgstr ""
+msgstr "[短期响度]{style=\"color:red;\"}（Short loudness）：使用 3 秒滑动时间窗口"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:56
 #, python-brace-format
 msgid ""
 "[Momentary loudness]{style=\"color:blue;\"} using a sliding time window of "
 "400 ms."
-msgstr ""
+msgstr "[瞬时响度]{style=\"color:blue;\"}（Momentary loudness）：使用 400 ms 滑动时间窗口。"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:59
 msgid "Normalization Parameters"
-msgstr ""
+msgstr "归一化参数"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:61
 msgid ""
 "As loudness is a perceived sonic energy, and depends on the level, "
 "frequency, duration and nature of the sound, this window allows to base the "
 "calculation of the loudness normalization on different parameters :"
-msgstr ""
+msgstr "由于响度是人耳感知的声音能量，取决于电平、频率、时长和声音特性，此窗口允许基于不同参数计算响度归一化："
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:65
 #, python-brace-format
 msgid "[Peak :]{.dfn} is the highest signal level value"
-msgstr ""
+msgstr "[Peak :]{.dfn} 最高信号电平值"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:66
 #, python-brace-format
@@ -163,33 +170,33 @@ msgid ""
 "[True Peak :]{.dfn} is the highest signal level value where the signal has "
 "been oversampled to figure out more in-between values between the samples "
 "(interpolation)"
-msgstr ""
+msgstr "[True Peak :]{.dfn} 对信号进行过采样（插值计算采样点之间的更多数值）后得到的最高信号电平值"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:69
 #, python-brace-format
 msgid ""
 "[Integrated Loudness :]{.dfn} is the loudness computed from the whole "
 "session or range"
-msgstr ""
+msgstr "[Integrated Loudness :]{.dfn} 从整个会话或范围计算出的响度"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:71
 #, python-brace-format
 msgid ""
 "[Max Short Loudness :]{.dfn} is the maximum loudness computed on short time "
 "ranges (3 seconds)"
-msgstr ""
+msgstr "[Max Short Loudness :]{.dfn} 在短期时间窗口（3 秒）内计算出的最大响度"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:73
 #, python-brace-format
 msgid "[Max Momentary Loudness :]{.dfn} is the maximum momentary loudness"
-msgstr ""
+msgstr "[Max Momentary Loudness :]{.dfn} 最大瞬时响度"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:75
 msgid ""
 "Any combination of these parameters can be taken into account when "
 "determining the gain normalization, by checking its momentary button, and "
 "setting a *Target* value."
-msgstr ""
+msgstr "勾选对应按钮并设置 *Target* 目标值，即可在计算增益归一化时任意组合这些参数。"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:79
 msgid ""
@@ -197,276 +204,277 @@ msgid ""
 "value, i.e. the difference between the *Target* and *Measured* values, hence"
 " the gain correction."
 msgstr ""
+"Ardour 会同时显示各参数的*测量值*（Measured）和*差值*（Delta，即 *Target* 与 *Measured* 之差，也就是增益修正量）。"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:83
 msgid ""
 "The maximum *Delta* value is the Gain correction to apply to fit all the "
 "Target values."
-msgstr ""
+msgstr "最大的 *Delta* 值即为满足所有目标值所需应用的增益修正量。"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:86
 msgid "Ardour shows, under the parameters, a summary of the calculation :"
-msgstr ""
+msgstr "Ardour 在参数下方显示计算摘要："
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:88
 #, python-brace-format
 msgid "[Gain to normalize:]{.dfn} is the max *Delta* value"
-msgstr ""
+msgstr "[Gain to normalize:]{.dfn} 最大的 *Delta* 值"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:89
 #, python-brace-format
 msgid "[Previous output gain:]{.dfn} is the current Master track gain"
-msgstr ""
+msgstr "[Previous output gain:]{.dfn} 当前主总线的增益"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:90
 #, python-brace-format
 msgid ""
 "[Total Gain:]{.dfn} is the difference between these two values, hence the "
 "correction to apply"
-msgstr ""
+msgstr "[Total Gain:]{.dfn} 这两个值之差，即需要应用的修正量"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:93
 msgid "Presets"
-msgstr ""
+msgstr "预设"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:95
 msgid ""
 "A selection of presets is offered to simplify the normalization. These "
 "presets apply the relevant parameters and their target values. Below is a "
 "table of these presets:"
-msgstr ""
+msgstr "内置了一组预设以简化归一化。这些预设会自动应用相关参数及其目标值。下表列出了这些预设："
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "Parameter name:"
-msgstr ""
+msgstr "参数名："
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "dbFS"
-msgstr ""
+msgstr "dbFS"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "dBTP"
-msgstr ""
+msgstr "dBTP"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "LUFS"
-msgstr ""
+msgstr "LUFS"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "short"
-msgstr ""
+msgstr "short"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "mom."
-msgstr ""
+msgstr "mom."
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "FS"
-msgstr ""
+msgstr "FS"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "TP"
-msgstr ""
+msgstr "TP"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "int"
-msgstr ""
+msgstr "int"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "sht"
-msgstr ""
+msgstr "sht"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "mom"
-msgstr ""
+msgstr "mom"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "maxIntg"
-msgstr ""
+msgstr "maxIntg"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "notes"
-msgstr ""
+msgstr "备注"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "EBU R128"
-msgstr ""
+msgstr "EBU R128"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "false"
-msgstr ""
+msgstr "false"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "true"
-msgstr ""
+msgstr "true"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "0"
-msgstr ""
+msgstr "0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-1.0"
-msgstr ""
+msgstr "-1.0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-23"
-msgstr ""
+msgstr "-23"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-22.5"
-msgstr ""
+msgstr "-22.5"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-23.5"
-msgstr ""
+msgstr "-23.5"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "EBU R128 S1"
-msgstr ""
+msgstr "EBU R128 S1"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-18"
-msgstr ""
+msgstr "-18"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "ATSC A/85"
-msgstr ""
+msgstr "ATSC A/85"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-2.0"
-msgstr ""
+msgstr "-2.0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-24"
-msgstr ""
+msgstr "-24"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-22.0"
-msgstr ""
+msgstr "-22.0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-26.0"
-msgstr ""
+msgstr "-26.0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "AES Streaming"
-msgstr ""
+msgstr "AES Streaming"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-16.0"
-msgstr ""
+msgstr "-16.0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-20.0"
-msgstr ""
+msgstr "-20.0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "ASWG-R001 HOME"
-msgstr ""
+msgstr "ASWG-R001 HOME"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "Digital Peak"
-msgstr ""
+msgstr "Digital Peak"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "0.0"
-msgstr ""
+msgstr "0.0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-200.0"
-msgstr ""
+msgstr "-200.0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "CD/DVD"
-msgstr ""
+msgstr "CD/DVD"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-0.1"
-msgstr ""
+msgstr "-0.1"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-9"
-msgstr ""
+msgstr "-9"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "Amazon Music"
-msgstr ""
+msgstr "Amazon Music"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-14"
-msgstr ""
+msgstr "-14"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-9.0"
-msgstr ""
+msgstr "-9.0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-19.0"
-msgstr ""
+msgstr "-19.0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "Apple Music"
-msgstr ""
+msgstr "Apple Music"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-16"
-msgstr ""
+msgstr "-16"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-15.0"
-msgstr ""
+msgstr "-15.0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-17.0"
-msgstr ""
+msgstr "-17.0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "Deezer"
-msgstr ""
+msgstr "Deezer"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-15"
-msgstr ""
+msgstr "-15"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-14.0"
-msgstr ""
+msgstr "-14.0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "Soundcloud"
-msgstr ""
+msgstr "Soundcloud"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-10"
-msgstr ""
+msgstr "-10"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-8.0"
-msgstr ""
+msgstr "-8.0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-13.0"
-msgstr ""
+msgstr "-13.0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "Spotify"
-msgstr ""
+msgstr "Spotify"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "Spotify Loud"
-msgstr ""
+msgstr "Spotify Loud"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-11"
-msgstr ""
+msgstr "-11"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "-5.0"
-msgstr ""
+msgstr "-5.0"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:99
 msgid "Youtube"
-msgstr ""
+msgstr "Youtube"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:116
 #, python-brace-format
@@ -474,7 +482,7 @@ msgid ""
 "New presets can be created at will and saved/removed using the [Save]{.kbd} "
 "and [Remove]{.kbd} buttons next to the preset choice. The Standard presets "
 "listed above can not be removed or edited."
-msgstr ""
+msgstr "可使用预设选择器旁的 [Save]{.kbd} 和 [Remove]{.kbd} 按钮随意创建、保存或移除新预设。上述标准预设不可移除或编辑。"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:120
 #, python-brace-format
@@ -482,7 +490,7 @@ msgid ""
 "The [Analysis Report]{.kbd} button allows to visually represent the analysis"
 " with a graph in a very similar window to the one in the "
 "Post-[Export](@@export-dialog) analysis."
-msgstr ""
+msgstr "[Analysis Report]{.kbd} 按钮会以图形方式展示分析报告，其窗口与[导出](@@export-dialog)后分析窗口非常相似。"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:124
 #, python-brace-format
@@ -491,43 +499,44 @@ msgid ""
 "report](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-"
 "loudness-report.png){width=\"75%\"}"
 msgstr ""
+"![响度报告](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-loudness-report.png){width=\"75%\"}"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:124
 msgid "The loudness report"
-msgstr ""
+msgstr "响度报告"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:126
 msgid "The Conformity Analysis Panel"
-msgstr ""
+msgstr "合规性分析面板"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:127
 #, python-brace-format
 msgid "{#conformity-analysis-panel}"
-msgstr ""
+msgstr "{#conformity-analysis-panel}"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:129
 msgid ""
 "At the lower right end of the window is a *Conformity Analysis* info panel "
 "indicating, for each of the presets above, if the corrected gain would fit "
 "the required values:"
-msgstr ""
+msgstr "窗口右下角有一个 *Conformity Analysis* 信息面板，逐一指示上述各预设经增益修正后是否符合要求："
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:133
 #, python-brace-format
 msgid "[✖]{style=\"color:red;\"}: the signal is too loud"
-msgstr ""
+msgstr "[✖]{style=\"color:red;\"}：信号过响"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:134
 #, python-brace-format
 msgid ""
 "[✔]{style=\"color:orange;\"}: the signal is too quiet, but satisfies the "
 "max. loudness spec"
-msgstr ""
+msgstr "[✔]{style=\"color:orange;\"}：信号偏轻，但满足最大响度规范"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:136
 #, python-brace-format
 msgid "[✔]{style=\"color:green;\"}: signal loudness is within the spec."
-msgstr ""
+msgstr "[✔]{style=\"color:green;\"}：信号响度符合规范。"
 
 #: ../../../docs/source/loudness-analyzer-and-normalizer.md:138
 #, python-brace-format
@@ -540,3 +549,4 @@ msgid ""
 "processor in the processors box of the Master strip, that can be moved as "
 "needed like any processor/effect."
 msgstr ""
+"最后，默认情况下增益修正会应用在主总线的所有处理器之后。这也可以更改：在本窗口中勾选 [Custom Amplifier Position]{.kbd} 按钮，或在主总线声道条上[右键]{.kbd .mouse}单击增益滑块并勾选 [Custom LAN Amp Position]{.kbd .option}。随后增益归一化器会作为主总线声道条处理器框中的一个处理器出现，可像其他处理器/效果器一样按需移动位置。"

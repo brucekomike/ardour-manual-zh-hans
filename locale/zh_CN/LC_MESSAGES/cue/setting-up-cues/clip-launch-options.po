@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,11 +21,11 @@ msgstr ""
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:1
 msgid "Setting Up Launch Options"
-msgstr ""
+msgstr "设置启动选项"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:2
 msgid "Velocity Sense"
-msgstr ""
+msgstr "力度感应"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:4
 msgid ""
@@ -36,10 +35,11 @@ msgid ""
 "hitting a key as hard as possible produces maximum volume, and pressing the "
 "key or a pad really softly produces a barely audible sound."
 msgstr ""
+"此控件定义来自 MIDI 设备的力度对剪辑音量的影响程度。在默认的 0% 下，无论按下琴键或打击垫的力度多大，音量都保持在设定值。在 100% 下，用力击打琴键会产生最大音量，而非常轻柔地按下琴键或打击垫则只会产生几乎听不见的声音。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:11
 msgid "Launch Style"
-msgstr ""
+msgstr "启动方式"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:13
 #, python-brace-format
@@ -49,6 +49,7 @@ msgid ""
 " \\'down\\' event for a mouse or the note-on MIDI event) and releasing a "
 "button or a key (the \\'up\\' event for a mouse or the note-off MIDI event)."
 msgstr ""
+"[Launch Style]{.dfn}（启动方式）定义用户如何与剪辑的播放进行交互。Ardour 会区分按下按钮或琴键（鼠标的“按下”事件或 MIDI 音符开事件）和释放按钮或琴键（鼠标的“抬起”事件或 MIDI 音符关事件）。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:19
 msgid ""
@@ -58,97 +59,108 @@ msgid ""
 "as long as the pad is kept pressed and stop playing it as soon as the pad is"
 " released."
 msgstr ""
+"触发槽位可以设置为：按下外部网格控制器上的硅胶打击垫时，Ardour 会无限循环播放该槽位中的剪辑；也可以设置为仅在按住打击垫期间循环播放该剪辑，松开打击垫时立即停止播放。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:25
 #, python-brace-format
 msgid "[Trigger]{.kbd .menu}"
-msgstr ""
+msgstr "[Trigger]{.kbd .menu}"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:25
 msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/launch-"
 "style-icons-trigger.png)"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/launch-"
+"style-icons-trigger.png)"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:27
 msgid ""
 "Clicking will trigger the playback of a clip. Further clicks, as well as "
 "mouse up and note-off events will be ignored."
-msgstr ""
+msgstr "单击会触发剪辑播放。之后的单击以及鼠标抬起和音符关事件都会被忽略。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:27
 #, python-brace-format
 msgid "[Retrigger]{.kbd .menu}"
-msgstr ""
+msgstr "[Retrigger]{.kbd .menu}"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:27
 msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/launch-"
 "style-icons-retrigger.png)"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/launch-"
+"style-icons-retrigger.png)"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:28
 msgid ""
 "Clicking will trigger the playback of a clip. Another click will restart "
 "(retrigger) the playback from the beginning, quantization will be taken into"
 " consideration. Mouse up and note-off events will be ignored."
-msgstr ""
+msgstr "单击会触发剪辑播放。再次单击会从头重新开始（重新触发）播放，同时会考虑量化设置。鼠标抬起和音符关事件会被忽略。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:28
 #, python-brace-format
 msgid "[Gate]{.kbd .menu}"
-msgstr ""
+msgstr "[Gate]{.kbd .menu}"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:28
 msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/launch-"
 "style-icons-gate.png)"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/launch-"
+"style-icons-gate.png)"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:29
 msgid ""
 "The clip will be played back as long as the mouse button or the MIDI key/pad"
 " is kept pressed. Quantization defines how soon playback starts after "
 "pressing the button/key down and ends after releasing the button/key."
-msgstr ""
+msgstr "只要按住鼠标按钮或 MIDI 琴键/打击垫，剪辑就会持续播放。量化设置定义按下按钮/琴键后多久开始播放，以及释放按钮/琴键后多久停止播放。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:29
 #, python-brace-format
 msgid "[Toggle]{.kbd .menu}"
-msgstr ""
+msgstr "[Toggle]{.kbd .menu}"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:29
 msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/launch-"
 "style-icons-toggle.png)"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/launch-"
+"style-icons-toggle.png)"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:30
 msgid ""
 "The clip will keep playing until the button is clicked again or another "
 "note-on event is sent from a MIDI device"
-msgstr ""
+msgstr "剪辑会持续播放，直到再次单击该按钮或收到 MIDI 设备发来的另一个音符开事件。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:30
 #, python-brace-format
 msgid "[Repeat]{.kbd .menu}"
-msgstr ""
+msgstr "[Repeat]{.kbd .menu}"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:30
 msgid ""
 "![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/launch-"
 "style-icons-repeat.png)"
 msgstr ""
+"![](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/launch-"
+"style-icons-repeat.png)"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:31
 msgid ""
 "The contents of the clip will be played to the extent of the quantization "
 "setting."
-msgstr ""
+msgstr "剪辑的内容将按照量化设置的范围播放。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:33
 msgid "Launch Quantize"
-msgstr ""
+msgstr "启动量化"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:35
 msgid ""
@@ -159,17 +171,18 @@ msgid ""
 " bars typically guarantees that downbeats of a drums track and a bassline "
 "track align."
 msgstr ""
+"此设置定义 Ardour 在开始播放触发槽位中的剪辑之前需要等待多长时间。如果走带已经在运行，且量化设置为默认的 1 小节，Ardour 会等待下一个小节到来，然后再开始播放剪辑。量化到整小节或数个小节通常可以保证鼓音轨和贝斯音轨的强拍对齐。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:42
 msgid ""
 "The quantization value can be as large as 4 bars and as small as 1/64 bar. "
 "When \\'None\\' is selected, playback with a rolling transport will start "
 "immediately."
-msgstr ""
+msgstr "量化值最大可设为 4 小节，最小可设为 1/64 小节。选择“无”（None）时，如果走带正在运行，播放将立即开始。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:46
 msgid "Legato"
-msgstr ""
+msgstr "连奏"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:48
 #, python-brace-format
@@ -179,10 +192,11 @@ msgid ""
 "playback of the second clip at the position where the first one left off. "
 "Please note that quantization applies here."
 msgstr ""
+"[Legato]{.dfn}（连奏）模式有助于在同一音轨的两个剪辑之间切换时保持同步。启用连奏后，Ardour 会从第一个剪辑离开的位置继续播放第二个剪辑。请注意，量化设置在此同样生效。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:53
 msgid "Cue Isolate"
-msgstr ""
+msgstr "乐段隔离"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:55
 #, python-brace-format
@@ -192,12 +206,13 @@ msgid ""
 "isolated slot will only be triggered when either mouse-down or note-on event"
 " is sent directly to it."
 msgstr ""
+"播放整个乐段时，属于该乐段的所有槽位都会被触发。[Solo Isolate]{.dfn}（独奏隔离）用于对选定槽位禁用此行为。被隔离的槽位只有在直接收到鼠标按下或音符开事件时才会被触发。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:60
 msgid ""
 "Isolated slots are visually separated from others: they have a linear black-"
 "to-transparent gradient fill in the background of the trigger button."
-msgstr ""
+msgstr "被隔离的槽位在视觉上与其他槽位有所区分：其触发按钮背景带有从黑色到透明的线性渐变填充。"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:64
 #, python-brace-format
@@ -206,13 +221,15 @@ msgid ""
 "slots](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/isolated-"
 "trigger-slots.png){style=\"width:50%;\"}"
 msgstr ""
+"![隔离的触发槽位](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/isolated-"
+"trigger-slots.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:64
 msgid "Isolated triggerslots"
-msgstr ""
+msgstr "隔离的触发槽位"
 
 #: ../../../docs/source/cue/setting-up-cues/clip-launch-options.md:67
 msgid ""
 "On the screenshot above, the Bass, Lead Synth and El Piano tracks all have "
 "at least one isolated trigger slot."
-msgstr ""
+msgstr "在上面的截图中，Bass、Lead Synth 和 El Piano 音轨都至少有一个被隔离的触发槽位。"

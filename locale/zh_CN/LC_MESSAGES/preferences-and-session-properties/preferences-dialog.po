@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1
 msgid "Preferences"
-msgstr ""
+msgstr "首选项"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:2
 #, python-brace-format
@@ -31,7 +30,7 @@ msgid ""
 "configuration, and should apply to all sessions. They are located in [Edit "
 "\\> Preferences]{.kbd .menu} and stored in Ardour\\'s [user configuration "
 "file]{.dfn} in the user\\'s home directory."
-msgstr ""
+msgstr "全局[首选项]{.dfn}控制通用工作流程和系统配置，适用于所有会话。它们位于 [Edit \\> Preferences]{.kbd .menu} 中，并保存在用户主目录下的 Ardour [用户配置文件]{.dfn}中。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:13
 #, python-brace-format
@@ -41,156 +40,156 @@ msgid ""
 " open the Preferences pages where the first occurrence of the keyword is "
 "available, the setting will be highlighted. Pressing [Enter]{.kbd} again "
 "will highlight the next occurrence (where available)."
-msgstr ""
+msgstr "可以使用首选项窗口左下角的输入框搜索设置项。输入关键词并按 [Enter]{.kbd} 会打开包含该关键词首次出现位置的页面并高亮显示该设置。再次按 [Enter]{.kbd} 可跳至下一处匹配项（如有）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:20
 msgid "Preferences are conveniently grouped by category:"
-msgstr ""
+msgstr "首选项按类别分组："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:22
 msgid "[General](#preferences-general)"
-msgstr ""
+msgstr "[常规](#preferences-general)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:23
 msgid "[Appearance](#preferences-appearance)"
-msgstr ""
+msgstr "[外观](#preferences-appearance)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:24
 msgid "[Recorder](#preferences-appearance-recorder)"
-msgstr ""
+msgstr "[录音器](#preferences-appearance-recorder)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:25
 msgid "[Editor](#preferences-appearance-editor)"
-msgstr ""
+msgstr "[编辑器](#preferences-appearance-editor)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:26
 msgid "[Waveform](#preferences-appearance-waveform)"
-msgstr ""
+msgstr "[波形](#preferences-appearance-waveform)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:27
 msgid "[Mixer](#preferences-appearance-mixer)"
-msgstr ""
+msgstr "[混音器](#preferences-appearance-mixer)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:28
 msgid "[Application Bar](#preferences-appearance-application-bar)"
-msgstr ""
+msgstr "[应用栏](#preferences-appearance-application-bar)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:29
 msgid "[Size and Scale](#preferences-appearance-size-and-scale)"
-msgstr ""
+msgstr "[尺寸与缩放](#preferences-appearance-size-and-scale)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:30
 msgid "[Colors](#preferences-appearance-colors)"
-msgstr ""
+msgstr "[颜色](#preferences-appearance-colors)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:31
 msgid "[Quirks](#preferences-appearance-quirks)"
-msgstr ""
+msgstr "[特殊兼容](#preferences-appearance-quirks)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:32
 msgid "[Translation](#preferences-appearance-translation)"
-msgstr ""
+msgstr "[翻译](#preferences-appearance-translation)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:33
 msgid "[Editor](#preferences-editor)"
-msgstr ""
+msgstr "[编辑器](#preferences-editor)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:34
 msgid "[Snap](#preferences-editor-snap)"
-msgstr ""
+msgstr "[吸附](#preferences-editor-snap)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:35
 msgid "[Modifiers](#preferences-editor-modifiers)"
-msgstr ""
+msgstr "[修饰键](#preferences-editor-modifiers)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:36
 msgid "[MIDI](#preferences-midi)"
-msgstr ""
+msgstr "[MIDI](#preferences-midi)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:37
 msgid "[MIDI Port Config](#preferences-midi-port-config)"
-msgstr ""
+msgstr "[MIDI 端口配置](#preferences-midi-port-config)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:38
 msgid "[Transport](#preferences-transport)"
-msgstr ""
+msgstr "[走带](#preferences-transport)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:39
 msgid "[Chase](#preferences-transport-chase)"
-msgstr ""
+msgstr "[追随](#preferences-transport-chase)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:40
 msgid "[Generate](#preferences-transport-generate)"
-msgstr ""
+msgstr "[生成](#preferences-transport-generate)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:41
 msgid "[Plugins](#preferences-plugins)"
-msgstr ""
+msgstr "[插件](#preferences-plugins)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:42
 msgid "[GUI](#preferences-plugins-gui)"
-msgstr ""
+msgstr "[GUI](#preferences-plugins-gui)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:43
 msgid "[VST](#preferences-plugins-vst)"
-msgstr ""
+msgstr "[VST](#preferences-plugins-vst)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:44
 msgid "[Audio Unit](#preferences-plugins-audio_unit)"
-msgstr ""
+msgstr "[Audio Unit](#preferences-plugins-audio_unit)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:45
 msgid "[Monitoring](#preferences-monitoring)"
-msgstr ""
+msgstr "[监听](#preferences-monitoring)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:46
 msgid "[Signal Flow](#preferences-signal_flow)"
-msgstr ""
+msgstr "[信号流](#preferences-signal_flow)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:47
 msgid "[Metronome](#preferences-metronome)"
-msgstr ""
+msgstr "[节拍器](#preferences-metronome)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:48
 msgid "[Control Surfaces](#preferences-control_surfaces)"
-msgstr ""
+msgstr "[控制界面](#preferences-control_surfaces)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:49
 msgid "[Metering](#preferences-metering)"
-msgstr ""
+msgstr "[电平表](#preferences-metering)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:50
 msgid "[Performance](#preferences-performance)"
-msgstr ""
+msgstr "[性能](#preferences-performance)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:51
 msgid "[Video](#preferences-video)"
-msgstr ""
+msgstr "[视频](#preferences-video)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:52
 msgid "[Triggering](#preferences-triggering)"
-msgstr ""
+msgstr "[触发](#preferences-triggering)"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:54
 msgid "General"
-msgstr ""
+msgstr "常规"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:55
 #, python-brace-format
 msgid "{#preferences-general .clear}"
-msgstr ""
+msgstr "{#preferences-general .clear}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:57
 #, python-brace-format
 msgid "[Audio/MIDI Setup]{.dfn}"
-msgstr ""
+msgstr "[音频/MIDI 设置]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:58
 #, python-brace-format
 msgid ""
 "[Show Audio/MIDI Setup window]{.dfn} Shows the [Audio/MIDI Setup](@@audio-"
 "midi-setup) dialog."
-msgstr ""
+msgstr "[Show Audio/MIDI Setup window]{.dfn}：显示[音频/MIDI 设置](@@audio-midi-setup)对话框。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:60
 #, python-brace-format
@@ -199,12 +198,12 @@ msgid ""
 "automatically launch the audio and MIDI system, driver and device, thus not "
 "showing the [Audio/MIDI Setup](@@audio-midi-setup) dialog. This can save a "
 "little time if the system is always used the same way."
-msgstr ""
+msgstr "[Try to auto-launch audio/midi engine]{.dfn}：允许 Ardour 尝试自动启动音频与 MIDI 系统、驱动和设备，从而跳过[音频/MIDI 设置](@@audio-midi-setup)对话框。如果系统配置固定不变，这可以节省时间。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:65
 #, python-brace-format
 msgid "[Editor Undo]{.dfn} defines the behaviour of the Undo operations:"
-msgstr ""
+msgstr "[Editor Undo]{.dfn} 定义撤销操作的行为："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:66
 #, python-brace-format
@@ -212,14 +211,14 @@ msgid ""
 "**Limit undo history** sets how many commands can be undone using [Z]{.kbd "
 ".mod1} or [Edit \\> Undo]{.kbd .menu}. Unchecking will keep an endless "
 "memory of operations to undo, at the expense of memory."
-msgstr ""
+msgstr "**Limit undo history**：设置可通过 [Z]{.kbd .mod1} 或 [Edit \\> Undo]{.kbd .menu} 撤销的命令数量。取消勾选将无限保留撤销历史，但会占用更多内存。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:69
 msgid ""
 "**Save undo history** sets how many commands are saved so they are available"
 " to be undone after reopening the session. This can also be unchecked to "
 "keep all actions undoable, at the cost of bigger session files."
-msgstr ""
+msgstr "**Save undo history**：设置保存多少条命令记录，以便重新打开会话后仍可撤销。同样可以取消勾选以保留全部可撤销操作，但会增大会话文件体积。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:73
 #, python-brace-format
@@ -227,12 +226,12 @@ msgid ""
 "**Verify removal of last capture** when enabled prompts to verify removal "
 "the last recording capture when [Edit \\> Remove Last Capture]{.kbd .menu} "
 "is executed."
-msgstr ""
+msgstr "**Verify removal of last capture**：启用后，执行 [Edit \\> Remove Last Capture]{.kbd .menu} 时会弹出确认提示。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:76
 #, python-brace-format
 msgid "[Session Management]{.dfn}:"
-msgstr ""
+msgstr "[Session Management]{.dfn}："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:77
 msgid ""
@@ -240,7 +239,7 @@ msgid ""
 "file after changes to the timeline. The backup file is the session name "
 "followed by *.ardour.bak*. The backup can be used to recover from crashes "
 "when the session had not been explicitly saved."
-msgstr ""
+msgstr "**Make periodic backups of the session file**：在时间线发生更改后定期创建备份会话文件，文件名为会话名后加 *.ardour.bak*，可用于在会话未显式保存时从崩溃中恢复。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:81
 #, python-brace-format
@@ -248,7 +247,7 @@ msgid ""
 "**Default folder for new sessions:** defaults the folder where Ardour will "
 "create new session folders. This is used in the *Session Setup* dialog "
 "displayed by [Session \\> New]{.kbd .menu}."
-msgstr ""
+msgstr "**Default folder for new sessions:** 设置 Ardour 创建新会话文件夹的默认目录，用于 [Session \\> New]{.kbd .menu} 打开的 *Session Setup* 对话框。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:84
 #, python-brace-format
@@ -256,12 +255,12 @@ msgid ""
 "**Maximum number of recent sessions:** determines how many of the last "
 "opened sessions shows in the *Recent Sessions* dialog displayed by [Session "
 "\\> Recent]{.kbd .menu}."
-msgstr ""
+msgstr "**Maximum number of recent sessions:** 决定 [Session \\> Recent]{.kbd .menu} 打开的 *Recent Sessions* 对话框中显示多少个最近打开的会话。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:87
 #, python-brace-format
 msgid "[Selection]{.dfn}:"
-msgstr ""
+msgstr "[Selection]{.dfn}："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:88
 #, python-brace-format
@@ -269,19 +268,19 @@ msgid ""
 "[Group operations on selected tracks:]{.dfn} this controls the behavior "
 "where selecting multiple tracks in the mixer and e.g. dragging the gain "
 "fader in one track drags faders in other selected tracks by the same amount."
-msgstr ""
+msgstr "[Group operations on selected tracks:]{.dfn} 控制在混音器中选中多条音轨时（例如拖动其中一条音轨的增益推子）是否同步拖动其他已选音轨的推子。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:92
 #, python-brace-format
 msgid "[Import]{.dfn}:"
-msgstr ""
+msgstr "[Import]{.dfn}："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:93
 msgid ""
 "**Drag and drop import always copies files to session** selects, and then "
 "disables changes to, the *Copy files to session* option in the [Add Existing"
 " Media](@@import-dialog) dialog."
-msgstr ""
+msgstr "**Drag and drop import always copies files to session**：自动勾选并锁定 [Add Existing Media](@@import-dialog) 对话框中的 *Copy files to session* 选项。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:96
 msgid ""
@@ -289,12 +288,12 @@ msgid ""
 "FreeSound.org before inserting them into the project, they need to be saved "
 "locally on your computer; this is where you define the folder for those "
 "temporary files."
-msgstr ""
+msgstr "**Cache Folder for downloaded Freesound clips**：在将 FreeSound.org 音频插入项目前进行试听时，需要将其临时保存到本地；此处用于指定这些临时文件的存放目录。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:100
 #, python-brace-format
 msgid "[Export]{.dfn}"
-msgstr ""
+msgstr "[Export]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:101
 #, python-brace-format
@@ -303,7 +302,7 @@ msgid ""
 "[Analyze Exported Audio]{.kbd .option} is checked in the [Export "
 "dialog](@@export-dialog), to save the analysis graph as a file named "
 "`session.png` alongside the exported audio file(s) (in the same folder)."
-msgstr ""
+msgstr "[Save loudness analysis as image file after export]{.dfn}：在[导出对话框](@@export-dialog)中勾选 [Analyze Exported Audio]{.kbd .option} 时，将分析图表保存为 `session.png` 并置于导出音频文件同一目录下。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:106
 #, python-brace-format
@@ -311,33 +310,33 @@ msgid ""
 "[Save Mixer screenshot after export]{.dfn} creates and exports a graphical "
 "image of the Mixer window as a file named `session-mixer.png` alongside the "
 "exported audio file(s) (in the same folder)."
-msgstr ""
+msgstr "[Save Mixer screenshot after export]{.dfn}：创建并导出混音器窗口截图 `session-mixer.png`，保存在导出音频文件同一目录下。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:110
 #, python-brace-format
 msgid "[New Version Check]{.dfn}"
-msgstr ""
+msgstr "[New Version Check]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:111
 #, python-brace-format
 msgid ""
 "[Check for announcements at application start]{.dfn} sends an anonymous "
 "request to Ardour\\'s server to check for a new version."
-msgstr ""
+msgstr "[Check for announcements at application start]{.dfn}：启动时向 Ardour 服务器发送匿名请求以检查新版本或公告。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:114
 msgid "Appearance"
-msgstr ""
+msgstr "外观"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:115
 #, python-brace-format
 msgid "{#preferences-appearance}"
-msgstr ""
+msgstr "{#preferences-appearance}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:117
 #, python-brace-format
 msgid "[GUI Lock]{.dfn}"
-msgstr ""
+msgstr "[GUI 锁定]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:118
 #, python-brace-format
@@ -346,7 +345,7 @@ msgid ""
 "         Interface\"} after this many idle seconds (zero being \\'never "
 "lock\\'). The GUI can also be locked with [Session \\> Lock]{.kbd .menu}. "
 "When locked, a dialog will display a \\\"Click to unlock\\\" button."
-msgstr ""
+msgstr "[Lock timeout (seconds)]{.dfn}：在空闲指定秒数后锁定 [GUI]{.abbr title=\"Graphical User         Interface\"}（0 表示从不自动锁定）。也可通过 [Session \\> Lock]{.kbd .menu} 手动锁定。锁定后会显示带有“Click to unlock”按钮的对话框。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:124
 #, python-brace-format
@@ -355,19 +354,19 @@ msgid ""
 "be launched by the system, either while recording (e.g. for long and "
 "unattended recording session), when Ardour is simply started, or never (the "
 "screensaver is then able to start)."
-msgstr ""
+msgstr "[System Screensaver Mode]{.dfn}：用于阻止系统启动屏保，可选仅在录音时（例如长时间无人值守录音）、只要 Ardour 启动即阻止，或从不阻止。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:128
 #, python-brace-format
 msgid "[Theme]{.dfn}"
-msgstr ""
+msgstr "[主题]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:129
 #, python-brace-format
 msgid ""
 "[Color faders with track/bus colors]{.dfn}: when enabled, fills faders for "
 "tracks and busses with respective track or bus colors."
-msgstr ""
+msgstr "[Color faders with track/bus colors]{.dfn}：启用后，使用各自音轨或总线的颜色填充对应的推子。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:131
 #, python-brace-format
@@ -375,14 +374,14 @@ msgid ""
 "[Draw \\\"flat\\\" buttons]{.dfn}: when enabled, button controls in the user"
 " interface will be drawn with a flat look. When disabled button controls "
 "will have a slight 3D appearance."
-msgstr ""
+msgstr "[Draw \\\"flat\\\" buttons]{.dfn}：启用后界面按钮以扁平外观绘制；禁用时带有轻微立体感。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:134
 #, python-brace-format
 msgid ""
 "[Draw \\\"boxy\\\" buttons]{.dfn}: when enabled, button controls in the user"
 " interface will have square corners instead of being slightly rounded."
-msgstr ""
+msgstr "[Draw \\\"boxy\\\" buttons]{.dfn}：启用后界面按钮采用直角，而非轻微圆角。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:137
 #, python-brace-format
@@ -390,12 +389,12 @@ msgid ""
 "[LED meter style]{.dfn} if checked, the bar meters in the editor and mixer "
 "will be styled to look like if they were made of LEDs, with a dotted bar. "
 "Unchecking this option makes the bars flat and continuous."
-msgstr ""
+msgstr "[LED meter style]{.dfn}：勾选后编辑器和混音器中的电平表呈 LED 点阵条样式；取消勾选则为扁平连续条状。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:141
 #, python-brace-format
 msgid "[Graphical User Interface]{.dfn}"
-msgstr ""
+msgstr "[图形用户界面]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:142
 #, python-brace-format
@@ -403,7 +402,7 @@ msgid ""
 "[Highlight widgets on mouseover]{.dfn}, when checked, makes Ardour\\'s "
 "widgets (buttons, sliders, ...) slightly change color when the mouse hovers "
 "them, visually indicating what a mouse action would interact with."
-msgstr ""
+msgstr "[Highlight widgets on mouseover]{.dfn}：勾选后，鼠标悬停在 Ardour 控件（按钮、滑块等）上时会轻微变色，直观提示当前可交互的对象。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:146
 #, python-brace-format
@@ -411,7 +410,7 @@ msgid ""
 "[Show tooltips if mouse hovers over a control]{.dfn} when checked, displays "
 "a little help bubble about the control the mouse hovers. The mouse pointer "
 "needs to stay idle for about 1 sec for the tooltip to appear."
-msgstr ""
+msgstr "[Show tooltips if mouse hovers over a control]{.dfn}：勾选后，鼠标在控件上停留约 1 秒即显示简要帮助提示。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:150
 #, python-brace-format
@@ -419,7 +418,7 @@ msgid ""
 "[Update clocks at TC Frame rate]{.dfn}: Ardour updates its clocks every "
 "100 ms. Checking this will make the clock refresh at every TimeCode frame "
 "which is more responsive, at the cost of a bit more system stress."
-msgstr ""
+msgstr "[Update clocks at TC Frame rate]{.dfn}：Ardour 默认每 100 ms 刷新一次时钟。勾选后按每个时间码帧刷新，响应更灵敏，但会略微增加系统开销。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:154
 #, python-brace-format
@@ -429,7 +428,7 @@ msgid ""
 "disabled, the record-armed buttons on tracks will be outlined in red instead"
 " of blinking. The global record-arm button in the [Transport "
 "bar](@@transport-bar) is unaffected."
-msgstr ""
+msgstr "[Blink Rec-Arm buttons]{.dfn}：启用后，音轨上已预备录音但尚未开始录音的按钮会闪烁；禁用时仅以红色边框标示。[走带栏](@@transport-bar)中的全局预备录音按钮不受此项影响。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:159
 #, python-brace-format
@@ -439,12 +438,12 @@ msgid ""
 "when they are active (when an error or feedback has been detected, "
 "respectively). When disabled, the indicators will turn red instead of "
 "blinking."
-msgstr ""
+msgstr "[Blink Alert indicators]{.dfn}：启用后，警报指示器（如 [Error Log]{.kbd .menu} 或 [Feedback]{.kbd .menu} 按钮）在激活时会闪烁；禁用时变为常亮红色。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:164
 #, python-brace-format
 msgid "[Graphics Acceleration]{.dfn}"
-msgstr ""
+msgstr "[图形加速]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:165
 #, python-brace-format
@@ -455,45 +454,45 @@ msgid ""
 "unstable. Checking this will make Ardour draw its UI without hardware "
 "acceleration, in software, improving stability and responsiveness on those "
 "buggy systems at the expense of speed."
-msgstr ""
+msgstr "[Use intermediate image-surface to render canvas (requires restart)]{.dfn}：Ardour 默认使用硬件加速渲染 UI 以获得更快速度。但有时有缺陷的显卡驱动会导致卡顿或不稳定。勾选后改用软件渲染 UI，以牺牲部分速度为代价提升稳定性。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:173
 msgid "Recorder"
-msgstr ""
+msgstr "录音器"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:174
 #, python-brace-format
 msgid "{#preferences-appearance-recorder}"
-msgstr ""
+msgstr "{#preferences-appearance-recorder}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:176
 #, python-brace-format
 msgid "[Input Meter Layout]{.dfn}"
-msgstr ""
+msgstr "[输入电平表布局]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:177
 #, python-brace-format
 msgid ""
 "[Input Meter Layout]{.dfn}: in Recorder mode, determines if audio inputs are"
 " displayed horizontally or vertically."
-msgstr ""
+msgstr "[Input Meter Layout]{.dfn}：在录音器模式下决定音频输入电平表是水平还是垂直排列。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:180
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:413
 msgid "Editor"
-msgstr ""
+msgstr "编辑器"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:181
 #, python-brace-format
 msgid "{#preferences-appearance-editor}"
-msgstr ""
+msgstr "{#preferences-appearance-editor}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:183
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:612
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:758
 #, python-brace-format
 msgid "[General]{.dfn}"
-msgstr ""
+msgstr "[常规]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:184
 #, python-brace-format
@@ -502,7 +501,7 @@ msgid ""
 "when enabled, the region name is displayed, in the editor, in its own opaque"
 " bar at the bottom of the region. When disabled, the region name is overlaid"
 " at the top of the region, possibly over audio waveforms or MIDI notes."
-msgstr ""
+msgstr "[Use name highlight bars in region displays (requires a restart)]{.dfn}：启用后，编辑器中的区域名称显示在区域底部的独立不透明色条中；禁用时则叠加在区域顶部（可能会覆盖波形或 MIDI 音符）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:189
 #, python-brace-format
@@ -510,14 +509,14 @@ msgid ""
 "[Region color follows track color]{.dfn}: when enabled, the background color"
 " of regions in the editor will be displayed using the color assigned to the "
 "track. When disabled the default region background color will be used."
-msgstr ""
+msgstr "[Region color follows track color]{.dfn}：启用后，编辑器中区域的背景色随所在音轨的颜色变化；禁用时使用默认区域背景色。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:193
 #, python-brace-format
 msgid ""
 "[Show Region Names]{.dfn}: when enabled, overlays the name of the region "
 "over its waveform representation, in the top-left."
-msgstr ""
+msgstr "[Show Region Names]{.dfn}：启用后在区域波形的左上角叠加显示区域名称。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:195
 #, python-brace-format
@@ -525,7 +524,7 @@ msgid ""
 "[Waveforms color gradient depth:]{.dfn} determines how much gradient effect "
 "is applied to the inner of audio waveforms displayed in the editor. Values "
 "range from 0.0, no gradient effect, to 1.0, maximum effect."
-msgstr ""
+msgstr "[Waveforms color gradient depth:]{.dfn} 决定编辑器中音频波形内部的渐变效果强度。范围从 0.0（无渐变）到 1.0（最大渐变）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:199
 #, python-brace-format
@@ -533,7 +532,7 @@ msgid ""
 "[Timeline item gradient depth:]{.dfn} Determines how much gradient effect is"
 " applied to the backgrounds of regions displayed in the editor. Values range"
 " from 0.0, no gradient effect, to 1.0, maximum effect."
-msgstr ""
+msgstr "[Timeline item gradient depth:]{.dfn} 决定编辑器中区域背景的渐变效果强度。范围从 0.0（无渐变）到 1.0（最大渐变）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:203
 #, python-brace-format
@@ -541,20 +540,20 @@ msgid ""
 "[Track name ellipsize mode:]{.dfn} when the track header is not wide enough "
 "to display the track\\'s name in full, selects how the name will be shorten "
 "between:"
-msgstr ""
+msgstr "[Track name ellipsize mode:]{.dfn} 当音轨头宽度不足以完整显示音轨名称时，选择如何省略："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:206
 msgid "*Ellipsize start of name* will show only the end of the name"
-msgstr ""
+msgstr "*Ellipsize start of name*：省略开头，仅显示名称末尾"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:207
 msgid ""
 "*Ellipsize middle of name* will show only the start and end of the name"
-msgstr ""
+msgstr "*Ellipsize middle of name*：省略中间，仅显示名称开头和末尾"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:209
 msgid "*Ellipsize end of name* will show only the start of the name"
-msgstr ""
+msgstr "*Ellipsize end of name*：省略末尾，仅显示名称开头"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:210
 #, python-brace-format
@@ -562,12 +561,12 @@ msgid ""
 "[Add a visual gap below Audio Regions:]{.dfn} selects whether or not the "
 "audio regions fit the height of the track or leave a gap at the bottom, "
 "either small or large."
-msgstr ""
+msgstr "[Add a visual gap below Audio Regions:]{.dfn} 选择音频区域是否占满音轨高度，还是在底部保留小或大的视觉间隙。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:213
 #, python-brace-format
 msgid "[Editor Meters]{.dfn}"
-msgstr ""
+msgstr "[编辑器电平表]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:214
 #, python-brace-format
@@ -576,7 +575,7 @@ msgid ""
 "the Editor\\'s [track headers](@@audio-track-controls). The meter is shown "
 "on the right side area of the header and provides an instant, if imprecise, "
 "view of the levels on this track/bus."
-msgstr ""
+msgstr "[Show meters in track headers]{.dfn}：启用后在编辑器的[音轨头](@@audio-track-controls)右侧显示小型电平表，直观呈现该音轨/总线的实时电平。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:218
 #, python-brace-format
@@ -584,12 +583,12 @@ msgid ""
 "[Limit track header meters to stereo]{.dfn}: if a track has more than two "
 "outputs (e.g. with a drum plugin), limits the number of meters in the track "
 "header to the first two ones. Only affects audio meters, not MIDI."
-msgstr ""
+msgstr "[Limit track header meters to stereo]{.dfn}：若音轨有多于两个输出（如鼓插件），将音轨头中的电平表数量限制为前两个。仅影响音频电平表，不影响 MIDI。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:222
 #, python-brace-format
 msgid "[MIDI Regions]{.dfn}"
-msgstr ""
+msgstr "[MIDI 区域]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:223
 #, python-brace-format
@@ -598,7 +597,7 @@ msgid ""
 "are displayed in the editor, if this option is checked, the numbering will "
 "be zero-based instead of one-based, i.e. banks/programs will be numbered O, "
 "1 ,2... instead of 1, 2, 3..."
-msgstr ""
+msgstr "[Display first MIDI bank/program as 0]{.dfn}：勾选后，编辑器中显示的音色库和音色编号从 0 开始（0, 1, 2…），而非从 1 开始（1, 2, 3…）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:227
 #, python-brace-format
@@ -606,7 +605,7 @@ msgid ""
 "[Don\\'t display periodic (MTC, MMC) SysEx messages in MIDI Regions]{.dfn}: "
 "if checked, will hide these control messages from the MIDI regions for "
 "better legibility."
-msgstr ""
+msgstr "[Don\\'t display periodic (MTC, MMC) SysEx messages in MIDI Regions]{.dfn}：勾选后在 MIDI 区域中隐藏这些周期性控制消息以提高可读性。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:230
 #, python-brace-format
@@ -614,7 +613,7 @@ msgid ""
 "[Show velocity horizontally inside notes]{.dfn}: when on, each note of a "
 "MIDI region (in *Sustained* mode) displays its velocity (0-127) with a "
 "darker fill proportional to its value."
-msgstr ""
+msgstr "[Show velocity horizontally inside notes]{.dfn}：启用后，MIDI 区域（延音模式）中的每个音符会用与力度（0–127）成比例的深色填充水平表示力度。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:233
 #, python-brace-format
@@ -622,51 +621,51 @@ msgid ""
 "[Use colors to show note velocity]{.dfn}: if checked, makes the saturation "
 "of the notes color proportional to its velocity, hence making a more veloce "
 "note more intense in color."
-msgstr ""
+msgstr "[Use colors to show note velocity]{.dfn}：勾选后，音符颜色的饱和度与力度成正比，力度越强颜色越鲜明。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:236
 #, python-brace-format
 msgid ""
 "[Display note names in track headers]{.dfn}: allows selecting in which "
 "scenario Ardour will display note names:"
-msgstr ""
+msgstr "[Display note names in track headers]{.dfn}：选择 Ardour 在何种情况下显示音符名称："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:238
 msgid ""
 "*Always* --- Ardour will always try to display note names regardless of "
 "whether they are available through a MIDNAM file."
-msgstr ""
+msgstr "*Always* --- 无论是否存在 MIDNAM 文件，始终尝试显示音符名称。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:240
 msgid ""
 "*When Available* --- Ardour will only show note names when they are provided"
 " in a MIDNAM file."
-msgstr ""
+msgstr "*When Available* --- 仅当 MIDNAM 文件提供了音符名称时才显示。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:242
 msgid "*Never* --- Ardour will never display note names."
-msgstr ""
+msgstr "*Never* --- 从不显示音符名称。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:244
 msgid "Waveform"
-msgstr ""
+msgstr "波形"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:245
 #, python-brace-format
 msgid "{#preferences-appearance-waveform}"
-msgstr ""
+msgstr "{#preferences-appearance-waveform}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:247
 #, python-brace-format
 msgid "[Editor Waveforms]{.dfn}"
-msgstr ""
+msgstr "[编辑器波形]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:248
 #, python-brace-format
 msgid ""
 "[Show waveforms in regions]{.dfn}: when enabled, shows a visual "
 "representation of the region\\'s audio waveform."
-msgstr ""
+msgstr "[Show waveforms in regions]{.dfn}：启用后在区域中显示音频波形。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:250
 #, python-brace-format
@@ -674,14 +673,14 @@ msgid ""
 "[Show waveforms while recording]{.dfn}: when enabled, will draw the audio "
 "waveform in regions being recorded, in near real time. When disabled, only a"
 " region block will be drawn while recording, reducing CPU requirements."
-msgstr ""
+msgstr "[Show waveforms while recording]{.dfn}：启用后在录音期间近实时地绘制区域内的音频波形；禁用时录音期间仅绘制空白区域块以降低 CPU 占用。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:254
 #, python-brace-format
 msgid ""
 "[Show waveform clipping]{.dfn}: when enabled, the waveform displayed will "
 "show peaks marked in red if they exceed the clip level."
-msgstr ""
+msgstr "[Show waveform clipping]{.dfn}：启用后，波形中超过削波电平的峰值将以红色标出。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:256
 #, python-brace-format
@@ -690,7 +689,7 @@ msgid ""
 "shown in an audio region will be drawn in red to indicate clipping. Setting "
 "lower than 0.0 dBFS can be useful if any tool in the audio chain has "
 "problems near 0.0 dBFS."
-msgstr ""
+msgstr "[Waveform Clip Level (dBFS)]{.dfn}：设置音频区域波形中以红色标示削波的电平阈值。如果音频链路中某处接近 0.0 dBFS 存在问题，设为低于 0.0 dBFS 会很有用。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:260
 #, python-brace-format
@@ -698,7 +697,7 @@ msgid ""
 "[Waveform scale]{.dfn}: when waveforms are shown in audio regions, they can "
 "be displayed using a *linear* or a *logarithmic* scale. See [Waveform "
 "display](@@waveform-display)."
-msgstr ""
+msgstr "[Waveform scale]{.dfn}：显示波形时可选择*线性*（linear）或*对数*（logarithmic）刻度。请参阅[波形显示](@@waveform-display)。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:263
 #, python-brace-format
@@ -706,21 +705,21 @@ msgid ""
 "[Waveform shape]{.dfn}: when waveforms are shown in audio regions, they can "
 "be displayed using a *traditional* or a *rectified* shape. See [Waveform "
 "display](@@waveform-display)."
-msgstr ""
+msgstr "[Waveform shape]{.dfn}：显示波形时可选择*传统*（traditional）或*整流*（rectified）外形。请参阅[波形显示](@@waveform-display)。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:267
 msgid "Mixer"
-msgstr ""
+msgstr "混音器"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:268
 #, python-brace-format
 msgid "{#preferences-appearance-mixer}"
-msgstr ""
+msgstr "{#preferences-appearance-mixer}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:270
 #, python-brace-format
 msgid "[Mixer Strip]{.dfn}"
-msgstr ""
+msgstr "[混音器声道条]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:271
 msgid ""
@@ -728,7 +727,7 @@ msgid ""
 " in the [mixer strip](@@audiomidi-mixer-strips). Controls whose display can "
 "be toggled are: **Input**, **Phase Invert**, **Record & Monitor**, "
 "**Solo Iso/Lock**, **Output**, **Comments** and VCA Assigns."
-msgstr ""
+msgstr "此表格用于启用（勾选）或禁用（取消勾选）[混音器声道条](@@audiomidi-mixer-strips)中各控件的显示。可切换显示的控件包括：**Input**、**Phase Invert**、**Record & Monitor**、**Solo Iso/Lock**、**Output**、**Comments** 以及 VCA Assigns。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:276
 #, python-brace-format
@@ -737,7 +736,7 @@ msgid ""
 "enabled, new mixer strips are created in narrow format. When disabled, they "
 "are created in wide format. Existing mixer strips width can be toggled with "
 "the width control at the top left of the mixer strip."
-msgstr ""
+msgstr "[Use narrow strips in the mixer for new strips by default]{.dfn}：启用后新建混音器声道条默认使用窄版布局；禁用时使用宽版布局。已有声道条的宽度可通过声道条左上角的宽度按钮切换。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:281
 #, python-brace-format
@@ -746,23 +745,23 @@ msgid ""
 "how many, controls each plugin can show in the mixer strip. These mixer-"
 "strip controls are added by checking *plugin context-menu \\> Controls \\> □"
 " control parameter*."
-msgstr ""
+msgstr "[Limit inline-mixer-strip controls per plugin :]{.dfn} 控制每个插件在混音器声道条内可显示多少个内联控件（通过*插件右键菜单 \\> Controls \\> □ control parameter* 添加）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:286
 msgid "Application Bar"
-msgstr ""
+msgstr "应用栏"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:287
 #, python-brace-format
 msgid "{#preferences-appearance-application-bar}"
-msgstr ""
+msgstr "{#preferences-appearance-application-bar}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:289
 #, python-brace-format
 msgid ""
 "[Main Transport Toolbar Items]{.dfn}: this section allows to toggle the "
 "visibility of some elements of the application bar:"
-msgstr ""
+msgstr "[Main Transport Toolbar Items]{.dfn}：切换应用栏中部分元素的可见性："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:291
 #, python-brace-format
@@ -770,28 +769,28 @@ msgid ""
 "[Display Record/Punch Options]{.dfn} toggles the visibility of the [punch "
 "and record](@@selection-and-punch-clocks#punch_controls) slice of the "
 "application bar."
-msgstr ""
+msgstr "[Display Record/Punch Options]{.dfn}：切换应用栏中[插录与录音](@@selection-and-punch-clocks#punch_controls)区域的可见性。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:294
 #, python-brace-format
 msgid ""
 "[Display Plugin Delay Compensation Info]{.dfn} toggles the visibility of the"
 " Latency Compensation slice of the application bar."
-msgstr ""
+msgstr "[Display Plugin Delay Compensation Info]{.dfn}：切换应用栏中延迟补偿信息区域的可见性。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:296
 #, python-brace-format
 msgid ""
 "[Display Secondary Clock]{.dfn} toggles the visibility of the [secondary "
 "clocks](@@transport-clocks) slice of the application bar."
-msgstr ""
+msgstr "[Display Secondary Clock]{.dfn}：切换应用栏中[副时钟](@@transport-clocks)区域的可见性。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:298
 #, python-brace-format
 msgid ""
 "[Display Cue Rec/Play Controls]{.dfn} toggles the visibility of the buttons "
 "that enable creating and playing back cue markers."
-msgstr ""
+msgstr "[Display Cue Rec/Play Controls]{.dfn}：切换用于创建和播放乐段标记的按钮可见性。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:300
 #, python-brace-format
@@ -799,33 +798,33 @@ msgid ""
 "[Display Selection Clock]{.dfn} toggles the visibility of the [selection "
 "clocks](@@selection-and-punch-clocks#selection_clocks) slice of the "
 "application bar."
-msgstr ""
+msgstr "[Display Selection Clock]{.dfn}：切换应用栏中[选区时钟](@@selection-and-punch-clocks#selection_clocks)区域的可见性。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:303
 #, python-brace-format
 msgid ""
 "[Display Navigation Timeline]{.dfn} toggles the visibility of the "
 "[navigation/mini timeline](@@mini-timeline) slice of the application bar."
-msgstr ""
+msgstr "[Display Navigation Timeline]{.dfn}：切换应用栏中[导航/迷你时间线](@@mini-timeline)区域的可见性。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:306
 #, python-brace-format
 msgid ""
 "[Display Master Level Meter]{.dfn} toggles the visibility of the [selection "
 "clocks](@@other-toolbar-items#mode_selector) slice of the application bar."
-msgstr ""
+msgstr "[Display Master Level Meter]{.dfn}：切换应用栏中[主电平表](@@other-toolbar-items#mode_selector)区域的可见性。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:309
 #, python-brace-format
 msgid ""
 "[Display Monitor Section Info]{.dfn} toggles the visibility of the Monitor "
 "Info slice of the application bar."
-msgstr ""
+msgstr "[Display Monitor Section Info]{.dfn}：切换应用栏中监听区信息区域的可见性。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:311
 #, python-brace-format
 msgid "[Display Action-Buttons]{.dfn}"
-msgstr ""
+msgstr "[Display Action-Buttons]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:312
 #, python-brace-format
@@ -833,21 +832,21 @@ msgid ""
 "[Column *n*]{.dfn} enables or disables the visibility of the six possible "
 "columns of [Lua script buttons](@@other-toolbar-items#mode_selector). Each "
 "columns contains two user-assignable buttons."
-msgstr ""
+msgstr "[Column *n*]{.dfn}：启用或禁用 6 列可选的 [Lua 脚本按钮](@@other-toolbar-items#mode_selector)。每列包含两个可由用户自定义的按钮。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:317
 msgid "Size and Scale"
-msgstr ""
+msgstr "尺寸与缩放"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:318
 #, python-brace-format
 msgid "{#preferences-appearance-size-and-scale}"
-msgstr ""
+msgstr "{#preferences-appearance-size-and-scale}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:320
 #, python-brace-format
 msgid "[User Interface Size and Scale]{.dfn}"
-msgstr ""
+msgstr "[用户界面尺寸与缩放]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:321
 #, python-brace-format
@@ -855,28 +854,28 @@ msgid ""
 "[GUI and Font scaling]{.dfn}: allows the display size of most of the text "
 "and buttons in the user interface to be scaled up or down. May require a "
 "restart to take effect."
-msgstr ""
+msgstr "[GUI and Font scaling]{.dfn}：放大或缩小界面中大多数文字和按钮的显示尺寸。可能需要重启才能生效。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:324
 #, python-brace-format
 msgid ""
 "[Drag deadzone]{.dfn}: provides broad control over how many pixels the "
 "pointer must move before a drag (or copy-drag) begins."
-msgstr ""
+msgstr "[Drag deadzone]{.dfn}：控制指针必须移动多少像素后才开始拖动（或复制拖动）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:327
 msgid "Colors"
-msgstr ""
+msgstr "颜色"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:328
 #, python-brace-format
 msgid "{#preferences-appearance-colors}"
-msgstr ""
+msgstr "{#preferences-appearance-colors}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:330
 #, python-brace-format
 msgid "[Colors]{.dfn}"
-msgstr ""
+msgstr "[颜色]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:331
 #, python-brace-format
@@ -884,13 +883,13 @@ msgid ""
 "[Color Theme]{.dfn} allows to switch between some presets bundled with "
 "Ardour, changing both the palette and items colors, hence styling Ardour all"
 " at once."
-msgstr ""
+msgstr "[Color Theme]{.dfn}：在 Ardour 内置的若干配色主题预设之间切换，一次性更改调色板和界面元素颜色。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:334
 msgid ""
 "The table allows to change the color settings in Ardour by acting on three "
 "parameters:"
-msgstr ""
+msgstr "此表格通过三个参数来更改 Ardour 的颜色设置："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:336
 #, python-brace-format
@@ -898,7 +897,7 @@ msgid ""
 "[Items]{.dfn} that allow to choose any color from the palette (see below) to"
 " color a UI element. Clicking on a color sample in the **Color** column "
 "bring up the Palette, to choose from."
-msgstr ""
+msgstr "[Items]{.dfn}：从调色板（见下文）中为界面元素选择任意颜色。单击 **Color** 列中的色块即可打开调色板进行选择。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:339
 #, python-brace-format
@@ -907,7 +906,7 @@ msgid ""
 "the UI. Using a palette allows for better consistency, instead of picking "
 "\\\"free\\\" colors for each UI element. Clicking on a color patch brings up"
 " a full color selector, to assign this color to this patch of the palette."
-msgstr ""
+msgstr "[Palette]{.dfn}：创建供界面统一使用的色彩集合，避免为每个元素随意挑色以保持视觉一致性。单击某个色块会打开完整取色器以修改该色块颜色。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:344
 #, python-brace-format
@@ -915,7 +914,7 @@ msgid ""
 "[Transparency]{.dfn} where possible, allows to select, with a slider, the "
 "transparency of the UI element, with 0 (slider to the left) being fully "
 "opaque."
-msgstr ""
+msgstr "[Transparency]{.dfn}：在支持的界面元素上通过滑块调节透明度，0（最左侧）表示完全不透明。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:347
 #, python-brace-format
@@ -923,7 +922,7 @@ msgid ""
 "[Restore Defaults]{.dfn} turns all the palette, item colors and transparency"
 " back to Ardour\\'s default base setting, in case Ardour\\'s appearance has "
 "turned into a toddler\\'s toy."
-msgstr ""
+msgstr "[Restore Defaults]{.dfn}：将所有调色板、元素颜色和透明度恢复为 Ardour 的默认基础设置。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:350
 #, python-brace-format
@@ -933,30 +932,30 @@ msgid ""
 "to regions\\' backgrounds and, optionally, to respective faders of tracks "
 "and busses (there is a dedicated setting for that). When disabled, all "
 "regions (and faders) have a neutral gray background."
-msgstr ""
+msgstr "[Use color-palette to assign color for new tracks]{.dfn}：启用后，从固定调色板中为新建音轨自动分配颜色，并应用于区域背景及（可选）对应推子。禁用时所有区域（及推子）使用中性灰背景。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:356
 #, python-brace-format
 msgid ""
 "[Use color-palette to assign color for new busses]{.dfn} does the same as "
 "the setting above, but with regards to busses."
-msgstr ""
+msgstr "[Use color-palette to assign color for new busses]{.dfn}：与上述设置相同，但作用于新建总线。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:358
 #, python-brace-format
 msgid ""
 "[Use color-palette to assign color for new VCA]{.dfn} does the same as the "
 "setting above, but with regards to VCAs."
-msgstr ""
+msgstr "[Use color-palette to assign color for new VCA]{.dfn}：与上述设置相同，但作用于新建 VCA。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:361
 msgid "Quirks"
-msgstr ""
+msgstr "特殊兼容"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:362
 #, python-brace-format
 msgid "{#preferences-appearance-quirks}"
-msgstr ""
+msgstr "{#preferences-appearance-quirks}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:364
 #, python-brace-format
@@ -964,7 +963,7 @@ msgid ""
 "[Various Workarounds for Windowing Systems]{.dfn}: As Ardour is available on"
 " a number of platforms and windowing systems, some specific workarounds are "
 "sometimes required to provide a smooth experience to the user."
-msgstr ""
+msgstr "[Various Workarounds for Windowing Systems]{.dfn}：由于 Ardour 运行在多种平台和窗口系统上，有时需要特定的变通设置来获得流畅的使用体验。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:368
 #, python-brace-format
@@ -972,7 +971,7 @@ msgid ""
 "[Use visibility information provided by your Window Manager/Desktop]{.dfn} "
 "allows the system window manager\\'s rules for the windows visibility to "
 "supersede Ardour\\'s."
-msgstr ""
+msgstr "[Use visibility information provided by your Window Manager/Desktop]{.dfn}：允许系统窗口管理器对窗口可见性的规则优先于 Ardour 自身的规则。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:371
 #, python-brace-format
@@ -980,7 +979,7 @@ msgid ""
 "[Show/Hide splash screen instead of setting z-axis stack order]{.dfn}: Hides"
 " the splash instead of re-layering it. This setting requires a restart of "
 "Ardour to take effect."
-msgstr ""
+msgstr "[Show/Hide splash screen instead of setting z-axis stack order]{.dfn}：隐藏启动画面而非调整其层级顺序。此设置需重启 Ardour 后生效。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:374
 #, python-brace-format
@@ -989,7 +988,7 @@ msgid ""
 " \\\"Dialog\\\" for all floating windows instead of using type "
 "\\\"Utility\\\" for some of them. This may help usability with some window "
 "managers. This setting requires a restart of Ardour to take effect."
-msgstr ""
+msgstr "[All floating windows are dialogs]{.dfn}：启用后，Ardour 会将所有浮动窗口设为“Dialog”类型，而非将部分设为“Utility”类型。这在某些窗口管理器下可改善可用性。此设置需重启 Ardour 后生效。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:379
 #, python-brace-format
@@ -997,7 +996,7 @@ msgid ""
 "[Transient windows follow front window.]{.dfn}: when enabled, transient "
 "windows will follow the front window when toggling between the editor and "
 "mixer. This setting requires a restart of Ardour to take effect."
-msgstr ""
+msgstr "[Transient windows follow front window.]{.dfn}：启用后，在编辑器与混音器间切换时，临时浮动窗口会跟随当前前置窗口。此设置需重启 Ardour 后生效。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:383
 #, python-brace-format
@@ -1006,7 +1005,7 @@ msgid ""
 "section](@@monitor-section) can be detached from the mixer, this option "
 "makes it a floating window, which may be handled differently by the "
 "windowing system and easier to access."
-msgstr ""
+msgstr "[Float detached monitor-section window]{.dfn}：从混音器分离[监听区](@@monitor-section)后，将其设为浮动窗口，某些窗口系统下更易于管理与访问。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:387
 #, python-brace-format
@@ -1014,21 +1013,21 @@ msgid ""
 "[Allow to resize Engine Dialog]{.dfn}: allow to resize the engine dialog "
 "window to work around a bug on some XWayland systems that render this dialog"
 " as blank."
-msgstr ""
+msgstr "[Allow to resize Engine Dialog]{.dfn}：允许调整音频引擎对话框大小，以规避部分 XWayland 系统上该对话框渲染为空白的缺陷。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:391
 msgid "Translation"
-msgstr ""
+msgstr "翻译"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:392
 #, python-brace-format
 msgid "{#preferences-appearance-translation}"
-msgstr ""
+msgstr "{#preferences-appearance-translation}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:394
 #, python-brace-format
 msgid "[Internationalization]{.dfn}"
-msgstr ""
+msgstr "[国际化]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:395
 #, python-brace-format
@@ -1037,35 +1036,35 @@ msgid ""
 "all the messages. The default (unchecked) is English (US). When checked, and"
 " if a language file exists for the system language, this file will be used "
 "to translate Ardour."
-msgstr ""
+msgstr "[Use translations]{.dfn}：设置 Ardour 是否使用界面翻译。默认（未勾选）为美式英语。勾选后，若存在对应系统语言的语言文件，则会使用该翻译。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:400
 msgid "Regions"
-msgstr ""
+msgstr "区域"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:401
 #, python-brace-format
 msgid "{#preferences-appearance-regions}"
-msgstr ""
+msgstr "{#preferences-appearance-regions}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:403
 #, python-brace-format
 msgid "[Region Information]{.dfn}"
-msgstr ""
+msgstr "[区域信息]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:404
 #, python-brace-format
 msgid ""
 "[Show xrun markers in regions]{.dfn} puts a marker on the region(s) while "
 "recording, when a buffer over/underflow happens."
-msgstr ""
+msgstr "[Show xrun markers in regions]{.dfn}：录音期间发生缓冲溢出/欠载（掉音）时，在受影响的区域上添加标记。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:406
 #, python-brace-format
 msgid ""
 "[Show cue markers in regions]{.dfn} determines if cue markers, that are "
 "bounded to regions, are displayed or not."
-msgstr ""
+msgstr "[Show cue markers in regions]{.dfn}：决定是否显示绑定在区域上的乐段标记。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:408
 #, python-brace-format
@@ -1074,17 +1073,17 @@ msgid ""
 "[modes](@@toolbox) the gain envelope is displayed in audio regions. The gain"
 " envelope is superimposed over the region in the selected modes, and hidden "
 "otherwise for a better legibility."
-msgstr ""
+msgstr "[Show gain envelopes in audio regions:]{.dfn} 设置在哪些[模式](@@toolbox)下显示音频区域的增益包络。在所选模式下增益包络会叠加在区域上，其他模式下隐藏以提高可读性。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:414
 #, python-brace-format
 msgid "{#preferences-editor}"
-msgstr ""
+msgstr "{#preferences-editor}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:416
 #, python-brace-format
 msgid "[Scroll and Zoom Behaviors]{.dfn}"
-msgstr ""
+msgstr "[滚动与缩放行为]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:417
 #, python-brace-format
@@ -1094,7 +1093,7 @@ msgid ""
 "checked, and the zoom is done with []{.kbd .mod1n} + mousewheel, the zoom "
 "will happen at the mouse cursor position regardless of the edit point "
 "chosen."
-msgstr ""
+msgstr "[Zoom to mouse position when zooming with scroll wheel]{.dfn}：默认情况下 Ardour 以[编辑点](@@edit-point-control)为缩放中心。勾选此项后，使用 []{.kbd .mod1n} + 鼠标滚轮缩放时会始终以鼠标光标位置为中心，忽略当前编辑点。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:422
 #, python-brace-format
@@ -1102,7 +1101,7 @@ msgid ""
 "[Zoom with vertical drag in rulers]{.dfn} allows, when checked, to click "
 "anywhere in an empty zone of the [ruler](@@ruler) zone and drag up to zoom "
 "in or down to zoom out."
-msgstr ""
+msgstr "[Zoom with vertical drag in rulers]{.dfn}：勾选后，可在[标尺](@@ruler)空白区域按住并上下拖动以放大或缩小视图。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:425
 #, python-brace-format
@@ -1112,7 +1111,7 @@ msgid ""
 "been done with []{.kbd .mod1n} or []{.kbd .mod3n}, then this key should "
 "still be pressed when double clicking for this to work, otherwise the first "
 "click breaks the group selection."
-msgstr ""
+msgstr "[Double click zooms to selection]{.dfn}：双击即可在时间轴和音轨轴上同时缩放到选区。若选区是通过 []{.kbd .mod1n} 或 []{.kbd .mod3n} 创建的，双击时需继续按住对应按键，否则第一次点击会打散多选。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:430
 #, python-brace-format
@@ -1120,7 +1119,7 @@ msgid ""
 "[Update editor window during drags of the summary]{.dfn}: when enabled the "
 "contents of the editor window will redraw the tracks area as the selection "
 "rectangle in the [summary](@@summary) area is moved or resized."
-msgstr ""
+msgstr "[Update editor window during drags of the summary]{.dfn}：启用后，在[概览](@@summary)区域移动或缩放选区矩形时，编辑器窗口会实时重绘音轨区域。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:434
 #, python-brace-format
@@ -1128,14 +1127,14 @@ msgid ""
 "[Auto-scroll editor window when dragging near its edges]{.dfn} when enabled "
 "will scroll the editor window automatically when dragging a region. This can"
 " make it easier to see where to position the region."
-msgstr ""
+msgstr "[Auto-scroll editor window when dragging near its edges]{.dfn}：启用后，将区域拖至编辑器窗口边缘附近时会自动滚动视图，便于定位。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:437
 #, python-brace-format
 msgid ""
 "[Auto-scroll speed when dragging playhead:]{.dfn} chooses how fast the "
 "canvas scrolls when dragging the playhead outside of the visible canvas."
-msgstr ""
+msgstr "[Auto-scroll speed when dragging playhead:]{.dfn} 设置将播放头拖出可见画布时画布的自动滚动速度。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:440
 #, python-brace-format
@@ -1144,12 +1143,12 @@ msgid ""
 "zoom out both in the editor and the summary, to show anything past the "
 "chosen time after the end marker, restraining the vision to only useful "
 "content."
-msgstr ""
+msgstr "[Limit zoom & summary view beyond session extents to:]{.dfn} 限制编辑器和概览视图在缩小显示时，超出结束标记后的最大可见时间范围。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:444
 #, python-brace-format
 msgid "[Editor Behaviour]{.dfn}"
-msgstr ""
+msgstr "[编辑器行为]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:445
 #, python-brace-format
@@ -1158,7 +1157,7 @@ msgid ""
 " causes automation data to stay with a region when the region is moved "
 "inside the playlist. When disabled, the automation is not affected by "
 "movement of regions."
-msgstr ""
+msgstr "[Move relevant automation when audio regions are moved]{.dfn}：启用后，在播放列表中移动音频区域时，相关自动化数据会随区域一同移动；禁用时则不受影响。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:449
 #, python-brace-format
@@ -1167,7 +1166,7 @@ msgid ""
 "allows to create new automation points at the x-position of the mouse, "
 "without using the Y-position as the value, hence creating a new automation "
 "point at its present value."
-msgstr ""
+msgstr "[Ignore Y-axis click position when adding new automation-points]{.dfn}：在鼠标 X 坐标位置创建新的自动化控制点，但不采用 Y 坐标作为数值，而是保持当前值。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:453
 #, python-brace-format
@@ -1176,21 +1175,21 @@ msgid ""
 "lanes that have been automatically shown because of the [Edit \\> Show "
 "Automation Lane on Touch]{.kbd .option} option should be kept visible if the"
 " automation has been touched."
-msgstr ""
+msgstr "[Automation edit cancels auto hide]{.dfn}：控制由 [Edit \\> Show Automation Lane on Touch]{.kbd .option} 自动显示的自动化通道，在被编辑后是否保持可见。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:457
 #, python-brace-format
 msgid ""
 "[Default fade shape:]{.dfn} sets which [fade shape](@@create-region-fades-"
 "and-crossfades) is the default."
-msgstr ""
+msgstr "[Default fade shape:]{.dfn} 设置默认的[淡化曲线形状](@@create-region-fades-and-crossfades)。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:459
 #, python-brace-format
 msgid ""
 "[Regions in edit groups are edited together:]{.dfn} sets the criteria to see"
 " if editing actions apply to tracks grouped together in an group."
-msgstr ""
+msgstr "[Regions in edit groups are edited together:]{.dfn} 设置编辑操作是否同步应用于同一编辑编组中的其他音轨。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:462
 #, python-brace-format
@@ -1198,96 +1197,96 @@ msgid ""
 "[Layering model:]{.dfn} Ardour allows [layering](@@layering-display) "
 "multiple regions in the same track. This selector defines how these layers "
 "are managed, either manually or by placing the latest on top."
-msgstr ""
+msgstr "[Layering model:]{.dfn} Ardour 允许在同一音轨中[分层](@@layering-display)放置多个区域。此选项定义层的管理方式（手动管理，或始终将最新区域置于顶层）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:465
 #, python-brace-format
 msgid "[Split/Separate]{.dfn}"
-msgstr ""
+msgstr "[拆分/分离]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:466
 #, python-brace-format
 msgid ""
 "[After a Separate operation, in Range mode:]{.dfn} determines what should "
 "become of the Range selection after a Separate operation:"
-msgstr ""
+msgstr "[After a Separate operation, in Range mode:]{.dfn} 决定在范围模式下执行分离操作后的选区状态："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:468
 msgid "Clear the Range Selection: nothing is selected anymore"
-msgstr ""
+msgstr "Clear the Range Selection：清除范围选区，不再选中任何内容"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:469
 msgid "Preserve the Range Selection: the range selection is kept"
-msgstr ""
+msgstr "Preserve the Range Selection：保留原有范围选区"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:470
 msgid ""
 "Force-Select the regions under the range: the regions that were in the range"
 " selection are selected in Grab/Object mode"
-msgstr ""
+msgstr "Force-Select the regions under the range：强制在抓取/对象模式下选中该范围内的区域"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:472
 #, python-brace-format
 msgid ""
 "[After a Split operation, in Object mode:]{.dfn} determines which, if any, "
 "regions are selected after a split operation. The options are:"
-msgstr ""
+msgstr "[After a Split operation, in Object mode:]{.dfn} 决定在对象模式下执行拆分操作后选中哪些区域："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:475
 msgid "Clear the Region Selection: nothing is selected anymore"
-msgstr ""
+msgstr "Clear the Region Selection：清除区域选区，不再选中任何区域"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:476
 msgid ""
 "Select only the newly-created regions BEFORE the split point: if regions "
 "have been affected by the split, then the regions created by the split "
 "before the split point is selected"
-msgstr ""
+msgstr "Select only the newly-created regions BEFORE the split point：仅选中拆分点之前新生成的区域"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:479
 msgid ""
 "Select only the newly-created regions BEFORE the split point: same as above,"
 " for the regions created after the split point"
-msgstr ""
+msgstr "Select only the newly-created regions AFTER the split point：仅选中拆分点之后新生成的区域"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:481
 msgid ""
 "Select the newly-created regions: sum of the two above, i.e. all the regions"
 " that are created as a result of the split are selected."
-msgstr ""
+msgstr "Select the newly-created regions：选中拆分产生的所有新区域"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:484
 msgid ""
 "Preserve the existing selection, AND select all newly-created regions: same "
 "as above (all the parts that have been created by the split) plus the "
 "unaffected regions that were selected before the split."
-msgstr ""
+msgstr "Preserve the existing selection, AND select all newly-created regions：保留原有选区，并同时选中拆分产生的所有新区域"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:488
 #, python-brace-format
 msgid "[Region Editing]{.dfn}"
-msgstr ""
+msgstr "[区域编辑]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:489
 #, python-brace-format
 msgid ""
 "[Region Editing Preference:]{.dfn} this controls whether double-clicking to "
 "edit a region opens a new window or uses the bottom panel of the editor."
-msgstr ""
+msgstr "[Region Editing Preference:]{.dfn} 控制双击编辑区域时是打开新窗口，还是使用编辑器的底部窗格。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:493
 msgid "Snap"
-msgstr ""
+msgstr "吸附"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:494
 #, python-brace-format
 msgid "{#preferences-editor-snap}"
-msgstr ""
+msgstr "{#preferences-editor-snap}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:496
 #, python-brace-format
 msgid "[General Snap options]{.dfn} :"
-msgstr ""
+msgstr "[常规吸附选项]{.dfn}："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:497
 #, python-brace-format
@@ -1295,7 +1294,7 @@ msgid ""
 "[Snap Threshold (pixels):]{.dfn} is the maximum distance between a snap "
 "anchor and an object for Ardour to force the object to be placed precisely "
 "at that anchor."
-msgstr ""
+msgstr "[Snap Threshold (pixels):]{.dfn} 触发吸附时对象与吸附锚点之间的最大像素距离。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:500
 #, python-brace-format
@@ -1305,7 +1304,7 @@ msgid ""
 "available screen estate. This value tells Ardour what the approximate "
 "absolute distance between two closest grid lines should be, so that it "
 "displays the most relevant grid scale to approximately fit this distance."
-msgstr ""
+msgstr "[Approximate Grid/Ruler granularity (pixels):]{.dfn} Ardour 会根据当前缩放级别和屏幕空间显示合理数量的网格线。此值指定相邻两条网格线之间的大致像素距离，以便选择最合适的网格刻度。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:506
 #, python-brace-format
@@ -1313,7 +1312,7 @@ msgid ""
 "[Show \\\"snapped cursor\\\"]{.dfn} If the Edit point is not the playhead, "
 "shows the currently selected Edit point as a blue line, to indicate where "
 "the next editing operation will occur."
-msgstr ""
+msgstr "[Show \\\"snapped cursor\\\"]{.dfn}：当编辑点不是播放头时，以蓝色竖线标示当前编辑点，指示下次编辑操作将发生的位置。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:509
 #, python-brace-format
@@ -1321,7 +1320,7 @@ msgid ""
 "[Snap rubberband selection to grid]{.dfn} makes the highlighted zone created"
 " by an area selection also snap to grid, i.e. the beginning and end of the "
 "resulting selecting box will both be grid anchors."
-msgstr ""
+msgstr "[Snap rubberband selection to grid]{.dfn}：使框选创建的选区范围也吸附到网格（即选框起止点均对齐网格锚点）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:512
 #, python-brace-format
@@ -1331,7 +1330,7 @@ msgid ""
 "manipulations, and one for finer, in-region editing (e.g. for placing MIDI "
 "events in a MIDI region). When this option is checked, entering Internal "
 "Edit mode makes the grid mode switch from one mode to the other."
-msgstr ""
+msgstr "[Grid switches to alternate selection for Internal Edit Tools]{.dfn}：Ardour 可同时维护两套网格设置，分别用于全局区域操作和区域内部精细编辑（如放置 MIDI 音符）。勾选后进入内部编辑模式会自动切换至另一套网格。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:518
 #, python-brace-format
@@ -1339,111 +1338,111 @@ msgid ""
 "[Rulers automatically change to follow the Grid mode selection]{.dfn} If "
 "enabled, changing the Grid mode also makes the relevant [ruler](@@ruler) "
 "visible, while hiding the other ones."
-msgstr ""
+msgstr "[Rulers automatically change to follow the Grid mode selection]{.dfn}：启用后，切换网格模式时会自动显示对应的[标尺](@@ruler)并隐藏其他标尺。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:521
 #, python-brace-format
 msgid "[Snap Target Mode]{.dfn}:"
-msgstr ""
+msgstr "[吸附目标模式]{.dfn}："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:522
 #, python-brace-format
 msgid ""
 "[When \\\"Snap\\\" is enabled, snap to:]{.dfn} Lists the different possible "
 "anchors to which an object should snap to, among:"
-msgstr ""
+msgstr "[When \\\"Snap\\\" is enabled, snap to:]{.dfn} 列出启用吸附时可对齐的目标锚点："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:524
 msgid "Markers"
-msgstr ""
+msgstr "标记"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:525
 msgid "Playhead"
-msgstr ""
+msgstr "播放头"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:526
 msgid "Region Sync points"
-msgstr ""
+msgstr "区域同步点"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:527
 msgid "Region Starts"
-msgstr ""
+msgstr "区域起点"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:528
 msgid "Region Ends"
-msgstr ""
+msgstr "区域终点"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:529
 msgid "Grid"
-msgstr ""
+msgstr "网格"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:530
 #, python-brace-format
 msgid "[Snap Targets]{.dfn}"
-msgstr ""
+msgstr "[吸附目标]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:531
 #, python-brace-format
 msgid "[Markers]{.dfn}: whether markers are snap targets"
-msgstr ""
+msgstr "[Markers]{.dfn}：是否将标记作为吸附目标"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:532
 #, python-brace-format
 msgid "[Playhead]{.dfn}: whether the playhead is a snap targets"
-msgstr ""
+msgstr "[Playhead]{.dfn}：是否将播放头作为吸附目标"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:533
 #, python-brace-format
 msgid ""
 "[Region Sync Points]{.dfn}: whether region sync points are snap targets"
-msgstr ""
+msgstr "[Region Sync Points]{.dfn}：是否将区域同步点作为吸附目标"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:535
 #, python-brace-format
 msgid "[Regions Starts]{.dfn}: whether regions starts are snap targets"
-msgstr ""
+msgstr "[Regions Starts]{.dfn}：是否将区域起点作为吸附目标"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:536
 #, python-brace-format
 msgid "[Regions Ends]{.dfn}: whether regions ends are snap targets"
-msgstr ""
+msgstr "[Regions Ends]{.dfn}：是否将区域终点作为吸附目标"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:538
 msgid "Modifiers"
-msgstr ""
+msgstr "修饰键"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:539
 #, python-brace-format
 msgid "{#preferences-editor-modifiers}"
-msgstr ""
+msgstr "{#preferences-editor-modifiers}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:541
 msgid ""
 "This page allows to choose how things are done in the editor. This is a very"
 " flexible way for Ardour to match an existing workflow, or speed up the "
 "editing process based on the user\\'s most used actions."
-msgstr ""
+msgstr "此页面用于自定义编辑器中的快捷键与修饰键行为，灵活匹配个人工作流程或加快常用操作速度。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:545
 #, python-brace-format
 msgid ""
 "The [Reset to recommended defaults]{.kbd .menu} button at the bottom "
 "provides a way to revert any user made change to its default value."
-msgstr ""
+msgstr "底部的 [Reset to recommended defaults]{.kbd .menu} 按钮可将所有修改恢复为推荐默认值。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:548
 msgid "MIDI"
-msgstr ""
+msgstr "MIDI"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:549
 #, python-brace-format
 msgid "{#preferences-midi}"
-msgstr ""
+msgstr "{#preferences-midi}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:551
 #, python-brace-format
 msgid "[Session]{.dfn}"
-msgstr ""
+msgstr "[会话]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:552
 #, python-brace-format
@@ -1454,7 +1453,7 @@ msgid ""
 "note, from whole to 1/128th. This is reflected in the [Edit Tempo]{.kbd "
 ".menu} window (accessed by double clicking a tempo marker) that shows a "
 "\\\"Pulse\\\" menu when this option is checked."
-msgstr ""
+msgstr "[Allow non quarter-note pulse]{.dfn}：默认情况下 Ardour 将[速度](@@tempo-and-meter)理解为每分钟的四分音符数。勾选此项后，可以按全音符到 1/128 音符之间的任意拍值定义速度。勾选后双击速度标记打开的 [Edit Tempo]{.kbd .menu} 窗口中会显示“Pulse”菜单。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:559
 #, python-brace-format
@@ -1463,12 +1462,12 @@ msgid ""
 "message on the `ardour:MMC out` MIDI port when a session is loaded and "
 "whenever this field is changed. A value of -1 means don\\'t send any program"
 " change message."
-msgstr ""
+msgstr "[Initial program change:]{.dfn} 载入会话或修改此字段时，Ardour 会在 `ardour:MMC out` MIDI 端口上发送指定的 MIDI 程序变更消息。设为 -1 表示不发送。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:563
 #, python-brace-format
 msgid "[Audition]{.dfn}"
-msgstr ""
+msgstr "[试听]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:564
 #, python-brace-format
@@ -1477,12 +1476,12 @@ msgid ""
 "selected or added MIDI note when in Draw or Internal Edit modes. The note is"
 " sent as MIDI as if Ardour was playing it with the session, so the "
 "processors and signal routing will be applied."
-msgstr ""
+msgstr "[Sound MIDI notes as they are selected in the editor]{.dfn}：在绘制模式或内部编辑模式下选中或添加 MIDI 音符时立即发声试听。音符如同在会话中播放一样经过处理器和信号路由。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:568
 #, python-brace-format
 msgid "[Virtual Keyboard]{.dfn}"
-msgstr ""
+msgstr "[虚拟键盘]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:569
 #, python-brace-format
@@ -1490,12 +1489,12 @@ msgid ""
 "[Virtual Keyboard Layout:]{.dfn} selects which (if any) computer keyboard "
 "layout is used to be mapped on the keys of the musical keyboard of the "
 "Virtual Keyboard ([Window \\> Virtual Keyboard]{.kbd .menu})."
-msgstr ""
+msgstr "[Virtual Keyboard Layout:]{.dfn} 选择映射到虚拟键盘（[Window \\> Virtual Keyboard]{.kbd .menu}）琴键上的计算机键盘布局。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:573
 #, python-brace-format
 msgid "[Default Visible Note Range]{.dfn}"
-msgstr ""
+msgstr "[默认可见音符范围]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:574
 #, python-brace-format
@@ -1503,7 +1502,7 @@ msgid ""
 "[Default lower visible MIDI note]{.dfn}: this note will be the lowest "
 "visible one on the timeline unless you tweak that by adjusting the vertical "
 "range. E.g. C4 is C on the fourth octave."
-msgstr ""
+msgstr "[Default lower visible MIDI note]{.dfn}：在手动调整垂直范围前，时间线上可见的最低 MIDI 音符（例如 C4 为第四八度的 C）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:577
 #, python-brace-format
@@ -1511,7 +1510,7 @@ msgid ""
 "[Default upper visible MIDI note]{.dfn}: this note will be the highest "
 "visible one on the timeline unless you tweak that by adjusting the vertical "
 "range. E.g. B4 is B on the fourth octave."
-msgstr ""
+msgstr "[Default upper visible MIDI note]{.dfn}：在手动调整垂直范围前，时间线上可见的最高 MIDI 音符（例如 B4 为第四八度的 B）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:580
 #, python-brace-format
@@ -1519,12 +1518,12 @@ msgid ""
 "[Maximum note height]{.dfn} sets the height of MIDI notes in pixels at "
 "maximum vertical zoom. Attempting to zoom in closer will result in scrolling"
 " the pianoroll up or down."
-msgstr ""
+msgstr "[Maximum note height]{.dfn}：设置最大垂直缩放时 MIDI 音符的像素高度。继续放大将变为上下滚动钢琴卷帘视图。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:583
 #, python-brace-format
 msgid "[MIDI Port Options]{.dfn}"
-msgstr ""
+msgstr "[MIDI 端口选项]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:584
 #, python-brace-format
@@ -1535,42 +1534,42 @@ msgid ""
 "the former track and connecting it to the newly selected one, so that the "
 "MIDI device is always connected to the selected track. Which MIDI device "
 "will follow selection can be chosen below."
-msgstr ""
+msgstr "[MIDI input follows MIDI track selection]{.dfn}：允许 Ardour 自动将 MIDI 输入连接到当前选中的音轨。切换选中音轨时会自动断开旧连接并连至新音轨。可在下方选择哪些 MIDI 设备跟随选区。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:592
 msgid "MIDI Port Config"
-msgstr ""
+msgstr "MIDI 端口配置"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:593
 #, python-brace-format
 msgid "{#preferences-midi-port-config}"
-msgstr ""
+msgstr "{#preferences-midi-port-config}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:595
 msgid ""
 "This page allows to set options for input and output MIDI devices, such as:"
-msgstr ""
+msgstr "此页面用于设置输入和输出 MIDI 设备的选项，例如："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:598
 #, python-brace-format
 msgid ""
 "[Music Data]{.kbd .menu}: whether Ardour should accept/send note events "
 "from/to selected MIDI device"
-msgstr ""
+msgstr "[Music Data]{.kbd .menu}：是否接受/发送来自或发往所选 MIDI 设备的音符事件"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:600
 #, python-brace-format
 msgid ""
 "[Control Data]{.kbd .menu}: whether Ardour should accept/send control events"
 " (Control Change, or CC) from/to selected MIDI device"
-msgstr ""
+msgstr "[Control Data]{.kbd .menu}：是否接受/发送控制变更（CC）事件"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:602
 #, python-brace-format
 msgid ""
 "[Follow Selection]{.kbd .menu}: whether Ardour should connect this device "
 "only to a selected track (only applicable to input devices)"
-msgstr ""
+msgstr "[Follow Selection]{.kbd .menu}：是否仅将此设备连接到当前选中的音轨（仅适用于输入设备）"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:605
 #, python-brace-format
@@ -1578,16 +1577,16 @@ msgid ""
 "You can also give a more meaningful name to any input and output MIDI device"
 " here. Double-click the name of the device, enter a new name, then press "
 "[Enter]{.kbd} to confirm."
-msgstr ""
+msgstr "还可以在此处为任何输入/输出 MIDI 设备指定更直观的名称：双击设备名称，输入新名称后按 [Enter]{.kbd} 确认。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:609
 msgid "Transport"
-msgstr ""
+msgstr "走带"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:610
 #, python-brace-format
 msgid "{#preferences-transport}"
-msgstr ""
+msgstr "{#preferences-transport}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:613
 #, python-brace-format
@@ -1595,7 +1594,7 @@ msgid ""
 "[Prompt for new marker names]{.dfn} when enabled, popup a dialog when a new "
 "[marker](@@working-with-markers) is created. This allows markers to be named"
 " as they are created."
-msgstr ""
+msgstr "[Prompt for new marker names]{.dfn}：启用后，创建新[标记](@@working-with-markers)时弹出对话框以便立即命名。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:616
 #, python-brace-format
@@ -1603,7 +1602,7 @@ msgid ""
 "[Stop at the end of the session]{.dfn} causes the transport to stop during "
 "playback when it reaches the end marker. Behavior during recording is not "
 "changed."
-msgstr ""
+msgstr "[Stop at the end of the session]{.dfn}：播放到达会话结束标记时自动停止走带。不影响录音行为。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:619
 #, python-brace-format
@@ -1611,7 +1610,7 @@ msgid ""
 "[Keep record-enable engaged on stop]{.dfn} leaves the global record-enable "
 "engaged after transport is stopped. Does not affect track level record-"
 "enable which is never changed on stop."
-msgstr ""
+msgstr "[Keep record-enable engaged on stop]{.dfn}：停止走带后保持全局预备录音处于启用状态。不影响音轨级预备录音（停止时从不自动改变）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:622
 #, python-brace-format
@@ -1620,7 +1619,7 @@ msgid ""
 "control](@@transport-bar) is in *wheel* mode, i.e. the transport speed can "
 "be constantly changed, enabling this option makes these changes temporary, "
 "and the transport speed reset each time the transport is stopped."
-msgstr ""
+msgstr "[Reset default speed on stop]{.dfn}：当[穿梭速度控制](@@transport-bar)处于*滚轮*模式时，启用此选项会使速度变化仅临时生效，每次停止走带后重置为默认速度。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:627
 #, python-brace-format
@@ -1628,7 +1627,7 @@ msgid ""
 "[Disable per-track record disarm while rolling]{.dfn}, when enabled, will "
 "not allow the any track\\'s record-enable to be disarmed during record, "
 "preventing accidentally stopping the recording of a take."
-msgstr ""
+msgstr "[Disable per-track record disarm while rolling]{.dfn}：启用后，录音期间禁止解除任何音轨的预备录音，防止误中断录音条。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:630
 #, python-brace-format
@@ -1636,7 +1635,7 @@ msgid ""
 "[12dB gain reduction during fast-forward and fast-rewind]{.dfn} when enabled"
 " will reduce the unpleasant increase in perceived volume that occurs when "
 "fast-forwarding or rewinding through some kinds of audio."
-msgstr ""
+msgstr "[12dB gain reduction during fast-forward and fast-rewind]{.dfn}：启用后，在快进或快退时衰减 12dB，避免部分音频听起来过于刺耳。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:634
 #, python-brace-format
@@ -1645,7 +1644,7 @@ msgid ""
 "whether Rewind and Fast-forward transport operations ([Transport \\> "
 "Forward/Rewind]{.kbd .menu}) changes the playback direction and speed "
 "abruptly, or gradually."
-msgstr ""
+msgstr "[Rewind/Fast-forward buttons change direction immediately]{.dfn}：设置快退与快进（[Transport \\> Forward/Rewind]{.kbd .menu}）是立即还是平滑地改变播放方向与速度。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:638
 #, python-brace-format
@@ -1653,7 +1652,7 @@ msgid ""
 "[Allow auto-return after rewind/ffwd operations]{.dfn} if [Auto "
 "return](@@other-toolbar-items#playhead_options)is engaged, sets whether it "
 "applies to rewind and fast-forward operations."
-msgstr ""
+msgstr "[Allow auto-return after rewind/ffwd operations]{.dfn}：如果启用了[自动返回](@@other-toolbar-items#playhead_options)，设置其是否也适用于快退和快进操作。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:641
 #, python-brace-format
@@ -1661,7 +1660,7 @@ msgid ""
 "[Preroll:]{.dfn} sets the duration of the preroll for playing and recording "
 "when using a preroll. Can be a musical duration (in bars) or a duration in "
 "seconds."
-msgstr ""
+msgstr "[Preroll:]{.dfn} 设置播放和录音使用预卷时的时长，可设为音乐时长（小节数）或秒数。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:644
 #, python-brace-format
@@ -1669,7 +1668,7 @@ msgid ""
 "[Create a marker when a MIDI program change is received (and "
 "RECORDING)]{.dfn} allows capturing a MIDI program change when recording from"
 " an external MIDI device."
-msgstr ""
+msgstr "[Create a marker when a MIDI program change is received (and RECORDING)]{.dfn}：从外部 MIDI 设备录音时捕获 MIDI 程序变更并创建标记。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:647
 #, python-brace-format
@@ -1677,7 +1676,7 @@ msgid ""
 "[Locate to the next matching scene marker when a MIDI program change is "
 "received (and NOT recording)]{.dfn}: allows moving the playhead to a "
 "previously captured MIDI scene event when received a MIDI program change."
-msgstr ""
+msgstr "[Locate to the next matching scene marker when a MIDI program change is received (and NOT recording)]{.dfn}：未录音时收到 MIDI 程序变更，将播放头定位到对应的场景标记。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:651
 #, python-brace-format
@@ -1685,12 +1684,12 @@ msgid ""
 "[Stop transport using the current grid (if any)]{.dfn}: if enabled, stopping"
 " the transport (playback or recording) will happen at the next grid point "
 "instead of immediately."
-msgstr ""
+msgstr "[Stop transport using the current grid (if any)]{.dfn}：启用后，停止走带（播放或录音）将在下一个网格点生效而非立即停止。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:654
 #, python-brace-format
 msgid "[Looping]{.dfn}"
-msgstr ""
+msgstr "[循环]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:655
 #, python-brace-format
@@ -1701,7 +1700,7 @@ msgid ""
 "engaged when the transport is stopped. Playback continues where the "
 "transport stopped and continues to loop. When disabled, the loop button "
 "starts playing the loop but stop then cancels loop playback."
-msgstr ""
+msgstr "[Play loop is a transport mode]{.dfn}：改变循环按钮的行为，使其变为开关。启用后，单击循环按钮不直接开始播放，而是强制播放始终处于循环模式；停止走带后循环仍保持启用。禁用时，循环按钮直接启动循环播放，停止后取消循环模式。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:662
 #, python-brace-format
@@ -1709,19 +1708,19 @@ msgid ""
 "[Loop Fades:]{.dfn} when the transport moves from the end of the loop range "
 "back to the beginning, clicks might be audible. This parameter allows for "
 "adding fades (in, out or cross-) to prevent those clicks."
-msgstr ""
+msgstr "[Loop Fades:]{.dfn} 当走带从循环范围末尾跳回开头时可能会听到爆音。此参数可添加淡化（淡入、淡出或交叉淡化）以消除爆音。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:666
 #, python-brace-format
 msgid "[Dropout (xrun) Handling]{.dfn}"
-msgstr ""
+msgstr "[掉音（xrun）处理]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:667
 #, python-brace-format
 msgid ""
 "[Stop recording when an xrun occurs]{.dfn} will stop the transport when an "
 "xrun occurs during recording, ensuring no audible glitches are recorded."
-msgstr ""
+msgstr "[Stop recording when an xrun occurs]{.dfn}：录音期间发生 xrun（掉音）时停止走带，确保不会录下可听见的故障。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:670
 #, python-brace-format
@@ -1730,7 +1729,7 @@ msgid ""
 "[marker](@@working-with-markers) when an xrun occurs during recording at the"
 " location of the xrun. This marks where possible xruns might produce audible"
 " glitches."
-msgstr ""
+msgstr "[Create markers where xruns occur]{.dfn}：录音期间发生 xrun 时在对应位置创建[标记](@@working-with-markers)，标出可能存在爆音的位置。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:674
 #, python-brace-format
@@ -1738,12 +1737,12 @@ msgid ""
 "[Reset x-runs counter when starting to record]{.dfn}, when enabled, sets the"
 " x-run counter in the [Status bar](@@status-bar) to 0 each time a recording "
 "is started, hence showing only the relevant number of x-run while recording."
-msgstr ""
+msgstr "[Reset x-runs counter when starting to record]{.dfn}：启用后，每次开始录音都将[状态栏](@@status-bar)中的 x-run 计数器清零，仅显示本次录音期间的掉音次数。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:678
 #, python-brace-format
 msgid "[Plugins]{.dfn}"
-msgstr ""
+msgstr "[插件]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:679
 #, python-brace-format
@@ -1752,48 +1751,48 @@ msgid ""
 " or recording, if this option is checked, the plugins that still emit sound "
 "(reverbs, etc...) will be stopped. If unchecked, the plugins will continue "
 "playing after the transport stop."
-msgstr ""
+msgstr "[Silence plugins when the transport is stopped]{.dfn}：勾选后，停止播放或录音时会自动静音仍在发声的插件（如混响等）；取消勾选则插件会在走带停止后继续发声。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:684
 msgid "Chase"
-msgstr ""
+msgstr "追随"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:685
 #, python-brace-format
 msgid "{#preferences-transport-chase}"
-msgstr ""
+msgstr "{#preferences-transport-chase}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:687
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:733
 #, python-brace-format
 msgid "[MIDI Machine Control (MMC)]{.dfn}"
-msgstr ""
+msgstr "[MIDI 机器控制（MMC）]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:688
 #, python-brace-format
 msgid ""
 "[Respond to MMC commands]{.dfn} when enabled Ardour will respond to MIDI "
 "Machine Control commands received on the `ardour:MMC in` MIDI port."
-msgstr ""
+msgstr "[Respond to MMC commands]{.dfn}：启用后，Ardour 会响应在 `ardour:MMC in` MIDI 端口收到的 MMC 命令。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:691
 #, python-brace-format
 msgid ""
 "[Inbound MMC device ID:]{.dfn} is the only device ID Ardour will respond to "
 "when an MMC command is received on the `ardour:MMC in` MIDI port."
-msgstr ""
+msgstr "[Inbound MMC device ID:]{.dfn} 指定 Ardour 响应 `ardour:MMC in` 端口 MMC 命令时唯一接受的设备 ID。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:694
 #, python-brace-format
 msgid ""
 "[MMC Fast-wind behavior:]{.dfn} how to respond to the \\\"fast-wind\\\" "
 "command that allows quickly navigating through the timeline."
-msgstr ""
+msgstr "[MMC Fast-wind behavior:]{.dfn} 设置如何响应用于快速浏览时间线的“fast-wind”命令。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:696
 #, python-brace-format
 msgid "[Transport Masters]{.dfn}"
-msgstr ""
+msgstr "[走带主控]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:697
 #, python-brace-format
@@ -1801,7 +1800,7 @@ msgid ""
 "[Show Transport Master Window]{.dfn} Opens the Transport masters window, "
 "where all the timecode sources are shown to be selected and/or synchronized;"
 " same as clicking [Window \\> Transport Masters]{.kbd .menu}"
-msgstr ""
+msgstr "[Show Transport Master Window]{.dfn}：打开走带主控窗口，查看、选择或同步所有时间码源；等同于 [Window \\> Transport Masters]{.kbd .menu}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:701
 #, python-brace-format
@@ -1814,21 +1813,21 @@ msgid ""
 "timecode source. Instead, the frame rate indication in the main clock will "
 "flash red and Ardour will convert between the external timecode standard and"
 " the session standard."
-msgstr ""
+msgstr "[Match session video frame rate to external timecode]{.dfn}：控制*追随*外部时间码源时的视频帧率。启用时会将当前会话的视频帧率修改为与外部时间码源一致；禁用时保持会话帧率不变，但主时钟上的帧率指示器会闪烁红光，由 Ardour 在两种标准间进行转换。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:711
 msgid "Generate"
-msgstr ""
+msgstr "生成"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:712
 #, python-brace-format
 msgid "{#preferences-transport-generate}"
-msgstr ""
+msgstr "{#preferences-transport-generate}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:714
 #, python-brace-format
 msgid "[Linear Timecode (LTC) Generator]{.dfn}"
-msgstr ""
+msgstr "[线性时间码（LTC）发生器]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:715
 #, python-brace-format
@@ -1836,7 +1835,7 @@ msgid ""
 "[Enable LTC generator]{.dfn} when enabled Ardour will output an LTC timecode"
 " signal on its *LTC-out* port. If this option is checked, the two options "
 "below are active:"
-msgstr ""
+msgstr "[Enable LTC generator]{.dfn}：启用后，Ardour 会在 *LTC-out* 端口输出 LTC 时间码信号。勾选后下方两项随之生效："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:718
 #, python-brace-format
@@ -1844,7 +1843,7 @@ msgid ""
 "[Send LTC while stopped]{.dfn}, (only available when the previous *Enable "
 "LTC generator* is on) when enabled Ardour will continue to send LTC "
 "information even while the transport (playhead) is not moving."
-msgstr ""
+msgstr "[Send LTC while stopped]{.dfn}：（仅在启用 *Enable LTC generator* 后可用）即使走带（播放头）未移动，也继续发送 LTC 信息。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:722
 #, python-brace-format
@@ -1852,26 +1851,26 @@ msgid ""
 "[LTC generator level \\[dBFS\\]:]{.dfn} specifies the peak volume of the "
 "generated LTC signal in dbFS. A good value is 0dBu=−18dbFS in an EBU "
 "calibrated system."
-msgstr ""
+msgstr "[LTC generator level \\[dBFS\\]:]{.dfn} 以 dBFS 指定生成的 LTC 信号峰值电平。在 EBU 校准系统中推荐值为 0dBu=−18dBFS。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:725
 #, python-brace-format
 msgid ""
 "[LTC Output Port:]{.dfn} selects to which port (if any) the LTC generator "
 "will be connected by default."
-msgstr ""
+msgstr "[LTC Output Port:]{.dfn} 选择 LTC 发生器默认连接的端口。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:727
 #, python-brace-format
 msgid "[MIDI Time Code (MTC) Generator]{.dfn}"
-msgstr ""
+msgstr "[MIDI 时间码（MTC）发生器]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:728
 #, python-brace-format
 msgid ""
 "[Enable MTC Generator]{.dfn} when enabled Ardour will generate MIDI time "
 "code on the `ardour:MTC out` MIDI port."
-msgstr ""
+msgstr "[Enable MTC Generator]{.dfn}：启用后，Ardour 会在 `ardour:MTC out` MIDI 端口生成 MTC 时间码。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:730
 #, python-brace-format
@@ -1879,26 +1878,26 @@ msgid ""
 "[Max MTC varispeed (%):]{.dfn} MIDI time code generation will be disabled "
 "when the transport speed is greater than normal speed plus this percentage "
 "or less than normal minus this percentage."
-msgstr ""
+msgstr "[Max MTC varispeed (%):]{.dfn} 当走带速度超出正常速度加减此百分比范围时，将禁用 MTC 生成。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:734
 #, python-brace-format
 msgid ""
 "[Send MMC commands]{.dfn} when enabled Ardour will send MIDI Machine Control"
 " commands on the `ardour:MMC out` MIDI port."
-msgstr ""
+msgstr "[Send MMC commands]{.dfn}：启用后，Ardour 会在 `ardour:MMC out` MIDI 端口发送 MMC 命令。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:736
 #, python-brace-format
 msgid ""
 "[Outbound MMC device ID:]{.dfn} is the MIDI device ID Ardour will use when "
 "it sends MMC commands."
-msgstr ""
+msgstr "[Outbound MMC device ID:]{.dfn} 指定 Ardour 发送 MMC 命令时使用的 MIDI 设备 ID。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:738
 #, python-brace-format
 msgid "[MIDI Beat Clock (Mclk) Generator]{.dfn}"
-msgstr ""
+msgstr "[MIDI 节拍时钟（Mclk）发生器]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:739
 #, python-brace-format
@@ -1906,16 +1905,16 @@ msgid ""
 "[Enable Mclk generator]{.dfn} when enabled Ardour will generate a (tempo "
 "dependent) beat clock at a rate of 24 pulses per quarter note on the "
 "`ardour:MIDI clock out` port."
-msgstr ""
+msgstr "[Enable Mclk generator]{.dfn}：启用后，Ardour 会在 `ardour:MIDI clock out` 端口按每四分音符 24 脉冲的速率生成随速度变化的节拍时钟。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:743
 msgid "Plugins"
-msgstr ""
+msgstr "插件"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:744
 #, python-brace-format
 msgid "{#preferences-plugins}"
-msgstr ""
+msgstr "{#preferences-plugins}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:746
 msgid ""
@@ -1924,12 +1923,12 @@ msgid ""
 " some types of plugins and not others. While this documentation tries to "
 "show all possible options, most systems will only show a subset of the "
 "options hereunder, e.g. AudioUnits are macOS only..."
-msgstr ""
+msgstr "此首选项页面的内容因 Ardour 版本、平台及编译选项而异：不同平台支持的插件类型不同（例如 Audio Units 仅限 macOS）。本文档尽可能列出全部选项，但多数系统上只会显示其中一部分。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:752
 #, python-brace-format
 msgid "[Scan/Discover]{.dfn}"
-msgstr ""
+msgstr "[扫描/发现]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:753
 #, python-brace-format
@@ -1937,14 +1936,14 @@ msgid ""
 "[Scan for Plugins]{.dfn} will initiate an immediate scan of the system for "
 "available plugins. Useful to get a newly installed plugin recognised by "
 "Ardour."
-msgstr ""
+msgstr "[Scan for Plugins]{.dfn}：立即扫描系统中可用的插件，便于让 Ardour 识别新安装的插件。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:756
 #, python-brace-format
 msgid ""
 "[Scan Time Out]{.dfn} sets the time that Ardour will try to find any plugins"
 " in known paths until it gives up."
-msgstr ""
+msgstr "[Scan Time Out]{.dfn}：设置 Ardour 在已知路径中搜索插件的超时时间。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:759
 #, python-brace-format
@@ -1953,7 +1952,7 @@ msgid ""
 "plugins are searched, tested and added to the cache index on application "
 "start. When disabled new plugins will only be available after triggering a "
 "\\'Scan\\' manually."
-msgstr ""
+msgstr "[Scan for \\[new\\] Plugins on Application Start]{.dfn}：启用后，启动应用时会自动搜索、测试新插件并加入缓存索引；禁用时需手动触发“Scan”才能识别新插件。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:763
 #, python-brace-format
@@ -1961,14 +1960,14 @@ msgid ""
 "[Always Display Plugin Scan Progress]{.dfn} When enabled a popup window "
 "showing plugin scan progress is displayed for indexing (cache load) and "
 "discovery (detect new plugins)."
-msgstr ""
+msgstr "[Always Display Plugin Scan Progress]{.dfn}：启用后，在索引（载入缓存）和发现（检测新插件）时显示插件扫描进度弹窗。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:766
 #, python-brace-format
 msgid ""
 "[Verbose Plugin Scan]{.dfn}: adds information about the plugin in the [Log "
 "window](@@status-bar)."
-msgstr ""
+msgstr "[Verbose Plugin Scan]{.dfn}：将插件扫描详情输出到[日志窗口](@@status-bar)。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:768
 #, python-brace-format
@@ -1977,7 +1976,7 @@ msgid ""
 "enabled, the Plugin Manager is displayed at session load if the session "
 "contains any plugins that are missing, or plugins have been updated and "
 "require a rescan."
-msgstr ""
+msgstr "[Open Plugin manager window when missing plugins are found]{.dfn}：启用后，如果会话包含缺失插件或插件更新后需要重新扫描，载入会话时会自动打开插件管理器。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:772
 #, python-brace-format
@@ -1985,7 +1984,7 @@ msgid ""
 "[Make new plugins active]{.dfn}: when enabled, any plugin added to a track "
 "will be in active mode. If unchecked, the plugins will be added in inactive "
 "mode by default, hence have no processing effect on the track/bus."
-msgstr ""
+msgstr "[Make new plugins active]{.dfn}：启用后，添加到音轨的新插件默认处于激活状态；取消勾选则默认处于非激活状态，不对音轨/总线产生处理效果。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:776
 #, python-brace-format
@@ -1995,12 +1994,12 @@ msgid ""
 "have sidechain inputs and leave them for the user to connect in the Pin "
 "Configuration dialog (see the [Sidechaining](/signal-routing/sidechaining/) "
 "chapter)."
-msgstr ""
+msgstr "[Setup Sidechain ports when loading plugin with aux inputs]{.dfn}：启用后，Ardour 会为具有侧链输入的插件自动创建侧链端口，供用户在引脚配置对话框中连接（请参阅[侧链](/signal-routing/sidechaining/)章节）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:781
 #, python-brace-format
 msgid "[LV1/LV2]{.dfn}"
-msgstr ""
+msgstr "[LV1/LV2]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:782
 #, python-brace-format
@@ -2008,12 +2007,12 @@ msgid ""
 "[Conceal LADSPA (LV1) Plugins if matching LV2 exists]{.dfn} When enabled, "
 "gives precedence to the LV2 (more up-to-date) version of a plugin over its "
 "LV1 version, if both exists."
-msgstr ""
+msgstr "[Conceal LADSPA (LV1) Plugins if matching LV2 exists]{.dfn}：启用后，若某插件同时存在 LV1 和 LV2 版本，则优先显示较新的 LV2 版本。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:785
 #, python-brace-format
 msgid "[Instrument]{.dfn}"
-msgstr ""
+msgstr "[乐器]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:786
 #, python-brace-format
@@ -2022,7 +2021,7 @@ msgid ""
 "has an instrument (i.e. MIDI to audio converter of some sort) and this "
 "option is checked, Ardour will detect it and offer to replace the existing "
 "instrument with the newly added one, avoiding a possible conflict."
-msgstr ""
+msgstr "[Ask to replace existing instrument plugin]{.dfn}：勾选后，如果 MIDI 音轨上已存在乐器插件，Ardour 会检测到冲突并询问是否用新添加的乐器替换现有乐器。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:791
 #, python-brace-format
@@ -2030,19 +2029,19 @@ msgid ""
 "[Interactively configure instrument plugins on insert]{.dfn}: when inserting"
 " a multichannel instrument plugin, if this option is checked, prompts the "
 "user for the channel configuration for this plugin."
-msgstr ""
+msgstr "[Interactively configure instrument plugins on insert]{.dfn}：勾选后，插入多声道乐器插件时会提示用户配置其声道布局。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:795
 #, python-brace-format
 msgid "[Statistics]{.dfn}"
-msgstr ""
+msgstr "[统计]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:796
 #, python-brace-format
 msgid ""
 "[Reset Statistics]{.dfn}: clears the statistics used to determine the most "
 "used and most recently used plugins."
-msgstr ""
+msgstr "[Reset Statistics]{.dfn}：清除用于统计最常用和最近使用插件的历史记录。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:798
 #, python-brace-format
@@ -2050,28 +2049,28 @@ msgid ""
 "[Plugin chart (use-count) length:]{.dfn} In the Mixer view\\'s [favorite "
 "plugins](@@favorite-plugins-window) section, determines how many plugins are"
 " displayed when in *Top-10 Plugins* mode."
-msgstr ""
+msgstr "[Plugin chart (use-count) length:]{.dfn} 决定混音器视图中[常用插件](@@favorite-plugins-window)的 *Top-10 Plugins* 模式下显示多少个插件。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:801
 #, python-brace-format
 msgid ""
 "[Plugin recent list length:]{.dfn} Same as above, when in *Recent Plugins* "
 "mode."
-msgstr ""
+msgstr "[Plugin recent list length:]{.dfn} 同上，用于 *Recent Plugins* 模式。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:804
 msgid "GUI"
-msgstr ""
+msgstr "GUI"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:805
 #, python-brace-format
 msgid "{#preferences-plugins-gui}"
-msgstr ""
+msgstr "{#preferences-plugins-gui}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:807
 #, python-brace-format
 msgid "[Plugin GUI]{.dfn}"
-msgstr ""
+msgstr "[插件 GUI]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:808
 #, python-brace-format
@@ -2080,7 +2079,7 @@ msgid ""
 " plugins GUI as soon as it is added to the processing box. If unchecked, the"
 " plugin will be added in the processor box but the GUI will only be shown "
 "when [double clicking]{.kbd .mouse} it."
-msgstr ""
+msgstr "[Automatically open the plugin GUI when adding a new plugin]{.dfn}：向处理器栏添加新插件时立即打开其 GUI。取消勾选时，仅在[双击]{.kbd .mouse}处理器栏中的插件时才打开 GUI。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:812
 #, python-brace-format
@@ -2090,7 +2089,7 @@ msgid ""
 " GUIs when new tracks/busses with instruments are added. If multiple tracks "
 "are added, Ardour will only show the GUI for the first one. This setting "
 "allows you to opt out of that behavior."
-msgstr ""
+msgstr "[Automatically open instrument plugin GUI when adding a new MIDI Track/Bus]{.dfn}：Ardour 默认在添加带乐器的新 MIDI 音轨/总线时自动打开乐器 GUI（若同时添加多条音轨，仅打开第一条的 GUI）。此选项可关闭该行为。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:818
 #, python-brace-format
@@ -2098,7 +2097,7 @@ msgid ""
 "[Show only one plugin window at a time]{.dfn}: when enabled, only one plugin"
 " window will be displayed on the screen; when disabled, you can open as many"
 " plugin windows as you like."
-msgstr ""
+msgstr "[Show only one plugin window at a time]{.dfn}：启用后屏幕上同时仅显示一个插件窗口；禁用时可同时打开任意多个插件窗口。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:821
 #, python-brace-format
@@ -2109,12 +2108,12 @@ msgid ""
 "uses system resources. Destroying means the window isn\\'t saved, which "
 "frees up system resources, however some plugins will take longer to showup "
 "on the screen."
-msgstr ""
+msgstr "[Closing a Plugin GUI Window]{.dfn}：决定关闭插件窗口后的处理方式。“隐藏”（Hide）将窗口保留在内存中以便快速重新打开，但占用系统资源；“销毁”（Destroy）释放系统资源，但某些插件下次打开可能较慢。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:827
 #, python-brace-format
 msgid "[Mixer Strip Inline Display]{.dfn}"
-msgstr ""
+msgstr "[混音器声道条内联显示]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:828
 #, python-brace-format
@@ -2126,7 +2125,7 @@ msgid ""
 "plugins](@@bundled-plugins) have an Inline Display. At any time, the "
 "plugin\\'s inline display can be toggled on or off by []{.kbd .mod3n}double-"
 "clicking it."
-msgstr ""
+msgstr "[Show Plugin Inline Display on Mixer strip by default]{.dfn}：允许 Ardour 在[混音器声道条](@@audiomidi-mixer-strips)中显示插件的可视化内联界面。内联显示是 Ardour 的特色功能，并非所有插件都支持；大多数 Ardour [内置插件](@@bundled-plugins)支持此功能。随时可通过 []{.kbd .mod3n} 双击开关内联显示。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:835
 #, python-brace-format
@@ -2136,12 +2135,12 @@ msgid ""
 "plugin GUI when adding a new plugin]{.kbd .option} is checked, supercedes it"
 " and hides the plugin GUI at creation if it has an Inline Display, like "
 "Ardour\\'s own `ACE *` plugins."
-msgstr ""
+msgstr "[Don\\'t automatically open the plugin GUI when the plugin has an inline display mode]{.dfn}：仅在勾选 [Automatically open the plugin GUI when adding a new plugin]{.kbd .option} 时可用；启用后，如果插件支持内联显示（如 Ardour 自带的 `ACE *` 插件），添加时不会自动弹出其独立 GUI。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:841
 #, python-brace-format
 msgid "[VST3 UI]{.dfn}:"
-msgstr ""
+msgstr "[VST3 UI]{.dfn}："
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:842
 #, python-brace-format
@@ -2150,7 +2149,7 @@ msgid ""
 "strip:]{.dfn} displays the plugin\\'s UI directly inside each mixer strip "
 "(inline), if the plugin has a \\'Micro Edit\\' [tag]{hreg=\"@@plugin-"
 "selector\"}."
-msgstr ""
+msgstr "[Automatically show \\'Micro Edit\\' tagged controls on the mixer-strip:]{.dfn} 如果插件带有“Micro Edit”[标签]{hreg=\"@@plugin-selector\"}，直接在各混音器声道条内联显示其控件。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:846
 #, python-brace-format
@@ -2158,21 +2157,21 @@ msgid ""
 "[VST3 Knob Mode:]{.dfn} Enforce a knob mode for VST3 plugins: use plugin "
 "default or switch between linear (depends on vertical movement) and two "
 "variation of circular, with and without a jump to a clicked position."
-msgstr ""
+msgstr "[VST3 Knob Mode:]{.dfn} 强制指定 VST3 插件的旋钮操作模式：使用插件默认，或在垂直线性模式与两种圆周旋转模式（是否跳转至点击位置）之间切换。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:851
 msgid "VST"
-msgstr ""
+msgstr "VST"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:852
 #, python-brace-format
 msgid "{#preferences-plugins-vst}"
-msgstr ""
+msgstr "{#preferences-plugins-vst}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:854
 #, python-brace-format
 msgid "[VST]{.dfn}"
-msgstr ""
+msgstr "[VST]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:855
 #, python-brace-format
@@ -2180,26 +2179,26 @@ msgid ""
 "[Enable Mac VST2 support (requires restart or re-scan)]{.dfn} makes a MacOs "
 "system able to run VST-Mac plugins. As stated, a new scan for plugins is "
 "required, be it manually or by restarting Ardour."
-msgstr ""
+msgstr "[Enable Mac VST2 support (requires restart or re-scan)]{.dfn}：启用 macOS 上的 VST2 插件支持。需重启 Ardour 或手动重新扫描插件。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:858
 #, python-brace-format
 msgid ""
 "[Enable Linux VST2 support (requires restart or re-scan)]{.dfn} makes a "
 "Linux system able to run VST2 plugins."
-msgstr ""
+msgstr "[Enable Linux VST2 support (requires restart or re-scan)]{.dfn}：启用 Linux 上的 VST2 插件支持。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:860
 #, python-brace-format
 msgid ""
 "[Enable VST3 support (requires restart or re-scan)]{.dfn} makes any system "
 "able to run VST3 plugins."
-msgstr ""
+msgstr "[Enable VST3 support (requires restart or re-scan)]{.dfn}：在所有支持的系统上启用 VST3 插件支持。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:862
 #, python-brace-format
 msgid "[VST 2.x]{.dfn}"
-msgstr ""
+msgstr "[VST 2.x]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:863
 #, python-brace-format
@@ -2207,14 +2206,14 @@ msgid ""
 "[VST 2 Cache:]{.dfn} Clicking the [Clear]{.kbd .menu} button removes all VST"
 " plugins from the list of plugins available to be inserted into the "
 "processor box. A new VST plugin scan is then required."
-msgstr ""
+msgstr "[VST 2 Cache:]{.dfn} 单击 [Clear]{.kbd .menu} 会清除所有已缓存的 VST2 插件，之后需要重新扫描插件。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:866
 #, python-brace-format
 msgid ""
 "[VST 2 Ignorelist:]{.dfn} Clicking the [Clear]{.kbd .menu} button makes "
 "ignored VST plugins available to be added to the processor box."
-msgstr ""
+msgstr "[VST 2 Ignorelist:]{.dfn} 单击 [Clear]{.kbd .menu} 可将曾被忽略的 VST2 插件重新纳入可用列表。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:869
 #, python-brace-format
@@ -2222,13 +2221,13 @@ msgid ""
 "[Linux VST2 Path:]{.dfn} Clicking the [Edit]{.kbd .menu} button pops up a "
 "dialog to manage the directories that will be searched for Linux VST "
 "plugins. When modified, Ardour will offer to scan those paths for plugins."
-msgstr ""
+msgstr "[Linux VST2 Path:]{.dfn} 单击 [Edit]{.kbd .menu} 管理用于搜索 Linux VST 插件的目录。修改后 Ardour 会提示扫描这些路径。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:873
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:878
 #, python-brace-format
 msgid "[Path:]{.dfn} are the paths chosen above."
-msgstr ""
+msgstr "[Path:]{.dfn} 上述选择的搜索路径。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:874
 #, python-brace-format
@@ -2236,22 +2235,22 @@ msgid ""
 "[Windows VST Path:]{.dfn} Clicking the [Edit]{.kbd .menu} button pops up a "
 "dialog to manage the directories that will be searched for Windows VST "
 "plugins. When modified, Ardour will offer to scan those paths for plugins."
-msgstr ""
+msgstr "[Windows VST Path:]{.dfn} 单击 [Edit]{.kbd .menu} 管理用于搜索 Windows VST 插件的目录。修改后 Ardour 会提示扫描这些路径。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:879
 #, python-brace-format
 msgid "[VST 3]{.dfn}"
-msgstr ""
+msgstr "[VST 3]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:880
 #, python-brace-format
 msgid "[VST 3 Cache:]{.dfn} Same as above, for VST 3"
-msgstr ""
+msgstr "[VST 3 Cache:]{.dfn} 同上，用于 VST3。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:881
 #, python-brace-format
 msgid "[VST 3 Ignorelist:]{.dfn} Same as above, for VST 3"
-msgstr ""
+msgstr "[VST 3 Ignorelist:]{.dfn} 同上，用于 VST3。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:882
 #, python-brace-format
@@ -2259,12 +2258,12 @@ msgid ""
 "[Additional VST3 Path:]{.dfn} The VST 3 specs clearly define where the host "
 "application should look for plugins. Although Ardour provides a way to "
 "search other directories for plugin, it is out of spec and not recommended."
-msgstr ""
+msgstr "[Additional VST3 Path:]{.dfn} VST3 规范已明确规定宿主应搜索的插件目录。虽然 Ardour 支持指定额外搜索路径，但这超出规范且不推荐。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:886
 #, python-brace-format
 msgid "[VST2/VST3]{.dfn}"
-msgstr ""
+msgstr "[VST2/VST3]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:887
 #, python-brace-format
@@ -2272,21 +2271,21 @@ msgid ""
 "[Conceal VST2 Plugin if matching LV3 exists:]{.dfn} When enabled, gives "
 "precedence to the VST3 (more up-to-date) version of a plugin over its VST2 "
 "version, if both exists."
-msgstr ""
+msgstr "[Conceal VST2 Plugin if matching LV3 exists:]{.dfn} 启用后，若某插件同时存在 VST2 和 VST3 版本，则优先显示较新的 VST3 版本。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:891
 msgid "Audio Unit"
-msgstr ""
+msgstr "Audio Unit"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:892
 #, python-brace-format
 msgid "{#preferences-plugins-audio_unit}"
-msgstr ""
+msgstr "{#preferences-plugins-audio_unit}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:894
 #, python-brace-format
 msgid "[Audio Unit]{.dfn}"
-msgstr ""
+msgstr "[Audio Unit]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:895
 #, python-brace-format
@@ -2295,7 +2294,7 @@ msgid ""
 "enabled, new AU plugins are searched, tested and added to the cache index on"
 " application start. When disabled, new plugins will only be available after "
 "triggering a \\'Scan\\' manually."
-msgstr ""
+msgstr "[Enable Audio Unit support (requires restart or re-scan)]{.dfn}：启用后，启动应用时会自动搜索、测试新 AU 插件并加入缓存索引；禁用时需手动触发“Scan”才能识别新插件。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:899
 #, python-brace-format
@@ -2303,28 +2302,28 @@ msgid ""
 "[AU Cache:]{.dfn} Clicking the [Clear]{.kbd .menu} button removes all AU "
 "plugins from the list of plugins available to be inserted into the processor"
 " box. A new AU plugins scan is then required."
-msgstr ""
+msgstr "[AU Cache:]{.dfn} 单击 [Clear]{.kbd .menu} 会清除所有已缓存的 AU 插件，之后需要重新扫描 AU 插件。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:902
 #, python-brace-format
 msgid ""
 "[AU Ignorelist:]{.dfn} Clicking the [Clear]{.kbd .menu} button makes ignored"
 " AU plugins available to be added to the processor box."
-msgstr ""
+msgstr "[AU Ignorelist:]{.dfn} 单击 [Clear]{.kbd .menu} 可将曾被忽略的 AU 插件重新纳入可用列表。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:905
 msgid "Monitoring"
-msgstr ""
+msgstr "监听"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:906
 #, python-brace-format
 msgid "{#preferences-monitoring}"
-msgstr ""
+msgstr "{#preferences-monitoring}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:908
 #, python-brace-format
 msgid "[Monitoring]{.dfn}"
-msgstr ""
+msgstr "[监听]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:909
 #, python-brace-format
@@ -2332,7 +2331,7 @@ msgid ""
 "[Record monitoring handled by:]{.dfn} determines whether Ardour provides "
 "monitoring of incoming audio or whether monitoring is provided by hardware. "
 "See [Monitoring](@@monitoring) for more information."
-msgstr ""
+msgstr "[Record monitoring handled by:]{.dfn} 决定是由 Ardour 提供输入音频监听，还是由外部硬件负责监听。更多信息请参阅[监听](@@monitoring)。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:913
 #, python-brace-format
@@ -2340,14 +2339,14 @@ msgid ""
 "[Auto Input does \\'talkback\\']{.dfn} when enabled, the [Transport \\> Auto"
 " Input]{.kbd .option} option also sets the tracks to monitor its audio input"
 " when transport is not rolling."
-msgstr ""
+msgstr "[Auto Input does \\'talkback\\']{.dfn}：启用后，[Transport \\> Auto Input]{.kbd .option} 也会在走带未运行时让音轨监听其音频输入。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:916
 #, python-brace-format
 msgid ""
 "[Solo]{.dfn} contains settings that affect the use of [solo, "
 "muting](@@muting-and-soloing), and [panning](@@panning)."
-msgstr ""
+msgstr "[Solo]{.dfn} 包含影响[独奏、静音](@@muting-and-soloing)及[声像](@@panning)的设置。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:918
 #, python-brace-format
@@ -2356,7 +2355,7 @@ msgid ""
 " soloed only on the monitor bus, the master fader mix is not affected by the"
 " solo. This option can also be set by enabling pre-fader listen or after-"
 "fader listen in the **Mixer** monitor section."
-msgstr ""
+msgstr "[Solo controls are Listen controls]{.dfn}：启用后，独奏仅作用于监听总线，不影响主推子混音输出。此选项也可通过在**混音器**监听区启用推子前试听或推子后试听来设置。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:923
 #, python-brace-format
@@ -2364,14 +2363,14 @@ msgid ""
 "[Exclusive solo]{.dfn} when enabled will only solo the last track selected "
 "for solo. Previously soloed tracks will be un-soloed. This setting is also "
 "available from the **Mixer** monitor section."
-msgstr ""
+msgstr "[Exclusive solo]{.dfn}：启用后仅独奏最后点击的音轨，先前独奏的音轨会自动取消独奏。此设置也可在**混音器**监听区调整。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:926
 #, python-brace-format
 msgid ""
 "[Show solo muting]{.dfn} when enabled outlines the mute button on tracks and"
 " busses when another track is soloed."
-msgstr ""
+msgstr "[Show solo muting]{.dfn}：启用后，当其他音轨处于独奏状态时，被隐式静音的音轨和总线的静音按钮会高亮描边。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:928
 #, python-brace-format
@@ -2379,7 +2378,7 @@ msgid ""
 "[Soloing overrides muting]{.dfn} when enabled allows a track to be heard "
 "when it is soloed while muted. This setting is also available from the "
 "**Mixer** monitor section."
-msgstr ""
+msgstr "[Soloing overrides muting]{.dfn}：启用后，同时处于独奏和静音状态的音轨仍可被听到。此设置也可在**混音器**监听区调整。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:931
 #, python-brace-format
@@ -2388,7 +2387,7 @@ msgid ""
 "tracks when another track is soloed in place. This setting is also available"
 " from the **Mixer** monitor section. The default is \\\"−inf\\\" for −∞, "
 "meaning the other tracks are totally muted."
-msgstr ""
+msgstr "[Solo-in-place mute cut (dB):]{.dfn} 设置就地独奏模式下其他非独奏音轨的衰减量。此设置也可在**混音器**监听区调整。默认值为“−inf”（−∞），表示其他音轨完全静音。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:935
 #, python-brace-format
@@ -2396,35 +2395,35 @@ msgid ""
 "[Listen Position:]{.dfn} determines what is listened to when the solo "
 "controls are used as listen controls. The options are after-fader or pre-"
 "fader."
-msgstr ""
+msgstr "[Listen Position:]{.dfn} 决定将独奏控件用作试听控件时的取样位置，可选推子后或推子前。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:938
 #, python-brace-format
 msgid ""
 "[PFL signals come from:]{.dfn} determines whether the pre-fader listen "
 "position is before or after the pre-fader processors."
-msgstr ""
+msgstr "[PFL signals come from:]{.dfn} 决定推子前试听（PFL）信号取自推子前处理器之前还是之后。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:940
 #, python-brace-format
 msgid ""
 "[AFL signals come from:]{.dfn} determines whether the after-fader listen "
 "position is before or after the after-fader processors."
-msgstr ""
+msgstr "[AFL signals come from:]{.dfn} 决定推子后试听（AFL）信号取自推子后处理器之前还是之后。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:943
 msgid "Signal Flow"
-msgstr ""
+msgstr "信号流"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:944
 #, python-brace-format
 msgid "{#preferences-signal_flow}"
-msgstr ""
+msgstr "{#preferences-signal_flow}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:946
 #, python-brace-format
 msgid "[Master]{.dfn}"
-msgstr ""
+msgstr "[主总线]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:947
 #, python-brace-format
@@ -2433,7 +2432,7 @@ msgid ""
 "master-bus and a Loudness Analyzer & Normalizer button that calculates the "
 "Loudness (LUFS) of the session (or a range selection), and normalizes the "
 "loudness according to various standards."
-msgstr ""
+msgstr "[Enable master-bus output gain control]{.dfn}：为主总线添加增益级及响度分析与归一化器按钮，用于计算会话（或选区）的响度（LUFS）并按各类标准执行归一化。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:952
 #, python-brace-format
@@ -2443,7 +2442,7 @@ msgid ""
 "accommodates for that and introduces latency predictably and consistently. "
 "Each preset matches a particular level of resampling quality. Restarting "
 "audio engine is required after changing this setting."
-msgstr ""
+msgstr "[I/O Resampler (vari-speed) quality]{.dfn}：播放或录音时的实时重采样会耗费时间并引入延迟。此设置用于统一控制重采样质量预设。更改后需重启音频引擎。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:958
 #, python-brace-format
@@ -2451,40 +2450,40 @@ msgid ""
 "[Default Track / Bus Muting Options]{.dfn} sets the muting options for a "
 "newly created tracks or bus. The mute options for an existing track or bus "
 "are changed by the right-click context menu on a mute button."
-msgstr ""
+msgstr "[Default Track / Bus Muting Options]{.dfn}：为新建音轨或总线设置默认静音选项。已有音轨或总线的静音选项可在静音按钮的右键菜单中修改。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:961
 #, python-brace-format
 msgid ""
 "[Mute affects pre-fader sends]{.dfn} when enabled pre-fader sends will be "
 "muted by default."
-msgstr ""
+msgstr "[Mute affects pre-fader sends]{.dfn}：启用后，静音默认影响推子前发送。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:963
 #, python-brace-format
 msgid ""
 "[Mute affects post-fader sends]{.dfn} when enabled post-fader sends will be "
 "muted by default."
-msgstr ""
+msgstr "[Mute affects post-fader sends]{.dfn}：启用后，静音默认影响推子后发送。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:965
 #, python-brace-format
 msgid ""
 "[Mute affects control outputs]{.dfn} when enabled control outputs are muted "
 "by default."
-msgstr ""
+msgstr "[Mute affects control outputs]{.dfn}：启用后，静音默认影响控制输出。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:967
 #, python-brace-format
 msgid ""
 "[Mute affects main outputs]{.dfn} when enabled main outputs are muted by "
 "default."
-msgstr ""
+msgstr "[Mute affects main outputs]{.dfn}：启用后，静音默认影响主输出。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:969
 #, python-brace-format
 msgid "[Send Routing]{.dfn} affects [aux and external sends](@@aux-sends)."
-msgstr ""
+msgstr "[Send Routing]{.dfn} 影响[辅助与外部发送](@@aux-sends)。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:970
 #, python-brace-format
@@ -2494,12 +2493,12 @@ msgid ""
 "panned independently of the channel panner and fader. Double clicking the "
 "send in the processor box toggles the main panner and fader between the aux "
 "send and the channel."
-msgstr ""
+msgstr "[Link panners of Aux and External Sends with main panner by default]{.dfn}：启用后，发送跟随声道主声像器；禁用时发送可独立于主声像器和主推子调节。双击处理器栏中的发送可在主声像器/推子与发送控制间切换。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:975
 #, python-brace-format
 msgid "[Audio Regions]{.dfn}"
-msgstr ""
+msgstr "[音频区域]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:976
 #, python-brace-format
@@ -2508,12 +2507,12 @@ msgid ""
 "region has fewer channels, this option copies the existing channel\\'s data "
 "for this non-existent one. If left unchecked, the missing channels will stay"
 " silent."
-msgstr ""
+msgstr "[Replicate missing region channels]{.dfn}：若音轨为 N 声道而区域声道数少于 N，启用此项会复制现有声道数据填充缺失声道；取消勾选则缺失声道保持静音。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:980
 #, python-brace-format
 msgid "[Track and Bus Connections]{.dfn}"
-msgstr ""
+msgstr "[音轨与总线连接]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:981
 #, python-brace-format
@@ -2523,7 +2522,7 @@ msgid ""
 "without a [monitor section](@@monitor-section), the master-bus is connected "
 "to the system\\'s playback ports, and if a monitor section exists, the "
 "monitor-bus\\' output are connected."
-msgstr ""
+msgstr "[Auto-connect main output (master or monitor) bus to physical ports]{.dfn}：自动将主输出连接至前 N 个物理端口。未启用[监听区](@@monitor-section)时连接主总线输出至系统播放端口；启用监听区时连接监听总线输出。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:986
 #, python-brace-format
@@ -2531,7 +2530,7 @@ msgid ""
 "[Connect track inputs:]{.dfn} allows to choose when a new track is created "
 "whether its inputs will be automatically connected to the physical inputs of"
 " the system or not (hence the user has to manually connect it)."
-msgstr ""
+msgstr "[Connect track inputs:]{.dfn} 设置新建音轨时是否自动将其输入连接至系统物理输入端口（或留空由用户手动连接）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:990
 #, python-brace-format
@@ -2540,7 +2539,7 @@ msgid ""
 "or bus created, whether its output will automatically be connected to the "
 "master bus, directly to the physical outputs or to nothing (the user has to "
 "manually connect it)."
-msgstr ""
+msgstr "[Connect track and bus outputs:]{.dfn} 设置新建音轨或总线时，其输出自动连接至主总线、直接连至物理输出还是不连接。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:994
 #, python-brace-format
@@ -2549,23 +2548,23 @@ msgid ""
 " choice for the [signal flow](@@trackbus-signal-flow) of a newly created "
 "track or bus. This can be overridden in the [Add Track/Bus/VCA](@@adding-"
 "tracks-busses-and-vcas) dialog"
-msgstr ""
+msgstr "[Use \\'Strict-I/O\\' for new tracks or busses]{.dfn}：决定新建音轨或总线的默认[信号流](@@trackbus-signal-flow)模式，可在[添加音轨/总线/VCA](@@adding-tracks-busses-and-vcas) 对话框中覆盖。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:999
 msgid "Metronome"
-msgstr ""
+msgstr "节拍器"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1000
 #, python-brace-format
 msgid "{#preferences-metronome}"
-msgstr ""
+msgstr "{#preferences-metronome}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1002
 #, python-brace-format
 msgid ""
 "[Metronome]{.dfn} handles the way Ardour\\'s metronome is played when "
 "enabled in the [Transport Bar](@@transport-bar)."
-msgstr ""
+msgstr "[节拍器]{.dfn}控制[走带栏](@@transport-bar)中启用节拍器时的发声方式。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1004
 #, python-brace-format
@@ -2573,7 +2572,7 @@ msgid ""
 "[Emphasis on first beat]{.dfn} plays a different sound when the first beat "
 "is played (e.g. 1/4 in 4/4, 1/3 in 3/4,...). When unchecked, all the beats "
 "are indistinguishable."
-msgstr ""
+msgstr "[Emphasis on first beat]{.dfn}：每小节第一拍使用不同的重音音效（如 4/4 的第 1 拍、3/4 的第 1 拍）。取消勾选时所有拍声相同。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1007
 #, python-brace-format
@@ -2581,53 +2580,53 @@ msgid ""
 "[Use built-in default sounds]{.dfn} when checked, uses Ardour\\'s own sounds"
 " for the metronome click. Unchecking this allows to set some custom sounds "
 "below."
-msgstr ""
+msgstr "[Use built-in default sounds]{.dfn}：勾选后使用 Ardour 内置的节拍器音效；取消勾选可在下方指定自定义音频文件。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1010
 #, python-brace-format
 msgid ""
 "[Audio file:]{.dfn} selects an audio file for the beats, in any "
 "[format](@@supported-file-formats) Ardour supports."
-msgstr ""
+msgstr "[Audio file:]{.dfn} 选择用于常规拍的音频文件（支持 Ardour 兼容的任意[格式](@@supported-file-formats)）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1012
 #, python-brace-format
 msgid ""
 "[Emphasis audio file:]{.dfn} in conjunction with [Emphasis on first "
 "beat]{.kbd .option}, selects an audio file for the first beats of each bar."
-msgstr ""
+msgstr "[Emphasis audio file:]{.dfn} 配合 [Emphasis on first beat]{.kbd .option} 使用，选择用于每小节第一拍的重音音频文件。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1015
 #, python-brace-format
 msgid ""
 "[Gain level:]{.dfn} allows the metronome\\'s click sounds to be boosted or "
 "attenuated."
-msgstr ""
+msgstr "[Gain level:]{.dfn} 提升或衰减节拍器声音电平。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1017
 #, python-brace-format
 msgid "[Options]{.dfn}"
-msgstr ""
+msgstr "[选项]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1018
 #, python-brace-format
 msgid ""
 "[Enable Metronome only while recording]{.dfn}: when enabled, the metronome "
 "will remain silent unless Ardour is recording."
-msgstr ""
+msgstr "[Enable Metronome only while recording]{.dfn}：启用后，节拍器仅在录音期间发声。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1021
 msgid "Control Surfaces"
-msgstr ""
+msgstr "控制界面"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1022
 #, python-brace-format
 msgid "{#preferences-control_surfaces}"
-msgstr ""
+msgstr "{#preferences-control_surfaces}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1024
 msgid "This tab contains settings for [control surfaces](@@control-surfaces)."
-msgstr ""
+msgstr "此选项卡包含[控制界面](@@control-surfaces)相关设置。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1026
 #, python-brace-format
@@ -2637,21 +2636,21 @@ msgid ""
 "to its name should be ticked. Editing the settings related to this protocol "
 "can be done by double-clicking its name or clicking the [Show protocol "
 "settings]{.kbd .menu} (only for Generic MIDI and Open Sound Control)."
-msgstr ""
+msgstr "此处列出 Ardour 支持的所有控制界面协议。勾选协议名称旁的 [Enable]{.kbd .option} 复选框即可启用。双击协议名称或单击 [Show protocol settings]{.kbd .menu} 可编辑协议设置（仅适用于 Generic MIDI 和 Open Sound Control）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1033
 msgid "Metering"
-msgstr ""
+msgstr "电平表"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1034
 #, python-brace-format
 msgid "{#preferences-metering}"
-msgstr ""
+msgstr "{#preferences-metering}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1036
 #, python-brace-format
 msgid "[Metering]{.dfn}"
-msgstr ""
+msgstr "[电平表]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1037
 #, python-brace-format
@@ -2661,7 +2660,7 @@ msgid ""
 "instantaneous value (unless an even higher peak occurs). The longer this "
 "time is, the easier it is to spot peaks, at the expense of instantaneous "
 "accuracy."
-msgstr ""
+msgstr "[Peak hold time:]{.dfn} 设置电平表在回落显示当前瞬时值之前保持最高峰值的时长（除非出现更高峰值）。时间越长越容易观察峰值，但瞬时响应越慢。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1042
 #, python-brace-format
@@ -2669,7 +2668,7 @@ msgid ""
 "[DPM fall-off:]{.dfn} describes how fast the Digital Peak Meters can go from"
 " a high value to a lower one. Faster values are more accurate but less "
 "readable."
-msgstr ""
+msgstr "[DPM fall-off:]{.dfn} 设置数字峰值电平表（DPM）从高电平回落至低电平的速度。速度越快越准确，但读数变化也越剧烈。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1045
 #, python-brace-format
@@ -2679,14 +2678,14 @@ msgid ""
 "which represents the analog signal level. This value is used to configure "
 "meter-marks and color knee-points, or set the reference levels for various "
 "meter-types."
-msgstr ""
+msgstr "[Meter line-up level; 0 dBu:]{.dfn} 选择数字满刻度电平（dBFS）与模拟信号电平（dBu）之间的换算标准，用于配置电平表刻度、颜色拐点及各类电平表的参考电平。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1050
 #, python-brace-format
 msgid ""
 "[IEC1/DIN Meter line-up level; 0 dBu:]{.dfn} sets the reference level for "
 "the IEC1/DIN Meter"
-msgstr ""
+msgstr "[IEC1/DIN Meter line-up level; 0 dBu:]{.dfn} 设置 IEC1/DIN 电平表的参考电平。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1052
 #, python-brace-format
@@ -2694,14 +2693,14 @@ msgid ""
 "[VU Meter standard:]{.dfn} selects which standard to use for the zero value "
 "of the vu-meters, i.e. the analog dBu value that will show as 0 on the VU-"
 "meter."
-msgstr ""
+msgstr "[VU Meter standard:]{.dfn} 选择 VU 表的零点标准，即在 VU 表上显示为 0 的模拟 dBu 电平值。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1055
 #, python-brace-format
 msgid ""
 "[Peak indicator threshold \\[dBFS\\]:]{.dfn} at that value and over, the "
 "signal will make the peak meter to turn red, indicating a level too high."
-msgstr ""
+msgstr "[Peak indicator threshold \\[dBFS\\]:]{.dfn} 信号达到或超过此值时峰值指示器会变为红色，提示电平过高。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1058
 #, python-brace-format
@@ -2709,7 +2708,7 @@ msgid ""
 "[Default Meter Types]{.dfn} sets the default meters when creating a session "
 "or track. These meters can be changed afterwards by [right]{.kbd "
 ".mouse}-clicking a meter."
-msgstr ""
+msgstr "[Default Meter Types]{.dfn} 设置创建新会话或新音轨时的默认电平表类型。此后仍可通过[right]{.kbd .mouse}击电平表进行更改。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1061
 #, python-brace-format
@@ -2717,7 +2716,7 @@ msgid ""
 "[Default Meter Type for Master Bus:]{.dfn} defines which kind of "
 "[meter](@@metering-in-ardour) will be used when creating a new session (does"
 " not apply to the current session)."
-msgstr ""
+msgstr "[Default Meter Type for Master Bus:]{.dfn} 定义创建新会话时主总线使用的[电平表](@@metering-in-ardour)类型（不影响当前会话）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1064
 #, python-brace-format
@@ -2725,17 +2724,17 @@ msgid ""
 "[Default Meter Type for busses:]{.dfn} defines which kind of meter will be "
 "used when creating a new bus (applies to the bus created after changing the "
 "value)."
-msgstr ""
+msgstr "[Default Meter Type for busses:]{.dfn} 定义创建新总线时使用的电平表类型（对修改后新建的总线生效）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1067
 #, python-brace-format
 msgid "[Default Meter Type for tracks:]{.dfn} same as above, for tracks."
-msgstr ""
+msgstr "[Default Meter Type for tracks:]{.dfn} 同上，用于新建音轨。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1068
 #, python-brace-format
 msgid "[Region Analysis]{.dfn}"
-msgstr ""
+msgstr "[区域分析]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1069
 #, python-brace-format
@@ -2743,21 +2742,21 @@ msgid ""
 "[Enable automatic analysis of audio]{.dfn} generates the transient values "
 "(used in e.g. the [Rhythm Ferret](@@rhythm-ferret)) automatically. When "
 "unchecked, the transient values will be generated on demand."
-msgstr ""
+msgstr "[Enable automatic analysis of audio]{.dfn}：自动生成瞬态值（例如供 [Rhythm Ferret](@@rhythm-ferret) 使用）。取消勾选时仅在需要时按需生成。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1074
 msgid "Performance"
-msgstr ""
+msgstr "性能"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1075
 #, python-brace-format
 msgid "{#preferences-performance}"
-msgstr ""
+msgstr "{#preferences-performance}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1077
 #, python-brace-format
 msgid "[DSP CPU Utilization]{.dfn}"
-msgstr ""
+msgstr "[DSP CPU 利用率]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1078
 #, python-brace-format
@@ -2765,7 +2764,7 @@ msgid ""
 "[Signal processing uses:]{.dfn} sets an upper limit on how many CPU cores or"
 " processors can be used to signal processing. By default Ardour uses all but"
 " one (leaving one core for the GUI, and other tasks)."
-msgstr ""
+msgstr "[Signal processing uses:]{.dfn} 设置用于信号处理的 CPU 核心或处理器数量上限。默认情况下 Ardour 使用除一个核心外的全部核心（预留一个核心给 GUI 及其他任务）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1082
 #, python-brace-format
@@ -2776,7 +2775,7 @@ msgid ""
 "active state. This setting counters this behaviour by setting a maximum "
 "response time while low latency operation is desired. [0]{.kbd .menu} is the"
 " fastest response time."
-msgstr ""
+msgstr "[Power Management, CPU DMA latency: ]{.dfn} 现代处理器即使空闲数微秒也会积极进入省电状态，唤醒耗时会影响实时性能。此设置通过指定最大响应时间来抑制休眠，[0]{.kbd .menu} 表示最快响应时间。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1088
 #, python-brace-format
@@ -2785,14 +2784,14 @@ msgid ""
 " cause issues with CPU consumption when using some plugins in some "
 "circumstances. Ardour provides two methods of handling the issue. Trying "
 "different combinations of these settings may minimize CPU consumption."
-msgstr ""
+msgstr "[CPU/FPU Denormals]{.dfn}（非规格化数）是一类极小数值，在某些插件与场景下会导致 CPU 占用飙升。Ardour 提供两种处理方式，尝试不同组合可降低 CPU 占用。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1093
 #, python-brace-format
 msgid ""
 "[Use DC bias to protect against denormals]{.dfn} adds a small constant value"
 " to numbers to move the numbers away from zero."
-msgstr ""
+msgstr "[Use DC bias to protect against denormals]{.dfn}：向数值中加入极小的直流偏置，使其远离零。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1095
 #, python-brace-format
@@ -2800,7 +2799,7 @@ msgid ""
 "[Processor handling:]{.dfn}, if the computer\\'s hardware supports it, "
 "offers two methods that can be used individually or combined. Flush to zero "
 "and denormals are zero."
-msgstr ""
+msgstr "[Processor handling:]{.dfn} 若硬件支持，提供两种可单独或组合使用的方法：Flush to zero 和 Denormals are zero。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1098
 #, python-brace-format
@@ -2808,7 +2807,7 @@ msgid ""
 "[Disk I/O Buffering]{.dfn} settings determine how many seconds of audio off "
 "of disk will be buffered in memory. Longer settings reduce the risk of "
 "buffer under-runs but consume more memory."
-msgstr ""
+msgstr "[Disk I/O Buffering]{.dfn} 设置决定从磁盘预读并缓冲在内存中的音频秒数。缓冲越长越不易欠载，但内存占用越高。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1101
 #, python-brace-format
@@ -2816,26 +2815,26 @@ msgid ""
 "[Preset:]{.dfn} will automatically choose the values for the playback and "
 "recording buffer based on the chosen size of the session. The **Custom** "
 "option allows to manually select the buffers with the two sliders below."
-msgstr ""
+msgstr "[Preset:]{.dfn} 根据选定的会话规模预设自动设置播放与录音缓冲区大小。**Custom** 选项允许使用下方两个滑块手动调整。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1105
 #, python-brace-format
 msgid ""
 "[Playback (seconds of buffering):]{.dfn} sets how many seconds of audio "
 "Ardour will buffer during playback."
-msgstr ""
+msgstr "[Playback (seconds of buffering):]{.dfn} 设置播放期间 Ardour 缓冲的音频秒数。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1107
 #, python-brace-format
 msgid ""
 "[Recording (seconds of buffering):]{.dfn} sets how many seconds of audio "
 "Ardour will buffer during recording."
-msgstr ""
+msgstr "[Recording (seconds of buffering):]{.dfn} 设置录音期间 Ardour 缓冲的音频秒数。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1109
 #, python-brace-format
 msgid "[Memory Usage]{.dfn}"
-msgstr ""
+msgstr "[内存使用]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1110
 #, python-brace-format
@@ -2844,12 +2843,12 @@ msgid ""
 "that can be used to store the images representing the waveforms in the "
 "editor. Past this amount, the images will be regenerated when needed, which "
 "can significantly decrease the system\\'s performance."
-msgstr ""
+msgstr "[Waveform image cache (megabytes):]{.dfn} 设置用于缓存编辑器波形图像的最大内存（MB）。超出后需要时将重新生成波形图像，这可能会显著降低系统性能。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1114
 #, python-brace-format
 msgid "[Automation]{.dfn}"
-msgstr ""
+msgstr "[自动化]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1115
 msgid ""
@@ -2858,19 +2857,19 @@ msgid ""
 "that is less likely to be noticed, although the more is removed, the more "
 "likely the loss will be noticed. The advantage to thinning is reduced CPU "
 "usage."
-msgstr ""
+msgstr "**Thinning factor**（精简系数）范围为 0 至 1000，数值越大保留的自动化变更点越少。精简类似于有损音频压缩：去除不太容易察觉的数据以降低 CPU 占用，但去除过多可能会变得明显。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1120
 msgid ""
 "**Automation sampling interval** ranges from 1 to 1000 ms. Determines how "
 "frequently the automation input is sampled. The shorter the interval the "
 "higher the accuracy but also the higher the CPU requirements."
-msgstr ""
+msgstr "**Automation sampling interval**（自动化采样间隔）范围为 1 至 1000 ms，决定自动化输入的采样频率。间隔越短精度越高，但 CPU 开销也越大。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1124
 #, python-brace-format
 msgid "[Automatables]{.dfn}"
-msgstr ""
+msgstr "[可自动化参数]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1125
 #, python-brace-format
@@ -2880,21 +2879,21 @@ msgid ""
 "automated by Ardour, checking this will limit the number of parameters that "
 "are listed as automatable, hence making the lists shorter and the GUI more "
 "responsive."
-msgstr ""
+msgstr "[Limit automatable parameters per plugin]{.dfn}：某些插件（如合成器）参数极多且均可自动化。勾选此项可限制列出的可自动化参数数量，使列表更精简、GUI 响应更流畅。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1131
 msgid "Video"
-msgstr ""
+msgstr "视频"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1132
 #, python-brace-format
 msgid "{#preferences-video}"
-msgstr ""
+msgstr "{#preferences-video}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1134
 #, python-brace-format
 msgid "[Video Server]{.dfn}"
-msgstr ""
+msgstr "[视频服务器]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1135
 #, python-brace-format
@@ -2903,7 +2902,7 @@ msgid ""
 "this video is accessed via Xjadeo from a source file through a Video Server."
 " This options shows the server\\'s startup dialog (useful for debugging a "
 "malfunctioning video)."
-msgstr ""
+msgstr "[Show Video Server Startup Dialog]{.dfn}：在 Ardour 中使用视频时，视频经由视频服务器提供给 Xjadeo。此选项会显示视频服务器的启动对话框（有助于排查视频故障）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1139
 #, python-brace-format
@@ -2914,26 +2913,26 @@ msgid ""
 " options below are provided to access a distant file (i.e. on another "
 "machine). The default options for the two following fields "
 "(\\\"http://localhost:1554\\\" and \\\"/\\\") are suitable for local files."
-msgstr ""
+msgstr "[Advanced Setup (remote video server)]{.dfn}：当配置比打开本地视频文件更复杂时使用。下方选项允许资深用户访问远程机器上的视频文件。两个字段的默认值（“http://localhost:1554”和“/”）适用于本地文件。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1146
 #, python-brace-format
 msgid ""
 "[Video Server URL:]{.dfn} Base URL of the video server delivering the video "
 "through the network (`http://IP-or-address:port`)."
-msgstr ""
+msgstr "[Video Server URL:]{.dfn} 通过网络传输视频的视频服务器基础 URL（`http://IP-or-address:port`）。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1148
 #, python-brace-format
 msgid ""
 "[Video folder]{.dfn} is the server\\'s local path to the document-root, i.e."
 " the files that can be delivered by the server."
-msgstr ""
+msgstr "[Video folder]{.dfn}：服务器本地用于存放可提供视频文件的文档根目录路径。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1150
 #, python-brace-format
 msgid "[Video Monitor]{.dfn}"
-msgstr ""
+msgstr "[视频监视器]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1151
 #, python-brace-format
@@ -2942,21 +2941,21 @@ msgid ""
 "Ardour bundles offer xjadeo bundled, so it should run flawlessly. Though, "
 "for custom builds or if a newer version of xjadeo is available, one can "
 "specify a path to the wanted version of xjadeo."
-msgstr ""
+msgstr "[Custom Path to Video Monitor (xjadeo) - leave empty for default:]{.dfn} Ardour 安装包默认内置了 xjadeo。对于自定义构建或希望使用新版 xjadeo 的情况，可在此指定所需版本的路径。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1157
 msgid "Triggering"
-msgstr ""
+msgstr "触发"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1158
 #, python-brace-format
 msgid "{#preferences-triggering}"
-msgstr ""
+msgstr "{#preferences-triggering}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1160
 #, python-brace-format
 msgid "[Triggering]{.dfn}"
-msgstr ""
+msgstr "[触发]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1161
 #, python-brace-format
@@ -2964,23 +2963,23 @@ msgid ""
 "[Default trigger input]{.dfn}: this is where you choose a MIDI device that "
 "will send notes to trigger boxes in the Cue window. This is typically a grid"
 " controller like monome, Novation Launchpad, Ableton Push etc."
-msgstr ""
+msgstr "[Default trigger input]{.dfn}：选择用于发送音符以触发乐段窗口中单元格的 MIDI 设备。通常是 monome、Novation Launchpad、Ableton Push 等网格控制器。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1165
 #, python-brace-format
 msgid "[Clip Library]{.dfn}"
-msgstr ""
+msgstr "[剪辑库]{.dfn}"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1166
 #, python-brace-format
 msgid ""
 "[User writable Clip Library]{.dfn}: this is a folder where your custom "
 "reusable clips will be saved to."
-msgstr ""
+msgstr "[User writable Clip Library]{.dfn}：指定保存自定义可复用剪辑的文件夹。"
 
 #: ../../../docs/source/preferences-and-session-properties/preferences-dialog.md:1168
 #, python-brace-format
 msgid ""
 "[Reset Clip Library Dir]{.dfn}: this will reset the location of your custom "
 "reusable clips to a default location."
-msgstr ""
+msgstr "[Reset Clip Library Dir]{.dfn}：将自定义可复用剪辑的目录重置为默认位置。"

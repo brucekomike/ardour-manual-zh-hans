@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:1
 msgid "Playlist Operations"
-msgstr ""
+msgstr "播放列表操作"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:2
 #, python-brace-format
@@ -31,96 +31,97 @@ msgid ""
 "a button labelled [p]{.kbd .menu} (for \\\"Playlist\\\"). A click on this "
 "button displays the following menu:"
 msgstr ""
+"在[音轨头](@@audio-track-controls)（编辑器窗口左侧面板）中有一个标有 [p]{.kbd .menu} 的按钮（代表“Playlist”）。单击该按钮会显示以下菜单："
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:6
 msgid "*(Local Playlists)*"
-msgstr ""
+msgstr "*(Local Playlists)*"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid ""
 "Shows all of the playlists associated with this track, and indicates the "
 "currently selected playlist"
-msgstr ""
+msgstr "显示与该音轨关联的所有播放列表，并标出当前选中的播放列表"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid "Select..."
-msgstr ""
+msgstr "Select..."
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid ""
 "Allows switching playlists, either for this track or multiple ones (more "
 "about that later)"
-msgstr ""
+msgstr "允许为当前音轨或多条音轨切换播放列表（详见下文）"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid "Rename..."
-msgstr ""
+msgstr "Rename..."
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid "Displays a dialog to rename the current playlist"
-msgstr ""
+msgstr "显示对话框以重命名当前播放列表"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid "New Playlist..."
-msgstr ""
+msgstr "New Playlist..."
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid ""
 "Creates a new empty playlist, and the track switches to the new playlist"
-msgstr ""
+msgstr "创建一个新的空播放列表，并将音轨切换到该播放列表"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid "Copy Playlist..."
-msgstr ""
+msgstr "Copy Playlist..."
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid ""
 "Creates a new playlist that is an independent copy of the current playlist; "
 "the track switches to the new playlist"
-msgstr ""
+msgstr "创建当前播放列表的独立副本，并将音轨切换到该播放列表"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid "Clear Current"
-msgstr ""
+msgstr "Clear Current"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid "Removes all regions from the current playlist"
-msgstr ""
+msgstr "移除当前播放列表中的所有区域"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid "Advanced"
-msgstr ""
+msgstr "Advanced"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid "Copy from ..."
-msgstr ""
+msgstr "Copy from ..."
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid ""
 "Creates a new playlist that is an independent copy of a playlist from this "
 "track or another one; the track switches to the new playlist"
-msgstr ""
+msgstr "从当前音轨或其他音轨的播放列表创建一个独立副本，并将音轨切换到该播放列表"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid "Share with ..."
-msgstr ""
+msgstr "Share with ..."
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid ""
 "Uses a playlist from this track or another one; any edit to this playlist "
 "will be reflected on the other track(s) that use this playlist"
-msgstr ""
+msgstr "使用当前音轨或其他音轨的播放列表；对该播放列表的任何编辑都会同步反映到使用它的其他音轨上"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid "Steal from ..."
-msgstr ""
+msgstr "Steal from ..."
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:8
 msgid ""
 "Uses a playlist from this track or another one and removes it from the local"
 " playlists in the \\\"robbed\\\" track. Otherwise, behaves like \\\"Share "
 "with ...\\\""
-msgstr ""
+msgstr "使用当前音轨或其他音轨的播放列表，并将其从被“夺取”音轨的本地播放列表中移除。其余行为与“Share with ...”相同"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:19
 msgid ""
@@ -130,10 +131,11 @@ msgid ""
 "playlist won\\'t be in the *(Local Playlists)* list from the robbed track "
 "anymore, but will now appear in the current track\\'s local playlists."
 msgstr ""
+"*夺取（Stealing）*播放列表并不会将该播放列表从原音轨中移除。该播放列表现在归属当前音轨，原音轨则以与新所有者共享播放列表的方式继续使用它。因此，该播放列表不再出现在原音轨的 *(Local Playlists)* 列表中，而是出现在当前音轨的本地播放列表中。"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:26
 msgid "Sharing vs copying Playlists"
-msgstr ""
+msgstr "共享播放列表与复制播放列表"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:28
 #, python-brace-format
@@ -144,6 +146,7 @@ msgid ""
 "obvious consequence of sharing. One application of this attribute is "
 "parallel processing, described in [Playlist Use Cases](@@playlist-usecases)."
 msgstr ""
+"完全可以在音轨之间[共享播放列表]{.dfn}。共享时唯一需要稍加注意的是：在一条音轨上对播放列表所做的编辑会神奇地出现在另一条音轨上。这是共享的必然结果。这一特性的应用之一是并行处理，详见[播放列表用例](@@playlist-usecases)。"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:35
 #, python-brace-format
@@ -153,10 +156,11 @@ msgid ""
 " copied and not shared. This generates an [independent copy]{.dfn} of it for"
 " that track, which can then be edited without affecting the original."
 msgstr ""
+"如果希望避免这种联动行为，同时又想在两条音轨上使用相同（或基本相同）的播放列表，就必须复制而非共享目标播放列表。这会为该音轨生成一个[独立副本]{.dfn}，之后编辑它不会影响原播放列表。"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:41
 msgid "Select menu"
-msgstr ""
+msgstr "Select 菜单"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:43
 #, python-brace-format
@@ -165,36 +169,37 @@ msgid ""
 "menu.](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/playlist_select.png){alt=\"The"
 " Select playlist menu\"}"
 msgstr ""
+"![Select 播放列表菜单](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/playlist_select.png){alt=\"The Select playlist menu\"}"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:43
 msgid "The Select playlistmenu."
-msgstr ""
+msgstr "Select 播放列表菜单。"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:46
 #, python-brace-format
 msgid "In its most basic use, the [Select ...]{.kbd .menu} menu allows:"
-msgstr ""
+msgstr "在最基本的用法中，[Select ...]{.kbd .menu} 菜单允许："
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:48
 msgid ""
 "to switch from one playlist to another (with the added benefit, compared to "
 "switching directly from the *Local Playlists* list, to see the creation date"
 " and time),"
-msgstr ""
+msgstr "从一个播放列表切换到另一个播放列表（相比直接从 *Local Playlists* 列表切换，它还能显示创建日期和时间），"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:51
 #, python-brace-format
 msgid ""
 "to create a new, empty playlist, with the [New Playlist(s)]{.kbd .menu} "
 "button,"
-msgstr ""
+msgstr "使用 [New Playlist(s)]{.kbd .menu} 按钮创建一个新的空播放列表，"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:53
 #, python-brace-format
 msgid ""
 "or to create an independent copy of the current one, with the [Copy "
 "Playlist(s)]{.kbd .menu} button."
-msgstr ""
+msgstr "或者使用 [Copy Playlist(s)]{.kbd .menu} 按钮创建当前播放列表的独立副本。"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:56
 #, python-brace-format
@@ -203,6 +208,7 @@ msgid ""
 "it is the same as using the [New Playlist ...]{.kbd .menu} and [Copy "
 "Playlist ...]{.kbd .menu} from the Playlist menu."
 msgstr ""
+"在下方选择器中选择 [Only this track/group]{.kbd .option} 时，其效果与播放列表菜单中的 [New Playlist ...]{.kbd .menu} 和 [Copy Playlist ...]{.kbd .menu} 相同。"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:60
 #, python-brace-format
@@ -212,9 +218,10 @@ msgid ""
 "tracks]{.kbd .option} or [ALL tracks]{.kbd .option}. This can be useful in a"
 " recording situation with many microphones and multiple takes to deal with."
 msgstr ""
+"但该选择器还允许对 [Rec-armed tracks]{.kbd .option}（已预备录音的音轨）或 [ALL tracks]{.kbd .option}（所有音轨）应用这些操作（切换播放列表、创建新空播放列表或创建独立副本）。这在使用多支麦克风且需要录制多条录音条的场景下非常有用。"
 
 #: ../../../docs/source/working-with-playlists/playlist-operations.md:66
 msgid ""
 "These playlist operations, on multiple tracks, are also available directly "
 "on the secondary toolbar in [Recorder](@@recorder) mode."
-msgstr ""
+msgstr "在[录音器](@@recorder)模式下，辅助工具栏上也直接提供了针对多条音轨的这些播放列表操作。"

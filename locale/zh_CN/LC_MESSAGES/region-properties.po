@@ -22,11 +22,11 @@ msgstr ""
 
 #: ../../../docs/source/region-properties.md:1
 msgid "Region Properties"
-msgstr ""
+msgstr "区域属性"
 
 #: ../../../docs/source/region-properties.md:2
 msgid "Region properties"
-msgstr ""
+msgstr "区域属性"
 
 #: ../../../docs/source/region-properties.md:4
 msgid ""
@@ -34,10 +34,11 @@ msgid ""
 "window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/region-"
 "properties.png)"
 msgstr ""
+"![Region Properties 窗口](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/region-properties.png)"
 
 #: ../../../docs/source/region-properties.md:4
 msgid "The Region Properties window"
-msgstr ""
+msgstr "Region Properties 窗口"
 
 #: ../../../docs/source/region-properties.md:6
 #, python-brace-format
@@ -47,42 +48,43 @@ msgid ""
 "[Region \\> Properties...]{.kbd .menu} menu, or by [right]{.kbd .mouse} "
 "clicking the region, [*Name_of_the_Region* \\> Properties...]{.kbd .menu}."
 msgstr ""
+"[区域属性]{.dfn}窗口显示所选区域的信息，并允许微调其时序。可通过菜单 [Region \\> Properties...]{.kbd .menu} 或[右键]{.kbd .mouse}单击区域后选择 [*Name_of_the_Region* \\> Properties...]{.kbd .menu} 打开。"
 
 #: ../../../docs/source/region-properties.md:12
 msgid "This window also allows to manually set the different values."
-msgstr ""
+msgstr "此窗口还允许手动设置各项数值。"
 
 #: ../../../docs/source/region-properties.md:14
 msgid "Field"
-msgstr ""
+msgstr "字段"
 
 #: ../../../docs/source/region-properties.md:14
 msgid "Meaning"
-msgstr ""
+msgstr "含义"
 
 #: ../../../docs/source/region-properties.md:14
 msgid "Editable"
-msgstr ""
+msgstr "可编辑"
 
 #: ../../../docs/source/region-properties.md:14
 msgid "Name:"
-msgstr ""
+msgstr "Name:"
 
 #: ../../../docs/source/region-properties.md:14
 msgid "The [name of the region](@@region-naming) in the editor"
-msgstr ""
+msgstr "编辑器中的[区域名称](@@region-naming)"
 
 #: ../../../docs/source/region-properties.md:16
 #: ../../../docs/source/region-properties.md:17
 #: ../../../docs/source/region-properties.md:22
 #: ../../../docs/source/region-properties.md:25
 msgid "X"
-msgstr ""
+msgstr "X"
 
 #: ../../../docs/source/region-properties.md:16
 #, python-brace-format
 msgid "[Audition]{.kbd .menu}"
-msgstr ""
+msgstr "[Audition]{.kbd .menu}"
 
 #: ../../../docs/source/region-properties.md:16
 msgid ""
@@ -91,34 +93,35 @@ msgid ""
 "default MIDI synth, set in the [Preferences](@@preferences#preferences-"
 "midi), is used to audition the region."
 msgstr ""
+"此按钮用于试听且仅试听该区域的干声（不带任何效果，忽略音轨上的处理器）。对于 MIDI 区域，会使用在[首选项](@@preferences#preferences-midi)中设置的默认 MIDI 合成器进行试听。"
 
 #: ../../../docs/source/region-properties.md:17
 msgid "Position:"
-msgstr ""
+msgstr "Position:"
 
 #: ../../../docs/source/region-properties.md:17
 msgid "Position in time of the left-hand side of the region"
-msgstr ""
+msgstr "区域左侧在时间线上的位置"
 
 #: ../../../docs/source/region-properties.md:17
 msgid "End:"
-msgstr ""
+msgstr "End:"
 
 #: ../../../docs/source/region-properties.md:17
 msgid "Position in time of the right-hand side of the region"
-msgstr ""
+msgstr "区域右侧在时间线上的位置"
 
 #: ../../../docs/source/region-properties.md:17
 msgid "Length:"
-msgstr ""
+msgstr "Length:"
 
 #: ../../../docs/source/region-properties.md:17
 msgid "Duration of the region (=End−Position)"
-msgstr ""
+msgstr "区域的时长（=End−Position）"
 
 #: ../../../docs/source/region-properties.md:17
 msgid "Sync point (relative to region):"
-msgstr ""
+msgstr "Sync point (relative to region):"
 
 #: ../../../docs/source/region-properties.md:17
 msgid ""
@@ -127,77 +130,78 @@ msgid ""
 "beginning of the region (=Position), so will show as \\\"0\\\" in time and "
 "`001"
 msgstr ""
+"[同步点](@@grid-controls)相对于区域起点的时间位置。未手动设置同步点时，同步点即为区域起点（=Position），因此时间显示为“0”，小节显示为 `001"
 
 #: ../../../docs/source/region-properties.md:21
 msgid "01"
-msgstr ""
+msgstr "01"
 
 #: ../../../docs/source/region-properties.md:21
 msgid "Sync point (absolute):"
-msgstr ""
+msgstr "Sync point (absolute):"
 
 #: ../../../docs/source/region-properties.md:21
 msgid ""
 "Position in time of the [Sync Point](@@grid-controls), relative to the "
 "beginning of the session. No manual sync point means the sync point is the "
 "beginning of the region, and will be equal to the Position."
-msgstr ""
+msgstr "[同步点](@@grid-controls)相对于会话起点的时间位置。未手动设置同步点时，同步点即为区域起点，等于 Position。"
 
 #: ../../../docs/source/region-properties.md:22
 msgid "File start:"
-msgstr ""
+msgstr "File start:"
 
 #: ../../../docs/source/region-properties.md:22
 msgid ""
 "Position in time of the beginning of the region relative to the source file "
 "start. If the region has not been trimmed on the left, then the regions "
 "start is the file start and this value is 0."
-msgstr ""
+msgstr "区域起点相对于源文件开头的时间位置。如果区域左侧未经裁剪，则区域起点即源文件开头，该值为 0。"
 
 #: ../../../docs/source/region-properties.md:22
 msgid "Source:"
-msgstr ""
+msgstr "Source:"
 
 #: ../../../docs/source/region-properties.md:22
 msgid ""
 "Name of the source audio/MIDI file the region is extracted from. A region "
 "can be a part of or a whole audio/MIDI file, and multiple regions can be "
 "based on the same source file."
-msgstr ""
+msgstr "区域提取自的源音频/MIDI 文件名称。区域可以是音频/MIDI 文件的一部分或全部，多个区域也可以基于同一个源文件。"
 
 #: ../../../docs/source/region-properties.md:22
 msgid "Region gain:"
-msgstr ""
+msgstr "Region gain:"
 
 #: ../../../docs/source/region-properties.md:22
 msgid ""
 "*(Audio files only)* Manual gain, in dB, applied constantly to the whole "
 "region, regardless of the global track\\'s gain, automation, etc..."
-msgstr ""
+msgstr "*（仅限音频文件）* 手动施加到整个区域的恒定增益（单位 dB），独立于音轨全局增益、自动化等。"
 
 #: ../../../docs/source/region-properties.md:25
 msgid "Peak amplitude:"
-msgstr ""
+msgstr "Peak amplitude:"
 
 #: ../../../docs/source/region-properties.md:25
 msgid ""
 "*(Audio files only)* Maximum level the signal reaches inside the region. "
 "Expressed in dBFS (Full Scale), where 0 is the numeric maximum a signal can "
 "reach."
-msgstr ""
+msgstr "*（仅限音频文件）* 信号在区域内达到的最大电平。以 dBFS 表示，其中 0 是数字信号可达到的最大值。"
 
 #: ../../../docs/source/region-properties.md:28
 msgid ""
 "All the fields marked as \\\"editable\\\" in the table above allow the user "
 "to manually enter a value in the field, to manually set this value."
-msgstr ""
+msgstr "上表中所有标为“可编辑”的字段均允许用户手动输入数值进行设置。"
 
 #: ../../../docs/source/region-properties.md:31
 #, python-brace-format
 msgid ""
 "[Right]{.kbd .mouse}-clicking on a field allow to switch between the "
 "different [clock modes](@@editing-clocks)."
-msgstr ""
+msgstr "在字段上[右键]{.kbd .mouse}单击可在不同的[时钟模式](@@editing-clocks)之间切换。"
 
 #: ../../../docs/source/region-properties.md:34
 msgid ""
@@ -206,3 +210,4 @@ msgid ""
 "be used to e.g. trim a region to the playhead or place a sync point exactly "
 "on a beat."
 msgstr ""
+"弹出的右键菜单还允许从播放头位置设置相关字段（Position、End 以及两个 Sync point），例如用于将区域裁剪至播放头，或将同步点精确放到某一拍上。"

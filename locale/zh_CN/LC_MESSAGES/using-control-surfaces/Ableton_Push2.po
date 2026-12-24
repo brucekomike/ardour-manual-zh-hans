@@ -22,17 +22,19 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:1
 msgid "Using the Ableton Push 2"
-msgstr ""
+msgstr "使用 Ableton Push 2"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:2
 msgid ""
 "![The Ableton Push 2 "
 "surface](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/push2-main.jpg)"
 msgstr ""
+"![Ableton Push 2 控制面](https://raw.githubusercontent.com/Ardour/manual/refs/h"
+"eads/master/source/images/push2-main.jpg)"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:2
 msgid "The Ableton Push 2 surface"
-msgstr ""
+msgstr "Ableton Push 2 控制面"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:4
 msgid ""
@@ -44,24 +46,27 @@ msgid ""
 "and editing and musical performance, without the clip/scene oriented "
 "approach in Live. This may change in future versions of Ardour."
 msgstr ""
+"自 5.4 版本起，Ardour 对 Ableton Push 2 提供了广泛支持。这是一款价格不菲但做工精良的控制面，主要面向 Ableton Liv"
+"e 及 Bitwig 等类似软件的工作流。截至 5.4 版本，Ardour 尚未提供与 Live 完全相同的剪辑/场景工作流，因此我们围绕混音、编辑和音"
+"乐演奏来设计 Push 2 支持（未来版本可能会调整）。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:13
 msgid "Connecting the Push 2"
-msgstr ""
+msgstr "连接 Push 2"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:15
 msgid ""
 "Plug the USB cable from the Push 2 into a USB2 or USB3 port on your "
 "computer. For brighter backlighting, also plug in the power supply (this is "
 "not necessary for use)."
-msgstr ""
+msgstr "将 Push 2 的 USB 线缆插入计算机上的 USB2 或 USB3 端口。如需更亮的背光，也可插上电源（但非必需）。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:19
 msgid ""
 "The Push 2 will be automatically recognized by your operating system, and "
 "will appear in any of the lists of possible MIDI ports in both Ardour and "
 "other similar software."
-msgstr ""
+msgstr "操作系统会自动识别 Push 2，它也会出现在 Ardour 及其他类似软件的可用 MIDI 端口列表中。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:24
 msgid ""
@@ -72,6 +77,9 @@ msgid ""
 "only critical parts are that it ends in \\\".rules\\\" and is unique). The "
 "file should contain the following single line:"
 msgstr ""
+"Linux 默认不向普通用户开放任意 USB 设备的访问权限（出于安全考虑）。要获取 Push 2 的访问权限，需要在 `/etc/udev/rules"
+".d` 目录中创建一个文件，例如\\\"50-Ableton-Push2.rules\\\"（只需确保以\\\".rules\\\"结尾且文件名唯一）。文件内容为以下单"
+"行："
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:32
 #, python-brace-format
@@ -79,12 +87,14 @@ msgid ""
 "SUBSYSTEM==\\\"usb\\\", ATTR{idVendor}==\\\"2982\\\", "
 "ATTR{idProduct}==\\\"1967\\\", MODE=\\\"0666\\\", GROUP=\\\"audio\\\""
 msgstr ""
+"SUBSYSTEM==\\\"usb\\\", ATTR{idVendor}==\\\"2982\\\", ATTR{idProduct}==\\\"1967\\\", MOD"
+"E=\\\"0666\\\", GROUP=\\\"audio\\\""
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:35
 msgid ""
 "Note that you will need to be member of the group named in the \\\"GROUP\\\""
 " property (\\\"audio\\\" in the example above)."
-msgstr ""
+msgstr "请注意，你需要成为\\\"GROUP\\\"属性所指定用户组（上例中为\\\"audio\\\"）的成员。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:39
 msgid ""
@@ -94,6 +104,8 @@ msgid ""
 "that says \\\"Ableton Push 2\\\" in order to activate Ardour\\'s Push 2 "
 "support."
 msgstr ""
+"通常，Ardour 能够自动检测已连接的 Push 2 设备。如果未检测到，请打开“首选项”对话框，点击\\\"Control Surfaces\\\"，勾选\\"
+"\"Ableton Push 2\\\"所在行的\\\"Enable\\\"复选框以启用支持。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:44
 msgid ""
@@ -102,10 +114,12 @@ msgid ""
 "are connected and your session has been saved, the connections will be made "
 "automatically in this and other future sessions."
 msgstr ""
+"选择输入和输出端口后，Ardour 会初始化 Push 2，随后即可使用。此操作只需执行一次：连接好这些端口并保存会话后，在当前及以后的会话中都会自动建"
+"立连接。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:50
 msgid "Push 2 Configuration"
-msgstr ""
+msgstr "Push 2 配置"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:52
 msgid ""
@@ -114,71 +128,75 @@ msgid ""
 "the Push 2 GUI, accessed by double-clicking on the \\\"Push 2\\\" entry in "
 "the control surfaces list."
 msgstr ""
+"目前唯一的配置选项是让打击垫发送通道触后（aftertouch）还是复音压力（polyphonic pressure）消息。在控制面列表中双击\\\"Pus"
+"h 2\\\"条目打开 Push 2 GUI 即可修改此设置。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:57
 msgid ""
 "![The Push 2 configuration "
 "dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/push2-gui.png)"
 msgstr ""
+"![Push 2 配置对话框](https://raw.githubusercontent.com/Ardour/manual/refs/heads/m"
+"aster/source/images/push2-gui.png)"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:57
 msgid "The Push 2 configuration dialog"
-msgstr ""
+msgstr "Push 2 配置对话框"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:59
 msgid "Basic Concepts"
-msgstr ""
+msgstr "基本概念"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:61
 msgid ""
 "With the Push 2 support in Ardour 5.4, you can do the following things:"
-msgstr ""
+msgstr "在 Ardour 5.4 的 Push 2 支持中，你可以完成以下操作："
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:63
 msgid "Perform using the 8 x 8 pad \\\"grid\\\""
-msgstr ""
+msgstr "使用 8×8 打击垫\\\"网格\\\"进行演奏"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:63
 msgid ""
 "The Push 2 has really lovely pressure-sensitive pads that can also generate "
 "either aftertouch or note (polyphonic) pressure."
-msgstr ""
+msgstr "Push 2 拥有手感出色的压感打击垫，可生成通道触后或复音压力消息。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:63
 msgid "Global Mixing"
-msgstr ""
+msgstr "全局混音"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:63
 msgid "See many tracks at once, and control numerous parameters for each."
-msgstr ""
+msgstr "同时查看多条音轨，并控制每条音轨的多项参数。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:63
 msgid "Track/Bus Mixing"
-msgstr ""
+msgstr "音轨/总线混音"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:63
 msgid "View a single track/bus, with even more parameters for the track."
-msgstr ""
+msgstr "聚焦查看单条音轨/总线及其更多参数。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:63
 msgid "Choose the mode/scale, root note and more for the pads"
-msgstr ""
+msgstr "为打击垫选择调式/音阶、根音等"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:63
 msgid ""
 "37 scales are available. Like Live, Ardour offers both \\\"in-key\\\" and "
 "\\\"chromatic\\\" pad layouts."
-msgstr ""
+msgstr "提供 37 种音阶。与 Live 一样，Ardour 同时提供\\\"调内（in-key）\\\"和\\\"半音（chromatic）\\\"打击垫布局。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:70
 msgid ""
 "... plus a variety of tasks related to transport control, selection, import,"
 " click track control and more."
-msgstr ""
+msgstr "……以及与走带控制、选择、导入、节拍器控制等相关的多种任务。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:73
 msgid "Musical Performance"
-msgstr ""
+msgstr "音乐演奏"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:75
 msgid ""
@@ -189,12 +207,14 @@ msgid ""
 "Push 2 support is to connect the pads to the most recently selected MIDI "
 "track."
 msgstr ""
+"从 8×8 打击垫网格和\\\"弯音条\\\"发送的消息会路由到 Ardour 内一个名为\\\"Push 2 Pads\\\"的专用 MIDI 端口（此路由不产生额外"
+"延迟）。虽然你也可以手动将该端口连接到任意目标，但默认行为是自动连接到最近选中的 MIDI 音轨。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:82
 msgid ""
 "This means that to play a soft-synth/instrument plugin in a given MIDI track"
 " with the Push 2, you just need to select that track."
-msgstr ""
+msgstr "这意味着只需选中某条 MIDI 音轨，即可用 Push 2 演奏该音轨中的软合成器/乐器插件。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:85
 msgid ""
@@ -204,10 +224,12 @@ msgid ""
 " difference in practice, because the other controls do not send messages "
 "that are useful for musical performance."
 msgstr ""
+"如果同时选中多条 MIDI 音轨，将使用第一条选中的音轨。注意，Push 2 上其他所有控件产生的消息都*不会*发送到\\\"Push 2 Pads\\\"端口"
+"，这在实际使用中没有影响，因为其他控件不会发送适合演奏的 MIDI 消息。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:91
 msgid "Global Mix"
-msgstr ""
+msgstr "全局混音"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:93
 msgid ""
@@ -216,31 +238,35 @@ msgid ""
 "display and the 8 buttons below that are combined to provide a global view "
 "of the session mix."
 msgstr ""
+"这是 Ardour 启动 Push 2 时的默认模式。在此模式下，设备顶部的 8 个旋钮、其下方的 8 个按钮、屏幕以及屏幕下方的 8 个按钮共同构成会"
+"话混音的全局视图。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:98
 msgid ""
 "![Global mix mode on Push2 "
 "screen](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/push2-globalmix.png)"
 msgstr ""
+"![Push 2 屏幕上的全局混音模式](https://raw.githubusercontent.com/Ardour/manual/refs/he"
+"ads/master/source/images/push2-globalmix.png)"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:98
 msgid "Global mix mode on Push2 screen"
-msgstr ""
+msgstr "Push 2 屏幕上的全局混音模式"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:100
 msgid ""
 "The upper buttons are labelled by text in the video display just below them."
 " Pressing one of the buttons changes the function of the knobs, and the "
 "parameters that will shown for each track/bus in the display."
-msgstr ""
+msgstr "上方按钮的功能由屏幕正下方的文本标注。按下其中某个按钮会改变旋钮的功能以及屏幕上每条音轨/总线显示的参数。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:104
 msgid "As of Ardour 5.4, the possible parameters are:"
-msgstr ""
+msgstr "截至 Ardour 5.4，可选参数包括："
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:108
 msgid "Volumes"
-msgstr ""
+msgstr "音量（Volumes）"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:108
 msgid ""
@@ -250,10 +276,12 @@ msgid ""
 "in the GUI will also change it in the Push 2 display. The physical knob will"
 " alter track/bus gain."
 msgstr ""
+"屏幕显示旋钮、当前增益文本以及与 Ardour GUI 完全一致的电平表。在 GUI 中切换电平表类型（例如从 Peak 切到 K12）也会同步反映在 "
+"Push 2 屏幕上。转动物理旋钮可调整音轨/总线增益。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:120
 msgid "Pans"
-msgstr ""
+msgstr "声像（Pans）"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:120
 msgid ""
@@ -262,17 +290,18 @@ msgid ""
 "and right. If the track/bus has no panner (i.e. it has only a single "
 "output), no knob is shown and the physical knob will do nothing."
 msgstr ""
+"屏幕显示指示对应音轨/总线声像方向/方位角的旋钮。转动物理旋钮可左右移动声像。如果音轨/总线没有声像器（即仅单输出），则不显示旋钮且物理旋钮无作用。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:131
 msgid "Pan Widths"
-msgstr ""
+msgstr "声像宽度（Pan Widths）"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:131
 msgid ""
 "For tracks with 2 outputs, the display will show a knob indicating the pan "
 "width setting for the corresponding track/bus. The physical knob can be "
 "turned to adjust the width."
-msgstr ""
+msgstr "对于双输出音轨，屏幕会显示指示该音轨/总线声像宽度的旋钮，转动物理旋钮即可调整宽度。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:138
 msgid ""
@@ -284,27 +313,30 @@ msgid ""
 "aware than many DAWs use a \\\"panner\\\" that actually implement "
 "\\\"balance\\\" and not \\\"panning\\\", hence the difference."
 msgstr ""
+"与许多 DAW 不同，Ardour 的立体声声像器具有默认为 100% 的\\\"宽度\\\"参数。宽度为 100% 时无法改变声像方向/方位角，必须先减小宽度"
+"才能平移声像。同样，声像偏离正中时最大宽度也会受到限制。如果你不熟悉这一概念，请注意许多 DAW 的\\\"声像器\\\"实际实现的是\\\"平衡（balance）"
+"\\\"而非真正的\\\"声像（panning）\\\"。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:156
 msgid "A Sends"
-msgstr ""
+msgstr "A 发送（A Sends）"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:156
 msgid ""
 "The display shows a knob indicating the gain level for the first send in "
 "that track. If the track has no send, no knob will be shown, and the "
 "physical knob for that track will do nothing."
-msgstr ""
+msgstr "屏幕显示指示该音轨第一个发送增益电平的旋钮。如果音轨没有发送，则不显示旋钮且物理旋钮无作用。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:163
 msgid "B Sends, C Sends, D Sends"
-msgstr ""
+msgstr "B 发送、C 发送、D 发送"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:163
 msgid ""
 "Like \\\"A Sends\\\", but for the 2nd, 3rd and 4th sends of a track/bus "
 "respectively."
-msgstr ""
+msgstr "与\\\"A 发送\\\"类似，分别对应音轨/总线的第 2、3、4 个发送。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:169
 msgid ""
@@ -312,7 +344,7 @@ msgid ""
 "right arrow/cursor keys just below and to the right of the display. Tracks "
 "and busses that are hidden in Ardour\\'s GUI will also be hidden from "
 "display on the Push 2."
-msgstr ""
+msgstr "在全局混音模式下，使用屏幕右下方左右方向键切换显示的音轨。在 Ardour GUI 中隐藏的音轨和总线也会在 Push 2 屏幕上隐藏。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:174
 msgid ""
@@ -321,54 +353,55 @@ msgid ""
 "selection will change in Ardour\\'s GUI as well (and also any other control "
 "surfaces)."
 msgstr ""
+"要直接从 Push 2 选择音轨/总线，按下屏幕下方对应的按钮即可。音轨名称会高亮显示，Ardour GUI 及其他控制面上的选择状态也会同步更新。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:179
 msgid "Soloing and Muting in Global Mix mode"
-msgstr ""
+msgstr "全局混音模式下的独奏与静音"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:181
 msgid ""
 "The Solo and Mute buttons to the left of the video display can be used to "
 "solo and mute tracks while in Global Mix mode. The operation will be applied"
 " to the *first* currently selected track(s)."
-msgstr ""
+msgstr "在全局混音模式下，可使用屏幕左侧的 Solo 和 Mute 按钮独奏或静音音轨。操作会应用于当前选中的*第一条*音轨。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:185
 msgid "There are two indications that one or more tracks are soloed:"
-msgstr ""
+msgstr "以下两处指示表明存在已独奏的音轨："
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:187
 msgid "The solo button will blink red"
-msgstr ""
+msgstr "Solo 按钮闪烁红灯"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:188
 msgid ""
 "Track names will be prefixed by \\\"\\*\\\" if they are soloed, and "
 "\\\"-\\\" if they are muted due to soloing."
-msgstr ""
+msgstr "独奏音轨的名称前会加\\\"\\*\\\"，因其他音轨独奏而被静音的音轨名称前会加\\\"-\\\"。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:191
 msgid "To cancel solo, either:"
-msgstr ""
+msgstr "要取消独奏，可选择："
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:193
 msgid "Select the soloed track(s) and press the solo button again"
-msgstr ""
+msgstr "选中已独奏的音轨并再次按下 Solo 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:194
 msgid "Press and hold the solo button for more than 1 second"
-msgstr ""
+msgstr "按住 Solo 按钮超过 1 秒"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:196
 msgid "Track Mix"
-msgstr ""
+msgstr "音轨混音（Track Mix）"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:198
 msgid ""
 "Track Mix mode allows you to focus on a single track in more detail than is "
 "possible in Global Mix mode. To enter (or leave) Track Mix mode, press the "
 "\\\"Mix\\\" button."
-msgstr ""
+msgstr "音轨混音模式让你能比全局混音模式更细致地聚焦单条音轨。按\\\"Mix\\\"按钮进入（或退出）音轨混音模式。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:202
 msgid ""
@@ -377,6 +410,8 @@ msgid ""
 "knobs control track volume (gain), pan directiom/azimuth, pan width, and "
 "where appropriate, track input trim."
 msgstr ""
+"在音轨混音模式下，Push 2 会显示第一条选中音轨/总线的各项状态。屏幕上方前 4 个旋钮分别控制音轨音量（增益）、声像方向/方位角、声像宽度，以及（"
+"在适用时）音轨输入微调。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:207
 msgid ""
@@ -386,6 +421,8 @@ msgid ""
 "button will flash (to differentiate from its state when it is explicitly "
 "muted)."
 msgstr ""
+"屏幕下方 7 个按钮提供静音、独奏、预备录音、监听（输入、磁盘或自动）、独奏隔离和独奏保护的即时控制。当音轨因其他音轨独奏而静音时，静音按钮会闪烁（以区"
+"别于显式静音）。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:213
 msgid ""
@@ -394,31 +431,35 @@ msgid ""
 " two time displays showing the current playhead position in both musical "
 "(beats\\|bars\\|ticks) format, and as hours:minutes:seconds."
 msgstr ""
+"屏幕还显示该音轨的电平表，与全局混音模式一样严格匹配 Ardour GUI 中的电平表类型。此外还有两个时间显示，分别以音乐格式（beats\\|bars"
+"\\|ticks）和时:分:秒显示当前播放头位置。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:218
 msgid ""
 "To change which track is visible in Track Mix mode, use the left/right "
 "arrow/cursor keys just below and to the right of the video display."
-msgstr ""
+msgstr "要切换音轨混音模式中显示的音轨，请使用屏幕右下方的左右方向键。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:221
 msgid "Scale Selection"
-msgstr ""
+msgstr "音阶选择（Scale Selection）"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:223
 msgid ""
 "Press the Scale button to enter Scale mode. The display will look like this:"
-msgstr ""
+msgstr "按下 Scale 按钮进入音阶模式，屏幕显示如下："
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:226
 msgid ""
 "![Track mix mode on Push2 "
 "screen](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/push2-scale.png)"
 msgstr ""
+"![Push 2 屏幕上的音轨混音模式](https://raw.githubusercontent.com/Ardour/manual/refs/he"
+"ads/master/source/images/push2-scale.png)"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:226
 msgid "Track mix mode on Push2 screen"
-msgstr ""
+msgstr "Push 2 屏幕上的音轨混音模式"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:228
 msgid ""
@@ -429,13 +470,15 @@ msgid ""
 " display (they will display \\\"\\<\\\" and \\\"\\>\\\" if scrolling is "
 "possible)."
 msgstr ""
+"屏幕中央列出 37 种音阶。可使用屏幕右下方的方向键或屏幕上方旋钮滚动浏览，音阶会随滚动动态切换。也可使用屏幕上方最左和最右的按钮整页翻动（可翻页时会显"
+"示\\\"\\<\\\"和\\\"\\>\\\"）。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:235
 msgid ""
 "To change the root note of the scale, press the corresponding button above "
 "or below the video display.The button will be lit to indicate your selection"
 " (and the text will be highlighted)."
-msgstr ""
+msgstr "要更改音阶根音，按下屏幕上方或下方对应的按钮即可。按钮会点亮（文本也会高亮）以指示当前选择。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:239
 msgid ""
@@ -444,6 +487,8 @@ msgid ""
 "corresponding to the root note, or the equivalent note in higher octaves, "
 "are highlighted with the color of the current target MIDI track."
 msgstr ""
+"默认情况下，Ardour 将 Push 2 打击垫设为\\\"调内（in-key）\\\"模式，所有打击垫均对应所选音阶内的音符。根音及其高八度等效音符会以当前"
+"目标 MIDI 音轨的颜色高亮显示。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:245
 msgid ""
@@ -453,24 +498,26 @@ msgid ""
 " the color the current target MIDI track. Other pads are left dark, but you "
 "can still play them."
 msgstr ""
+"在\\\"半音（chromatic）\\\"模式下，打击垫对应从所选根音开始的连续半音序列。属于音阶内的打击垫会点亮，根音以当前目标 MIDI 音轨的颜色点亮，"
+"其余打击垫熄灭但仍可演奏。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:251
 msgid ""
 "To switch between them, press button on the lower left of the video display;"
 " the text above it will display the current mode (though it is usually "
 "visually self-evident from the pad lighting pattern)."
-msgstr ""
+msgstr "要在这两种模式间切换，请按下屏幕左下角的按钮；其上方文本会显示当前模式（通常从打击垫灯光布局也能一眼看出）。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:255
 msgid ""
 "To leave Scale mode, press the \\\"Scale\\\" button again. You may also use "
 "the upper left button above the display, though if you have scrolled left, "
 "it may require more than one press."
-msgstr ""
+msgstr "要退出音阶模式，再次按下\\\"Scale\\\"按钮即可；也可以使用屏幕左上角按钮，不过如果你向左滚动过，可能需要按不止一次。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:259
 msgid "Specific Button/Knob Functions"
-msgstr ""
+msgstr "专用按钮/旋钮功能"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:261
 msgid ""
@@ -478,102 +525,102 @@ msgid ""
 "buttons and knobs around the edges of the Push 2 will carry out various "
 "functions related to their (illuminated) label. As of Ardour 5.4, this "
 "includes:"
-msgstr ""
+msgstr "除上述布局外，Push 2 边缘的许多按钮和旋钮还会执行与其（背光）标签相关的功能。截至 Ardour 5.4，包括："
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Metronome (button and adjacent knob)"
-msgstr ""
+msgstr "节拍器（按钮及相邻旋钮）"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid ""
 "Enables/disables the click (metronome). The knob directly above it will "
 "control the volume (gain) of the click."
-msgstr ""
+msgstr "启用/禁用节拍器。正上方的旋钮控制节拍器音量（增益）。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Undo/Redo"
-msgstr ""
+msgstr "Undo/Redo"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Undo or redo the previous editing operation."
-msgstr ""
+msgstr "撤销或重做上一步编辑操作。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Delete"
-msgstr ""
+msgstr "Delete"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid ""
 "Deletes the currently selected region, or range, or note. Equivalent to "
 "using Ctrl/Cmd-x on the keyboard."
-msgstr ""
+msgstr "删除当前选中的区域、范围或音符，等效于键盘 Ctrl/Cmd-x。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Quantize"
-msgstr ""
+msgstr "Quantize"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid ""
 "If a MIDI region is selected in Ardour, this will open the quantize dialog."
-msgstr ""
+msgstr "如果 Ardour 中选中了 MIDI 区域，会打开量化对话框。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Duplicate"
-msgstr ""
+msgstr "Duplicate"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Duplicates the current region or range selection."
-msgstr ""
+msgstr "复制当前区域或选区范围。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Rec-Enable"
-msgstr ""
+msgstr "Rec-Enable"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Enables and disables Ardour\\'s global record enable state."
-msgstr ""
+msgstr "启用/禁用 Ardour 全局预备录音状态。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Play"
-msgstr ""
+msgstr "Play"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid ""
 "Starts and stops the transport. Press Shift-Play to return to the session "
 "start."
-msgstr ""
+msgstr "启动和停止走带。按 Shift-Play 返回会话起点。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Add Track"
-msgstr ""
+msgstr "Add Track"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Opens Ardour\\'s Add Track/Bus dialog."
-msgstr ""
+msgstr "打开 Ardour 的添加音轨/总线对话框。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Browse"
-msgstr ""
+msgstr "Browse"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid ""
 "Open\\'s Ardour\\'s import dialog to select and audition existing audio and "
 "MIDI files."
-msgstr ""
+msgstr "打开 Ardour 的导入对话框以选择并试听现有音频和 MIDI 文件。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Master"
-msgstr ""
+msgstr "Master"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid ""
 "Pressing this button jumps directly to Track Mix mode, with the master out "
 "bus displayed."
-msgstr ""
+msgstr "按下此按钮直接跳转到音轨混音模式并显示主输出总线。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Cursor arrows"
-msgstr ""
+msgstr "方向键"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid ""
@@ -581,42 +628,42 @@ msgid ""
 "mode). In other modes, the up/down cursor arrows will scroll the GUI display"
 " up and down, while the left/right cursor arrows will generally scroll "
 "within the Push 2 display itself."
-msgstr ""
+msgstr "在部分模式（如音阶模式）中用于在屏幕内导航；在其他模式中，上下方向键上下滚动 GUI 视图，左右方向键通常在 Push 2 屏幕内滚动。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Repeat"
-msgstr ""
+msgstr "Repeat"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid ""
 "Enables/disables loop playback. This will follow Ardour\\'s \\\"loop is "
 "mode\\\" preference, just like the loop button in the Ardour GUI."
-msgstr ""
+msgstr "启用/禁用循环播放。与 Ardour GUI 中的循环按钮一样，遵循\\\"loop is mode\\\"首选项。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Octave buttons"
-msgstr ""
+msgstr "Octave 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid ""
 "These shift the root note of the current pad scale up or down by 1 octave."
-msgstr ""
+msgstr "将当前打击垫音阶的根音上移或下移 1 个八度。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Page buttons"
-msgstr ""
+msgstr "Page 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid ""
 "These scroll Ardour\\'s editor display left and right along the timeline."
-msgstr ""
+msgstr "沿时间线左右滚动 Ardour 编辑器视图。"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid "Master (top right) knob"
-msgstr ""
+msgstr "Master（右上角）旋钮"
 
 #: ../../../docs/source/using-control-surfaces/Ableton_Push2.md:266
 msgid ""
 "This knob controls the gain/volume of Ardour\\'s main output. If the session"
 " has a monitor section."
-msgstr ""
+msgstr "控制 Ardour 主输出的增益/音量。如果会话包含监听区。"

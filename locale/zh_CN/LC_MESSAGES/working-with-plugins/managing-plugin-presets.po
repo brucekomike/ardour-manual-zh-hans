@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-plugins/managing-plugin-presets.md:1
 msgid "Managing Plugin Presets"
-msgstr ""
+msgstr "管理插件预设"
 
 #: ../../../docs/source/working-with-plugins/managing-plugin-presets.md:2
 #, python-brace-format
@@ -30,11 +29,11 @@ msgid ""
 "All plugin control widgets, whether they are created by Ardour or by the "
 "plugin, have a common set of controls at the top of the window. These "
 "include 4 controls for managing [plugin presets]{.dfn}."
-msgstr ""
+msgstr "所有插件控制界面（无论是由 Ardour 创建还是由插件自身提供）在窗口顶部都有一组通用控件，其中包括用于管理[插件预设]{.dfn}的 4 个控件。"
 
 #: ../../../docs/source/working-with-plugins/managing-plugin-presets.md:12
 msgid "What Is a Plugin Preset?"
-msgstr ""
+msgstr "什么是插件预设？"
 
 #: ../../../docs/source/working-with-plugins/managing-plugin-presets.md:14
 #, python-brace-format
@@ -44,10 +43,11 @@ msgid ""
 "parameters of that plugin to the values stored in the preset. This is an "
 "easy, fast way to manage your preferred settings for particular plugins."
 msgstr ""
+"插件的[预设]{.dfn}就是为该插件所有参数保存的一组数值。载入预设时，会将插件的所有参数恢复为预设中保存的值。这是管理特定插件常用设置的简便快捷方式。"
 
 #: ../../../docs/source/working-with-plugins/managing-plugin-presets.md:19
 msgid "The Preset Selector"
-msgstr ""
+msgstr "预设选择器"
 
 #: ../../../docs/source/working-with-plugins/managing-plugin-presets.md:21
 #, python-brace-format
@@ -56,11 +56,11 @@ msgid ""
 " display a list of all known presets for this plugin. This will include "
 "presets that have been created by the user, and for some plugin formats, "
 "presets that come with the plugin itself."
-msgstr ""
+msgstr "[预设选择器]{.dfn}（1）是一个常规下拉选择器，单击可显示该插件所有已知预设的列表，包括用户创建的预设，以及某些插件格式自带的预设。"
 
 #: ../../../docs/source/working-with-plugins/managing-plugin-presets.md:26
 msgid "Loading a New Preset"
-msgstr ""
+msgstr "载入新预设"
 
 #: ../../../docs/source/working-with-plugins/managing-plugin-presets.md:28
 msgid ""
@@ -68,11 +68,11 @@ msgid ""
 "available presets. Clicking on the name of a preset loads it, and various "
 "controls in the plugin editor change to reflect the new value of some or all"
 " parameters."
-msgstr ""
+msgstr "单击预设选择器会弹出显示所有可用预设名称的菜单。单击预设名称即可载入它，插件编辑器中的各项控件也会随之更新以反映部分或全部参数的新值。"
 
 #: ../../../docs/source/working-with-plugins/managing-plugin-presets.md:33
 msgid "Creating a Preset"
-msgstr ""
+msgstr "创建预设"
 
 #: ../../../docs/source/working-with-plugins/managing-plugin-presets.md:35
 #, python-brace-format
@@ -80,11 +80,11 @@ msgid ""
 "Saving the current plugin settings as a new preset is done by clicking on "
 "the [Add]{.kbd .menu} button (2) at the top of the window. A dialog will "
 "appear asking for a name for the preset."
-msgstr ""
+msgstr "要将当前插件设置保存为新预设，请单击窗口顶部的 [Add]{.kbd .menu} 按钮（2）。此时会弹出对话框，要求输入预设名称。"
 
 #: ../../../docs/source/working-with-plugins/managing-plugin-presets.md:39
 msgid "Saving a Preset"
-msgstr ""
+msgstr "保存预设"
 
 #: ../../../docs/source/working-with-plugins/managing-plugin-presets.md:41
 #, python-brace-format
@@ -94,10 +94,11 @@ msgid ""
 "[Save]{.kbd .menu} button (3) clicked. The new values will be stored, "
 "overwriting the previous version of this preset."
 msgstr ""
+"要修改现有预设的设置，需先通过预设选择器载入该预设，调整设置后单击 [Save]{.kbd .menu} 按钮（3）。新数值将被保存并覆盖该预设的旧版本。"
 
 #: ../../../docs/source/working-with-plugins/managing-plugin-presets.md:46
 msgid "Deleting a preset"
-msgstr ""
+msgstr "删除预设"
 
 #: ../../../docs/source/working-with-plugins/managing-plugin-presets.md:48
 #, python-brace-format
@@ -107,3 +108,4 @@ msgid ""
 "and the preset selector turns blank, showing that no preset is currently "
 "loaded (although the settings will stay as they were)."
 msgstr ""
+"要删除现有预设，请先载入该预设，然后单击 [Delete]{.kbd .menu} 按钮（4）。预设会被移除，预设选择器会变为空白，表示当前未载入任何预设（不过参数设置会保持原样）。"

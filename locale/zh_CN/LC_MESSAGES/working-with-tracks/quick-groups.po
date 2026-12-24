@@ -22,35 +22,35 @@ msgstr ""
 
 #: ../../../docs/source/working-with-tracks/quick-groups.md:1
 msgid "Quick groups"
-msgstr ""
+msgstr "快速编组"
 
 #: ../../../docs/source/working-with-tracks/quick-groups.md:2
 msgid ""
 "Having a persistent group of tracks and/or busses has a number of pros, such"
 " as being able to control faders of multiple tracks at once, at any moment "
 "in time. However, Ardour also supports \\\"quick\\\" temporary groups."
-msgstr ""
+msgstr "建立持久的音轨和/或总线编组有许多优点，比如随时可以同时控制多条音轨的推子。不过，Ardour 也支持“快速”临时编组。"
 
 #: ../../../docs/source/working-with-tracks/quick-groups.md:7
 msgid ""
 "Selecting multiple tracks or busses either in the Editor or in the Mixer "
 "window allows treating those tracks and/or busses as a group as long as the "
 "tracks/busses are selected. This means:"
-msgstr ""
+msgstr "在编辑器或混音器窗口中选中多条音轨或总线后，只要它们保持选中状态，就可以将它们视为一个编组来操作。这意味着："
 
 #: ../../../docs/source/working-with-tracks/quick-groups.md:11
 msgid ""
 "Adjusting fader position in one track/bus will change faders\\' positions of"
 " other selected tracks/busses by the same amount. The same applies to input "
 "trim changes."
-msgstr ""
+msgstr "调整其中一条音轨/总线的推子位置时，其他选中音轨/总线的推子会按相同幅度联动调整；输入增益微调同样适用。"
 
 #: ../../../docs/source/working-with-tracks/quick-groups.md:14
 msgid ""
 "Toggling Solo, Mute, Rec-enable, Solo Safe, Solo Isolate, Monitoring "
 "controls in one track/bus will toggle the same type of control in other "
 "selected tracks/busses."
-msgstr ""
+msgstr "切换其中一条音轨/总线的独奏、静音、预备录音、独奏安全、独奏隔离或监听控件时，其他选中音轨/总线上的同类控件也会同步切换。"
 
 #: ../../../docs/source/working-with-tracks/quick-groups.md:18
 msgid ""
@@ -60,19 +60,20 @@ msgid ""
 "around by opening group\\'s setting and changing what controls are shared in"
 " the group."
 msgstr ""
+"如果所选音轨/总线中的某一条属于某个持久编组，选中它会自动连带影响该持久编组的所有其他成员及其对应控件。可以通过打开编组设置并更改编组共享的控件来规避此行为。"
 
 #: ../../../docs/source/working-with-tracks/quick-groups.md:24
 msgid "There are two cases where quick groups will not work as expected:"
-msgstr ""
+msgstr "在以下两种情况下，快速编组不会按预期工作："
 
 #: ../../../docs/source/working-with-tracks/quick-groups.md:26
 msgid ""
 "When a change to a control in a selected track/bus comes from a hardware "
 "control surface."
-msgstr ""
+msgstr "对所选音轨/总线控件的改动来自硬件控制界面时。"
 
 #: ../../../docs/source/working-with-tracks/quick-groups.md:28
 msgid ""
 "When you use the mouse scroll wheel to adjust faders (this is a temporary "
 "limitation)."
-msgstr ""
+msgstr "使用鼠标滚轮调整推子时（这是一项暂时性的限制）。"

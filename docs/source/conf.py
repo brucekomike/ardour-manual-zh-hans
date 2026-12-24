@@ -99,6 +99,14 @@ ogp_site_url = DOCS_SITE_URL
 ogp_site_name = "Ardour Manual — 简体中文"
 ogp_use_first_image = True
 
+_enabled_slugs_raw = os.environ.get("ARDOUR_DOCS_VERSIONS", DOCS_VERSION)
+_enabled_slugs = {
+    slug.strip() for slug in _enabled_slugs_raw.split(",") if slug.strip()
+} or {DOCS_VERSION}
+_visible_versions = [
+    item for item in DOCS_VERSIONS if item["slug"] in _enabled_slugs
+] or [_current_version]
+
 html_context = {
     "docs_language_code": DOCS_LANGUAGE,
     "docs_language_links": [
@@ -119,7 +127,7 @@ html_context = {
             "name": item["title"],
             "current": item["slug"] == DOCS_VERSION,
         }
-        for item in DOCS_VERSIONS
+        for item in _visible_versions
     ],
     "docs_source_url": f"https://github.com/Ardour/manual/tree/{_current_version['branch']}",
 }

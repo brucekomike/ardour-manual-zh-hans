@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/tempo.md:1
 msgid "Tempo"
-msgstr ""
+msgstr "速度"
 
 #: ../../../docs/source/tempo.md:2
 msgid ""
@@ -32,6 +32,7 @@ msgid ""
 "mode](/ardours-interface/the-toolbox#grid), markers can be added and edited "
 "directly on the timeline."
 msgstr ""
+"速度标尺允许在同一会话内突然或逐渐改变速度。只需在标尺上放置速度标记并设置过渡方式即可。或者，在[网格模式](/ardours-interface/the-toolbox#grid)下也可以直接在时间线上添加和编辑标记。"
 
 #: ../../../docs/source/tempo.md:8
 msgid ""
@@ -41,6 +42,7 @@ msgid ""
 " 4 bars gradually goes back to 140bpm, then continues at 140bpm until the "
 "end of the session."
 msgstr ""
+"在下方的截图中，从第 27 小节开始有 4 小节速度为 120bpm，随后突然变为 140bpm 并持续 4 小节，再突然变回 120bpm 并在接下来的 4 小节内逐渐升回 140bpm，最后以 140bpm 持续至会话结束。"
 
 #: ../../../docs/source/tempo.md:14
 #, python-brace-format
@@ -49,53 +51,54 @@ msgid ""
 "time](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/multiple-"
 "tempo-markers.png){style=\"width:75%;\" width=\"50%\"}"
 msgstr ""
+"![速度随时间的变化](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/multiple-tempo-markers.png){style=\"width:75%;\" width=\"50%\"}"
 
 #: ../../../docs/source/tempo.md:14
 msgid "Changes in tempo overtime"
-msgstr ""
+msgstr "速度随时间的变化"
 
 #: ../../../docs/source/tempo.md:18
 msgid "Anatomy of tempo markers"
-msgstr ""
+msgstr "速度标记的构成"
 
 #: ../../../docs/source/tempo.md:20
 msgid "Each tempo marker exposes several editable properties:"
-msgstr ""
+msgstr "每个速度标记包含多项可编辑属性："
 
 #: ../../../docs/source/tempo.md:22
 msgid "BPM at the start, sets a new tempo value."
-msgstr ""
+msgstr "起始 BPM：设置新的速度值。"
 
 #: ../../../docs/source/tempo.md:23
 msgid ""
 "BPM at the end *(only available for gradual transitions)*, defines the tempo"
 " value at the end of a tempo ramp."
-msgstr ""
+msgstr "结束 BPM*（仅用于渐变过渡）*：定义速度渐变结束处的速度值。"
 
 #: ../../../docs/source/tempo.md:25
 msgid ""
 "Tempo (transition) type, defines whether the tempo is the same (constant) "
 "until the next tempo marker or whether it gradually changes (ramps up or "
 "down) towards the next tempo."
-msgstr ""
+msgstr "速度（过渡）类型：定义在下一个速度标记之前是保持恒定，还是向下一个速度渐变（加速或减速）。"
 
 #: ../../../docs/source/tempo.md:28
 msgid "Location of the tempo marker, defined in musical time."
-msgstr ""
+msgstr "速度标记位置：以音乐时间定义。"
 
 #: ../../../docs/source/tempo.md:29
 msgid ""
 "Lock style, defines whether tempo is locked to musical time (bars and beats)"
 " or real time (minutes and seconds)."
-msgstr ""
+msgstr "锁定方式：定义速度锁定到音乐时间（小节和拍）还是实际时间（分和秒）。"
 
 #: ../../../docs/source/tempo.md:32
 msgid "Working with tempo markers on the ruler"
-msgstr ""
+msgstr "在标尺上操作速度标记"
 
 #: ../../../docs/source/tempo.md:34
 msgid "Adding Tempo Markers"
-msgstr ""
+msgstr "添加速度标记"
 
 #: ../../../docs/source/tempo.md:36
 #, python-brace-format
@@ -103,21 +106,21 @@ msgid ""
 "To add a tempo marker, hover a bar or a beat line, press [Ctrl]{.kbd} and "
 "single-click. Newly created tempo marker will have the same tempo value as "
 "the previous one."
-msgstr ""
+msgstr "将鼠标悬停在小节线或拍线上，按住 [Ctrl]{.kbd} 并单击即可添加速度标记。新建速度标记将继承前一个标记的速度值。"
 
 #: ../../../docs/source/tempo.md:40
 msgid "Shifting tempo markers"
-msgstr ""
+msgstr "移动速度标记"
 
 #: ../../../docs/source/tempo.md:42
 msgid "To change the position of a tempo change, do one of the two things:"
-msgstr ""
+msgstr "有两种方式更改速度变化的位置："
 
 #: ../../../docs/source/tempo.md:44
 msgid ""
 "Click and drag a marker left or right. Ardour will increment the change by "
 "one beat."
-msgstr ""
+msgstr "单击并左右拖动标记。Ardour 会以一拍为步进调整位置。"
 
 #: ../../../docs/source/tempo.md:46
 #, python-brace-format
@@ -125,7 +128,7 @@ msgid ""
 "Double-click the marker or right-click it and choose [Edit]{.kbd .menu} to "
 "open the marker properties dialog, then change the bar and the beat where "
 "tempo change should occur."
-msgstr ""
+msgstr "双击标记或右键单击并选择 [Edit]{.kbd .menu} 打开标记属性对话框，然后修改速度变化发生的小节和拍。"
 
 #: ../../../docs/source/tempo.md:50
 #, python-brace-format
@@ -134,20 +137,21 @@ msgid ""
 "marker](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/tempo-"
 "marker-change-location.png){style=\"width:50%;\" width=\"50%\"}"
 msgstr ""
+"![更改速度标记位置](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/tempo-marker-change-location.png){style=\"width:50%;\" width=\"50%\"}"
 
 #: ../../../docs/source/tempo.md:50
 msgid "Changing location of a tempomarker"
-msgstr ""
+msgstr "更改速度标记位置"
 
 #: ../../../docs/source/tempo.md:54
 msgid "Editing tempo value"
-msgstr ""
+msgstr "编辑速度值"
 
 #: ../../../docs/source/tempo.md:56
 msgid ""
 "The tempo start value can be changed directly on the timeline or using the "
 "tempo marker properties dialog."
-msgstr ""
+msgstr "既可以直接在时间线上更改起始速度值，也可以通过速度标记属性对话框修改。"
 
 #: ../../../docs/source/tempo.md:59
 #, python-brace-format
@@ -155,7 +159,7 @@ msgid ""
 "To change the tempo value directly on the timeline, hover the marker, press "
 "[Ctrl]{.kbd}, and drag the marker left or right. The bpm start value will "
 "change, and the grid will be adjusted accordingly."
-msgstr ""
+msgstr "要直接在时间线上修改速度值，将鼠标悬停在标记上，按住 [Ctrl]{.kbd} 并左右拖动。起始 BPM 会随之改变，网格也会自动调整。"
 
 #: ../../../docs/source/tempo.md:63
 #, python-brace-format
@@ -163,25 +167,25 @@ msgid ""
 "Alternatively, double-click the marker or right-click it and choose "
 "[Edit]{.kbd .menu} to open the marker properties dialog, then change the "
 "\\\"Start beats per minute\\\" value."
-msgstr ""
+msgstr "或者，双击标记或右键单击并选择 [Edit]{.kbd .menu} 打开标记属性对话框，修改“Start beats per minute”数值。"
 
 #: ../../../docs/source/tempo.md:67
 msgid ""
 "Additionally, you can set the new tempo by tapping it in one of the two "
 "ways:"
-msgstr ""
+msgstr "此外，还可以通过以下两种方式打拍设定新速度："
 
 #: ../../../docs/source/tempo.md:70
 #, python-brace-format
 msgid ""
 "By repeatedly clicking the [Tap tempo]{.kbd .button} button in the dialog."
-msgstr ""
+msgstr "在对话框中连续单击 [Tap tempo]{.kbd .button} 按钮。"
 
 #: ../../../docs/source/tempo.md:72
 msgid ""
 "By selecting a connected MIDI keyboard and repeatedly pressing either a "
 "piano key or a silicon pad."
-msgstr ""
+msgstr "选择已连接的 MIDI 键盘，连续敲击某个琴键或硅胶打击垫。"
 
 #: ../../../docs/source/tempo.md:75
 #, python-brace-format
@@ -190,23 +194,23 @@ msgid ""
 "tempo marker before it, typically to start a ramp. To do that, right-click "
 "the tempo marker that needs to change and select the [Continue]{.kbd .menu} "
 "menu item."
-msgstr ""
+msgstr "某些情况下需要让现有速度标记与前一个标记取值相同（通常用于启动渐变）。右键单击要修改的速度标记并选择 [Continue]{.kbd .menu} 即可。"
 
 #: ../../../docs/source/tempo.md:80
 msgid "Constant vs ramped tempo"
-msgstr ""
+msgstr "恒定速度与渐变速度"
 
 #: ../../../docs/source/tempo.md:82
 msgid ""
 "The tempo between two tempo markers with different bpm start values can stay"
 " the same (constant) or change gradually (ramped)."
-msgstr ""
+msgstr "两个起始 BPM 不同的速度标记之间，速度既可以保持恒定，也可以逐渐渐变。"
 
 #: ../../../docs/source/tempo.md:85
 msgid ""
 "When the tempo type is constant, the line between two markers stays "
 "horizontal:"
-msgstr ""
+msgstr "当速度类型为恒定时，两个标记之间的线条保持水平："
 
 #: ../../../docs/source/tempo.md:88
 #, python-brace-format
@@ -215,14 +219,15 @@ msgid ""
 "tempo](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/tempo-"
 "type-constant.png){style=\"width:75%;\" width=\"75%\"}"
 msgstr ""
+"![恒定速度](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/tempo-type-constant.png){style=\"width:75%;\" width=\"75%\"}"
 
 #: ../../../docs/source/tempo.md:88
 msgid "Constant tempo"
-msgstr ""
+msgstr "恒定速度"
 
 #: ../../../docs/source/tempo.md:91
 msgid "When the tempo is ramped, the line between two markers is diagonal:"
-msgstr ""
+msgstr "当速度类型为渐变时，两个标记之间的线条呈斜线："
 
 #: ../../../docs/source/tempo.md:93
 #, python-brace-format
@@ -231,10 +236,11 @@ msgid ""
 "tempo](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/tempo-"
 "type-ramped.png){style=\"width:75%;\" width=\"75%\"}"
 msgstr ""
+"![渐变速度](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/tempo-type-ramped.png){style=\"width:75%;\" width=\"75%\"}"
 
 #: ../../../docs/source/tempo.md:93
 msgid "Ramped tempo"
-msgstr ""
+msgstr "渐变速度"
 
 #: ../../../docs/source/tempo.md:96
 #, python-brace-format
@@ -245,6 +251,7 @@ msgid ""
 " menu item. Tempo will gradually accelerate or decelerate until the target "
 "tempo is reached, resulting in a musical *accel.* or *ritard.*"
 msgstr ""
+"恒定与渐变类型的切换位于速度标记属性菜单中，并向时间线后方生效。也可以右键单击速度标记并选择 [Ramp to Next]{.kbd .menu}，速度将逐渐加速或减速至目标速度，形成音乐中的 *accel.* 或 *ritard.*。"
 
 #: ../../../docs/source/tempo.md:103
 #, python-brace-format
@@ -254,21 +261,22 @@ msgid ""
 "select the [Set Constant]{.kbd .menu} menu item. The tempo will change "
 "abruptly at the next tempo marker."
 msgstr ""
+"要从渐变切换回恒定，可在速度标记属性对话框中切换，或右键单击速度标记并选择 [Set Constant]{.kbd .menu}。速度将在下一个速度标记处突变。"
 
 #: ../../../docs/source/tempo.md:108
 msgid "Removing Markers"
-msgstr ""
+msgstr "移除标记"
 
 #: ../../../docs/source/tempo.md:110
 #, python-brace-format
 msgid ""
 "To remove a tempo marker, either single-click it and press [Del]{.kbd} or "
 "right-click it and select the [Remove]{.kbd .menu} menu item."
-msgstr ""
+msgstr "要移除速度标记，单击选中它后按 [Del]{.kbd}，或右键单击并选择 [Remove]{.kbd .menu}。"
 
 #: ../../../docs/source/tempo.md:113
 msgid "Locking to music vs audio time"
-msgstr ""
+msgstr "锁定到音乐时间 vs 音频时间"
 
 #: ../../../docs/source/tempo.md:115
 msgid ""
@@ -278,23 +286,24 @@ msgid ""
 "position as their neighbors are moved, but keep their pulse position (they "
 "will move as the music is moved)."
 msgstr ""
+"锁定到音频的速度标记在邻近标记位置变化时保持其帧位置不变，但其脉冲（音乐）位置会随之改变。锁定到音乐的速度标记在邻近标记移动时会改变帧位置，但保持其脉冲位置不变（随音乐移动）。"
 
 #: ../../../docs/source/tempo.md:121
 msgid "Working with tempo markers in the Grid mode"
-msgstr ""
+msgstr "在网格模式下操作速度标记"
 
 #: ../../../docs/source/tempo.md:123
 msgid ""
 "For documentation on editing the tempo map in the Grid mode, please see the "
 "[relevant part](/ardours-interface/the-toolbox#grid) of the Toolbox chapter."
-msgstr ""
+msgstr "关于在网格模式下编辑速度映射的文档，请参阅工具箱章节的[相关部分](/ardours-interface/the-toolbox#grid)。"
 
 #: ../../../docs/source/tempo.md:127
 msgid "Further Information"
-msgstr ""
+msgstr "更多信息"
 
 #: ../../../docs/source/tempo.md:129
 msgid ""
 "For more details on the workflow, please refer to the [Tempo and Time "
 "Signature](@@tempo-and-meter) chapter."
-msgstr ""
+msgstr "更多工作流程详情请参阅[速度与拍号](@@tempo-and-meter)章节。"

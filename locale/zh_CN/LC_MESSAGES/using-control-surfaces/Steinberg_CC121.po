@@ -22,13 +22,13 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:1
 msgid "Using the Steinberg CC121"
-msgstr ""
+msgstr "使用 Steinberg CC121"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:2
 msgid ""
 "Steinberg CC121 is a compact control surface originally designed for use "
 "with the Cubase™ digital audio workstation."
-msgstr ""
+msgstr "Steinberg CC121 是一款紧凑型控制面，最初设计用于 Cubase™ 数字音频工作站。"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:5
 #, python-brace-format
@@ -37,14 +37,17 @@ msgid ""
 "CC121](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/steinberg-"
 "cc121.svg){.invert-in-dark style=\"width:75%;\"}"
 msgstr ""
+"![Steinberg CC121](https://raw.githubusercontent.com/Ardour/manual/refs/head"
+"s/master/source/images/steinberg-cc121.svg){.invert-in-dark style=\"width:75%"
+";\"}"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:5
 msgid "Steinberg CC121"
-msgstr ""
+msgstr "Steinberg CC121"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:8
 msgid "Connecting the CC121"
-msgstr ""
+msgstr "连接 CC121"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:10
 msgid ""
@@ -52,6 +55,8 @@ msgid ""
 " The device will be automatically recognized by your operating system and "
 "will appear in any of the lists of possible MIDI ports in Ardour."
 msgstr ""
+"将 CC121 的 USB 线缆插入计算机上的 USB2 或 USB3 端口。操作系统会自动识别该设备，它也会出现在 Ardour 的可用 MIDI 端"
+"口列表中。"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:15
 #, python-brace-format
@@ -61,6 +66,9 @@ msgid ""
 "checkbox opposite to \\\"Steinberg CC121\\\" to activate Ardour\\'s CC121 "
 "support."
 msgstr ""
+"要将 CC121 连接到 Ardour，请打开 [Preferences]{.kbd .window} 对话框，然后点击 [Control Surfac"
+"es]{.kbd}。勾选\\\"Steinberg CC121\\\"对应的 [Enable]{.kbd .option} 复选框以启用 Ardour 的 CC"
+"121 支持。"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:20
 #, python-brace-format
@@ -69,6 +77,7 @@ msgid ""
 "the newly opened window select the device in the drop-down lists for "
 "incoming and outgoing MIDI events."
 msgstr ""
+"启用设备后，点击 [Show Protocol Settings]{.kbd}，在新打开的窗口中分别为输入和输出 MIDI 事件的下拉列表选择该设备。"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:24
 msgid ""
@@ -76,52 +85,52 @@ msgid ""
 "You only need do this once: once these ports are connected and your session "
 "has been saved, the connections will be made automatically in this and other"
 " future sessions."
-msgstr ""
+msgstr "选择输入和输出端口后，CC121 即可使用。此操作只需执行一次：连接好这些端口并保存会话后，在当前及以后的会话中都会自动建立连接。"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:29
 msgid "CC121 Configuration"
-msgstr ""
+msgstr "CC121 配置"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:31
 msgid ""
 "Ardour supports a subset of features available in the CC121. Various actions"
 " in the program can be mapped to the following buttons and encoders on the "
 "device:"
-msgstr ""
+msgstr "Ardour 支持 CC121 上的部分功能，可将程序中的各种动作映射到设备上的以下按钮和编码器："
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:35
 #, python-brace-format
 msgid "[Function 1]{.kbd .button} through [Function 4]{.kbd .button} buttons"
-msgstr ""
+msgstr "[Function 1]{.kbd .button} 至 [Function 4]{.kbd .button} 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:36
 #, python-brace-format
 msgid "[Value]{.kbd .button} encoder"
-msgstr ""
+msgstr "[Value]{.kbd .button} 编码器"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:37
 #, python-brace-format
 msgid "[Lock]{.kbd .button} button"
-msgstr ""
+msgstr "[Lock]{.kbd .button} 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:38
 #, python-brace-format
 msgid "[EQ type]{.kbd .button} button"
-msgstr ""
+msgstr "[EQ type]{.kbd .button} 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:39
 #, python-brace-format
 msgid "[All Bypass]{.kbd .button} button"
-msgstr ""
+msgstr "[All Bypass]{.kbd .button} 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:40
 #, python-brace-format
 msgid "[EQ1]{.kbd .button} through [EQ4]{.kbd .button} toggles"
-msgstr ""
+msgstr "[EQ1]{.kbd .button} 至 [EQ4]{.kbd .button} 开关"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:42
 msgid "Here is an example of a customized setup:"
-msgstr ""
+msgstr "以下是一个自定义设置示例："
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:44
 #, python-brace-format
@@ -130,53 +139,55 @@ msgid ""
 "settings](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/steinberg-"
 "cc121-settings.png){style=\"width:50%;\"}"
 msgstr ""
+"![Steinberg CC121 设置](https://raw.githubusercontent.com/Ardour/manual/refs/h"
+"eads/master/source/images/steinberg-cc121-settings.png){style=\"width:50%;\"}"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:44
 msgid "Steinberg CC121settings"
-msgstr ""
+msgstr "Steinberg CC121 设置"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:47
 msgid "Some additional behavior cannot be configured:"
-msgstr ""
+msgstr "以下附加行为不可配置："
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:51
 msgid "Fader"
-msgstr ""
+msgstr "推子"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:51
 msgid "Controls the fader of the selected track or bus"
-msgstr ""
+msgstr "控制所选音轨或总线的推子"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:54
 msgid "Pan encoder"
-msgstr ""
+msgstr "声像编码器"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:54
 msgid "Controls the panner of the selected track or bus"
-msgstr ""
+msgstr "控制所选音轨或总线的声像器"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:57
 #, python-brace-format
 msgid "[M]{.kbd .button} button"
-msgstr ""
+msgstr "[M]{.kbd .button} 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:57
 msgid "Mutes the selected track or bus"
-msgstr ""
+msgstr "静音所选音轨或总线"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:59
 #, python-brace-format
 msgid "[S]{.kbd .button} button"
-msgstr ""
+msgstr "[S]{.kbd .button} 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:59
 msgid "Soloes the selected track or bus"
-msgstr ""
+msgstr "独奏所选音轨或总线"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:61
 #, python-brace-format
 msgid "[R]{.kbd .button} button"
-msgstr ""
+msgstr "[R]{.kbd .button} 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:61
 #, python-brace-format
@@ -185,11 +196,13 @@ msgid ""
 "pressing [E]{.kbd .button}, [Edit instrument]{.kbd .button} or [Write "
 "automation]{.kbd .button}"
 msgstr ""
+"读取自动化，将推子设为播放模式，仅能通过按下 [E]{.kbd .button}、[Edit instrument]{.kbd .button} 或 ["
+"Write automation]{.kbd .button} 解除"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:68
 #, python-brace-format
 msgid "[W]{.kbd .button} button"
-msgstr ""
+msgstr "[W]{.kbd .button} 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:68
 #, python-brace-format
@@ -198,29 +211,31 @@ msgid ""
 "pressing [E]{.kbd .button}, [Edit instrument]{.kbd .button} or [Read "
 "automation]{.kbd .button}"
 msgstr ""
+"写入自动化，将推子设为写入模式，仅能通过按下 [E]{.kbd .button}、[Edit instrument]{.kbd .button} 或 ["
+"Read automation]{.kbd .button} 解除"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:75
 msgid "Speaker button"
-msgstr ""
+msgstr "扬声器按钮"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:75
 msgid ""
 "Alternate between *In*, *Disk*, *In/Disk*, and *In* and *Disk* both disabled"
-msgstr ""
+msgstr "在 *In*、*Disk*、*In/Disk* 以及 *In* 与 *Disk* 同时禁用之间循环切换"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:79
 #, python-brace-format
 msgid "[O]{.kbd .button} button"
-msgstr ""
+msgstr "[O]{.kbd .button} 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:79
 msgid "Arms a track for recording"
-msgstr ""
+msgstr "将音轨预备录音"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:81
 #, python-brace-format
 msgid "[E]{.kbd .button} (edit) button"
-msgstr ""
+msgstr "[E]{.kbd .button}（编辑）按钮"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:81
 #, python-brace-format
@@ -229,10 +244,12 @@ msgid ""
 "instrument]{.kbd .button}, [Read automation]{.kbd .button}, or [Write "
 "automation]{.kbd .button}"
 msgstr ""
+"将推子设为触摸模式，仅能通过按下 [Edit instrument]{.kbd .button}、[Read automation]{.kbd .but"
+"ton} 或 [Write automation]{.kbd .button} 解除"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:88
 msgid "Edit instrument button"
-msgstr ""
+msgstr "Edit instrument 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:88
 #, python-brace-format
@@ -241,87 +258,89 @@ msgid ""
 " .button}, [Read automation]{.kbd .button} or [Write automation]{.kbd "
 ".button}"
 msgstr ""
+"将推子设为手动模式，仅能通过按下 [E]{.kbd .button}、[Read automation]{.kbd .button} 或 [Write "
+"automation]{.kbd .button} 解除"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:94
 msgid "Channel Select"
-msgstr ""
+msgstr "声道选择"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:94
 msgid ""
 "Left-pointing button selects the previous track, right-pointing button "
 "selects the next track"
-msgstr ""
+msgstr "左方向键选择上一条音轨，右方向键选择下一条音轨"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:98
 msgid "Jog Wheel"
-msgstr ""
+msgstr "微调轮"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:98
 #, python-brace-format
 msgid ""
 "Jogs through audio with [Jog]{.kbd .button} button enabled, zooms in/out "
 "with [Jog]{.kbd .button} button disabled"
-msgstr ""
+msgstr "启用 [Jog]{.kbd .button} 按钮时用于微调音频位置，禁用时用于放大/缩小视图"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:104
 msgid "Previous button"
-msgstr ""
+msgstr "上一个按钮"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:104
 msgid "Moves the playhead to the previous marker"
-msgstr ""
+msgstr "将播放头移动到上一个标记"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:107
 msgid "Rewind"
-msgstr ""
+msgstr "快退"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:107
 msgid "Moves the playhead back in time"
-msgstr ""
+msgstr "将播放头在时间上向后移动"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:109
 msgid "Forward"
-msgstr ""
+msgstr "快进"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:109
 msgid "Moves the playhead forward in time"
-msgstr ""
+msgstr "将播放头在时间上向前移动"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:112
 msgid "Next button"
-msgstr ""
+msgstr "下一个按钮"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:112
 msgid "Moves the playhead to the next marker"
-msgstr ""
+msgstr "将播放头移动到下一个标记"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:115
 msgid "Loop/Cycle button"
-msgstr ""
+msgstr "循环/Cycle 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:115
 msgid "Enables/disables region looping"
-msgstr ""
+msgstr "启用/禁用区域循环"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:117
 msgid "Stop"
-msgstr ""
+msgstr "停止"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:117
 msgid "Stops the transport"
-msgstr ""
+msgstr "停止走带"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:119
 msgid "Play"
-msgstr ""
+msgstr "播放"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:119
 msgid "Rolls the transport"
-msgstr ""
+msgstr "启动走带"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:121
 msgid "Record"
-msgstr ""
+msgstr "录音"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:121
 msgid ""
@@ -329,7 +348,7 @@ msgid ""
 " pressed, recording to the track will start and it will be lit during "
 "recording. When pressed again during recording, track will keep playing but "
 "is no longer recording and the button will no longer be lit."
-msgstr ""
+msgstr "按下后开始闪烁；当有音轨已预备录音并按下播放时，将开始录制到该音轨，且按钮保持常亮。录音期间再次按下时，音轨继续播放但停止录音，按钮熄灭。"
 
 #: ../../../docs/source/using-control-surfaces/Steinberg_CC121.md:132
 msgid ""
@@ -337,4 +356,4 @@ msgid ""
 "blinking when play is pressed, the track will play but not record. Once the "
 "record enable button is pressed, recording has started and the button will "
 "be lit."
-msgstr ""
+msgstr "当没有音轨预备录音时，按下播放后录音按钮会持续闪烁，音轨仅播放不录音。一旦按下预备录音按钮，即开始录音且按钮常亮。"

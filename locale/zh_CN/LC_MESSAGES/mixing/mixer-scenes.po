@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/mixing/mixer-scenes.md:1
 msgid "Mixer Scenes"
-msgstr ""
+msgstr "混音器场景"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:2
 #, python-brace-format
@@ -33,6 +32,7 @@ msgid ""
 "In a broadcasting situation, it\\'s a convenient way to quickly \\\"add\\\" "
 "a new mic when another guest joins a conversation."
 msgstr ""
+"[Mixer Scenes]{.dfn} 是在同一组音轨、总线和插件下保留多个混音变体的便捷方式。在录音室环境中，可以用它在不同混音版本之间快速切换；在播客或广播场景中，当另一位嘉宾加入对话时，也可以用它快速“添加”一支新麦克风。"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:8
 #, python-brace-format
@@ -40,81 +40,81 @@ msgid ""
 "The user interface is located in the bottom left part of the [Mixer]{.dfn} "
 "window. Scenes are numbered as 1 through 8 and have title to the right of "
 "the numbers."
-msgstr ""
+msgstr "用户界面位于 [Mixer]{.dfn} 窗口左下角。场景编号为 1 到 8，编号右侧显示场景标题。"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:19
 msgid ""
 "You can store a new mixer scene, recall it, overwrite it, rename it, or "
 "clear it. All interactions involve right-clicking, middle-clicking, or left-"
 "clicking a button with a number that represents a scene."
-msgstr ""
+msgstr "你可以存储新的混音器场景、调用、覆盖、重命名或清空它。所有交互都通过右键单击、中键单击或左键单击代表场景编号的按钮来完成。"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:23
 msgid "What mixer scenes can and cannot do"
-msgstr ""
+msgstr "混音器场景能做什么与不能做什么"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:25
 msgid ""
 "As part of a mixer scene, you can store and recall only the controls that "
 "you can automate:"
-msgstr ""
+msgstr "在混音器场景中，只能存储和调用可自动化的控制项："
 
 #: ../../../docs/source/mixing/mixer-scenes.md:28
 msgid "Fader position in tracks, all types of busses, and VCA masters"
-msgstr ""
+msgstr "音轨、各类总线以及 VCA 主控的推子位置"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:29
 msgid "Panner position in tracks and all types of busses"
-msgstr ""
+msgstr "音轨和各类总线的声像器位置"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:30
 msgid "Foldback bus output levels"
-msgstr ""
+msgstr "监听总线输出电平"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:31
 msgid "State of record arm"
-msgstr ""
+msgstr "预备录音状态"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:32
 msgid "State of monitor input and monitor playback"
-msgstr ""
+msgstr "监听输入和监听回放状态"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:33
 msgid "State of solo and mute"
-msgstr ""
+msgstr "独奏和静音状态"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:34
 msgid "Settings of plugins"
-msgstr ""
+msgstr "插件设置"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:36
 msgid "Mixer scenes do not cover:"
-msgstr ""
+msgstr "混音器场景不包含以下内容："
 
 #: ../../../docs/source/mixing/mixer-scenes.md:38
 msgid ""
 "The general signal chain in the processor box, i.e. which plugins are loaded"
 " in whatever order"
-msgstr ""
+msgstr "处理器框中的总体信号链，即载入了哪些插件以及它们的顺序"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:40
 msgid "Plugin bypass states"
-msgstr ""
+msgstr "插件旁通状态"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:41
 msgid "Comments for mixer channels"
-msgstr ""
+msgstr "混音器声道的注释"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:42
 #, python-brace-format
 msgid ""
 "Any monitor section controls [†](#footnote-1){.footnote} (since "
 "8.6-318-gb50477e608)"
-msgstr ""
+msgstr "任何监听区控制项 [†](#footnote-1){.footnote}（自 8.6-318-gb50477e608 起）"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:45
 msgid "Storing a mixer scene"
-msgstr ""
+msgstr "存储混音器场景"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:47
 #, python-brace-format
@@ -122,7 +122,7 @@ msgid ""
 "All mixer scenes are enumerated in the user interface. Hover the mouse "
 "pointer over an unused scene slot, right-click, then select [Store]{.kbd "
 ".menu}."
-msgstr ""
+msgstr "所有混音器场景都会在界面中列出编号。将鼠标指针悬停在未使用的场景槽位上，右键单击并选择 [Store]{.kbd .menu}。"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:57
 msgid ""
@@ -130,17 +130,17 @@ msgid ""
 " moment you are creating this scene. Instead, you can give scenes meaningful"
 " names. That way you can reopen a session months later and be able to tell "
 "which scene corresponds to which variation of the mix."
-msgstr ""
+msgstr "创建新混音器场景时，名称默认为创建时刻的时间戳。你可以为场景赋予有意义的名称，以便在数月后重新打开会话时，仍能清楚区分哪个场景对应哪个混音变体。"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:62
 msgid "Recalling a mixer scene"
-msgstr ""
+msgstr "调用混音器场景"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:64
 msgid ""
 "To switch to an existing mixer scene (i.e. to recall it), simply left-click "
 "on the button with the scene number."
-msgstr ""
+msgstr "要切换到已有混音器场景（即调用它），只需左键单击带有该场景编号的按钮。"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:67
 #, python-brace-format
@@ -151,23 +151,24 @@ msgid ""
 "click the mixer-scenes recall button for a context menu and choose the "
 "[Restore for selected tracks]{.kbd .menu} menu item."
 msgstr ""
+"也可以仅对选定的音轨/总线调用混音器场景。按住 []{.kbd .mod3n} 并单击目标音轨或总线的处理器框以选中它们，然后右键单击混音器场景调用按钮，在右键菜单中选择 [Restore for selected tracks]{.kbd .menu}。"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:73
 msgid ""
 "When restoring a mixer scene, any control that is in automation Write or "
 "Touch mode will not be restored."
-msgstr ""
+msgstr "恢复混音器场景时，任何处于自动化 Write 或 Touch 模式的控制项都不会被恢复。"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:76
 msgid ""
 "If you want to quickly compare the current scene against a different one, "
 "hover the numbered button of the other scene, middle-click it and hold. "
 "Release the mouse button when you\\'re done comparing."
-msgstr ""
+msgstr "如果要快速比较当前场景与另一场景，请将鼠标悬停在另一场景的编号按钮上，按住中键不放；比较完成后松开鼠标按钮即可。"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:80
 msgid "Renaming a mixer scene"
-msgstr ""
+msgstr "重命名混音器场景"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:82
 #, python-brace-format
@@ -175,11 +176,11 @@ msgid ""
 "You can rename a scene at any time later. Right-click over the button with "
 "scene\\'s number, choose [Rename]{.kbd .menu}, the enter a new name in the "
 "newly opened dialog."
-msgstr ""
+msgstr "你可以随时重命名场景。右键单击带有场景编号的按钮，选择 [Rename]{.kbd .menu}，然后在弹出的对话框中输入新名称。"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:92
 msgid "Clearing a mixer scene"
-msgstr ""
+msgstr "清空混音器场景"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:94
 #, python-brace-format
@@ -188,18 +189,18 @@ msgid ""
 "something else in the future, you can clear it. Right-click over the button "
 "with scene\\'s number, and choose [Clear]{.kbd .menu}. This will empty the "
 "scene slot."
-msgstr ""
+msgstr "如果不再需要某个场景，或希望将其留作他用，可以将其清空。右键单击带有场景编号的按钮，选择 [Clear]{.kbd .menu}，即可清空该场景槽位。"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:99
 msgid ""
 "If the scene you\\'ve just cleared was the one currently loaded, all "
 "positions of faders, panners etc. will remain intact. You can continue "
 "making further adjustments."
-msgstr ""
+msgstr "如果刚刚清空的场景正是当前载入的场景，所有推子、声像器等的位置都将保持不变，你可以继续进行调整。"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:103
 msgid "Overwriting a stored scene"
-msgstr ""
+msgstr "覆盖已存储的场景"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:105
 #, python-brace-format
@@ -210,17 +211,18 @@ msgid ""
 " renaming the scene (clicking the [Store]{.kbd .button} button without "
 "changing the name will effectively keep the old name)."
 msgstr ""
+"如果做了调整并希望将其保存到现有场景中，只需在该场景的右键菜单中选择 [Store]{.kbd .menu}。Ardour 会请求确认是否覆盖，并提示重命名场景（不修改名称直接单击 [Store]{.kbd .button} 按钮即保留原名）。"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:111
 msgid "Accessing more mixer scenes"
-msgstr ""
+msgstr "访问更多混音器场景"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:113
 msgid ""
 "Ardour only exposes 8 mixer scenes in the user interface for simplicity\\'s "
 "sake. However the actual number of scenes is larger. There are two ways to "
 "work around that and store, recall, and clear more mixer scenes:"
-msgstr ""
+msgstr "为简洁起见，Ardour 在界面中仅显示 8 个混音器场景，但实际可用的场景数量远不止于此。有两种方法可以存储、调用和清空更多混音器场景："
 
 #: ../../../docs/source/mixing/mixer-scenes.md:118
 #, python-brace-format
@@ -231,14 +233,15 @@ msgid ""
 "assign any keyboard shortcuts ([Window \\> Keyboard Shortcuts]{.kbd .menu}) "
 "to mixer scene actions."
 msgstr ""
+"键盘快捷键：Ardour 默认使用 Ctrl+F1..F12 存储混音器场景，使用 F1..F12 调用它们，这样就多出了 4 个不会在列表中显示的场景。你也可以手动为混音器场景操作分配任意键盘快捷键（[Window \\> Keyboard Shortcuts]{.kbd .menu}）。"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:123
 msgid ""
 "Scripting: you can use [Lua scripts](@@lua-scripting) to access the full "
 "range of available mixer scenes, which is 2^64^."
-msgstr ""
+msgstr "脚本：可以使用 [Lua 脚本](@@lua-scripting)访问全部可用混音器场景，数量上限为 2^64^。"
 
 #: ../../../docs/source/mixing/mixer-scenes.md:126
 msgid ""
 "† Until Ardour 8.6.318 monitor output level was saved with mixer scenes."
-msgstr ""
+msgstr "† 在 Ardour 8.6.318 之前，监听输出电平会随混音器场景一同保存。"

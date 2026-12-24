@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:1
 msgid "VBAP Panner"
-msgstr ""
+msgstr "VBAP 声像器"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:2
 msgid ""
@@ -32,6 +31,7 @@ msgid ""
 "Panner only works in fixed static mode, it does not support automation "
 "playback."
 msgstr ""
+"Ardour 的 VBAP 声像器目前仍在开发中，其语义可能在近期发生变化，从而影响使用它的混音。在稳定之前，建议不要将其用于重要的生产项目。该声像器目前仅工作在固定静态模式下，不支持自动化回放。"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:9
 #, python-brace-format
@@ -41,10 +41,11 @@ msgid ""
 "of speakers on a horizontal polygon or a 3D surface, even if the speaker "
 "layout is highly irregular."
 msgstr ""
+"[[VBAP]{.abbr title=\"Vector-base Amplitude Panning\"}]{.dfn} 是一种灵活且直观的方法，用于在水平多边形或三维曲面上将声源定位到任意数量的扬声器之间，即使扬声器布局非常不规则也同样适用。"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:14
 msgid "Basic concepts"
-msgstr ""
+msgstr "基本概念"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:16
 msgid ""
@@ -53,33 +54,34 @@ msgid ""
 "direction with appropriate weightings, aiming to create a maximally sharp "
 "phantom source by using as few speakers as possible:"
 msgstr ""
+"VBAP 由赫尔辛基阿尔托大学的 Ville Pulkki 于 1997 年提出。它通过按适当权重将信号分配给距离目标方向最近的扬声器，旨在使用尽可能少的扬声器营造出最清晰的虚拟声像："
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:21
 msgid ""
 "one speaker, if the desired direction coincides with a speaker location,"
-msgstr ""
+msgstr "如果目标方向与某个扬声器位置重合，则使用 1 个扬声器；"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:23
 msgid ""
 "two speakers, if the desired direction is on the line between two speakers,"
-msgstr ""
+msgstr "如果目标方向位于两个扬声器连线上，则使用 2 个扬声器；"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:25
 msgid "and three speakers in the general 3D case."
-msgstr ""
+msgstr "在一般三维情况下，使用 3 个扬声器。"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:27
 msgid ""
 "Thus, if the panner is moved onto a speaker, only this speaker will get any "
 "signal. This is handy when precise 1:1 routing is needed."
-msgstr ""
+msgstr "因此，如果将声像器移动到某个扬声器上，只有该扬声器会接收到信号。这在需要精确 1:1 路由时非常方便。"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:30
 msgid ""
 "The drawback of VBAP is that a moving source will constantly change its "
 "apparent sharpness, as it transitions between the three states mentioned "
 "above."
-msgstr ""
+msgstr "VBAP 的缺点是移动中的声源在上述三种状态之间切换时，其听感清晰度会不断变化。"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:34
 #, python-brace-format
@@ -87,7 +89,7 @@ msgid ""
 "An [horizontal]{.dfn} VBAP panner has one parameter, the [azimuth "
 "angle]{.dfn}. A [full-sphere]{.dfn} panner offers an additional [elevation "
 "angle]{.dfn} control."
-msgstr ""
+msgstr "[水平]{.dfn} VBAP 声像器只有一个参数：[方位角]{.dfn}。[半球/全球]{.dfn}声像器还额外提供[仰角]{.dfn}控制。"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:38
 #, python-brace-format
@@ -98,10 +100,11 @@ msgid ""
 "regardless of position. Ardour\\'s VBAP panner does not currently include "
 "this feature."
 msgstr ""
+"更完善的 VBAP 实现还包含[展宽]{.dfn}（spread）参数，可将信号分配到更多扬声器上，以在任意位置保持恒定（但不再最高）的声像清晰度。Ardour 的 VBAP 声像器目前不包含此功能。"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:44
 msgid "Speaker layout"
-msgstr ""
+msgstr "扬声器布局"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:53
 #, python-brace-format
@@ -110,7 +113,7 @@ msgid ""
 "to \\\"know\\\" about the precise location of all the speakers. A complete "
 "VBAP implementation must therefore include the possibility to define this "
 "layout."
-msgstr ""
+msgstr "每个 VBAP 声像器都依赖于特定的[扬声器布局]{.dfn}——它必须“知道”所有扬声器的精确位置。因此，完整的 VBAP 实现必须允许定义该布局。"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:58
 msgid ""
@@ -121,15 +124,16 @@ msgid ""
 "the actual auditory result, but any desired spatialisation can still be "
 "achieved."
 msgstr ""
+"Ardour 目前采用简化方案：如果音轨或总线的输出声道超过两个（立体声），则假设有 N 个扬声器均匀分布在正 N 边形上。这意味着对于 5.1 或 7.1 等非规则布局，设置的方向与实际听感会略有偏差，但仍可实现所需的空间定位。"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:65
 msgid "Experimental 3D VBAP"
-msgstr ""
+msgstr "实验性 3D VBAP"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:66
 #, python-brace-format
 msgid "{#experimental-3d-vbap .clear}"
-msgstr ""
+msgstr "{#experimental-3d-vbap .clear}"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:75
 msgid ""
@@ -138,15 +142,16 @@ msgid ""
 "system, four elevated speakers above L, R, Ls, and Rs, and an additional "
 "\\\"voice-of-god\\\" speaker at the zenith."
 msgstr ""
+"对于具有 10 个输出的音轨，Ardour 目前会假设采用对应于 Auro-3D 10.1 的三维扬声器布局：即水平 5.1 系统、位于 L/R/Ls/Rs 上方的 4 个高位扬声器，以及位于正顶点的 1 个“上帝之声”扬声器。"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:80
 msgid "N:M panning"
-msgstr ""
+msgstr "N:M 声像定位"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:81
 #, python-brace-format
 msgid "{#nm-panning .clear}"
-msgstr ""
+msgstr "{#nm-panning .clear}"
 
 #: ../../../docs/source/mixing/panning/vbap_panner.md:90
 msgid ""
@@ -154,4 +159,4 @@ msgid ""
 " that the inputs are distributed symmetrically along the latitude around the"
 " panner direction. The width parameter controls the opening angle of the "
 "distribution sector."
-msgstr ""
+msgstr "对于具有多个输入的音轨和总线，Ardour 目前假设输入沿声像器方向的纬度对称分布，宽度（width）参数用于控制分布扇区的张角。"

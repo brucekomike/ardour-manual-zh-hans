@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:1
 msgid "Monitor Section"
-msgstr ""
+msgstr "监听区"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:7
 #, python-brace-format
@@ -35,67 +34,67 @@ msgid ""
 "default the Monitor Section is fed with audio from the Master Bus, but "
 "depending on solo mode and other functions such as Auditioning, other audio "
 "sources may be temporarily heard instead."
-msgstr ""
+msgstr "[监听区]{.dfn}是一项可选功能，提供控制室/监听音箱输出。可在 [[Session \\> Properties]{.kbd .menu} 窗口](@@session-properties#properties-monitoring)的 [Monitoring]{.kbd .menu} 选项卡中启用 [Use monitor section in this session]{.kbd .option} 选项来为当前会话激活它。默认情况下，监听区接收来自主总线的音频；但根据独奏模式和试听等其他功能，可能会临时听到其他音频源。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:17
 msgid ""
 "When you click the \\\"Mon\\\" button on the Master bus, the Monitor section"
 " appears on the right hand side. It comprises:"
-msgstr ""
+msgstr "单击主总线上的“Mon”按钮时，监听区会显示在右侧。它包含以下部分："
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:20
 msgid ""
 "Detach/attach control. This separates the Monitor section into its own "
 "floating window"
-msgstr ""
+msgstr "分离/停靠控件，可将监听区拆分为独立浮动窗口"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:22
 msgid "Status indicators for important functions"
-msgstr ""
+msgstr "重要功能的状态指示器"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:23
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:51
 msgid "Solo behaviour selection"
-msgstr ""
+msgstr "独奏行为选择"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:24
 msgid "Show, hide and status of the Monitor Sections inline processors"
-msgstr ""
+msgstr "监听区内置处理器的显示、隐藏与状态"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:25
 msgid "Level controls for solo functionality"
-msgstr ""
+msgstr "独奏功能的电平控制"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:26
 msgid "Level control for Monitor Dim"
-msgstr ""
+msgstr "监听衰减（Dim）电平控制"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:27
 msgid "Individual monitor path controls"
-msgstr ""
+msgstr "各独立监听通路的控制"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:28
 msgid "Mute, Dim and Mono functions for the monitor outputs"
-msgstr ""
+msgstr "监听输出的静音、衰减和单声道合并功能"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:29
 msgid "Monitor level control"
-msgstr ""
+msgstr "监听电平控制"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:30
 msgid "Monitor output routing"
-msgstr ""
+msgstr "监听输出路由"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:32
 msgid "Status Indicators"
-msgstr ""
+msgstr "状态指示器"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:34
 msgid ""
 "The Status indicators, two of which also appear in [the Transport tool "
 "bar](@@about-ardours-interface), flash to indicate when that function is in "
 "operation:"
-msgstr ""
+msgstr "状态指示器（其中两个也会出现在[走带工具栏](@@about-ardours-interface)中）在相应功能运行时闪烁："
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:38
 #, python-brace-format
@@ -103,7 +102,7 @@ msgid ""
 "[Soloing]{.dfn}: This indicates when one or more tracks or busses are "
 "currently being soloed. See [Muting and Soloing](@@muting-and-soloing). "
 "Clicking on this indicator cancels all currently soloed channels or busses"
-msgstr ""
+msgstr "[Soloing]{.dfn}：指示当前是否有一条或多条音轨或总线处于独奏状态。请参阅[静音与独奏](@@muting-and-soloing)。单击此指示器可取消所有当前独奏的声道或总线"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:42
 #, python-brace-format
@@ -112,7 +111,7 @@ msgid ""
 "directly, e.g. when using the import dialogue, or using the [Audition]{.kbd "
 ".menu} context menu in the [Regions List](@@the-region-list). Clicking this "
 "indicator cancels the current audition"
-msgstr ""
+msgstr "[Auditioning]{.dfn}：指示当前是否正在直接试听音频文件，例如使用导入对话框或[区域列表](@@the-region-list)中的 [Audition]{.kbd .menu} 右键菜单时。单击此指示器可取消当前试听"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:47
 #, python-brace-format
@@ -120,7 +119,7 @@ msgid ""
 "[Isolated]{.dfn}: This indicates when one or more tracks or busses are solo "
 "isolated. See [Muting and Soloing](@@muting-and-soloing). Clicking on this "
 "indicator cancels any current isolation."
-msgstr ""
+msgstr "[Isolated]{.dfn}：指示当前是否有一条或多条音轨或总线处于独奏隔离状态。请参阅[静音与独奏](@@muting-and-soloing)。单击此指示器可取消所有当前隔离状态。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:53
 msgid ""
@@ -128,63 +127,63 @@ msgid ""
 "desired Solo mode. Excl. Solo and Solo Mute then modify the modes behaviour."
 " See [Muting and Soloing](@@muting-and-soloing). The current mode is "
 "indicated by the illuminated \\'LED\\' on the button."
-msgstr ""
+msgstr "SiP、PFL 和 AFL 控件相互互斥，用于选择所需的独奏模式。Excl. Solo 和 Solo Mute 则用于修改这些模式的行为。请参阅[静音与独奏](@@muting-and-soloing)。当前模式由按钮上点亮的“LED”指示灯标示。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:58
 msgid "SiP"
-msgstr ""
+msgstr "SiP"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:58
 msgid ""
 "This selects *Solo In Place* as the current solo mode and cancels the "
 "previous mode."
-msgstr ""
+msgstr "选择*就地独奏*（Solo In Place）作为当前独奏模式并取消先前的模式。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:60
 msgid "PFL"
-msgstr ""
+msgstr "PFL"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:60
 msgid ""
 "This selects *Pre Fade Listen* as the current solo mode and cancels the "
 "previous mode."
-msgstr ""
+msgstr "选择*推子前试听*（Pre Fade Listen）作为当前独奏模式并取消先前的模式。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:61
 msgid "AFL"
-msgstr ""
+msgstr "AFL"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:61
 msgid ""
 "This selects *After Fade Listen* as the current solo mode and cancels the "
 "previous mode."
-msgstr ""
+msgstr "选择*推子后试听*（After Fade Listen）作为当前独奏模式并取消先前的模式。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:62
 msgid "Excl. Solo"
-msgstr ""
+msgstr "Excl. Solo"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:62
 msgid "This enables or disables the *Exclusive Solo* option."
-msgstr ""
+msgstr "启用或禁用*独占独奏*（Exclusive Solo）选项。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:63
 msgid "Solo » Mute"
-msgstr ""
+msgstr "Solo » Mute"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:63
 msgid "This enables or disables the *Solo Mute* option."
-msgstr ""
+msgstr "启用或禁用*独奏静音*（Solo Mute）选项。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:66
 msgid ""
 "Changing the solo mode (SiP, PFL or AFL) will update the labels on the mixer"
 " strips\\' solo controls accordingly."
-msgstr ""
+msgstr "更改独奏模式（SiP、PFL 或 AFL）会相应更新混音器声道条上独奏控件的标签。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:69
 msgid "The Processors button"
-msgstr ""
+msgstr "处理器按钮"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:71
 #, python-brace-format
@@ -194,27 +193,27 @@ msgid ""
 "[tracks](@@audiomidi-mixer-strips) and [busses](@@audiomidi-busses-mixer-"
 "strips). It can be used to insert plugins, e.g. a room correction EQ or a "
 "specific metering type."
-msgstr ""
+msgstr "单击 [Processors]{.dfn} 按钮可显示或隐藏监听区的处理器栏。其用法与[音轨](@@audiomidi-mixer-strips)和[总线](@@audiomidi-busses-mixer-strips)中的处理器栏相同。可用于插入插件，例如房间声学校正 EQ 或特定类型的电平表。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:77
 msgid ""
 "As this processing is local to the Monitor Section it is only applied to "
 "audio that is ultimately available at the monitor outputs."
-msgstr ""
+msgstr "由于这些处理仅作用于监听区本地，因此只影响最终输出到监听端口的音频。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:80
 msgid "Solo level controls"
-msgstr ""
+msgstr "独奏电平控制"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:82
 msgid ""
 "These controls set the level of the audio when a channel or bus solo is "
 "engaged."
-msgstr ""
+msgstr "这些控件用于设置启用声道或总线独奏时的音频电平。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:85
 msgid "Solo Boost"
-msgstr ""
+msgstr "Solo Boost"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:85
 msgid ""
@@ -223,11 +222,11 @@ msgid ""
 "isolated signal. The rotary control has a range of 0dB to +10dB and can be "
 "set at any point between these two values. A drop down menu with pre-defined"
 " values is also provided for convenience."
-msgstr ""
+msgstr "独奏音轨或总线时在当前主监听电平基础上增加的电平量，便于突出被隔离的信号。旋钮范围为 0dB 至 +10dB，可设为两者之间的任意值。同时提供包含预设值的下拉菜单以便快速选择。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:85
 msgid "SiP Cut"
-msgstr ""
+msgstr "SiP Cut"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:85
 msgid ""
@@ -238,11 +237,11 @@ msgid ""
 "Front*. The rotary control has a range of −∞ to +0dB and can be set at any "
 "point between these two values. A drop down menu with pre-defined values is "
 "also provided for convenience."
-msgstr ""
+msgstr "仅适用于就地独奏模式。此控件设置所有被静音的音轨或总线的衰减量。默认值为 −∞，即非独奏音轨完全听不见。提高此电平可使其他音轨在衰减后仍可听到，有时也称为 *Solo in Front*。旋钮范围为 −∞ 至 +0dB，可设为两者之间的任意值。同时提供包含预设值的下拉菜单以便快速选择。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:90
 msgid "Dim level control"
-msgstr ""
+msgstr "Dim level control"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:92
 msgid ""
@@ -250,11 +249,11 @@ msgid ""
 "reduced when a Dim button is engaged. The rotary control has a range of "
 "-20dB to 0dB and can be set at any point between these two values. A drop "
 "down menu with pre-defined values is also provided for convenience."
-msgstr ""
+msgstr "Dim 电平控件设置按下 Dim 按钮时监听电平的衰减量。旋钮范围为 -20dB 至 0dB，可设为两者之间的任意值。同时提供包含预设值的下拉菜单以便快速选择。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:97
 msgid "Monitor path controls"
-msgstr ""
+msgstr "监听通路控制"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:99
 #, python-brace-format
@@ -262,72 +261,72 @@ msgid ""
 "Each of the individual paths through the Monitor Section, (e.g. [L]{.kbd "
 ".menu} and [R]{.kbd .menu} for stereo), can be controlled individually. Four"
 " functions are available:"
-msgstr ""
+msgstr "监听区中的每条独立通路（例如立体声的 [L]{.kbd .menu} 和 [R]{.kbd .menu}）都可以单独控制。提供四种功能："
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:103
 msgid "Mute"
-msgstr ""
+msgstr "Mute"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:103
 msgid "Mutes the selected path(s)"
-msgstr ""
+msgstr "静音所选通路"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:103
 msgid "Dim"
-msgstr ""
+msgstr "Dim"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:103
 msgid ""
 "Reduces the selected path(s) level by the amount set with the Dim level "
 "control"
-msgstr ""
+msgstr "按 Dim 电平控件设定的量降低所选通路电平"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:103
 msgid "Solo"
-msgstr ""
+msgstr "Solo"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:103
 msgid "Solos the selected channel(s)"
-msgstr ""
+msgstr "独奏所选声道"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:103
 msgid "Inv"
-msgstr ""
+msgstr "Inv"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:103
 msgid "Inverts the selected channel(s) polarity"
-msgstr ""
+msgstr "反转所选声道极性"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:110
 msgid "Global Monitor controls"
-msgstr ""
+msgstr "全局监听控制"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:112
 msgid "Those buttons directly affect the output of the monitoring section:"
-msgstr ""
+msgstr "这些按钮直接作用于监听区的输出："
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:114
 #, python-brace-format
 msgid ""
 "[Mono]{.dfn}: sums all of the paths to a single mono signal and applies it "
 "to all Monitor Section outputs."
-msgstr ""
+msgstr "[Mono]{.dfn}：将所有通路合并为单个单声道信号并应用到所有监听区输出。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:116
 #, python-brace-format
 msgid ""
 "[Dim]{.dfn}: Reduces overall monitor level by the amount set with the Dim "
 "level control."
-msgstr ""
+msgstr "[Dim]{.dfn}：按 Dim 电平控件设定的量降低整体监听电平。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:118
 #, python-brace-format
 msgid "[Mute]{.dfn}: Mutes all monitoring."
-msgstr ""
+msgstr "[Mute]{.dfn}：静音所有监听输出。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:120
 msgid "Global Monitor level"
-msgstr ""
+msgstr "全局监听电平"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:122
 msgid ""
@@ -335,11 +334,11 @@ msgid ""
 "has a range of −∞ to +6dB and can be set at any point between these two "
 "values. A drop down menu with pre-defined values is also provided for "
 "convenience."
-msgstr ""
+msgstr "此控件设置监听区输出的电平。旋钮范围为 −∞ 至 +6dB，可设为两者之间的任意值。同时提供包含预设值的下拉菜单以便快速选择。"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:127
 msgid "Monitoring Output routing"
-msgstr ""
+msgstr "监听输出路由"
 
 #: ../../../docs/source/ardours-interface/the-monitor-section.md:129
 msgid ""
@@ -348,4 +347,4 @@ msgid ""
 "to feed control room monitors. It also has an option to open Ardour\\'s "
 "routing matrix, where more detailed connectivity is available if routing to "
 "something other than hardware is required."
-msgstr ""
+msgstr "单击此按钮会显示一个菜单，方便快速将监听区的输出路由到音频硬件输出（例如送往控制室监听音箱）。它还提供打开 Ardour 路由矩阵的选项，以便在需要路由到非硬件目标时进行更细致的连接配置。"

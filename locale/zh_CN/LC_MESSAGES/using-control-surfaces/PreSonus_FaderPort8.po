@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:1
 msgid "Using the PreSonus FaderPort 2/8/16"
-msgstr ""
+msgstr "使用 PreSonus FaderPort 2/8/16"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:2
 #, python-brace-format
@@ -35,10 +35,14 @@ msgid ""
 "documentation on using 1st generation FaderPort devices please refer to "
 "[this chapter](@@using-the-presonus-faderport) instead."
 msgstr ""
+"Ardour 支持 [PreSonus FaderPort](https://www.presonus.com/products/Controllers"
+"){rel=\"external\"} 产品线中的多款控制器。以下文档以 FaderPort™ 8 为例编写，但同样适用于 FaderPort 2 和 Fa"
+"derPort 16，它们的主要区别仅在于电动推子的数量。有关第一代 FaderPort 设备的使用说明，请参阅[本章节](@@using-the-pr"
+"esonus-faderport)。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:10
 msgid "Connecting the FaderPort 8"
-msgstr ""
+msgstr "连接 FaderPort 8"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:12
 msgid ""
@@ -48,6 +52,8 @@ msgid ""
 " of the lists of possible MIDI ports in both Ardour and other similar "
 "software."
 msgstr ""
+"FaderPort 8（FP8）背面配有 USB 接口，用合适的 USB 线缆连接到计算机 USB 端口即可。操作系统会自动识别 FP8，它也会出现在 "
+"Ardour 及其他类似软件的可用 MIDI 端口列表中。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:18
 msgid ""
@@ -63,6 +69,11 @@ msgid ""
 "MCU does not support various elements available on the FP8 (e.g. colored "
 "buttons, and the custom mode scribble strips)."
 msgstr ""
+"Ardour 使用 PreSonus 所称的\\\"Studio One\\\"或\\\"原生（native）\\\"模式来驱动 FaderPort 8。要在 Ardo"
+"ur 的 FP8 控制面中使用它，请确保设备处于\\\"Studio One\\\"模式（如需切换模式，请按住最左侧两个 Select 按钮开机，详见 Fade"
+"rPort 8 手册。另请注意固件版本至少需要 1.01；出厂默认重置会恢复固件设置，详见手册第 9.4 节）。虽然 FaderPort 也提供可配合 "
+"Ardour Mackie Control 控制面使用的 Mackie Control Universal（MCU）模式，但 MCU 不支持 FP8 的"
+"部分特性（如彩色按钮和自定义模式的涂鸦条显示屏）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:31
 msgid ""
@@ -72,6 +83,9 @@ msgid ""
 "Then open the \\\"Protocol Settings\\\" dialog for the FP8. Which (among "
 "other things) allows to select the the MIDI ports corresponding to the FP8."
 msgstr ""
+"通常，Ardour 能够自动检测已连接的 FaderPort 8 设备并启用它。如果未检测到，请打开“首选项”对话框，选择\\\"Control Surfa"
+"ces\\\"并启用\\\"PreSonus FaderPort 8\\\"，然后打开 FP8 的\\\"Protocol Settings\\\"对话框选择对应的 MID"
+"I 端口。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:38
 msgid ""
@@ -80,34 +94,36 @@ msgid ""
 "are connected and your session has been saved, the connections will be made "
 "automatically in this and other future sessions."
 msgstr ""
+"选择输入和输出端口后，Ardour 会初始化 FP8，随后即可使用。此操作只需执行一次：连接好这些端口并保存会话后，在当前及以后的会话中都会自动建立连接"
+"。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:50
 msgid "Using the FaderPort 8"
-msgstr ""
+msgstr "使用 FaderPort 8"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:52
 msgid "The FaderPort\\'s controls can be divided into five groups:"
-msgstr ""
+msgstr "FaderPort 的控件可分为五组："
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:54
 msgid "Transport buttons"
-msgstr ""
+msgstr "走带按钮"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:55
 msgid "Session Navigation controls"
-msgstr ""
+msgstr "会话导航控件"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:56
 msgid "Fader modes"
-msgstr ""
+msgstr "推子模式"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:57
 msgid "Mix management"
-msgstr ""
+msgstr "混音管理"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:58
 msgid "Channel strip"
-msgstr ""
+msgstr "声道条"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:60
 msgid ""
@@ -115,45 +131,49 @@ msgid ""
 " for Studio One (chapter 2) applies to Ardour as well. There are however "
 "subtle differences where the DAWs differ."
 msgstr ""
+"总体而言，FaderPort 8 用户手册中针对 Studio One 的控制映射（第 2 章）同样适用于 Ardour，仅在两款 DAW 的功能差异处"
+"存在细微不同。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:64
 msgid ""
 "Buttons generally act on release (not press), with exception of transport-"
 "control (since 6.0pre) and individual exceptions mentioned below."
-msgstr ""
+msgstr "按钮通常在松开时触发（而非按下时），走带控制（自 6.0pre 起）及下文单独说明的例外情况除外。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:68
 msgid "Transport Buttons"
-msgstr ""
+msgstr "走带按钮"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:76
 #, python-brace-format
 msgid ""
 "[Stop]{.kbd .def}: Stops the transport. Press twice to return to session "
 "start."
-msgstr ""
+msgstr "[Stop]{.kbd .def}：停止走带。连续按两次返回会话起点。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:78
 #, python-brace-format
 msgid ""
 "[Loop]{.kbd .def}: Toggles loop playback. A loop-range needs to be defined "
 "in the session for looping to be engaged."
-msgstr ""
+msgstr "[Loop]{.kbd .def}：切换循环播放。需先在会话中定义循环范围才会生效。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:80
-#, python-brace-format, python-format
+#, python-brace-format
 msgid ""
 "[Play/Pause]{.kbd .def}: Roll/Stop the transport (note that Ardour has no "
 "\\\"pause\\\" mode: Pause is equivalent to stop). During vari-speed "
 "playback, pressing \\\"play\\\" resets to 100% forward speed."
 msgstr ""
+"[Play/Pause]{.kbd .def}：启动/停止走带（注意 Ardour 没有\\\"暂停\\\"模式，暂停等同于停止）。变速播放期间按\\\"播放\\\"会"
+"恢复 100% 正向速度。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:83
 #, python-brace-format
 msgid ""
 "[Rewind]{.kbd .def}: Rewind, roll backwards. Successive presses or holding "
 "the button incrementally changes the speed."
-msgstr ""
+msgstr "[Rewind]{.kbd .def}：快退、倒放。连续按下或按住按钮会逐步加快速度。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:85
 #, python-brace-format
@@ -162,20 +182,22 @@ msgid ""
 "button accumulate speed. Pressing ([Rewind]{.kbd} and [Fast Forward]{.kbd}) "
 "simultaneously stops playback and returns the playhead to zero."
 msgstr ""
+"[Fast Forward]{.kbd .def}：快进。连续按下或按住按钮会累积加速。同时按下（[Rewind]{.kbd} 和 [Fast Forw"
+"ard]{.kbd}）会停止播放并将播放头返回零点。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:89
 #, python-brace-format
 msgid "[Record]{.kbd .def}: Toggles the global record enable setting."
-msgstr ""
+msgstr "[Record]{.kbd .def}：切换全局预备录音设置。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:91
 msgid "Session Navigation"
-msgstr ""
+msgstr "会话导航"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:92
 #, python-brace-format
 msgid "{#session-navigation .clear}"
-msgstr ""
+msgstr "{#session-navigation .clear}"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:94
 #, python-brace-format
@@ -185,6 +207,8 @@ msgid ""
 "button encoder and the [Prev]{.kbd}, [Next]{.kbd} buttons. With exception of"
 " [Click]{.kbd} the seven modes are exclusive (radio buttons)."
 msgstr ""
+"会话导航用于快速跳转和访问全局控制。这八个按钮各自改变按压式编码器和 [Prev]{.kbd}、[Next]{.kbd} 按钮的功能。除 [Click]"
+"{.kbd} 外，其余七种模式互斥（单选）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:107
 #, python-brace-format
@@ -195,6 +219,9 @@ msgid ""
 "encoder knob moves the most recently selected mixer-strip into view on the "
 "FP8. The encoder scrolls the editor-canvas up/down."
 msgstr ""
+"[Channel]{.kbd .def}：[Prev]{.kbd} / [Next]{.kbd} 按钮选择上一条/下一条混音器声道条。若未选中任何声道条"
+"，[Next]{.kbd} 选中第一条，[Prev]{.kbd} 选中最后一条。按下编码器旋钮可将最近选中的混音器声道条切到 FP8 视野内；旋转编码器"
+"上下滚动编辑器画布。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:113
 #, python-brace-format
@@ -206,6 +233,9 @@ msgid ""
 "navigation buttons bank the visible strips on the FP8 by one track "
 "left/right."
 msgstr ""
+"[Master]{.kbd .def}：编码器控制主总线电平。如果会话包含监听区，编码器默认控制监听输出，按住 [Shift]{.kbd} 按钮可改为控"
+"制主总线电平。按下编码器将增益重置为 0dB。[Prev]{.kbd} / [Next]{.kbd} 导航按钮将 FP8 上显示的声道条向左/右移动一条"
+"音轨。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:119
 #, python-brace-format
@@ -215,6 +245,8 @@ msgid ""
 "navigation buttons zoom selected track(s) vertically (or all tracks if none "
 "are selected)."
 msgstr ""
+"[Zoom]{.kbd .def}：编码器控制编辑器的水平缩放。按下编码器*缩放至适应整个会话*。[Prev]{.kbd} / [Next]{.kbd}"
+" 导航按钮垂直缩放所选音轨（若未选中则缩放所有音轨）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:123
 #, python-brace-format
@@ -224,6 +256,8 @@ msgid ""
 " (press the encoder while holding [Click]{.kbd} to reset the metronome level"
 " to 0dBFS)."
 msgstr ""
+"[Click]{.kbd .def}：开关节拍器。按住 [Click]{.kbd} 按钮时，编码器调整节拍器音量（按住 [Click]{.kbd} 并按"
+"下编码器将节拍器电平重置为 0dBFS）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:127
 #, python-brace-format
@@ -233,6 +267,8 @@ msgid ""
 "[Prev]{.kbd} / [Next]{.kbd} navigation buttons bank the visible strips on "
 "the FP8 by one track left/right."
 msgstr ""
+"[Scroll]{.kbd .def}：编码器滚动时间线（按住 [Shift]{.kbd} 可精细步进）。按下编码器*缩放至适应整个会话*。[Prev]"
+"{.kbd} / [Next]{.kbd} 导航按钮将 FP8 上显示的声道条向左/右移动一条音轨。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:131
 #, python-brace-format
@@ -242,6 +278,8 @@ msgid ""
 "region is selected the playhead position is nudged. The encoder always "
 "nudges the playhead position."
 msgstr ""
+"[Section]{.kbd .def}：[Prev]{.kbd} / [Next]{.kbd} 导航按钮按微调时钟（nudge-clock）设定微调所"
+"选区域；若未选中区域则微调播放头。编码器始终微调播放头位置。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:135
 #, python-brace-format
@@ -250,6 +288,7 @@ msgid ""
 "strips in banks of eight. Pressing the encoder moves the most recently "
 "selected mixer-strip into view on the FP8."
 msgstr ""
+"[Bank]{.kbd .def}：编码器和导航按钮以 8 条为一组切库滚动混音器声道条。按下编码器将最近选中的混音器声道条切到 FP8 视野内。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:138
 #, python-brace-format
@@ -258,6 +297,8 @@ msgid ""
 "for finer steps). The [Prev]{.kbd} / [Next]{.kbd} navigation buttons jump to"
 " prev/next markers. Press the encoder to drop a new marker."
 msgstr ""
+"[Marker]{.kbd .def}：编码器滚动时间线（按住 [Shift]{.kbd} 可精细步进）。[Prev]{.kbd} / [Next]{."
+"kbd} 导航按钮跳转到上一个/下一个标记。按下编码器放置新标记。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:143
 #, python-brace-format
@@ -265,144 +306,144 @@ msgid ""
 "When combined with [Shift]{.kbd}, the eight buttons will access custom "
 "functions, which can be configured in the Preference Dialog. The buttons "
 "will light up if an action has been assigned to a button."
-msgstr ""
+msgstr "与 [Shift]{.kbd} 组合时，这八个按钮可触发在首选项对话框中配置的自定义功能。已分配动作的按钮会点亮。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:147
 msgid ""
 "The following tables shows a condensed overview of the session-navigation "
 "modes:"
-msgstr ""
+msgstr "下表简要汇总了各会话导航模式："
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 #, python-brace-format
 msgid "[Prev]{.kbd} / [Next]{.kbd}"
-msgstr ""
+msgstr "[Prev]{.kbd} / [Next]{.kbd}"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Encoder knob"
-msgstr ""
+msgstr "编码器旋钮"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Encoder Press"
-msgstr ""
+msgstr "按压编码器"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Channel"
-msgstr ""
+msgstr "Channel"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Select prev/next mixer-strip"
-msgstr ""
+msgstr "选择上一条/下一条混音器声道条"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Scroll Editor up/down"
-msgstr ""
+msgstr "上下滚动编辑器"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Bank to show selected strip on FP8"
-msgstr ""
+msgstr "切库以在 FP8 上显示所选声道条"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Master"
-msgstr ""
+msgstr "Master"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Bank visible strips on FP8 by 1"
-msgstr ""
+msgstr "将 FP8 显示声道条移动 1 条"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Adjust master/monitor level"
-msgstr ""
+msgstr "调整主总线/监听电平"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Reset master/monitor to 0dB"
-msgstr ""
+msgstr "将主总线/监听重置为 0dB"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Zoom"
-msgstr ""
+msgstr "Zoom"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Vertical zoom (editor track-height)"
-msgstr ""
+msgstr "垂直缩放（编辑器音轨高度）"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Horizontal timeline zoom (time)"
-msgstr ""
+msgstr "水平时间线缩放（时间）"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Horizontal zoom to session"
-msgstr ""
+msgstr "水平缩放到整个会话"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Scroll"
-msgstr ""
+msgstr "Scroll"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Scroll the timeline (move playhead)"
-msgstr ""
+msgstr "滚动时间线（移动播放头）"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Section"
-msgstr ""
+msgstr "Section"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Nudge the selected region"
-msgstr ""
+msgstr "微调所选区域"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Nudge the playhead"
-msgstr ""
+msgstr "微调播放头"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "\\-"
-msgstr ""
+msgstr "\\-"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Bank"
-msgstr ""
+msgstr "Bank"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Bank visible strips on FP8 by 8"
-msgstr ""
+msgstr "将 FP8 显示声道条切库移动 8 条"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Marker"
-msgstr ""
+msgstr "Marker"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Move to prev/next marker"
-msgstr ""
+msgstr "移至上一个/下一个标记"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Drop a new marker"
-msgstr ""
+msgstr "放置新标记"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 #, python-brace-format
 msgid "Press and hold [Click]{.kbd}"
-msgstr ""
+msgstr "按住 [Click]{.kbd}"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "(mode dependent)"
-msgstr ""
+msgstr "（取决于模式）"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Adjust metronome Level"
-msgstr ""
+msgstr "调整节拍器电平"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:150
 msgid "Reset metronome level to 0dBFS"
-msgstr ""
+msgstr "将节拍器电平重置为 0dBFS"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:162
 msgid "Shift Button"
-msgstr ""
+msgstr "Shift 按钮"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:163
 #, python-brace-format
 msgid "{#shift-button .clear}"
-msgstr ""
+msgstr "{#shift-button .clear}"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:171
 #, python-brace-format
@@ -416,15 +457,18 @@ msgid ""
 "press. Activating an action while the button is held will void the shift-"
 "lock mode."
 msgstr ""
+"两个 [Shift]{.kbd} 按钮功能完全相同，只是为了方便双手操作而重复设置。按住 [Shift]{.kbd} 会更新指示灯（及 RGB 按钮颜色"
+"）以表明修饰后的功能。单独按住 [Shift]{.kbd} 一秒钟不按其他键会进入 Shift 锁定模式，再次按 [Shift]{.kbd} 取消。[S"
+"hift]{.kbd} 按下即生效；按住期间触发任何动作都会取消 Shift 锁定。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:181
 msgid "Fader Modes"
-msgstr ""
+msgstr "推子模式"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:182
 #, python-brace-format
 msgid "{#fader-modes .clear}"
-msgstr ""
+msgstr "{#fader-modes .clear}"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:184
 msgid ""
@@ -433,6 +477,8 @@ msgid ""
 "behavior of the mixer-strip and scribble strip displays. (Note: with the "
 "1.01 firmware these buttons always act on press.)"
 msgstr ""
+"FP8 上的八个推子可以分配给当前会话中的各种可自动化控件。四个推子模式按钮改变混音器声道条和涂鸦条显示屏的行为。（注：1.01 固件下这些按钮始终在按"
+"下时触发。）"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:196
 #, python-brace-format
@@ -443,6 +489,8 @@ msgid ""
 "panner supports it). [Mute]{.kbd} and [Solo]{.kbd} affect the respective "
 "mixer-strip."
 msgstr ""
+"[Track]{.kbd .def}：在 Track 模式下，电动推子显示并控制混音器声道条的信号电平。Pan/Param 编码器修改声像器方位角（如果"
+"音轨声像器支持宽度，按住 [Shift]{.kbd} 可控制宽度）。[Mute]{.kbd} 和 [Solo]{.kbd} 作用于对应混音器声道条。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:201
 #, python-brace-format
@@ -475,6 +523,16 @@ msgid ""
 "GUI visibility. Press the [Edit Plugins]{.kbd} button again to return to the"
 " Select Plugin Mode."
 msgstr ""
+"[Edit Plugins]{.kbd .def}：激活 Edit Plug-ins 模式后，电动推子将控制指定插件插入项的参数。按下 [Edit Pl"
+"ugins]{.kbd} 查看声道条上的所有可用插件；若无可用插件，FP8 会自动切回 Track 模式。**选择插件模式**：使用涂鸦条下方的 [Se"
+"lect]{.kbd} 按钮选择要编辑的插件，颜色指示旁通/启用状态（红：旁通，绿：启用），按 [Shift]{.kbd} + [Select]{.kb"
+"d} 切换旁通状态。选中插件后进入**参数编辑模式**：推子和 [Select]{.kbd} 按钮分别控制所选插件的参数和开关控件（选中后无论音轨选择如"
+"何变化都会保持编辑该插件）。若参数超过 8 个，可用 Pan/Param 编码器滚动（按住 [Shift]{.kbd} 每次翻 8 个）。如果插件有预设"
+"，按下 Pan/Param 编码器切换到**插件预设显示**：涂鸦条显示预设名，下方的 [Select]{.kbd} 载入对应预设。超过 7 个预设时可"
+"用 Pan/Param 编码器滚动（最右侧第 8 槽保留用于卸载/清除已载入预设，按住 [Shift]{.kbd} 每次翻 7 个）。[Select]{"
+".kbd} 按钮颜色指示当前载入的预设，修改参数后会闪烁。载入预设或再次按下 Pan/Param 编码器会切回参数编辑模式。在参数编辑模式下，\\\"Ope"
+"n\\\"（[Shift]{.kbd} + [Macro]{.kbd}）可切换插件 GUI 可见性。再次按下 [Edit Plugins]{.kbd} 返回"
+"选择插件模式。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:235
 #, python-brace-format
@@ -485,6 +543,8 @@ msgid ""
 "follow the selection. If there are no sends on a given track, the FP8 "
 "automatically switches back to Track-mode."
 msgstr ""
+"[Sends]{.kbd .def}：在 Sends 模式下，每个推子映射到所选音轨辅助发送的发送电平。如果发送超过 8 个，可用 Pan/Param "
+"编码器滚动。发送模式跟随音轨选择；若所选音轨没有发送，FP8 自动切回 Track 模式。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:240
 #, python-brace-format
@@ -492,7 +552,7 @@ msgid ""
 "[Pan]{.kbd .def}: When Pan mode is active, the motorized faders will display"
 " and control the panner\\'s azimuth. The Pan/Param controls the pan-width of"
 " the selected mixer-strip."
-msgstr ""
+msgstr "[Pan]{.kbd .def}：激活 Pan 模式后，电动推子显示并控制声像器方位角，Pan/Param 控制所选混音器声道条的声像宽度。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:244
 #, python-brace-format
@@ -501,22 +561,24 @@ msgid ""
 " the scribble-strip). The timecode format can be configured in the Control "
 "Surface Preference Dialog (Timecode, musical-time: bar/beat/tick)."
 msgstr ""
+"[Shift]{.kbd} + [Track]{.kbd} 开关时间码显示（位于涂鸦条中间行）。时间码格式可在控制面首选项对话框中配置（时间码或音乐时间"
+"：小节/拍/tick）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:249
 msgid "Channel Strip"
-msgstr ""
+msgstr "声道条"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:250
 #, python-brace-format
 msgid "{#channel-strip .clear}"
-msgstr ""
+msgstr "{#channel-strip .clear}"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:258
 msgid ""
 "**Touch-Sensitive Fader**: The fader can be used to control volume levels, "
 "aux send levels, panning, or plugin parameters, depending on the fader-mode "
 "(see above)."
-msgstr ""
+msgstr "**触摸感应推子**：根据所选推子模式（见上文），推子用于控制音量电平、辅助发送电平、声像或插件参数。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:261
 msgid ""
@@ -525,6 +587,8 @@ msgid ""
 "for details. When \\\"Link\\\" is engaged, the encoder can control any "
 "automatable parameter (see Miscellaneous below)."
 msgstr ""
+"**Pan/Param**：在 Track 和 Pan 模式下控制声像；在 Plugin 和 Send 模式下翻页滚动参数（详情见上文推子模式）。启用\\"
+"\"Link\\\"时可控制任意可自动化参数（见下文杂项）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:265
 #, python-brace-format
@@ -533,6 +597,7 @@ msgid ""
 " Mute engages on press, and disengages on release. Press and hold the button"
 " for at least 0.5sec for momentary."
 msgstr ""
+"[Mute]{.kbd .def}：切换对应混音器声道条的静音状态。按下生效、松开解除；按住至少 0.5 秒为瞬时（momentary）模式。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:268
 #, python-brace-format
@@ -541,6 +606,7 @@ msgid ""
 "corresponding mixer-strip. Solo engages on press, and disengages on release."
 " Press and hold the button for at least 500ms for momentary."
 msgstr ""
+"[Solo]{.kbd .def}：切换对应混音器声道条的独奏或试听（AFL、PFL）状态。按下生效、松开解除；按住至少 500ms 为瞬时模式。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:271
 #, python-brace-format
@@ -550,23 +616,25 @@ msgid ""
 "single mixer-strip, the button acts in tri-state. A mixer-strip light "
 "indicates selection:"
 msgstr ""
+"[Select]{.kbd .def}：在 Track、Sends 和 Pan 模式下用于选择/取消选择混音器声道条。由于允许多选，该按钮有三种状态指示"
+"："
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:275
 msgid ""
 "**Any Selected Track**: The select button is lit with the track\\'s color."
-msgstr ""
+msgstr "**任意已选音轨**：Select 按钮以该音轨颜色点亮。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:277
 msgid ""
 "**Any Not Selected Track**: The select button is off (dimly showing the "
 "track\\'s color)."
-msgstr ""
+msgstr "**未选音轨**：Select 按钮熄灭（微弱显示音轨颜色）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:279
 msgid ""
 "**Most Recently Selected Track**: Only one track at a time. The select "
 "button blinks with the track\\'s color."
-msgstr ""
+msgstr "**最近选中的音轨**：同一时间只有一条，Select 按钮以音轨颜色闪烁。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:282
 #, python-brace-format
@@ -574,27 +642,27 @@ msgid ""
 "Operations such as [Edit Plugins]{.kbd} or [Sends]{.kbd} use the most-"
 "recently-selected (focused) track. To modify the selection, the button\\'s "
 "action depends on the current selection:"
-msgstr ""
+msgstr "[Edit Plugins]{.kbd} 或 [Sends]{.kbd} 等操作作用于最近选中（聚焦）的音轨。修改选择状态的方式如下："
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:285
 #, python-brace-format
 msgid ""
 "**[Select]{.kbd}**: The track is exclusively selected and also becomes the "
 "most-recently selected."
-msgstr ""
+msgstr "**[Select]{.kbd}**：独占选中该音轨，并使其成为最近选中的音轨。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:287
 #, python-brace-format
 msgid ""
 "**[Shift]{.kbd} + [Select]{.kbd} any selected track**: Deselect the track."
-msgstr ""
+msgstr "**[Shift]{.kbd} + [Select]{.kbd} 已选音轨**：取消选中该音轨。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:289
 #, python-brace-format
 msgid ""
 "**[Shift]{.kbd} + [Select]{.kbd} any unselected track**: Adds the given "
 "track to the selection and make it most-recently selected)."
-msgstr ""
+msgstr "**[Shift]{.kbd} + [Select]{.kbd} 未选音轨**：将该音轨加入选区并设为最近选中。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:292
 #, python-brace-format
@@ -603,99 +671,100 @@ msgid ""
 " to red and the [Select]{.kbd} buttons controls the record-arm of the given "
 "track. Mixer-strips that cannot be record-armed have a dim white light."
 msgstr ""
+"按住 [ARM]{.kbd} 按钮时，[Select]{.kbd} 按钮灯变为红色并控制对应音轨的预备录音状态。无法预备录音的混音器声道条显示微弱白光。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:297
 #, python-brace-format
 msgid "[Shift]{.kbd} + [ARM]{.kbd} record-arms all tracks in the session."
-msgstr ""
+msgstr "[Shift]{.kbd} + [ARM]{.kbd} 将会话中所有音轨预备录音。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:299
 msgid "Mix Management"
-msgstr ""
+msgstr "混音管理"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:300
 #, python-brace-format
 msgid "{#mix-management .clear}"
-msgstr ""
+msgstr "{#mix-management .clear}"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:302
 msgid ""
 "These buttons allows to select which mixer-strips are spilled on the FP8 "
 "channel-strips."
-msgstr ""
+msgstr "这些按钮用于筛选要在 FP8 声道条上展开显示的混音器声道条。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:312
 #, python-brace-format
 msgid "[Audio]{.kbd .def}: View Audio Tracks only."
-msgstr ""
+msgstr "[Audio]{.kbd .def}：仅显示音频音轨。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:313
 #, python-brace-format
 msgid "[VI]{.kbd .def}: Show tracks with virtual instrument plugins."
-msgstr ""
+msgstr "[VI]{.kbd .def}：显示载有虚拟乐器插件的音轨。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:314
 #, python-brace-format
 msgid "[Bus]{.kbd .def}: Display only Busses."
-msgstr ""
+msgstr "[Bus]{.kbd .def}：仅显示总线。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:315
 #, python-brace-format
 msgid "[VCA]{.kbd .def}: Show VCAs."
-msgstr ""
+msgstr "[VCA]{.kbd .def}：显示 VCA。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:316
 #, python-brace-format
 msgid ""
 "[All]{.kbd .def}: Display all Tracks, Busses (incl master-bus) and VCAs."
-msgstr ""
+msgstr "[All]{.kbd .def}：显示所有音轨、总线（含主总线）和 VCA。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:319
 #, python-brace-format
 msgid ""
 "In combination with the [Shift]{.kbd} modifier ten total filters are "
 "available:"
-msgstr ""
+msgstr "结合 [Shift]{.kbd} 修饰键共提供十种筛选器："
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:322
 #, python-brace-format
 msgid ""
 "[Shift]{.kbd} + [Audio]{.kbd .def} **Inputs**: shows all record-armed tracks"
 " (Audio and MIDI)."
-msgstr ""
+msgstr "[Shift]{.kbd} + [Audio]{.kbd .def} **Inputs**：显示所有已预备录音的音轨（音频和 MIDI）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:324
 #, python-brace-format
 msgid "[Shift]{.kbd} + [VI]{.kbd .def} **MIDI**: View all MIDI tracks."
-msgstr ""
+msgstr "[Shift]{.kbd} + [VI]{.kbd .def} **MIDI**：显示所有 MIDI 音轨。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:325
 #, python-brace-format
 msgid ""
 "[Shift]{.kbd} + [Bus]{.kbd .def} **Outputs**: Show the Master and Monitor "
 "Bus."
-msgstr ""
+msgstr "[Shift]{.kbd} + [Bus]{.kbd .def} **Outputs**：显示主总线和监听总线。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:327
 #, python-brace-format
 msgid "[Shift]{.kbd} + [VCA]{.kbd .def} **FX**: Shows Aux-Busess."
-msgstr ""
+msgstr "[Shift]{.kbd} + [VCA]{.kbd .def} **FX**：显示辅助总线（Aux-Busses）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:328
 #, python-brace-format
 msgid ""
 "[Shift]{.kbd} + [All]{.kbd .def} **User**: Display all currently selected "
 "mixer-strips only."
-msgstr ""
+msgstr "[Shift]{.kbd} + [All]{.kbd .def} **User**：仅显示当前选中的所有混音器声道条。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:331
 msgid "Automation Controls"
-msgstr ""
+msgstr "自动化控制"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:332
 #, python-brace-format
 msgid "{#automation-controls .clear}"
-msgstr ""
+msgstr "{#automation-controls .clear}"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:334
 #, python-brace-format
@@ -707,26 +776,28 @@ msgid ""
 "in [Track]{.kbd} and [Pan]{.kbd} fader modes where they affect the fader and"
 " pan automation modes respectively."
 msgstr ""
+"自动化控制作用于当前选中的混音器声道条。自动化启用灯指示最近选中声道条（闪烁的选择按钮）的模式，操作则应用于所有选中的声道条。目前仅在 [Track]{"
+".kbd} 和 [Pan]{.kbd} 推子模式下可用，分别影响推子和声像自动化模式。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:348
 #, python-brace-format
 msgid "[Latch]{.kbd .def}: Currently not available in Ardour."
-msgstr ""
+msgstr "[Latch]{.kbd .def}：Ardour 目前暂不可用。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:349
 #, python-brace-format
 msgid "[Trim]{.kbd .def}: Currently not available in Ardour."
-msgstr ""
+msgstr "[Trim]{.kbd .def}：Ardour 目前暂不可用。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:350
 #, python-brace-format
 msgid "[Off]{.kbd .def}: Select \\\"Manual\\\" automation mode."
-msgstr ""
+msgstr "[Off]{.kbd .def}：选择\\\"Manual\\\"自动化模式。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:351
 #, python-brace-format
 msgid "[Read]{.kbd .def}: Select \\\"Play\\\" automation mode."
-msgstr ""
+msgstr "[Read]{.kbd .def}：选择\\\"Play\\\"自动化模式。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:352
 #, python-brace-format
@@ -734,54 +805,55 @@ msgid ""
 "[Write]{.kbd .def}: Select \\\"Write\\\" automation mode (note at the end of"
 " a write pass, Ardour automatically puts the track into \\\"Touch\\\" mode."
 msgstr ""
+"[Write]{.kbd .def}：选择\\\"Write\\\"自动化模式（注意写入结束后 Ardour 会自动将音轨切为\\\"Touch\\\"模式）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:355
 #, python-brace-format
 msgid "[Touch]{.kbd .def} Select \\\"Touch\\\" automation mode."
-msgstr ""
+msgstr "[Touch]{.kbd .def}：选择\\\"Touch\\\"自动化模式。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:357
 #, python-brace-format
 msgid ""
 "The Automation Controls also double as session state controls when combined "
 "with [Shift]{.kbd}."
-msgstr ""
+msgstr "与 [Shift]{.kbd} 组合时，自动化控制按钮还可兼作会话状态控制："
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:360
 #, python-brace-format
 msgid ""
 "[Shift]{.kbd} + [Latch]{.kbd .def} **Save**: Save the session. The button "
 "lights up red if the session is modified."
-msgstr ""
+msgstr "[Shift]{.kbd} + [Latch]{.kbd .def} **Save**：保存会话。如果会话已修改，按钮亮红灯。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:362
 #, python-brace-format
 msgid ""
 "[Shift]{.kbd} + [Trim]{.kbd .def} **Redo**: Redo a previously undone "
 "operation. The button lights up green if redo is possible."
-msgstr ""
+msgstr "[Shift]{.kbd} + [Trim]{.kbd .def} **Redo**：重做上一步撤销的操作。可重做时亮绿灯。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:364
 #, python-brace-format
 msgid ""
 "[Shift]{.kbd} + [Off]{.kbd .def} **Undo**: Undo the most recent operation. "
 "The button lights up green if undo is possible."
-msgstr ""
+msgstr "[Shift]{.kbd} + [Off]{.kbd .def} **Undo**：撤销最近一次操作。可撤销时亮绿灯。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:367
 #, python-brace-format
 msgid ""
 "With [Shift]{.kbd}, the bottom row allows to bind three custom user actions."
-msgstr ""
+msgstr "结合 [Shift]{.kbd}，底行可绑定三个自定义用户动作。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:370
 msgid "Miscellaneous"
-msgstr ""
+msgstr "杂项"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:371
 #, python-brace-format
 msgid "{#miscellaneous .clear}"
-msgstr ""
+msgstr "{#miscellaneous .clear}"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:378
 #, python-brace-format
@@ -790,6 +862,8 @@ msgid ""
 "was used to clear solo-state, pressing the button again will restore the "
 "previous state (unless solo state was modified manually since)."
 msgstr ""
+"[Solo Clear]{.kbd .def}：重置会话中的所有独奏控制。如果是通过 FP8 清除的独奏状态，再次按下会恢复先前的状态（除非此后手动改动"
+"过独奏）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:382
 #, python-brace-format
@@ -798,24 +872,26 @@ msgid ""
 "was used to clear mute-state, pressing the button again will restore the "
 "previous mute state (unless mute-state was changed manually since)."
 msgstr ""
+"[Mute Clear]{.kbd .def}：取消会话中所有混音器声道条的静音。如果是通过 FP8 清除的静音状态，再次按下会恢复先前的状态（除非此后"
+"手动改动过静音）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:386
 #, python-brace-format
 msgid "[Bypass]{.kbd .def}: The behavior depends on the edit-mode:"
-msgstr ""
+msgstr "[Bypass]{.kbd .def}：行为取决于当前编辑模式："
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:387
 msgid ""
 "**Track + Pan Mode**: A/B bypass toggle any plugins on all selected mixer-"
 "strips."
-msgstr ""
+msgstr "**Track + Pan 模式**：对所有选中混音器声道条上的插件执行 A/B 旁通切换。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:389
 msgid ""
 "**Edit Plugin Parameter**: Toggle bypass of of the plugin that is currently "
 "being edited. Bypass state is indicated by color: red for bypassed, green "
 "for enabled (not bypassed)."
-msgstr ""
+msgstr "**编辑插件参数模式**：切换当前正在编辑的插件的旁通状态。颜色指示状态：红色为旁通，绿色为启用。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:392
 #, python-brace-format
@@ -823,28 +899,30 @@ msgid ""
 "[Shift]{.kbd} + [Bypass]{.kbd .def} **Bypass All**: A/B bypass toggle any "
 "plugins on all selected mixer-strips."
 msgstr ""
+"[Shift]{.kbd} + [Bypass]{.kbd .def} **Bypass All**：对所有选中混音器声道条上的插件执行 A/B 旁通切"
+"换。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:397
 #, python-brace-format
 msgid "[Macro]{.kbd .def}: Toggle Editor and Mixer Windows/Tabs."
-msgstr ""
+msgstr "[Macro]{.kbd .def}：切换编辑器和混音器窗口/标签页。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:398
 #, python-brace-format
 msgid ""
 "[Shift]{.kbd} + [Macro]{.kbd .def} **Open**: The behavior depends on the "
 "edit-mode:"
-msgstr ""
+msgstr "[Shift]{.kbd} + [Macro]{.kbd .def} **Open**：行为取决于当前编辑模式："
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:400
 msgid ""
 "**Edit Plugin Parameter**: Toggle Plugin GUI visibility (if it has a GUI) of"
 " the plugin that is currently being edited."
-msgstr ""
+msgstr "**编辑插件参数模式**：切换当前正在编辑的插件的 GUI 可见性（如果该插件有 GUI）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:402
 msgid "**all other modes**: Show the Import Audio Dialog."
-msgstr ""
+msgstr "**所有其他模式**：显示导入音频对话框。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:403
 #, python-brace-format
@@ -855,36 +933,38 @@ msgid ""
 "automated. Pressing the Pan/Param encoder resets the control-parameter to "
 "the default value. The buttons color is used to indicate the link-state:"
 msgstr ""
+"[Link]{.kbd .def}：激活 Control-Link 模式（仅在 Track 和 Pan 模式下可用）。Pan/Param 编码器将控制 "
+"GUI 中鼠标悬停的元素，可访问任意可自动化参数。按下 Pan/Param 编码器将参数重置为默认值。按钮颜色指示链接状态："
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:411
 msgid ""
 "**orange**: Link is enabled, but the mouse-cursor is not over an element "
 "which can be controlled."
-msgstr ""
+msgstr "**橙色**：Link 已启用，但鼠标指针未悬停在可控制元素上。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:413
 msgid ""
 "**yellow**: Link is enabled, and the cursor is hovering over a controllable "
 "element."
-msgstr ""
+msgstr "**黄色**：Link 已启用，且指针正悬停在可控制元素上。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:415
 msgid "**green**: Link is locked to a given element (see below)."
-msgstr ""
+msgstr "**绿色**：Link 已锁定到指定元素（见下文）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:416
 #, python-brace-format
 msgid ""
 "**turquoise**: Link lock is possible (when pressing [Shift]{.kbd} while "
 "link-mode is enabled)."
-msgstr ""
+msgstr "**青绿色**：可进行 Link 锁定（在 Link 模式启用时按住 [Shift]{.kbd}）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:418
 #, python-brace-format
 msgid ""
 "**red**: Link-lock is not possible (only when pressing [Shift]{.kbd} while "
 "link-mode is enabled without a valid element to control."
-msgstr ""
+msgstr "**红色**：无法进行 Link 锁定（在 Link 模式启用且无有效可控元素时按住 [Shift]{.kbd}）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:420
 #, python-brace-format
@@ -894,33 +974,35 @@ msgid ""
 "no longer follow the GUI mouse-cursor. If Link-mode is not enabled, Lock, "
 "locks the GUI (alike Session \\> Lock) to prevent accidental changes."
 msgstr ""
+"[Shift]{.kbd} + [Link]{.kbd .def} **Lock**：在 Link 模式下可将当前控件锁定到 Pan/Param 编码器"
+"，使其不再跟随鼠标指针。若未启用 Link 模式，Lock 会锁定 GUI（同 Session \\> Lock）以防误操作。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:426
 #, python-brace-format
 msgid ""
 "Link and Link-Lock mode will automatically disengage when entering "
 "[Sends]{.kbd} or [Edit Plugins]{.kbd} mode."
-msgstr ""
+msgstr "进入 [Sends]{.kbd} 或 [Edit Plugins]{.kbd} 模式时，Link 和 Link-Lock 模式会自动解除。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:429
 msgid "Harrison Mixbus"
-msgstr ""
+msgstr "Harrison Mixbus"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:430
 #, python-brace-format
 msgid "{#harrison-mixbus .clear}"
-msgstr ""
+msgstr "{#harrison-mixbus .clear}"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:432
 msgid ""
 "The above also applies to Ardour-derivatives Harrison-Mixbus and Mixbus 32C "
 "with a few subtle differences:"
-msgstr ""
+msgstr "以上说明同样适用于 Ardour 的衍生产品 Harrison Mixbus 和 Mixbus 32C，仅有几点细微差别："
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:435
 msgid ""
 "Mix Management **Bus** shows Mixbusses only, while **FX** spills Aux-busses."
-msgstr ""
+msgstr "混音管理中的 **Bus** 仅显示 Mixbus 总线，而 **FX** 展开显示辅助总线（Aux-busses）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:437
 msgid ""
@@ -930,10 +1012,12 @@ msgid ""
 "follows track selection (for other plugins this is not possible since they "
 "may not be present)."
 msgstr ""
+"Mixbus 内置的 EQ 和压缩器存在于每条音轨和总线上，随时可用。它们在**选择插件模式**中作为特殊插件显示在右侧。编辑这些处理器时，参数会跟随音"
+"轨选择（其他插件无法做到这一点，因为并非每条音轨都加载了相同插件）。"
 
 #: ../../../docs/source/using-control-surfaces/PreSonus_FaderPort8.md:442
 msgid ""
 "Fader mode **Sends** shows mixbus-assigns first (before any optional aux-"
 "sends). The master-bus-assign is available on the \\\"S\\\"olo button of the"
 " right-most strip."
-msgstr ""
+msgstr "推子模式 **Sends** 首先显示 mixbus 分配（在任何可选辅助发送之前）。主总线分配位于最右侧声道条的\\\"S\\\"olo 按钮上。"

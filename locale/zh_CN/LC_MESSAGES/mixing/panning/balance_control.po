@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/mixing/panning/balance_control.md:1
 msgid "Balance Control"
-msgstr ""
+msgstr "平衡控制"
 
 #: ../../../docs/source/mixing/panning/balance_control.md:2
 #, python-brace-format
@@ -30,18 +29,18 @@ msgid ""
 "For stereo tracks, it is possible to switch between the default stereo "
 "panner and a traditional [balance control]{.dfn} by right-clicking on the "
 "panner widget."
-msgstr ""
+msgstr "对于立体声音轨，右键单击声像器控件即可在默认的立体声声像器与传统的[平衡控制]{.dfn}之间切换。"
 
 #: ../../../docs/source/mixing/panning/balance_control.md:11
 msgid ""
 "When the balance is centered, the incoming signals will be unaffected. "
 "Moving it to one side will linearly attenuate the signal of the opposite "
 "side."
-msgstr ""
+msgstr "当平衡处于居中位置时，输入信号不受影响；将其向一侧移动会线性衰减另一侧的信号。"
 
 #: ../../../docs/source/mixing/panning/balance_control.md:15
 msgid ""
 "While the balance control is considerably less flexible than the stereo "
 "panner, it works with arbitrary content without danger of introducing comb "
 "filter artefacts."
-msgstr ""
+msgstr "虽然平衡控制的灵活性远不如立体声声像器，但它适用于任意内容，且不会有引入梳状滤波伪影的风险。"

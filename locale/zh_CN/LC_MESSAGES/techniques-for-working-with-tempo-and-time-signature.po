@@ -22,33 +22,33 @@ msgstr ""
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:1
 msgid "Techniques for Working with Tempo and Time Signature"
-msgstr ""
+msgstr "速度与拍号操作技巧"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:2
 msgid "Matching a recorded tempo with a tempo ramp"
-msgstr ""
+msgstr "使用速度渐变匹配录音速度"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:9
 msgid ""
 "As a general approach, the best way to control tempo ramps is to use them in"
 " pairs."
-msgstr ""
+msgstr "一般而言，控制速度渐变的最佳方式是成对使用速度标记。"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:12
 msgid ""
 "One typical use of tempo ramps is to match the click to a drum performance "
 "recorded in \\'free time\\', like in the (admittedly bad) 4/4 example on the"
 " left."
-msgstr ""
+msgstr "速度渐变的一个典型用途是将节拍器匹配到“自由速度”录制的鼓演奏上，就像左侧那个（诚然节奏不太稳的）4/4 拍示例。"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:16
 msgid "Step 1: First time signature"
-msgstr ""
+msgstr "第 1 步：对齐第一个拍号"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:17
 #, python-brace-format
 msgid "{#step-1-first-time-signature .clear}"
-msgstr ""
+msgstr "{#step-1-first-time-signature .clear}"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:24
 #, python-brace-format
@@ -56,16 +56,16 @@ msgid ""
 "The first thing needed is determining where the first beat is in the "
 "recording and [left]{.kbd .mouse} dragging the first time signature to that "
 "position."
-msgstr ""
+msgstr "首先需要确定录音中第一拍的位置，并用[左键]{.kbd .mouse}将第一个拍号拖到该位置。"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:28
 msgid "Step 2: Locating the *n*th bar"
-msgstr ""
+msgstr "第 2 步：定位第 *n* 小节"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:29
 #, python-brace-format
 msgid "{#step-2-locating-the-nth-bar .clear}"
-msgstr ""
+msgstr "{#step-2-locating-the-nth-bar .clear}"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:36
 msgid ""
@@ -73,16 +73,16 @@ msgid ""
 " recorded drums, the position of bar *n* (here, 9th beat, 3rd bar) is "
 "visually located (the playhead may be moved to this location to \\\"pin\\\" "
 "it)."
-msgstr ""
+msgstr "现在第一声节拍器已与第一拍对齐。通过试听录制的鼓声，在视觉上定位第 *n* 小节的位置（此处为第 9 拍、第 3 小节），可将播放头移到该位置以作“固定”。"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:41
 msgid "Step 3: Aligning the ruler with the tempo"
-msgstr ""
+msgstr "第 3 步：将标尺与速度对齐"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:42
 #, python-brace-format
 msgid "{#step-3-aligning-the-ruler-with-the-tempo .clear}"
-msgstr ""
+msgstr "{#step-3-aligning-the-ruler-with-the-tempo .clear}"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:49
 #, python-brace-format
@@ -94,22 +94,23 @@ msgid ""
 "the Time Signature or in the Tempo rulers. The tempo (on the first and only "
 "tempo marker) reflects the new value based on this change."
 msgstr ""
+"按住约束修饰键（默认为 []{.kbd .mod3n}，可在 [Preferences \\> Editor \\> Modifiers]{.kbd .menu} 中更改），将 BBT 标尺上的第 3 小节标记拖到录音中第 3 小节的位置（即播放头所在处）。此拖动既可以在拍号标尺上完成，也可以在速度标尺上完成。速度（在第一个且唯一的速度标记上）会据此更新为新值。"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:57
 msgid ""
 "The click now matches the first 8 beats, but after that it can wander off, "
 "which will be reflected in the tempo lines thet won\\'t quite match the drum"
 " hits."
-msgstr ""
+msgstr "现在节拍器与前 8 拍完全匹配，但之后可能会逐渐偏离，表现为速度线不再与鼓点严格对齐。"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:61
 msgid "Step 4: Placing a new tempo marker"
-msgstr ""
+msgstr "第 4 步：放置新速度标记"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:62
 #, python-brace-format
 msgid "{#step-4-placing-a-new-tempo-marker .clear}"
-msgstr ""
+msgstr "{#step-4-placing-a-new-tempo-marker .clear}"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:69
 #, python-brace-format
@@ -117,47 +118,47 @@ msgid ""
 "A new tempo marker is placed on the last position where the click matches "
 "the recorded audio, by []{.kbd .mod1n}-clicking the Tempo ruler. This will "
 "\\\"anchor\\\" the value of the tempo at that position."
-msgstr ""
+msgstr "在节拍器最后一次与录音对齐的位置，按住 []{.kbd .mod1n} 单击速度标尺以放置一个新速度标记。这会将该位置的速度值“锚定”下来。"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:73
 msgid "Step 5: Placing another tempo marker at the *n*th beat"
-msgstr ""
+msgstr "第 5 步：在第 *n* 拍放置另一个速度标记"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:74
 #, python-brace-format
 msgid "{#step-5-placing-another-tempo-marker-at-the-nth-beat .clear}"
-msgstr ""
+msgstr "{#step-5-placing-another-tempo-marker-at-the-nth-beat .clear}"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:81
 msgid ""
 "Another tempo marker is placed *n* beats after the previous marker (here, 4 "
 "beats, 1 bar)."
-msgstr ""
+msgstr "在前一个标记之后 *n* 拍处（此处为 4 拍，即 1 小节）再放置一个速度标记。"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:84
 msgid "Step 6: Changing the tempo to a new value"
-msgstr ""
+msgstr "第 6 步：将速度更改为新值"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:85
 #, python-brace-format
 msgid "{#step-6-changing-the-tempo-to-a-new-value .clear}"
-msgstr ""
+msgstr "{#step-6-changing-the-tempo-to-a-new-value .clear}"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:92
 #, python-brace-format
 msgid ""
 "Now, []{.kbd .mod3n}-dragging any beat **after** the second new tempo marker"
 " will allow to align the drum audio and tempo after the second marker."
-msgstr ""
+msgstr "现在，按住 []{.kbd .mod3n} 拖动第二个新速度标记**之后**的任意一拍，即可对齐该标记之后的鼓声与速度。"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:96
 msgid "Step 7: Ramping the tempo change"
-msgstr ""
+msgstr "第 7 步：启用速度渐变"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:97
 #, python-brace-format
 msgid "{#step-7-ramping-the-tempo-change .clear}"
-msgstr ""
+msgstr "{#step-7-ramping-the-tempo-change .clear}"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:104
 msgid ""
@@ -166,6 +167,7 @@ msgid ""
 " instrumentist drifting in tempo. In those cases, the tempo change should be"
 " progressive too, and Ardour allows that by ramping the tempo change."
 msgstr ""
+"虽然在速度突变的场合可能不需要渐变，但大多数情况下速度变化是随时间渐进的（例如演奏者逐渐加快或放慢）。此时速度变化也应当是渐进的，Ardour 允许通过渐变实现这一点。"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:110
 #, python-brace-format
@@ -175,6 +177,7 @@ msgid ""
 " two markers linearly change from the first marker\\'s value to the "
 "second\\'s."
 msgstr ""
+"[右键]{.kbd .mouse}单击第一个速度标记，在弹出菜单中选择 [Ramp to Next]{.kbd .menu}。这会使两个标记之间的速度从第一个标记的值线性渐变到第二个标记的值。"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:115
 msgid ""
@@ -182,17 +185,17 @@ msgid ""
 "technique has to be repeated: adding two new tempos and dragging the BBT "
 "ruler **after** the newest tempo so that the beats align with the audio "
 "again."
-msgstr ""
+msgstr "再往后节拍器可能又会再次偏离，只需重复同样的技巧：再添加一对新的速度标记，并拖动最新标记**之后**的 BBT 标尺，使节拍与音频重新对齐。"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:120
 msgid ""
 "In a general sense, adding tempo markers in pairs allows to \\'pin\\' the "
 "tempo at the marker\\'s location while moving further to the right."
-msgstr ""
+msgstr "总的来说，成对添加速度标记可以让你在向右推进时“固定”住之前标记处的速度。"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:123
 msgid "Other use cases"
-msgstr ""
+msgstr "其他用例"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:125
 msgid ""
@@ -200,11 +203,11 @@ msgid ""
 "continuous piece of music to be worked on in isolated segments, preventing "
 "the listening fatigue of a fixed form. Reassembly is left as an exercise for"
 " the reader."
-msgstr ""
+msgstr "锁定到音频的拍号在作曲时也很有用，它允许将一首连续的音乐拆分成独立的段落逐一处理，避免固定曲式带来的听觉疲劳；后续重新拼装就留给读者自行实践。"
 
 #: ../../../docs/source/techniques-for-working-with-tempo-and-time-signature.md:130
 msgid ""
 "Tempo ramps can also be used in a video context, e.g. for an accelerando, by"
 " snapping to TC frames and dragging the ruler so that a bar ends up on a "
 "significant video frame."
-msgstr ""
+msgstr "速度渐变也可用于视频配乐场景（例如渐快），通过吸附到 TC 帧并拖动标尺，使某一小节恰好落在关键视频帧上。"

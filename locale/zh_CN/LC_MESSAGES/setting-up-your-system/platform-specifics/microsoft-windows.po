@@ -22,37 +22,38 @@ msgstr ""
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/microsoft-windows.md:1
 msgid "Microsoft Windows"
-msgstr ""
+msgstr "Microsoft Windows"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/microsoft-windows.md:2
 #, python-brace-format
 msgid ""
 "[Microsoft Windows]{.dfn} is officially supported since version 5.0 (2016)."
-msgstr ""
+msgstr "自 5.0 版本（2016 年）起，Ardour 官方支持 [Microsoft Windows]{.dfn}。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/microsoft-windows.md:5
 msgid "Installing Ardour"
-msgstr ""
+msgstr "安装 Ardour"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/microsoft-windows.md:7
 msgid ""
 "Download the latest windows build from [the download "
 "page](https://community.ardour.org/download)."
-msgstr ""
+msgstr "从[下载页面](https://community.ardour.org/download)下载最新的 Windows 安装包。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/microsoft-windows.md:9
 msgid "Run the installer and follow the prompts."
-msgstr ""
+msgstr "运行安装程序并按照提示操作。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/microsoft-windows.md:11
 msgid "How to help"
-msgstr ""
+msgstr "如何参与帮助"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/microsoft-windows.md:13
 msgid ""
 "Hang out in [#ardour](https://web.libera.chat//#ardour) on Libera. One may "
 "ask questions there and if possible, answer questions that others have."
 msgstr ""
+"加入 Libera 上的 [#ardour](https://web.libera.chat//#ardour) 频道。你可以在那里提问，如果可以的话，也欢迎解答其他用户的问题。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/microsoft-windows.md:16
 msgid ""
@@ -60,9 +61,10 @@ msgid ""
 "forum](https://discourse.ardour.org/c/installation-configuration/windows) "
 "and contribute to the discussions there."
 msgstr ""
+"关注 [Windows 论坛](https://discourse.ardour.org/c/installation-configuration/windows)并参与讨论。"
 
 #: ../../../docs/source/setting-up-your-system/platform-specifics/microsoft-windows.md:19
 msgid ""
 "Update this manual via pull requests on "
 "[GitHub](https://github.com/Ardour/manual)."
-msgstr ""
+msgstr "通过在 [GitHub](https://github.com/Ardour/manual) 上提交 pull request 来更新本手册。"

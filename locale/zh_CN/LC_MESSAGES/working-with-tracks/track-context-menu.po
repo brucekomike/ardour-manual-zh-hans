@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:1
 msgid "Track Context Menu"
-msgstr ""
+msgstr "音轨上下文菜单"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:2
 #, python-brace-format
@@ -31,7 +31,7 @@ msgid ""
 "either a region or empty space within a track displays the [track context "
 "menu]{.dfn}. The context menu provides easy access to many track-level "
 "operations."
-msgstr ""
+msgstr "在编辑器窗口中，对区域或音轨内的空白处执行右键单击（上下文单击）会显示[音轨上下文菜单]{.dfn}，便于快速访问众多音轨级操作。"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:7
 #, python-brace-format
@@ -42,245 +42,246 @@ msgid ""
 "that allows to change the vertical order of layers at that point. See "
 "[Layering Display](@@layering-display) for more details."
 msgstr ""
+"如果单击的是[区域]{.dfn}，菜单第一项为该区域的名称。如果单击的是[分层区域](@@layering-display)，下一项为 [Choose Top]{.kbd .menu}；选择后会弹出对话框，允许调整该位置处的垂直分层顺序。详情参阅[分层显示](@@layering-display)。"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:13
 msgid "The rest of the track context menu is structured as follows:"
-msgstr ""
+msgstr "音轨上下文菜单的其余结构如下："
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:15
 msgid "Play"
-msgstr ""
+msgstr "Play（播放）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:15
 msgid "Play from Edit Point"
-msgstr ""
+msgstr "Play from Edit Point（从编辑点播放）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:15
 msgid ""
 "Plays from the location of the current [Edit Point](@@edit-point-control)."
-msgstr ""
+msgstr "从当前[编辑点](@@edit-point-control)位置开始播放。"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:18
 msgid "Play from Start"
-msgstr ""
+msgstr "Play from Start（从头播放）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:18
 msgid "Plays from the start of the session"
-msgstr ""
+msgstr "从会话起点开始播放"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:18
 msgid "Play Region"
-msgstr ""
+msgstr "Play Region（播放区域）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:18
 msgid ""
 "Plays the duration of the session from the start of the earliest selected "
 "region to the end of the latest selected region"
-msgstr ""
+msgstr "播放从最早所选区域的起点到最晚所选区域的终点之间的会话内容"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:18
 msgid "Loop Region"
-msgstr ""
+msgstr "Loop Region（循环播放区域）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:18
 msgid ""
 "Creates the loop range from the start/end positions of selected regions and "
 "plays the loop until stopped"
-msgstr ""
+msgstr "根据所选区域的起止位置创建循环范围，并循环播放直至停止"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:18
 msgid "Select"
-msgstr ""
+msgstr "Select（选择）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:18
 msgid "Select All in Track"
-msgstr ""
+msgstr "Select All in Track（选择音轨中全部）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:18
 msgid "Selects all the regions and automation points in the current track"
-msgstr ""
+msgstr "选中当前音轨中的所有区域和自动化点"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:18
 msgid "Select All Objects"
-msgstr ""
+msgstr "Select All Objects（选择所有对象）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:18
 msgid "Selects all the regions and automation points in the session"
-msgstr ""
+msgstr "选中会话中的所有区域和自动化点"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:18
 msgid "Invert Selection in Track"
-msgstr ""
+msgstr "Invert Selection in Track（在音轨中反选）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:18
 msgid ""
 "Select the previously unselected regions, and deselect the previously "
 "selected ones *only* in the current track"
-msgstr ""
+msgstr "*仅*在当前音轨中选中原先未选中的区域，并取消选中原先已选中的区域"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:25
 msgid "Invert Selection"
-msgstr ""
+msgstr "Invert Selection（反选）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:25
 msgid ""
 "Select the previously unselected regions, and deselect the previously "
 "selected ones"
-msgstr ""
+msgstr "选中原先未选中的区域，并取消选中原先已选中的区域"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:25
 msgid "Set Range to Loop Range"
-msgstr ""
+msgstr "Set Range to Loop Range（将范围设为循环范围）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:25
 msgid ""
 "Creates a range selection on the selected tracks, based on the selected loop"
 " markers, and switches to [Range Mode tool](@@toolbox)"
-msgstr ""
+msgstr "根据所选循环标记在已选音轨上创建范围选择，并切换到[范围模式工具](@@toolbox)"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Set Range to Punch Range"
-msgstr ""
+msgstr "Set Range to Punch Range（将范围设为插录范围）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Same as above, based on the selected punch markers"
-msgstr ""
+msgstr "同上，但基于所选插录标记"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Set Range to Selected Regions"
-msgstr ""
+msgstr "Set Range to Selected Regions（将范围设为所选区域）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid ""
 "Same as above, based on the selected regions (i.e. from the start of the "
 "earliest region to the end of the latest one)"
-msgstr ""
+msgstr "同上，但基于所选区域（即从最早区域起点到最晚区域终点）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Select All After Edit Point"
-msgstr ""
+msgstr "Select All After Edit Point（选择编辑点之后全部）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid ""
 "Select all the regions and automation points that exist after the Edit "
 "Point, even if the region starts before it. If some tracks are selected, "
 "only selects on these tracks."
-msgstr ""
+msgstr "选中位于编辑点之后的所有区域和自动化点（即使区域起点在编辑点之前）。如果已选中某些音轨，则仅在这些音轨中选择。"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Select All Before Edit Point"
-msgstr ""
+msgstr "Select All Before Edit Point（选择编辑点之前全部）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Same as above, but before the Edit point (i.e. to the left of it)"
-msgstr ""
+msgstr "同上，但为编辑点之前（即左侧）的内容"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Select All After Playhead"
-msgstr ""
+msgstr "Select All After Playhead（选择播放头之后全部）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid ""
 "Same as above, but considering the Playhead, regardless of the Edit Point "
 "choice"
-msgstr ""
+msgstr "同上，但以播放头为准，无论编辑点设置如何"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Select All Before Playhead"
-msgstr ""
+msgstr "Select All Before Playhead（选择播放头之前全部）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Same as above, with the Playhead"
-msgstr ""
+msgstr "同上，以播放头为准"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Select All Between Playhead and Edit Point"
-msgstr ""
+msgstr "Select All Between Playhead and Edit Point（选择播放头与编辑点之间全部）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Selects all the regions between the Playhead and the Edit Point"
-msgstr ""
+msgstr "选中位于播放头与编辑点之间的所有区域"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Select All Within Playhead and Edit Point"
-msgstr ""
+msgstr "Select All Within Playhead and Edit Point（选择播放头与编辑点之内全部）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid ""
 "Same as above, but the regions must be totally included between the Playhead"
 " and Edit Point"
-msgstr ""
+msgstr "同上，但要求区域完全包含在播放头与编辑点之间"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Select Range Between Playhead and Edit Point"
-msgstr ""
+msgstr "Select Range Between Playhead and Edit Point（选择播放头与编辑点之间的范围）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Creates a Range between the Playhead and the Edit Point"
-msgstr ""
+msgstr "在播放头与编辑点之间创建一个范围选择"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Edit"
-msgstr ""
+msgstr "Edit（编辑）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Cut"
-msgstr ""
+msgstr "Cut（剪切）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid ""
 "Deletes the current selection, but puts it in memory ready to be pasted"
-msgstr ""
+msgstr "删除当前选择，但将其放入剪贴板以备粘贴"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Copy"
-msgstr ""
+msgstr "Copy（复制）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Copies the current selection to memory"
-msgstr ""
+msgstr "将当前选择复制到剪贴板"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid "Paste"
-msgstr ""
+msgstr "Paste（粘贴）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:27
 msgid ""
 "Pastes the memory at the [Edit Point](@@edit-point-control), after a Cut or "
 "Copy operation"
-msgstr ""
+msgstr "在剪切或复制操作后，将剪贴板内容粘贴到[编辑点](@@edit-point-control)"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:40
 msgid "Align"
-msgstr ""
+msgstr "Align（对齐）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:40
 msgid "Aligns the sync point of all selected regions to the Edit Point"
-msgstr ""
+msgstr "将所有所选区域的同步点对齐到编辑点"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:40
 msgid "Align Relative"
-msgstr ""
+msgstr "Align Relative（相对对齐）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:40
 msgid ""
 "Same as above, but considers multiple regions as a block and aligns the "
 "whole block, not each regions"
-msgstr ""
+msgstr "同上，但将多个区域视为一个整体块来对齐，而非逐个对齐"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:40
 msgid "Insert Selected Region"
-msgstr ""
+msgstr "Insert Selected Region（插入所选区域）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:40
 msgid ""
 "If a region is selected in [the Region List](@@the-region-list), inserts it "
 "in the track"
-msgstr ""
+msgstr "如果[区域列表](@@the-region-list)中选中了某个区域，将其插入该音轨"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:43
 msgid "Insert Existing Media"
-msgstr ""
+msgstr "Insert Existing Media（插入现有媒体）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:43
 #, python-brace-format
@@ -288,48 +289,49 @@ msgid ""
 "Inserts an external media file in the track, same as [the [Session \\> "
 "Insert Media]{.kbd .menu} menu](@@adding-pre-existing-material)"
 msgstr ""
+"向音轨中插入外部媒体文件，等效于 [[Session \\> Insert Media]{.kbd .menu} 菜单](@@adding-pre-existing-material)"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:44
 msgid "Nudge"
-msgstr ""
+msgstr "Nudge（微移）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:44
 msgid "Nudge Entire Track Later"
-msgstr ""
+msgstr "Nudge Entire Track Later（将整条音轨后移）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:44
 msgid ""
 "Moves all the region to the right by the amount shown in the [nudge "
 "timer](@@nudge-controls)"
-msgstr ""
+msgstr "将所有区域向右移动[微移计时器](@@nudge-controls)中显示的量"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:46
 msgid "Nudge Track After Edit Point Later"
-msgstr ""
+msgstr "Nudge Track After Edit Point Later（将编辑点后音轨后移）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:46
 msgid "Same as above, but only for regions that begin after the Edit Point"
-msgstr ""
+msgstr "同上，但仅移动起点位于编辑点之后的区域"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:46
 msgid "Nudge Entire Track Earlier"
-msgstr ""
+msgstr "Nudge Entire Track Earlier（将整条音轨前移）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:46
 msgid "Same as above, to the left"
-msgstr ""
+msgstr "同上，向左移动"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:46
 msgid "Nudge Track After Edit Point Earlier"
-msgstr ""
+msgstr "Nudge Track After Edit Point Earlier（将编辑点后音轨前移）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:46
 msgid "(un)Freeze"
-msgstr ""
+msgstr "(un)Freeze（冻结/解冻）"
 
 #: ../../../docs/source/working-with-tracks/track-context-menu.md:46
 msgid ""
 "Consolidates all the regions in the track into one *frozen* region which can"
 " be handled as a normal, single region. This operation can be undone at any "
 "time with the same sub-menu."
-msgstr ""
+msgstr "将音轨中的所有区域合并为一个*已冻结*区域，可像普通单个区域一样操作。随时可通过同一子菜单撤销此操作。"

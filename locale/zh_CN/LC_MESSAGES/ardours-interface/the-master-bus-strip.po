@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/the-master-bus-strip.md:1
 msgid "Master Bus Strip"
-msgstr ""
+msgstr "主总线声道条"
 
 #: ../../../docs/source/ardours-interface/the-master-bus-strip.md:9
 #, python-brace-format
@@ -31,73 +30,73 @@ msgid ""
 "mixer strips](@@audiomidi-busses-mixer-strips). There are nevertheless a few"
 " differences due to the nature of the Master strip, that is being the last "
 "point of treatment before the output or rendering:"
-msgstr ""
+msgstr "Ardour 中的[主总线声道条]{.dfn}与其他[总线混音器声道条](@@audiomidi-busses-mixer-strips)非常相似。不过由于主总线声道条是输出或渲染前的最后一道处理环节，仍存在以下几点区别："
 
 #: ../../../docs/source/ardours-interface/the-master-bus-strip.md:14
 msgid "There is no color affected to the master strip"
-msgstr ""
+msgstr "主总线声道条没有分配颜色"
 
 #: ../../../docs/source/ardours-interface/the-master-bus-strip.md:15
 msgid ""
 "There is exactly one and only one Master Bus Strip for a session, so it "
 "cannot be saved as a template, duplicated or removed in the context menu, "
 "although it can be renamed."
-msgstr ""
+msgstr "每个会话有且仅有一个主总线声道条，因此无法在右键菜单中将其保存为模板、复制或移除，但可以重命名。"
 
 #: ../../../docs/source/ardours-interface/the-master-bus-strip.md:18
 #, python-brace-format
 msgid ""
 "The master strip cannot be hidden or disabled, so there is not [X]{.kbd} in "
 "the top right, nor an [Active]{.kbd .option} checkbox in the context menu."
-msgstr ""
+msgstr "主总线声道条不能隐藏或禁用，因此右上角没有 [X]{.kbd}，右键菜单中也没有 [Active]{.kbd .option} 复选框。"
 
 #: ../../../docs/source/ardours-interface/the-master-bus-strip.md:21
 #, python-brace-format
 msgid ""
 "It is by definition always solo, so there is no [Solo]{.kbd} button, and "
 "[Iso]{.kbd} and [Lock]{.kbd} are disabled."
-msgstr ""
+msgstr "根据定义它始终处于独奏状态，因此没有 [Solo]{.kbd} 按钮，且 [Iso]{.kbd} 和 [Lock]{.kbd} 均被禁用。"
 
 #: ../../../docs/source/ardours-interface/the-master-bus-strip.md:23
 msgid ""
 "If the [Master bus output gain control](@@loudness-analyzer) is enabled, two"
 " controls are visible:"
-msgstr ""
+msgstr "如果启用了[主总线输出增益控制](@@loudness-analyzer)，会显示两个控件："
 
 #: ../../../docs/source/ardours-interface/the-master-bus-strip.md:25
 #, python-brace-format
 msgid "a [LAN]{.kbd} button, to start the Loudness Analyzer & Normalizer,"
-msgstr ""
+msgstr "一个 [LAN]{.kbd} 按钮，用于启动响度分析与归一化器（Loudness Analyzer & Normalizer），"
 
 #: ../../../docs/source/ardours-interface/the-master-bus-strip.md:26
 msgid ""
 "a volume slider to that can be controlled manually or set by the Normalizer."
-msgstr ""
+msgstr "一个音量滑块，可手动控制或由归一化器设置。"
 
 #: ../../../docs/source/ardours-interface/the-master-bus-strip.md:28
 msgid ""
 "If the session has a [Monitoring section](@@session-properties#properties-"
 "monitoring), two buttons are visible:"
-msgstr ""
+msgstr "如果会话包含[监听区](@@session-properties#properties-monitoring)，会显示两个按钮："
 
 #: ../../../docs/source/ardours-interface/the-master-bus-strip.md:31
 #, python-brace-format
 msgid ""
 "[Mute]{.kbd} to mute the Master bus while the monitoring is still active,"
-msgstr ""
+msgstr "[Mute]{.kbd}：在保持监听区活动的同时静音主总线，"
 
 #: ../../../docs/source/ardours-interface/the-master-bus-strip.md:33
 #, python-brace-format
 msgid "[Mon]{.kbd} to show/hide the monitoring section in the Mixer view."
-msgstr ""
+msgstr "[Mon]{.kbd}：在混音器视图中显示/隐藏监听区。"
 
 #: ../../../docs/source/ardours-interface/the-master-bus-strip.md:34
 #, python-brace-format
 msgid "It cannot belong to a mix group, so the [Grp]{.kbd} button is missing."
-msgstr ""
+msgstr "它不能属于混音编组，因此没有 [Grp]{.kbd} 按钮。"
 
 #: ../../../docs/source/ardours-interface/the-master-bus-strip.md:36
 msgid ""
 "The Master bus strip is *always* fixed, at the right end of the mixer, "
 "regardless of the scrolling position."
-msgstr ""
+msgstr "无论水平滚动到什么位置，主总线声道条*始终*固定在混音器最右侧。"

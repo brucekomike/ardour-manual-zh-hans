@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:1
 msgid "Non-Linear Workflow Principles"
-msgstr ""
+msgstr "非线性工作流原理"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:2
 msgid ""
@@ -32,9 +31,10 @@ msgid ""
 "melodic patterns can be triggered to play a certain amount of times, then "
 "automatically trigger another clip to be played."
 msgstr ""
+"乐段窗口允许以非线性方式处理音乐构思。你无需在时间线上定位并将音频和 MIDI 区域放到特定时间点，而是可以触发包含节奏和旋律模式的短剪辑，使其播放指定次数后自动触发下一个剪辑。"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:8
-#, python-format
+#, no-python-format
 msgid ""
 "The concept has been introduced and popularized by Ableton and since then "
 "found its way into many other applications. Ardour draws many ideas from "
@@ -43,30 +43,31 @@ msgid ""
 "many aspects to be similar, but the Cue\\'s feature set is not a 100% copy "
 "of that from any other application."
 msgstr ""
+"这一概念由 Ableton 提出并普及，此后被许多其他应用程序采用。Ardour 借鉴了 Ableton Live 以及其他多款数字音频工作站的理念，并根据自身特性进行了适配。熟悉 Live 的用户会发现许多相似之处，但乐段功能集并不是对任何其他应用程序的 100% 复制。"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:15
 msgid ""
 "Here are some basics concepts of the non-linear workflow shared by multiple "
 "applications including Ardour."
-msgstr ""
+msgstr "以下是包括 Ardour 在内的多种应用程序共有的非线性工作流基本概念。"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:18
 msgid "Grid and scenes"
-msgstr ""
+msgstr "网格与场景"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:20
 msgid ""
 "All clips are organized in a kind of a grid. The grid provides an overview "
 "of all the musical ideas, all the rhythmic patterns, short melodies, and "
 "sound effects that can be used in a composition."
-msgstr ""
+msgstr "所有剪辑都组织在一个网格中。网格提供了作品中所有音乐构思、节奏模式、短旋律以及音效的概览。"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:24
 msgid ""
 "One dimension of the grid, usually represented by a track, would accumulate "
 "clips played with roughly the same kind of an instrument, e.g. all drum "
 "patterns, or all basslines etc."
-msgstr ""
+msgstr "网格的一个维度（通常由音轨表示）用于归类大致由同一类乐器演奏的剪辑，例如所有鼓节奏型、所有贝斯线等。"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:28
 msgid ""
@@ -76,16 +77,17 @@ msgid ""
 " played along a particular drum sequence, they should be placed in the same "
 "scene."
 msgstr ""
+"另一个维度通常称为场景（在 Ardour 中称为乐段），用于组织这些剪辑，以便按一个按钮就能同时播放多个剪辑。因此，如果想让某条贝斯线与某段鼓节奏同步播放，应将它们放在同一个场景中。"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:34
 msgid ""
 "Ardour specifics are explained in the [Cue window elements](@@cue-window-"
 "elements) chapter."
-msgstr ""
+msgstr "Ardour 的具体细节在[乐段窗口元素](@@cue-window-elements)章节中说明。"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:37
 msgid "Slots and clips"
-msgstr ""
+msgstr "槽位与剪辑"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:39
 msgid ""
@@ -96,10 +98,11 @@ msgid ""
 "information about that cqan be found in the [Populating the cue "
 "grid](@@populating-the-cue-grid) chapter."
 msgstr ""
+"网格中的单元格通常称为槽位。它们是可容纳音频或 MIDI 剪辑的容器。通常可以通过文件选择器从磁盘载入剪辑、从预先录制的可复用剪辑库载入剪辑，或就地录制。更多信息请参阅[填充乐段网格](@@populating-the-cue-grid)章节。"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:46
 msgid "Launching"
-msgstr ""
+msgstr "启动"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:48
 msgid ""
@@ -109,17 +112,18 @@ msgid ""
 "downwards over the slot that contains the clip, or just clicking a "
 "\\'Play\\' button next to clip\\'s name."
 msgstr ""
+"在非线性工作流中，可以通过多种方式触发剪辑播放。最常见的方式包括按下通过 MIDI 连接的外部网格控制器上的对应硅胶打击垫、在包含剪辑的槽位上向下滚动鼠标滚轮，或直接单击剪辑名称旁的“Play”按钮。"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:54
 msgid ""
 "Usually, a slot can be configured to respond to some ways to trigger clip "
 "playback and ignore others. This is discussed in depth in the [Clip Launch "
 "Options](@@clip-launch-options) chapter."
-msgstr ""
+msgstr "通常，槽位可配置为响应部分触发剪辑播放的方式而忽略其他方式。这一点在[剪辑启动选项](@@clip-launch-options)章节中有详细介绍。"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:58
 msgid "Follow actions"
-msgstr ""
+msgstr "后续动作"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:60
 msgid ""
@@ -129,6 +133,7 @@ msgid ""
 " and the next rhythmic patterns is played eight times, then a third one is "
 "started."
 msgstr ""
+"剪辑可以循环播放直到被直接停止，也可以播放用户指定的次数后再触发该音轨中的另一个剪辑。例如，作品可以先让一个节奏型播放四次，然后让下一个节奏型播放八次，再启动第三个节奏型。"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:66
 msgid ""
@@ -138,29 +143,30 @@ msgid ""
 " get the clip in that first slot to play 4 times then trigger the playback "
 "of a clip in the second slot."
 msgstr ""
+"这通常通过所谓的后续动作实现。在上面的示例中，需要为第一个剪辑（更准确地说是槽位）设置后续计数（4 次），并使用通常称为 \\\"Next\\\" 的后续动作。这样第一个槽位中的剪辑会播放 4 次，然后触发第二个槽位中的剪辑播放。"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:72
 msgid ""
 "Every application has its own set of follow actions. Most common ones are "
 "repeating the clip indefinitely, triggering the previous/next slot, or "
 "jumping to a slot in a particular scene."
-msgstr ""
+msgstr "每个应用程序都有自己的一套后续动作。最常见的是无限循环当前剪辑、触发上一个/下一个槽位，或跳转到特定场景中的槽位。"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:76
 msgid ""
 "More information about follow actions in Ardour can be found [here](@@clip-"
 "follow-actions)."
-msgstr ""
+msgstr "有关 Ardour 中后续动作的更多信息，请参阅[此处](@@clip-follow-actions)。"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:79
 msgid "Musical time and stretching"
-msgstr ""
+msgstr "音乐时间与拉伸"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:81
 msgid ""
 "In a non-linear workflow, all work is happening in musical time: both audio "
 "and MIDI clips are measured in bars and beats."
-msgstr ""
+msgstr "在非线性工作流中，所有操作都基于音乐时间：音频剪辑和 MIDI 剪辑均以小节和拍来衡量。"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:84
 msgid ""
@@ -170,8 +176,9 @@ msgid ""
 "around bars. That way, a clip that originally has a different tempo that the"
 " one in the session would stay in sync with other clips."
 msgstr ""
+"默认情况下，支持非线性工作流的应用程序会尝试估算音频剪辑的 BPM，然后拉伸或压缩剪辑以匹配会话的 BPM 并整齐对齐到小节。这样，原始速度与会话速度不同的剪辑也能与其他剪辑保持同步。"
 
 #: ../../../docs/source/cue/non-linear-workflow-principles.md:91
 msgid ""
 "Stretch options in Ardour are explained [here](@@clip-stretch-options)."
-msgstr ""
+msgstr "Ardour 中的拉伸选项在[此处](@@clip-stretch-options)说明。"

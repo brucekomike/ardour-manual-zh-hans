@@ -22,13 +22,13 @@ msgstr ""
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:1
 msgid "MIDI Track Controls"
-msgstr ""
+msgstr "MIDI 音轨控件"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:2
 msgid ""
 "A MIDI track has the same basic controls as an [audio track](@@audio-track-"
 "controls), with a number of differences."
-msgstr ""
+msgstr "MIDI 音轨具备与[音频音轨](@@audio-track-controls)相同的基本控件，但存在以下若干差异。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:11
 #, python-brace-format
@@ -37,25 +37,26 @@ msgid ""
 "[red]{style=\"color:red;\"}, on the left; Audio output in "
 "[green]{style=\"color:green;\"}, on the right"
 msgstr ""
+"音轨输出的电平表在左侧以[红色]{style=\"color:red;\"}显示 MIDI 输出，在右侧以[绿色]{style=\"color:green;\"}显示音频输出"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:14
 #, python-brace-format
 msgid ""
 "The [Scroomer]{.dfn}, a combined scroll and zoom widget for controlling MIDI"
 " notes display range, is unique to MIDI tracks"
-msgstr ""
+msgstr "[Scroomer]{.dfn} 是 MIDI 音轨独有的组合滚动与缩放控件，用于控制 MIDI 音符的显示音域"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:16
 msgid ""
 "An External MIDI Device combobox can appear, for selecting "
 "[MIDNAMs](@@patch-change#midnam)"
-msgstr ""
+msgstr "可能会出现 External MIDI Device 下拉框，用于选择 [MIDNAM](@@patch-change#midnam)"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:18
 msgid ""
 "An External Device Mode combobox can appear, for selecting an external "
 "device\\'s mode, in case no relevant External MIDI Device has been selected"
-msgstr ""
+msgstr "如果未选择相关的 External MIDI Device，可能会出现 External Device Mode 下拉框，用于选择外部设备的模式"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:22
 #, python-brace-format
@@ -71,37 +72,38 @@ msgid ""
 "comboboxes will **not** appear if there is a synth plugin on the track that "
 "comes with an associated [MIDNAM](@@patch-change#midnam)."
 msgstr ""
+"要显示完整的 MIDI 音轨控件，必须将[音轨高度](@@track-height)调至高于默认高度。垂直空间不足时，MIDI 音轨仅会显示少数几个控件。与[音频音轨](@@audio-track-controls)一样，可以通过切换音轨全屏模式（[Track \\> Height \\> Fit selection (Vertical)]{.kbd .menu}，默认：[F]{.kbd}）或双击音轨头空白处来增加音轨高度。此外，如果音轨上挂载了自带 [MIDNAM](@@patch-change#midnam) 的合成器插件，External MIDI Device 和 External Device Mode 下拉框将**不会**出现。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:35
 msgid "The Scroomer"
-msgstr ""
+msgstr "Scroomer"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:37
 msgid "The Scroomer performs the following functions:"
-msgstr ""
+msgstr "Scroomer 执行以下功能："
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:39
 msgid ""
 "The scrollbar controls the range of pitches that are visible on the track, "
 "as visualized by the piano keyboard. Dragging the body of the scrollbar up "
 "and down displays higher or lower pitches."
-msgstr ""
+msgstr "滚动条控制音轨上可见的音高范围，并在钢琴键盘上直观标出。上下拖动滚动条主体可查看更高或更低的音高。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:42
 msgid ""
 "Dragging the scrollbar handles zooms in and out and increases or decreases "
 "the range of visible pitches."
-msgstr ""
+msgstr "拖动滚动条两端手柄可缩放并扩大或缩小可见音高范围。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:44
 msgid ""
 "Double clicking the scrollbar auto-adjusts the zooms to make the range of "
 "visible pitches fit the actual content of the track."
-msgstr ""
+msgstr "双击滚动条会自动调整缩放比例，使可见音高范围恰好适应音轨的实际内容。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:46
 msgid "Clicking on the piano plays the corresponding MIDI note for reference."
-msgstr ""
+msgstr "单击钢琴键盘会试听对应的 MIDI 音符。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:47
 #, python-brace-format
@@ -109,13 +111,14 @@ msgid ""
 "[left]{.kbd .mouse .mod3} clicking on a note adds the note to the selection "
 "(for all regions on the track). See [Note Selection](@@note-selection)."
 msgstr ""
+"[left]{.kbd .mouse .mod3} 单击某个音符可将该音符添加到选择中（作用于该音轨上的所有区域）。详见[音符选择](@@note-selection)。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:50
 #, python-brace-format
 msgid ""
 "[middle]{.kbd .mouse} clicking a note clears the selection, selects only the"
 " note."
-msgstr ""
+msgstr "[middle]{.kbd .mouse} 单击某个音符会清除当前选择，仅选中该音符。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:53
 msgid ""
@@ -124,6 +127,7 @@ msgid ""
 "screenshot above. However, when either the Draw or the Edit tool is "
 "selected, the scroomer will additionally display notes (e.g. 048 C, 049 C#):"
 msgstr ""
+"Scroomer 的界面外观会随当前所选工具略有变化。对于大多数工具，界面如上图所示；但选中绘图（Draw）或编辑（Edit）工具时，Scroomer 还会显示音符名（例如 048 C、049 C#）："
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:59
 #, python-brace-format
@@ -132,16 +136,17 @@ msgid ""
 "scroomer](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/scroomer-"
 "notes.png){width=\"50%\"}"
 msgstr ""
+"![Scroomer 中的音符](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/scroomer-notes.png){width=\"50%\"}"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:59
 msgid "Notes in the scroomer"
-msgstr ""
+msgstr "Scroomer 中的音符"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:61
 msgid ""
 "If a virtual instrument loaded into the MIDI track provides MIDNAM data, "
 "Ardour will read and display note names rather than notes:"
-msgstr ""
+msgstr "如果 MIDI 音轨上载入的虚拟乐器提供了 MIDNAM 数据，Ardour 会读取并显示音符名称而非音高："
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:64
 #, python-brace-format
@@ -150,10 +155,11 @@ msgid ""
 "scroomer](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/scroomer-"
 "note-names.png){width=\"50%\"}"
 msgstr ""
+"![Scroomer 中的音符名称](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/scroomer-note-names.png){width=\"50%\"}"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:64
 msgid "Note names in thescroomer"
-msgstr ""
+msgstr "Scroomer 中的音符名称"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:67
 #, python-brace-format
@@ -162,6 +168,7 @@ msgid ""
 "or never show them. The setting is on the [Appearance \\> Editor]{.kbd "
 ".menu} page of the Preferences dialog."
 msgstr ""
+"可以配置 Ardour 在可用时始终显示音符名称，或从不显示。该设置位于首选项对话框的 [Appearance \\> Editor]{.kbd .menu} 页面。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:71
 #, python-brace-format
@@ -169,15 +176,15 @@ msgid ""
 "The extent to which scroomer can zoom into the pianoroll depends on the "
 "maximum size of a note cell. This setting is available on the [MIDI]{.kbd "
 ".menu} page of the Preferences dialog."
-msgstr ""
+msgstr "Scroomer 能够放大钢琴卷帘窗的程度取决于单个音符格子的最大尺寸。该设置位于首选项对话框的 [MIDI]{.kbd .menu} 页面。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:75
 msgid "Channel and Patch Selection"
-msgstr ""
+msgstr "通道与音色选择"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:77
 msgid "The Channel Selector"
-msgstr ""
+msgstr "通道选择器（Channel Selector）"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:85
 #, python-brace-format
@@ -188,6 +195,7 @@ msgid ""
 "Selector dialog allows for filtering or modification of both the input and "
 "output of any given MIDI track."
 msgstr ""
+"MIDI 音轨的数据可能会使用全部 16 个可用 [MIDI 通道]{.dfn}中的任意多个；能够过滤掉其中一部分，或强制输入/输出仅使用特定通道非常实用。Channel Selector 对话框允许对任意指定 MIDI 音轨的输入和输出进行过滤或修改。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:91
 #, python-brace-format
@@ -197,23 +205,24 @@ msgid ""
 "from the menu that appears. Filtering or modification of Inbound MIDI events"
 " for the given MIDI track is done by selecting among:"
 msgstr ""
+"在 MIDI 音轨头上执行 [right]{.kbd .mouse} 单击并从菜单中选择 [Channel Selector\\...]{.kbd .menu} 即可打开通道选择器对话框。对传入 MIDI 事件的过滤或修改可通过以下选项完成："
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:97
 #, python-brace-format
 msgid "[Record only selected channels]{.kbd .menu}"
-msgstr ""
+msgstr "[Record only selected channels]{.kbd .menu}"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:98
 #, python-brace-format
 msgid "[Force all channels to 1 channel]{.kbd .menu}"
-msgstr ""
+msgstr "[Force all channels to 1 channel]{.kbd .menu}"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:100
 #, python-brace-format
 msgid ""
 "Selecting [Record all channels]{.kbd .menu} does no filtering of inbound "
 "MIDI events."
-msgstr ""
+msgstr "选择 [Record all channels]{.kbd .menu} 则不对传入 MIDI 事件进行任何过滤。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:103
 #, python-brace-format
@@ -225,6 +234,7 @@ msgid ""
 "on them. Channels that are allowed to pass through will be highlighted in "
 "green."
 msgstr ""
+"如果只需简单过滤传入的 MIDI 事件，应选择 [Record only selected channels]{.kbd .menu}。此时下方 1×16 的带数字方格矩阵变为可点击状态，单击所需通道即可允许其通过过滤器。允许通过的通道会以绿色高亮显示。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:110
 #, python-brace-format
@@ -234,29 +244,30 @@ msgid ""
 "channel is highlighted in the 1-by-16 grid of squares. When this option is "
 "chosen, one and only one channel can be selected."
 msgstr ""
+"[Force all channels to 1 channel]{.kbd .menu} 会将该 MIDI 音轨所有传入事件的通道号改写为 1×16 方格矩阵中选中的通道。选择此选项时，有且只能选择一个通道。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:115
 msgid ""
 "Filtering or modification of outbound MIDI events is done by selecting "
 "among:"
-msgstr ""
+msgstr "对传出 MIDI 事件的过滤或修改可通过以下选项完成："
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:118
 #, python-brace-format
 msgid "[Play only selected channels]{.kbd .menu}"
-msgstr ""
+msgstr "[Play only selected channels]{.kbd .menu}"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:119
 #, python-brace-format
 msgid "[Use a single fixed channel for all playback]{.kbd .menu}"
-msgstr ""
+msgstr "[Use a single fixed channel for all playback]{.kbd .menu}"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:121
 #, python-brace-format
 msgid ""
 "Selecting [Playback all channels]{.kbd .menu} does no filtering of outbound "
 "MIDI events."
-msgstr ""
+msgstr "选择 [Playback all channels]{.kbd .menu} 则不对传出 MIDI 事件进行任何过滤。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:124
 #, python-brace-format
@@ -268,6 +279,7 @@ msgid ""
 "number of all outgoing events of the selected MIDI track to whichever "
 "channel is selected."
 msgstr ""
+"简单过滤传出 MIDI 事件的方法与过滤传入事件类似，只需选择 [Play only selected channels]{.kbd .menu}。同样地，[Use a single fixed channel for all playback]{.kbd .menu} 会将该 MIDI 音轨所有传出事件的通道号改写为所选通道。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:131
 #, python-brace-format
@@ -277,49 +289,50 @@ msgid ""
 "appearing below their respective 1-by-16 grids, will become sensitive to "
 "mouse clicks. They perform the following functions:"
 msgstr ""
+"当选中 [Record only selected channels]{.kbd .menu} 或 [Playback only selected channels]{.kbd .menu} 时，各自 1×16 方格下方的三个按钮会变为可用状态，功能如下："
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:136
 msgid "All"
-msgstr ""
+msgstr "All（全选）"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:136
 msgid ""
 "Selects all the channels in the 1-by-16 grid above it; all the squares "
 "become lit with green"
-msgstr ""
+msgstr "选中上方 1×16 矩阵中的所有通道；所有方格均点亮为绿色"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:136
 msgid "None"
-msgstr ""
+msgstr "None（全不选）"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:136
 msgid ""
 "Deselects all the channels in the 1-by-16 grid above it; all the squares "
 "become unlit"
-msgstr ""
+msgstr "取消选中上方 1×16 矩阵中的所有通道；所有方格均熄灭"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:136
 msgid "Invert"
-msgstr ""
+msgstr "Invert（反选）"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:136
 msgid ""
 "Any channel in the 1-by-16 grid that is lit green becomes unlit, and any "
 "unlit channel becomes lit with green"
-msgstr ""
+msgstr "将 1×16 矩阵中点亮为绿色的通道熄灭，同时将熄灭的通道点亮为绿色"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:142
 msgid "The Patch Selector"
-msgstr ""
+msgstr "音色选择器（Patch Selector）"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:143
 #, python-brace-format
 msgid "{#the-patch-selector .clear}"
-msgstr ""
+msgstr "{#the-patch-selector .clear}"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:151
 msgid "[](@@patch-change)"
-msgstr ""
+msgstr "[](@@patch-change)"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:153
 msgid ""
@@ -331,6 +344,7 @@ msgid ""
 "files), so Ardour can display named programs/patches for both General MIDI "
 "synths and those with MIDNAM files."
 msgstr ""
+"Patch Selector 窗口可以方便地设置每个 MIDI 通道上使用的乐器音色。虽然随时都可以通过[音色切换](@@patch-change)来更换音色，但该对话框提供了一种便捷直观的方式来预览软硬件乐器中的音色。它与 Ardour 对 MIDNAM（音色定义文件）的支持完全集成，因此能够为 General MIDI 合成器以及提供 MIDNAM 文件的设备显示具名的程序/音色名称。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:161
 #, python-brace-format
@@ -340,6 +354,7 @@ msgid ""
 "Significant Byte\"} and [LSB]{.dfn title=\"Least Significant Byte\"} numbers"
 " (CC#00 and CC#32) for large banks, then choosing an instrument."
 msgstr ""
+"该窗口可以轻松选择通道、库编号（对于大型音色库，还可选择通过 [MSB]{.dfn title=\"Most Significant Byte\"} 和 [LSB]{.dfn title=\"Least Significant Byte\"} 编号，即 CC#00 和 CC#32 来指定库编号），然后选择乐器音色。"
 
 #: ../../../docs/source/working-with-tracks/midi-track-controls.md:167
 msgid ""
@@ -347,4 +362,4 @@ msgid ""
 "selected instrument, either automatically (using the buttons on top of the "
 "keyboard) or manually by either clicking a note or using the computer "
 "keyboard as a piano keyboard."
-msgstr ""
+msgstr "窗口底部的键盘支持快速试听所选乐器：既可以自动试听（使用键盘上方的按钮），也可以手动单击琴键或将计算机键盘当作钢琴键盘来弹奏。"

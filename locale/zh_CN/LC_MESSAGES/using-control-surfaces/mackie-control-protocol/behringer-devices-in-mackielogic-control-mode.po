@@ -22,32 +22,32 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:1
 msgid "Behringer Devices in Mackie/Logic Control Mode"
-msgstr ""
+msgstr "处于 Mackie/Logic 控制模式的 Behringer 设备"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:2
 msgid "[Behringer BCF-2000](#bcf2000)"
-msgstr ""
+msgstr "[Behringer BCF-2000](#bcf2000)"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:3
 msgid "[Behringer X-Touch](#xtouch)"
-msgstr ""
+msgstr "[Behringer X-Touch](#xtouch)"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:4
 msgid "[Behringer X-Touch Compact](#compact)"
-msgstr ""
+msgstr "[Behringer X-Touch Compact](#compact)"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:5
 msgid "[Behringer X-Touch Mini](#mini)"
-msgstr ""
+msgstr "[Behringer X-Touch Mini](#mini)"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:7
 msgid "Behringer BCF-2000 Faders Controller"
-msgstr ""
+msgstr "Behringer BCF-2000 推子控制器"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:8
 #, python-brace-format
 msgid "{#bcf2000}"
-msgstr ""
+msgstr "{#bcf2000}"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:17
 msgid ""
@@ -58,6 +58,9 @@ msgid ""
 "Mode since firmware v1.06. Any devices with a firmware older than v1.06 will"
 " require an update before Mackie Control Emulation works as described here."
 msgstr ""
+"Behringer BCF-2000 推子控制器是一款配备 8 个电动推子、8 个旋转编码器和 30 个按钮的控制面。它是免驱 USB MIDI 接口，"
+"同时具备标准 MIDI DIN IN/OUT/THRU 端口。自固件 v1.06 起，该设备内置了 Mackie/Logic Control 模拟模式；"
+"早于 v1.06 的固件需先升级才能按本文所述使用。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:33
 #, python-brace-format
@@ -69,20 +72,22 @@ msgid ""
 "of the unit. The global parameters can then be edited using the 8 rotary "
 "encoders in the top row."
 msgstr ""
+"要将控制器切换到 Mackie/Logic 控制模式，必须在开机时按住最上一行按钮（旋转编码器行下方）中从左数第三个按钮，直到 LCD 屏幕显示 [EG"
+"]{.kbd .input}（编辑全局模式）。之后可使用顶行 8 个旋转编码器编辑全局参数。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:40
 #, python-brace-format
 msgid ""
 "Encoder #1 sets the operating mode and should be set to [U-1]{.kbd .input} "
 "or USB mode 1 if using with a USB cable connection."
-msgstr ""
+msgstr "编码器 #1 设置工作模式；使用 USB 线缆连接时应设为 [U-1]{.kbd .input}（USB 模式 1）。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:42
 #, python-brace-format
 msgid ""
 "Encoder #3 sets the foot switch mode and should most likely be set to "
 "[Auto]{.kbd .input} to detect how the foot switch is wired."
-msgstr ""
+msgstr "编码器 #3 设置脚踏开关模式，通常应设为 [Auto]{.kbd .input} 以自动检测脚踏开关接线。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:44
 #, python-brace-format
@@ -91,6 +96,8 @@ msgid ""
 "be set to [ID 1]{.kbd .input}. If you are using multiple BCF/BCR2000 each "
 "device is required to be set up sequentially and one at a time."
 msgstr ""
+"编码器 #5 设置设备 ID；若只使用 1 台设备，应设为 [ID 1]{.kbd .input}。若使用多台 BCF/BCR2000，则需逐台依次设置"
+"。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:48
 #, python-brace-format
@@ -99,24 +106,25 @@ msgid ""
 " after a move has been made that the device ignores further changes, this "
 "should be set to [100]{.kbd .input}."
 msgstr ""
+"编码器 #7 控制 MIDI [Dead Time]{.dfn}（移动操作后设备忽略后续变更的毫秒数），应设为 [100]{.kbd .input}。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:51
 #, python-brace-format
 msgid ""
 "Encoder #8 controls the MIDI message [Send Interval]{.dfn} in milliseconds "
 "and should be set to [10]{.kbd .input}"
-msgstr ""
+msgstr "编码器 #8 控制 MIDI 消息 [Send Interval]{.dfn}（毫秒），应设为 [10]{.kbd .input}。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:54
 #, python-brace-format
 msgid ""
 "To exit the [EG]{.kbd .input} mode press the [Exit]{.kbd .button} button. "
 "The device is now ready to use with Ardour."
-msgstr ""
+msgstr "按 [Exit]{.kbd .button} 按钮退出 [EG]{.kbd .input} 模式。设备现在即可与 Ardour 配合使用。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:57
 msgid "Modes of Operation"
-msgstr ""
+msgstr "工作模式"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:67
 msgid ""
@@ -124,58 +132,60 @@ msgid ""
 "logo are the mode selection buttons in Logic Control Emulation Mode, "
 "currently Ardour has implemented support for two of these modes."
 msgstr ""
+"位于 Behringer 徽标下方呈矩形排列的四个按钮是 Logic Control 模拟模式下的模式选择按钮，目前 Ardour 已实现其中两种模式的"
+"支持。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:71
 msgid "The surface can be broken into 8 groups of controls:"
-msgstr ""
+msgstr "该控制面可分为 8 组控件："
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:73
 msgid "The rotary encoders at the top of the device"
-msgstr ""
+msgstr "设备顶部的旋转编码器"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:74
 msgid "The first row of buttons under the encoders"
-msgstr ""
+msgstr "编码器下方的第一行按钮"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:75
 msgid "The second row of buttons under the encoders"
-msgstr ""
+msgstr "编码器下方的第二行按钮"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:76
 msgid "The row of motorized faders"
-msgstr ""
+msgstr "电动推子行"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:78
 #, python-brace-format
 msgid ""
 "The group of 4 buttons at the top right that will be referred to here as the"
 " [Shift Group]{.dfn}"
-msgstr ""
+msgstr "右上角的一组 4 个按钮，此处称为 [Shift Group]{.dfn}"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:80
 #, python-brace-format
 msgid ""
 "The group of 4 buttons under the [Shift Group]{.dfn} referred to here as the"
 " [Mode Group]{.dfn}"
-msgstr ""
+msgstr "[Shift Group]{.dfn} 下方的 4 个按钮，此处称为 [Mode Group]{.dfn}"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:82
 #, python-brace-format
 msgid ""
 "The group of 2 buttons under the [Mode Group]{.dfn} referred to here as the "
 "[Select Group]{.dfn}"
-msgstr ""
+msgstr "[Mode Group]{.dfn} 下方的 2 个按钮，此处称为 [Select Group]{.dfn}"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:84
 #, python-brace-format
 msgid ""
 "The group of 4 buttons under the [Select Group]{.dfn} referred to here as "
 "the [Transport Group]{.dfn}"
-msgstr ""
+msgstr "[Select Group]{.dfn} 下方的 4 个按钮，此处称为 [Transport Group]{.dfn}"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:87
 msgid "Mixer Pan Mode"
-msgstr ""
+msgstr "混音器声像模式"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:97
 msgid ""
@@ -183,60 +193,60 @@ msgid ""
 " a standard mixer layout where controls for each track/bus are arranged "
 "vertically. The order of the faders is either controlled by the order of the"
 " tracks in the mixer or can be set manually by the user."
-msgstr ""
+msgstr "这是标准工作模式，将控制面组织为标准混音器布局，每条音轨/总线的控件纵向排列。推子顺序由混音器中的音轨顺序决定，也可由用户手动调整。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:104
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:214
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
 msgid "Encoders"
-msgstr ""
+msgstr "编码器"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:104
 msgid "Mixer Pans. The red LEDs show the amount of pan left or right"
-msgstr ""
+msgstr "混音器声像。红色 LED 指示左/右声像偏移量"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:107
 msgid "First Row of Buttons"
-msgstr ""
+msgstr "第一行按钮"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:107
 msgid "Mixer Mutes. The button led lights up if the track is currently muted"
-msgstr ""
+msgstr "混音器静音。如果音轨当前静音，按钮 LED 点亮"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:111
 msgid "Second Row of Buttons"
-msgstr ""
+msgstr "第二行按钮"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:111
 msgid ""
 "Select Active Track/Bus. Currently selected track/bus is indicated by the "
 "button led"
-msgstr ""
+msgstr "选择活动音轨/总线。当前选中的音轨/总线由按钮 LED 指示"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:115
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:223
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
 msgid "Faders"
-msgstr ""
+msgstr "推子"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:115
 msgid "Mixer Gains"
-msgstr ""
+msgstr "混音器增益"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:117
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:225
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
 msgid "Shift Group"
-msgstr ""
+msgstr "Shift Group"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:117
 msgid ""
 "The top and bottom left buttons are simply shifts to change the function of "
 "other buttons."
-msgstr ""
+msgstr "左上和左下按钮仅用作修饰键，用于改变其他按钮的功能。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:120
 #, python-brace-format
@@ -244,7 +254,7 @@ msgid ""
 "The top right is the [Fine Control]{.dfn} button that allows the increment "
 "values sent by by rotary encoders and faders to be a small value for more "
 "precise editing. This button can also act as a shift button."
-msgstr ""
+msgstr "右上是 [Fine Control]{.dfn} 按钮，可让旋转编码器和推子发送更小的步进值以进行精细调整。此按钮也可充当 Shift 键。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:128
 #, python-brace-format
@@ -252,24 +262,24 @@ msgid ""
 "The bottom right is the [Global Shift]{.dfn} button that allows you to "
 "change back to the standard Mixer Pan view from other views and modes. This "
 "button can also act as a shift button."
-msgstr ""
+msgstr "右下是 [Global Shift]{.dfn} 按钮，可从其他视图和模式切回标准混音器声像视图。此按钮也可充当 Shift 键。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:136
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:227
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
 msgid "Mode Group"
-msgstr ""
+msgstr "Mode Group"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:136
 msgid "The top two buttons functions are not currently implemented in Ardour."
-msgstr ""
+msgstr "上方两个按钮的功能目前尚未在 Ardour 中实现。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:139
 #, python-brace-format
 msgid ""
 "The bottom left button sets the device to [Pan]{.dfn} mode and should "
 "currently be lit"
-msgstr ""
+msgstr "左下按钮将设备设为 [Pan]{.dfn} 模式，正常情况下应点亮"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:142
 #, python-brace-format
@@ -277,14 +287,14 @@ msgid ""
 "The bottom right button sets the device to [Send]{.dfn} mode but will only "
 "allow the switch if the currently selected track/bus has a send or sends to "
 "control."
-msgstr ""
+msgstr "右下按钮将设备设为 [Send]{.dfn} 模式，仅当当前选中的音轨/总线有可供控制的发送时才允许切换。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:149
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:229
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
 msgid "Select Group"
-msgstr ""
+msgstr "Select Group"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:149
 msgid ""
@@ -296,37 +306,39 @@ msgid ""
 "will all turn off. An unlimited amount of tracks can be controlled with the "
 "device."
 msgstr ""
+"在此模式下用于左右切换库（bank）。如果当前会话超过 8 条音轨，按右键选择下一组 8 条音轨，推子会自动移动到匹配该组 8 条音轨/总线的增益设置。"
+"如果最后一组不足 8 条，未使用的推子会移至底部且声像指示灯全部熄灭。该设备可控制无限数量的音轨。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:164
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:239
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
 msgid "Transport Group"
-msgstr ""
+msgstr "Transport Group"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:164
 #, python-brace-format
 msgid "The upper left button controls [Rewind]{.dfn}."
-msgstr ""
+msgstr "左上按钮控制 [Rewind]{.dfn}（快退）。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:166
 #, python-brace-format
 msgid "The upper right button controls [Fast Forward]{.dfn}"
-msgstr ""
+msgstr "右上按钮控制 [Fast Forward]{.dfn}（快进）。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:168
 #, python-brace-format
 msgid "The lower left button controls [Stop]{.dfn}"
-msgstr ""
+msgstr "左下按钮控制 [Stop]{.dfn}（停止）。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:170
 #, python-brace-format
 msgid "The lower right button controls [Play]{.dfn}"
-msgstr ""
+msgstr "右下按钮控制 [Play]{.dfn}（播放）。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:175
 msgid "Send Mode"
-msgstr ""
+msgstr "发送模式"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:184
 #, python-brace-format
@@ -336,6 +348,8 @@ msgid ""
 "encoders to the faders by pressing the [shift 1]{.kbd .button} button and "
 "the [global view]{.kbd .button} button at the same time."
 msgstr ""
+"发送模式允许顶行编码器控制所选声道的发送。一个实用的选项是同时按下 [shift 1]{.kbd .button} 和 [global view]{.k"
+"bd .button} 按钮，将控制从编码器翻转（flip）到推子上。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
 #, python-brace-format
@@ -347,12 +361,14 @@ msgid ""
 "the 7 o\\'clock position. If [FLIP]{.kbd .button} is pressed the encoder "
 "will control the mixer gain for the selected track/bus."
 msgstr ""
+"在发送模式下，编码器从左到右控制发送而非混音器声像。如果发送数量少于 8 个，多余的编码器仍会控制混音器声像；直观表现是 LED 起点从 12 点钟位置"
+"变为 7 点钟位置。按下 [FLIP]{.kbd .button} 后，编码器将控制所选音轨/总线的混音器增益。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:216
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
 msgid "First row of buttons"
-msgstr ""
+msgstr "第一行按钮"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:214
@@ -360,49 +376,49 @@ msgstr ""
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:227
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
 msgid "No Change"
-msgstr ""
+msgstr "无变化"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:220
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
 msgid "Second row of buttons"
-msgstr ""
+msgstr "第二行按钮"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
 msgid "No Change."
-msgstr ""
+msgstr "无变化。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:189
 #, python-brace-format
 msgid ""
 "No change unless [FLIP]{.kbd .button}is pressed then it controls the send "
 "for the selected track/bus."
-msgstr ""
+msgstr "无变化，除非按下 [FLIP]{.kbd .button}，此时控制所选音轨/总线的发送。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:199
 #, python-brace-format
 msgid "Mixer Pan While Holding [Shift 1]{.kbd .button}"
-msgstr ""
+msgstr "按住 [Shift 1]{.kbd .button} 时的混音器声像模式"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:209
 #, python-brace-format
 msgid ""
 "The operations of various buttons change while holding down the [Shift "
 "1]{.kbd .button} button:"
-msgstr ""
+msgstr "按住 [Shift 1]{.kbd .button} 按钮时，各按钮的功能会发生变化："
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:216
 msgid "These now control the Soloing of each track/bus in the current bank"
-msgstr ""
+msgstr "现在控制当前库中各音轨/总线的独奏"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:220
 msgid "These now control the Enable Record for each track"
-msgstr ""
+msgstr "现在控制各音轨的预备录音"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:225
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
 msgid "No change"
-msgstr ""
+msgstr "无变化"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:229
 #, python-brace-format
@@ -412,67 +428,69 @@ msgid ""
 "will change the controlled tracks to 2-9, and pressing the [left]{.kbd "
 ".button} would then shift back to controlling tracks 1-8."
 msgstr ""
+"现在将当前控制的音轨库移动一条音轨。例如当前控制音轨 1-8，按 [right]{.kbd .button} 按钮会变为 2-9，按 [left]{.k"
+"bd .button} 则回到 1-8。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:239
 #, python-brace-format
 msgid "The upper left now controls turning on and off [Loop]{.dfn} mode."
-msgstr ""
+msgstr "左上按钮现在开关 [Loop]{.dfn} 模式。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:242
 #, python-brace-format
 msgid "The upper right now toggles [Click]{.dfn}."
-msgstr ""
+msgstr "右上按钮现在开关 [Click]{.dfn}（节拍器）。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:244
 #, python-brace-format
 msgid "The lower left toggles [Replace]{.dfn}."
-msgstr ""
+msgstr "左下按钮切换 [Replace]{.dfn}。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:246
 #, python-brace-format
 msgid "The lower right toggles [Global Record]{.dfn}."
-msgstr ""
+msgstr "右下按钮切换 [Global Record]{.dfn}。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:251
 #, python-brace-format
 msgid "Mixer Pan While Holding [Shift 2]{.kbd .button}"
-msgstr ""
+msgstr "按住 [Shift 2]{.kbd .button} 时的混音器声像模式"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:261
 #, python-brace-format
 msgid ""
 "The operations of various buttons change while holding down the [Shift "
 "2]{.kbd .button} button:"
-msgstr ""
+msgstr "按住 [Shift 2]{.kbd .button} 按钮时，各按钮的功能会发生变化："
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
 msgid "FIX ME"
-msgstr ""
+msgstr "待补充（FIX ME）"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
 #, python-brace-format
 msgid ""
 "These now control setting up different [Views]{.dfn}. See below for more "
 "info"
-msgstr ""
+msgstr "现在控制切换不同 [Views]{.dfn}（视图），详情见下文"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:264
 #, python-brace-format
 msgid "Left button controls [Undo]{.dfn}(FIXME: NEEDS VERIFICATION)"
-msgstr ""
+msgstr "左按钮控制 [Undo]{.dfn}（待验证）"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:275
 msgid "Views"
-msgstr ""
+msgstr "视图"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:285
 msgid "Behringer X-Touch"
-msgstr ""
+msgstr "Behringer X-Touch"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:286
 #, python-brace-format
 msgid "{#xtouch}"
-msgstr ""
+msgstr "{#xtouch}"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:288
 msgid ""
@@ -483,21 +501,24 @@ msgid ""
 " The Ethernet port uses RTP MIDI which should show up as MIDI devices on "
 "MacOS computers."
 msgstr ""
+"Behringer X-Touch 直接模拟 Mackie Control，具备 Mackie 设备上的所有按钮。Ardour 内置了\\\"Behring"
+"er X-Touch\\\"映射。X-Touch 可通过 USB 或 MIDI 端口连接计算机；使用 USB 可保留 MIDI 端口供其他设备使用。其以太网"
+"端口使用 RTP MIDI，在 macOS 上应显示为 MIDI 设备。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:295
 msgid "Behringer X-Touch Compact"
-msgstr ""
+msgstr "Behringer X-Touch Compact"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:296
 #, python-brace-format
 msgid "{#compact}"
-msgstr ""
+msgstr "{#compact}"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:298
 msgid ""
 "The Behringer X-Touch Compact has a Mackie Control mode. From the device "
 "manual:"
-msgstr ""
+msgstr "Behringer X-Touch Compact 提供 Mackie Control 模式。根据设备手册："
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:301
 msgid ""
@@ -506,6 +527,8 @@ msgid ""
 "on the unit's power switch. Keep holding down the MC button until the MC "
 "MODE LED lights continuously to show that the unit is in MC mode.\\\""
 msgstr ""
+"\\\"要在标准工作模式和 MC（Mackie Control）模式之间切换，请按住左下角的 MC 按钮并打开电源开关。持续按住 MC 按钮直到 MC MO"
+"DE LED 常亮，表示设备已进入 MC 模式。\\\""
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:307
 msgid ""
@@ -513,6 +536,8 @@ msgid ""
 "X-Touch can be connected to the computer with USB or through a MIDI port. "
 "Using USB keeps MIDI ports free for other uses."
 msgstr ""
+"Ardour 内置了\\\"Behringer X-Touch Compact\\\"映射。X-Touch 可通过 USB 或 MIDI 端口连接计算机；使用 "
+"USB 可保留 MIDI 端口供其他设备使用。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:311
 msgid ""
@@ -521,15 +546,17 @@ msgid ""
 "Compact Quick Start Guide For an explanation of what controls on the Compact"
 " map to which Mackie Control buttons."
 msgstr ""
+"Behringer X-Touch Compact 的控件数量少于标准 Mackie Control，因此功能也相应精简。有关 Compact 控件与 "
+"Mackie Control 按钮的映射关系，请参阅 Behringer X-Touch Compact 快速入门指南第 19-21 页。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:316
 msgid "Behringer X-Touch Mini"
-msgstr ""
+msgstr "Behringer X-Touch Mini"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:317
 #, python-brace-format
 msgid "{#mini}"
-msgstr ""
+msgstr "{#mini}"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:319
 msgid ""
@@ -537,6 +564,8 @@ msgid ""
 " is a \\\"Behringer X-Touch Mini\\\" map included with Ardour. The control "
 "layout in Mackie Control mode is shown below."
 msgstr ""
+"Behringer X-Touch Mini 也宣称可模拟 Mackie Control，Ardour 内置了\\\"Behringer X-Touch M"
+"ini\\\"映射。Mackie Control 模式下的控件布局如下图所示。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:323
 #, python-brace-format
@@ -545,11 +574,13 @@ msgid ""
 "layout](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/xtouch-"
 "mini-mcp.png){.invert-in-dark}"
 msgstr ""
+"![X-Touch Mini MC 模式布局](https://raw.githubusercontent.com/Ardour/manual/refs"
+"/heads/master/source/images/xtouch-mini-mcp.png){.invert-in-dark}"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:323
 msgid "X-Touch Mini MC modelayout"
-msgstr ""
+msgstr "X-Touch Mini MC 模式布局"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/behringer-devices-in-mackielogic-control-mode.md:326
 msgid "Missing content"
-msgstr ""
+msgstr "内容缺失"

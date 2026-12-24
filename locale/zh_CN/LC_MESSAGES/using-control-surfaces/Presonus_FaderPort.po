@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:1
 msgid "Using the PreSonus FaderPort"
-msgstr ""
+msgstr "使用 PreSonus FaderPort"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:2
 msgid ""
@@ -32,10 +32,12 @@ msgid ""
 "device that functions very well to control a single (selected) track or bus,"
 " along with a variety of other \\\"global\\\" settings and conditions."
 msgstr ""
+"Ardour 完整支持 PreSonus FaderPort 控制器。这是一款紧凑型控制面，配备一个电动推子、一个旋钮（编码器）和 24 个固定标签按钮"
+"。它价格相对实惠，非常适合控制单个（所选）音轨或总线，以及各种\\\"全局\\\"设置与状态。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:9
 msgid "Connecting the Faderport"
-msgstr ""
+msgstr "连接 FaderPort"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:11
 msgid ""
@@ -44,6 +46,8 @@ msgid ""
 " you should avoid USB3 ports---these cause erratic behaviour with the "
 "device. This issue might get fixed by Presonus in the future."
 msgstr ""
+"FaderPort 背面有一个 USB 接口，用合适的 USB 线缆连接到计算机的 USB 端口即可。截至 2015 年底，应避免使用 USB3 端口—"
+"—它们会导致设备行为异常（PreSonus 未来可能通过更新修复）。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:16
 msgid ""
@@ -55,13 +59,16 @@ msgid ""
 " about whether Ardour supports the device via the HUI protocol---it does "
 "not."
 msgstr ""
+"Ardour 以 PreSonus 所称的\\\"原生（native）\\\"模式使用 FaderPort。你无需手动启用该模式——Ardour 会自动将设备切"
+"换到正确模式。在原生模式下，FaderPort 与宿主收发普通 MIDI 消息，由宿主解析这些消息的含义。需要特别说明的是，Ardour 并*不*通过 "
+"HUI 协议支持该设备。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:24
 msgid ""
 "The Faderport will be automatically recognized by your operating system, and"
 " will appear in any of the lists of possible MIDI ports in both Ardour and "
 "other similar software."
-msgstr ""
+msgstr "操作系统会自动识别 FaderPort，它也会出现在 Ardour 及其他类似软件的可用 MIDI 端口列表中。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:28
 msgid ""
@@ -73,16 +80,21 @@ msgid ""
 "that will allow you to identify the MIDI ports where your Faderport is "
 "connected."
 msgstr ""
+"要将 FaderPort 连接到 Ardour，请打开“首选项”对话框，点击\\\"Control Surfaces\\\"，勾选\\\"Faderport\\\"所在"
+"行的\\\"Enable\\\"复选框以启用支持，然后双击\\\"Faderport\\\"行。新打开的对话框中包含两个下拉选择器，用于指定 FaderPort 所连接"
+"的 MIDI 端口。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:36
 msgid ""
 "![The Faderport configuration "
 "dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/faderport_dialog.png)"
 msgstr ""
+"![FaderPort 配置对话框](https://raw.githubusercontent.com/Ardour/manual/refs/head"
+"s/master/source/images/faderport_dialog.png)"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:36
 msgid "The Faderport configuration dialog"
-msgstr ""
+msgstr "FaderPort 配置对话框"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:38
 msgid ""
@@ -91,6 +103,8 @@ msgid ""
 "these ports are connected and your session has been saved, the connections "
 "will be made automatically in this and other future sessions."
 msgstr ""
+"选择输入和输出端口后，Ardour 会初始化 FaderPort，随后即可使用。此操作只需执行一次：连接好这些端口并保存会话后，在当前及以后的会话中都会"
+"自动建立连接。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:44
 msgid ""
@@ -101,28 +115,30 @@ msgid ""
 "conditions between the physical fader position and the \\\"fader "
 "position\\\" inside the program."
 msgstr ""
+"你可以不插 FaderPort 自带的电源，但不接电源时推子不会电动跟随。这会大幅降低使用体验，因为当 Ardour 移动推子时物理推子不会跟着移动，导"
+"致物理位置与软件内的\\\"推子位置\\\"严重不同步。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:51
 msgid "Using the Faderport"
-msgstr ""
+msgstr "使用 FaderPort"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:53
 msgid "The Faderport\\'s controls can be divided into three groups:"
-msgstr ""
+msgstr "FaderPort 的控件可分为三组："
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:55
 msgid "Global controls such as the transport buttons"
-msgstr ""
+msgstr "全局控件（如走带按钮）"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:56
 msgid "Controls which change the settings for particular track or bus"
-msgstr ""
+msgstr "修改特定音轨或总线设置的控件"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:57
 msgid ""
 "Controls which alter which track or bus is modified by the per-track/bus "
 "controls."
-msgstr ""
+msgstr "切换当前被单轨控件操作的目标音轨或总线的控件。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:60
 msgid ""
@@ -130,85 +146,86 @@ msgid ""
 "default those controls operate on the first selected track or bus. If there "
 "is no selected track or bus, the controls will do nothing."
 msgstr ""
+"由于 FaderPort 只有一组单轨控件，默认情况下它们操作的是第一条选中的音轨或总线。如果没有选中任何音轨或总线，这些控件不执行任何操作。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:64
 msgid "Transport Buttons"
-msgstr ""
+msgstr "走带按钮"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:66
 msgid "The transport buttons all work as you would expect."
-msgstr ""
+msgstr "所有走带按钮均按预期工作。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:70
 msgid "Rewind"
-msgstr ""
+msgstr "快退（Rewind）"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:70
 msgid ""
 "When pressed on its own, starts the transport moving backwards. Successive "
 "presses speed up the \\\"rewind\\\" behaviour."
-msgstr ""
+msgstr "单独按下时，使走带向后移动。连续按下会加快\\\"快退\\\"速度。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:75
 msgid ""
 "If pressed while also holding the Stop button, the playhead will return to "
 "the zero position on the timeline."
-msgstr ""
+msgstr "按住 Stop 按钮的同时按下此键，播放头会回到时间线零点。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:80
 msgid ""
 "If pressed while also holding the Shift button, the playhead will move to "
 "the session start marker."
-msgstr ""
+msgstr "按住 Shift 按钮的同时按下此键，播放头会移动到会话开始标记。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:84
 msgid "Fast Forward"
-msgstr ""
+msgstr "快进（Fast Forward）"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:84
 msgid ""
 "When pressed on its own, starts the transport moving faster than normal. "
 "Successive presses speed up the \\\"fast forward\\\" behaviour."
-msgstr ""
+msgstr "单独按下时，使走带以快于正常的速度前进。连续按下会加快\\\"快进\\\"速度。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:90
 msgid ""
 "If pressed while also holding the Shift button, the playhead will move to "
 "the session end marker."
-msgstr ""
+msgstr "按住 Shift 按钮的同时按下此键，播放头会移动到会话结束标记。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:94
 msgid "Stop"
-msgstr ""
+msgstr "停止（Stop）"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:94
 msgid ""
 "Stops the transport. Also used in combination with the Rewind button to "
 "\\\"return to zero\\\"."
-msgstr ""
+msgstr "停止走带。也可与 Rewind 按钮配合实现\\\"返回零点\\\"。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:98
 msgid "Play"
-msgstr ""
+msgstr "播放（Play）"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:98
 msgid ""
 "Starts the transport. If pressed while the transport is already rolling at "
 "normal speed, causes the playhead to jump to the start of the last "
 "\\\"roll\\\" and continue rolling (\\\"Poor man\\'s looping\\\")."
-msgstr ""
+msgstr "启动走带。若在走带已按正常速度播放时按下，播放头会跳回上一次\\\"播放起点\\\"并继续播放（\\\"简易循环\\\"）。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:106
 msgid "Record Enable"
-msgstr ""
+msgstr "预备录音（Record Enable）"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:106
 msgid "Toggles the global record enable setting"
-msgstr ""
+msgstr "切换全局预备录音设置"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:111
 msgid "Other Global Controls"
-msgstr ""
+msgstr "其他全局控件"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:113
 #, python-brace-format
@@ -221,27 +238,30 @@ msgid ""
 "`Preferences > Control Surfaces`. Each button has 3 possible actions "
 "associated with it:"
 msgstr ""
+"[Mix]{.kbd .button}、[Proj]{.kbd .button}、[Trns]{.kbd .button} 按钮在 Ardour 中没有"
+"完全一一对应的内置功能，因此我们允许用户从精心筛选的相关动作列表中自行选择。可通过 `Preferences > Control Surfaces` 打"
+"开 FaderPort 配置对话框进行设置。每个按钮可绑定 3 种操作："
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:121
 msgid "Plain Press: action to be taken when the button is pressed on its own."
-msgstr ""
+msgstr "短按（Plain Press）：单独按下按钮时执行的操作。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:122
 msgid ""
 "Shift-Press: action to be taken when the button is pressed in conjunction "
 "with the Shift button."
-msgstr ""
+msgstr "Shift 组合按（Shift-Press）：按住 Shift 键的同时按下按钮时执行的操作。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:124
 msgid ""
 "Long Press: action to be taken when the button is pressed on its own and "
 "held down for more than 0.5 seconds."
-msgstr ""
+msgstr "长按（Long Press）：单独按住按钮超过 0.5 秒时执行的操作。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:127
 msgid ""
 "Click on the relevant drop-down selector to pick an action as you prefer."
-msgstr ""
+msgstr "点击对应的下拉选择器即可选择所需操作。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:130
 msgid ""
@@ -251,119 +271,120 @@ msgid ""
 "to find what you\\'re looking for. However, all possible actions are there, "
 "so keep looking!"
 msgstr ""
+"User 按钮同样没有明显的固定映射，因此允许用户从*任意* GUI 动作中选择。选择菜单条目众多，查找目标动作可能略显繁琐，但所有可用动作都在其中。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:138
 msgid "Mix"
-msgstr ""
+msgstr "Mix"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:138
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:145
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:155
 msgid "Possible actions include:"
-msgstr ""
+msgstr "可选操作包括："
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:140
 msgid "Toggle Editor & Mixer visibility"
-msgstr ""
+msgstr "切换编辑器与混音器的可见性"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:142
 msgid "Show/Hide the Editor mixer strip"
-msgstr ""
+msgstr "显示/隐藏编辑器混音器声道条"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:145
 msgid "Proj"
-msgstr ""
+msgstr "Proj"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:147
 msgid "Toggle Meterbridge visibility"
-msgstr ""
+msgstr "切换电平表桥的可见性"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:148
 msgid "Toggle Session Summary visibility"
-msgstr ""
+msgstr "切换会话摘要的可见性"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:150
 msgid "Toggle Editor Lists visibility"
-msgstr ""
+msgstr "切换编辑器列表的可见性"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:151
 msgid "Zoom to session"
-msgstr ""
+msgstr "缩放到整个会话"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:152
 msgid "Zoom in"
-msgstr ""
+msgstr "放大"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:153
 msgid "Zoom out"
-msgstr ""
+msgstr "缩小"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:155
 msgid "Trns"
-msgstr ""
+msgstr "Trns"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:157
 msgid "Toggle Locations window visibility"
-msgstr ""
+msgstr "切换位置窗口的可见性"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:159
 msgid "Toggle Metronome"
-msgstr ""
+msgstr "切换节拍器"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:160
 msgid "Toggle external sync"
-msgstr ""
+msgstr "切换外部同步"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:161
 msgid "Set Playhead at current pointer position"
-msgstr ""
+msgstr "将播放头移至当前指针位置"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:164
 msgid "Undo/Redo"
-msgstr ""
+msgstr "Undo/Redo"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:164
 msgid ""
 "Undo Causes the last operation carried out in the editor to be undone. When "
 "pressed in conjunction with the Shift button, it causes the most recent "
 "undone operation to be re-done."
-msgstr ""
+msgstr "撤销（Undo）编辑器中的上一步操作；与 Shift 组合按下时重做（Redo）最近撤销的操作。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:171
 msgid "Punch"
-msgstr ""
+msgstr "Punch"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:171
 msgid ""
 "When pressed on its own, toggles punch recording. If there is no punch range"
 " set for the session, this will do nothing."
-msgstr ""
+msgstr "单独按下时切换插录录音。如果会话未设置插录范围，此操作无效。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:176
 msgid ""
 "When pressed in conjunction with the Shift button, this moves the playhead "
 "to the previous Marker"
-msgstr ""
+msgstr "与 Shift 组合按下时，将播放头移至上一个标记"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:180
 msgid "User"
-msgstr ""
+msgstr "User"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:180
 msgid ""
 "See above. Any and all GUI-initiated actions can be driven with by pressing "
 "this button on its own, or with a \\\"long\\\" press."
-msgstr ""
+msgstr "见上文。单独按下或\\\"长按\\\"此按钮可触发任意 GUI 动作。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:186
 msgid ""
 "When pressed in conjunction with the Shift button, this will move the "
 "playhead to the next marker."
-msgstr ""
+msgstr "与 Shift 组合按下时，将播放头移至下一个标记。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:190
 msgid "Loop"
-msgstr ""
+msgstr "Loop"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:190
 msgid ""
@@ -372,52 +393,54 @@ msgid ""
 " transport state. If that preference is disabled, then engaging loop "
 "playback will also start the transport."
 msgstr ""
+"单独按下时切换循环播放。如果启用了 Ardour 首选项\\\"Loop-is-mode\\\"，不会影响当前走带状态；如果禁用，启用循环播放时也会同时启动走带"
+"。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:200
 msgid ""
 "When pressed in conjunction with the Shift button, this will create a new "
 "(unnamed) marker at the current playhead position."
-msgstr ""
+msgstr "与 Shift 组合按下时，在当前播放头位置创建一个新的（未命名）标记。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:207
 msgid "Per-track Controls"
-msgstr ""
+msgstr "单轨控件"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:211
 msgid "Mute"
-msgstr ""
+msgstr "静音（Mute）"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:211
 msgid ""
 "This toggles the mute setting of the currently controlled track/bus. The "
 "button will be lit if the track/bus is muted."
-msgstr ""
+msgstr "切换当前受控音轨/总线的静音状态。音轨/总线静音时按钮点亮。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:216
 msgid "Solo"
-msgstr ""
+msgstr "独奏（Solo）"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:216
 msgid ""
 "This toggles the solo (or listen) setting of the currently controlled "
 "track/bus. The button will be lit if the track/bus is soloed (or set to "
 "listen mode)."
-msgstr ""
+msgstr "切换当前受控音轨/总线的独奏（或试听）状态。音轨/总线独奏（或处于试听模式）时按钮点亮。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:222
 msgid "Rec"
-msgstr ""
+msgstr "录音（Rec）"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:222
 msgid ""
 "This toggles the record-enabled setting of the currently controlled "
 "track/bus. The button will be lit if the track is record-enabled. This "
 "button will do nothing if the Faderport is controlling a bus."
-msgstr ""
+msgstr "切换当前受控音轨/总线的预备录音状态。音轨预备录音时按钮点亮。控制总线时此按钮无效。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:230
 msgid "Fader"
-msgstr ""
+msgstr "推子（Fader）"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:230
 msgid ""
@@ -426,10 +449,11 @@ msgid ""
 "another control surface, or via automation, will result in the fader moving "
 "under its own control."
 msgstr ""
+"控制当前受控音轨/总线的增益。如果 FaderPort 已接通电源，在 Ardour GUI、其他控制面或通过自动化改变增益时，推子会自动移动。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:240
 msgid "Knob/Dial/Encoder"
-msgstr ""
+msgstr "旋钮/转盘/编码器"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:240
 msgid ""
@@ -439,6 +463,8 @@ msgid ""
 "(if any). This is all you need when controlling tracks/busses with 1 input "
 "and 2 outputs."
 msgstr ""
+"旋钮控制当前受控音轨/总线的 1 个或 2 个声像参数。单独转动时控制声像器的\\\"方位角\\\"或\\\"方向\\\"（左右位置），对于 1 输入 2 输出的音轨/"
+"总线来说这已足够。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:251
 msgid ""
@@ -447,36 +473,38 @@ msgid ""
 "than 100% before the azimuth can be changed. Pressing the \\\"Shift\\\" "
 "button while turning the knob will alter the width setting."
 msgstr ""
+"如果控制 2 输入/2 输出的音轨/总线，Ardour 的声像器有两个参数：方位角（方向）和宽度（width）。必须先将宽度减小到低于 100%，才能调"
+"整方位角。按住\\\"Shift\\\"键转动旋钮可调整宽度设置。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:261
 msgid ""
 "The knob can also be turned while the \\\"User\\\" button is held, in order "
 "to modify the input gain for the currently controlled track."
-msgstr ""
+msgstr "按住\\\"User\\\"按钮转动旋钮，可以修改当前受控音轨的输入增益。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:267
 msgid "Read"
-msgstr ""
+msgstr "读取（Read）"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:267
 msgid ""
 "Enables playback/use of fader automation data by the controlled track/bus."
-msgstr ""
+msgstr "启用受控音轨/总线推子自动化数据的播放/使用。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:271
 msgid "Write"
-msgstr ""
+msgstr "写入（Write）"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:271
 msgid ""
 "Puts the fader for the controlled track/bus into automation write mode. "
 "While the transport is rolling, all fader changes will be recorded to the "
 "fader automation lane for the relevant track/bus."
-msgstr ""
+msgstr "将受控音轨/总线的推子置于自动化写入模式。走带运行时，所有推子变动都会记录到对应音轨/总线的推子自动化通道中。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:279
 msgid "Touch"
-msgstr ""
+msgstr "触摸（Touch）"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:279
 msgid ""
@@ -486,21 +514,22 @@ msgid ""
 "touched, existing automation data will be played/used to control the gain "
 "level."
 msgstr ""
+"将受控音轨/总线的推子置于自动化触摸模式。走带运行时，触摸推子会开始记录所有推子变动，松开后停止；未触摸时，播放已有自动化数据以控制增益电平。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:291
 msgid "Off"
-msgstr ""
+msgstr "关闭（Off）"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:291
 msgid ""
 "This disables all automation modes for the currently controlled track/bus. "
 "Existing automation data will be left unmodified by any fader changes, and "
 "will not be used for controlling gain."
-msgstr ""
+msgstr "禁用当前受控音轨/总线的所有自动化模式。已有自动化数据不会被推子改动影响，也不会用于控制增益。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:301
 msgid "Track Selection Controls"
-msgstr ""
+msgstr "音轨选择控件"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:303
 msgid ""
@@ -509,10 +538,12 @@ msgid ""
 "than 1 track, the Faderport will control the first selected track and *only*"
 " that track/bus."
 msgstr ""
+"可以在 Ardour 编辑器窗口中更改选中的音轨，手动切换 FaderPort 控制的音轨/总线。若同时选中多条音轨，FaderPort *仅*控制第一"
+"条选中的音轨/总线。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:310
 msgid "Left (arrow)"
-msgstr ""
+msgstr "左箭头"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:310
 msgid ""
@@ -521,11 +552,11 @@ msgid ""
 "Faderport to control that track. If there is no previous track/bus, the "
 "selected track/bus is left unchanged, and the Faderport continues to control"
 " it."
-msgstr ""
+msgstr "让 Ardour GUI 选择上一条音轨/总线（按编辑器窗口当前视觉顺序），FaderPort 随之控制该音轨。如果已是第一条，保持不变。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:321
 msgid "Right (arrow)"
-msgstr ""
+msgstr "右箭头"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:321
 msgid ""
@@ -533,11 +564,11 @@ msgid ""
 "visual order in the editor window), which will in turn cause the Faderport "
 "to control that track. If there is no next track/bus, the selected track/bus"
 " is left unchanged, and the Faderport continues to control it."
-msgstr ""
+msgstr "让 Ardour GUI 选择下一条音轨/总线（按编辑器窗口当前视觉顺序），FaderPort 随之控制该音轨。如果已是最后一条，保持不变。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:332
 msgid "Output"
-msgstr ""
+msgstr "Output"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:332
 msgid ""
@@ -547,6 +578,8 @@ msgid ""
 "returns Faderport to controlling whichever track/bus was selected before the"
 " first press of the Output button."
 msgstr ""
+"按下 Output 按钮会使 FaderPort 控制主总线的推子、声像、静音和独奏。如果会话没有主总线，则无效。这是一个切换按钮——再次按下会切回此前"
+"选中的音轨/总线。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:344
 msgid ""
@@ -555,6 +588,8 @@ msgid ""
 "bus. This is also a toggle setting, so the second Shift-Output will return "
 "the Faderport to controlling whichever track/bus was selected before."
 msgstr ""
+"如果会话使用 Ardour 监听区，可用 Shift-Output 将其分配给 FaderPort，切换方式与 Output 控制主总线相同；再次按 S"
+"hift-Output 会切回此前选中的音轨/总线。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:355
 msgid ""
@@ -565,11 +600,13 @@ msgid ""
 "situation where it is no longer apparent what is being controlled and what "
 "will happen if you try to change it."
 msgstr ""
+"如果在按 Output（控制主总线）后直接按 Shift-Output（尝试切换到监听区），或反之，该按键会被忽略，以免出现难以判断当前受控对象及操作后"
+"果的混乱状况。"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:369
 msgid "Bank"
-msgstr ""
+msgstr "Bank"
 
 #: ../../../docs/source/using-control-surfaces/Presonus_FaderPort.md:369
 msgid "The \\\"Bank\\\" button is currently not used by Ardour"
-msgstr ""
+msgstr "Ardour 目前未使用\\\"Bank\\\"按钮。"

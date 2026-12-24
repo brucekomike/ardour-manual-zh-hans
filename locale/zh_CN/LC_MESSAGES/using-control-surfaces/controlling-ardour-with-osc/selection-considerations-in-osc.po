@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/selection-considerations-in-osc.md:1
 msgid "Selection and Expansion Considerations"
-msgstr ""
+msgstr "选择与扩展注意事项"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/selection-considerations-in-osc.md:2
 msgid ""
@@ -33,10 +33,12 @@ msgid ""
 "surface does not have to keep track of the strip ID. The /select strip will "
 "follow the \\\"current mixer strip\\\" in the GUI editor window."
 msgstr ""
+"Ardour 不会为每个声道发送所有可能的反馈值，但会为选中的声道发送扩展信息，并为选中的声道条提供额外命令。所有反馈和选择命令都有各自的路径 */se"
+"lect*。这意味着对于选中的声道，控制面无需跟踪声道条 ID。/select 声道条会跟随 GUI 编辑器窗口中的\\\"当前混音器声道条\\\"。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/selection-considerations-in-osc.md:10
 msgid "There are two major uses for this:"
-msgstr ""
+msgstr "这主要有两个用途："
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/selection-considerations-in-osc.md:12
 msgid ""
@@ -44,12 +46,14 @@ msgid ""
 "route* or */access_action Editor/select-prev-route* to step through the "
 "mixer strips."
 msgstr ""
+"单声道条控制面：使用 */access_action Editor/select-next-route* 或 */access_action Edito"
+"r/select-prev-route* 逐步切换混音器声道条。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/selection-considerations-in-osc.md:15
 msgid ""
 "Using a \\\"Super strip\\\" section of knobs to control parts of the strip "
 "that are changed less often such as polarity, sends or plugin parameters."
-msgstr ""
+msgstr "使用一组\\\"超级声道条\\\"旋钮来控制声道条中较少变动的部分，例如极性、发送或插件参数。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/selection-considerations-in-osc.md:19
 msgid ""
@@ -60,6 +64,8 @@ msgid ""
 "changes on. This leaves user \\\"A\\\" making changes to strip 7 which they "
 "did not choose."
 msgstr ""
+"当同时使用多个 OSC 控制器时，Ardour 的 OSC 选择机制会变得复杂。用户\\\"A\\\"可能选择了声道条 4 并用所选控制器修改它，随后用户\\\"B"
+"\\\"可能选择了声道条 7 进行修改，这会导致用户\\\"A\\\"误改声道条 7。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/selection-considerations-in-osc.md:26
 msgid ""
@@ -67,17 +73,19 @@ msgid ""
 "Local expansion only affects the one OSC controller. GUI selection is global"
 " and affects all controllers using GUI selection as well as the GUI."
 msgstr ""
+"因此，除了 GUI 选择外，Ardour 还提供了本地扩展（local expansion）。本地扩展仅影响单个 OSC 控制器；而 GUI 选择是全局"
+"的，会影响 GUI 本身以及所有使用 GUI 选择的控制器。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/selection-considerations-in-osc.md:31
 msgid "Both select and expansion use the /select set of commands."
-msgstr ""
+msgstr "选择和扩展都使用 /select 命令集。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/selection-considerations-in-osc.md:33
 msgid ""
 "In general, in a one user situation where that one user may use either the "
 "OSC surface or the GUI, using GUI based selection makes the most sense. This"
 " is the default because this is the more common use."
-msgstr ""
+msgstr "通常，在单用户同时使用 OSC 控制面和 GUI 的场景下，使用基于 GUI 的选择最合理。由于这是最常见的用法，因此设为默认。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/selection-considerations-in-osc.md:37
 msgid ""
@@ -87,12 +95,14 @@ msgid ""
 "should be carefully analyzed for the possibility of selection confusions. "
 "Expansion should be considered the *safe* option."
 msgstr ""
+"当有多名操作者时，应选择仅扩展模式。如果某位操作者同时也在使用 GUI，为他的控制面启用 GUI 选择可能合理，但仍应仔细评估发生选择冲突的可能性。扩展"
+"应被视为*安全*选项。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/selection-considerations-in-osc.md:43
 msgid ""
 "It is always OK to use expansion on the surface even in a one user scenario."
 " This allows the user to use GUI and surface selection for different uses."
-msgstr ""
+msgstr "即使在单用户场景下，也可以始终在控制面上使用扩展。这允许用户将 GUI 选择和控制面选择用于不同用途。"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/selection-considerations-in-osc.md:47
 msgid ""
@@ -105,3 +115,7 @@ msgid ""
 "selected at that time. This could be used to switch between the GUI select "
 "and the local expand to compare two strips settings."
 msgstr ""
+"如有需要，还可以同时使用两者。/strip/select 始终设置 GUI 选择，而 /strip/expand 会在不改变 GUI 选择的情况下在本地"
+"设置选择反馈和命令。另一个 /strip/expand 或 /strip/select 会覆盖先前的 expand 命令；释放 /strip/expan"
+"d 或 /select/expand（将其设为 0 或 false）会将 /select 命令集和反馈恢复到 GUI 当前选中的声道条。这可用于在 GU"
+"I 选择和本地扩展之间切换，以对比两个声道条的设置。"

@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/signal-routing/sidechaining.md:1
 msgid "Sidechaining"
-msgstr ""
+msgstr "侧链"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:2
 msgid ""
@@ -30,7 +29,7 @@ msgid ""
 "input signal for analysis and operate on the same signal. Side-chaining uses"
 " the signal level of *another input* to control the compression level of the"
 " original signal."
-msgstr ""
+msgstr "动态处理器（例如压缩器）通常使用原始输入信号进行分析并作用于同一信号。侧链则是使用*另一个输入*的信号电平来控制原始信号的压缩程度。"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:7
 #, python-brace-format
@@ -43,6 +42,7 @@ msgid ""
 "accessed via the plugin\\'s context-menu \\> [Pin Connections...]{.kbd "
 ".menu}."
 msgstr ""
+"具有侧链输入（有时也称为 *key input*）的效果处理器带有一个额外输入引脚，用于接收来自外部输入的信号。在 Ardour 中，可以在插件的 [Pin Configuration]{.kbd .menu} 对话框中连接该额外输入：从一条音轨提取信号，并将其作为另一条音轨上插件的输入。通过插件的右键菜单 \\> [Pin Connections...]{.kbd .menu} 即可打开该对话框。"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:15
 #, python-brace-format
@@ -54,6 +54,7 @@ msgid ""
 "manually create (or remove) a sidechain input port and provides for flexible"
 " connection of the signal to plugin pins."
 msgstr ""
+"如果插件具有专用侧链输入，Ardour 会自动为该输入创建端口。这是一个普通的 I/O 端口，可以由任何外部信号馈送。[Pin Configuration]{.kbd .menu} 对话框并不限于具有专用侧链输入的处理器，还允许手动创建（或移除）侧链输入端口，并提供将信号灵活连接到插件引脚的能力。"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:22
 msgid ""
@@ -63,10 +64,11 @@ msgid ""
 " be adjusted either in the Pin Configuration window or directly on the "
 "source\\'s send."
 msgstr ""
+"Ardour GUI 中的操作流程从要接收信号的处理器开始：选择侧链源后，Ardour 会在源处理器框中创建一个专用的发送处理器，其电平既可在引脚配置窗口中调整，也可直接在源音轨的发送上调整。"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:28
 msgid "A simple example: Sidechain compression"
-msgstr ""
+msgstr "简单示例：侧链压缩"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:30
 msgid ""
@@ -74,7 +76,7 @@ msgid ""
 "bass track. The sidechain compressor (a-Compressor) will be placed on the "
 "bass track, and will need to receive the signal from the bass drum track as "
 "a way to trigger the compression."
-msgstr ""
+msgstr "一个常见示例是使用底鼓音轨触发贝斯音轨上的压缩。侧链压缩器（a-Compressor）放置在贝斯音轨上，需要接收来自底鼓音轨的信号来触发压缩。"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:46
 msgid ""
@@ -84,6 +86,7 @@ msgid ""
 "[send](@@aux-sends). The bass track also shows an arrow as one of the "
 "a-compressor input."
 msgstr ""
+"此处在贝斯音轨上添加了 *a-Compressor*，并将 Drum 音轨设为侧链源。混音器中会通过在鼓音轨中显示一个 *SC* 发送处理器来反映这一点，其外观与[发送](@@aux-sends)非常相似。贝斯音轨也在 a-Compressor 的输入端显示了一个箭头。"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:52
 msgid ""
@@ -92,16 +95,17 @@ msgid ""
 "kicking in on each kick drum peak, hence reducing the gain. The compression "
 "is applied to the bass, but only based on the level of the drum track."
 msgstr ""
+"因此，在编辑器中，底鼓音轨的每个峰值都会触发贝斯音轨上的压缩，结果可见贝斯音轨在每个底鼓峰值处开始压缩并降低增益。压缩作用于贝斯，但触发依据仅来自鼓音轨的电平。"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:58
 msgid ""
 "This is commonly used for *ducking* effect, when e.g. a radio speaker\\'s "
 "voice triggers the compression on the audio playing."
-msgstr ""
+msgstr "这常用于 *ducking*（闪避）效果，例如由广播主持人的声音触发背景音频的压缩。"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:61
 msgid "MIDI Sidechaining"
-msgstr ""
+msgstr "MIDI 侧链"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:63
 msgid ""
@@ -112,6 +116,7 @@ msgid ""
 " [Zita AT1](http://kokkinizita.linuxaudio.org/linuxaudio/zita-"
 "at1-doc/quickguide.html) by Robin Gareus:"
 msgstr ""
+"Ardour 允许侧链源为音频或 MIDI 音轨/总线。这在需要使用 MIDI 信号控制音频效果器时尤其有用，例如声码器或自动调音插件，如 Robin Gareus 将 Fons Adriaensen 的 [Zita AT1](http://kokkinizita.linuxaudio.org/linuxaudio/zita-at1-doc/quickguide.html) 移植为 LV2 版本的 [fat1](https://github.com/x42/fat1.lv2)："
 
 #: ../../../docs/source/signal-routing/sidechaining.md:71
 #, python-brace-format
@@ -120,17 +125,18 @@ msgid ""
 "fat1.lv2.](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/pin-"
 "connection-autotune.png){alt=\"MIDI Sidechain\"}"
 msgstr ""
+"![MIDI 侧链示例：fat1.lv2。](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/pin-connection-autotune.png){alt=\"MIDI Sidechain\"}"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:71
 msgid "MIDI sidechaining example:fat1.lv2."
-msgstr ""
+msgstr "MIDI 侧链示例：fat1.lv2。"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:74
 msgid ""
 "Here, the MIDI track is inputted to the plugin\\'s MIDI IN pin through a "
 "sidechain, indicating to the plugin what note the source audio should be "
 "corrected to."
-msgstr ""
+msgstr "此处，MIDI 音轨通过侧链输入到插件的 MIDI IN 引脚，指示插件应将源音频修正到哪个音高。"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:78
 msgid ""
@@ -140,23 +146,24 @@ msgid ""
 "totally disconnecting the input from the plugin, and connecting the "
 "plugin\\'s input pin to the audio sidechain port."
 msgstr ""
+"注意，在上述示例中，\\\"Vocals\\\" 音轨的输出连接到了 \\\"Corrected\\\" 音轨的输入。我们也可以选择将 \\\"Vocals\\\" 音轨的内容作为音频侧链插入，完全断开插件的原有输入，并将插件的输入引脚连接到音频侧链端口。"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:84
 msgid "Pre-processing the sidechained signal"
-msgstr ""
+msgstr "对侧链信号进行预处理"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:86
 msgid ""
 "Sometimes, the effects of a sidechain signal on a plugin can be enhanced by "
 "pre-processing the signal."
-msgstr ""
+msgstr "有时，通过预处理侧链信号可以增强其对插件的控制效果。"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:89
 msgid ""
 "In the first example above, if the entire drum part is on one track, then "
 "compressing with this signal as a sidechain will result in every peak "
 "triggering the compression, be they bass drum kicks or snare, cymbals, etc."
-msgstr ""
+msgstr "在上面的第一个示例中，如果整套鼓声部都在同一条音轨上，那么直接用该信号作为侧链进行压缩会导致每个峰值（无论是底鼓、军鼓还是镲片等）都触发压缩。"
 
 #: ../../../docs/source/signal-routing/sidechaining.md:94
 msgid ""
@@ -168,3 +175,4 @@ msgid ""
 "content is of no musical interest except for its use as a trigger, allowing "
 "for some extreme EQ."
 msgstr ""
+"这种情况下，在鼓音轨上添加带低通滤波器的 EQ 可以滤除高音乐器产生的峰值，获得更好的触发效果；但为了避免影响原始鼓音轨，更好的做法是将其发送到一条中间音轨上放置 EQ。这条音轨不连接到主总线，因为它的内容除用作触发信号外没有其他音乐用途，因此可以大胆进行较极端的 EQ 处理。"

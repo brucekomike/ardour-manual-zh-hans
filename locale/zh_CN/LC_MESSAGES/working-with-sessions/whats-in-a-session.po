@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-sessions/whats-in-a-session.md:1
 msgid "What's in a Session?"
-msgstr ""
+msgstr "会话里包含什么？"
 
 #: ../../../docs/source/working-with-sessions/whats-in-a-session.md:2
 #, python-brace-format
@@ -32,56 +32,57 @@ msgid ""
 "filesystem that contains all the items that pertain to a particular project "
 "or \\\"recording/editing/mixing session\\\"."
 msgstr ""
+"[会话]{.dfn}是 Ardour 工作站创建和修改的基本文档类型。会话是计算机文件系统上的一个文件夹，其中包含属于特定工程或“录音/编辑/混音会话”的全部项目。"
 
 #: ../../../docs/source/working-with-sessions/whats-in-a-session.md:7
 msgid "The Session folder includes these files and folders:"
-msgstr ""
+msgstr "会话文件夹包含以下文件和子文件夹："
 
 #: ../../../docs/source/working-with-sessions/whats-in-a-session.md:9
 msgid "*`session_name`*`.ardour` the main session snapshot"
-msgstr ""
+msgstr "*`session_name`*`.ardour`：主会话快照"
 
 #: ../../../docs/source/working-with-sessions/whats-in-a-session.md:10
 msgid "`*.ardour`, any additional snapshots"
-msgstr ""
+msgstr "`*.ardour`：任何附加快照"
 
 #: ../../../docs/source/working-with-sessions/whats-in-a-session.md:11
 msgid "*`session_name`*`.ardour.bak`, the auto-backup snapshot"
-msgstr ""
+msgstr "*`session_name`*`.ardour.bak`：自动备份快照"
 
 #: ../../../docs/source/working-with-sessions/whats-in-a-session.md:12
 msgid "*`session_name`*`.history`, the undo history for the session"
-msgstr ""
+msgstr "*`session_name`*`.history`：会话的撤销历史记录"
 
 #: ../../../docs/source/working-with-sessions/whats-in-a-session.md:13
 msgid ""
 "`instant.xml`, which records the last-used zoom scale and other metadata"
-msgstr ""
+msgstr "`instant.xml`：记录上次使用的缩放比例及其他元数据"
 
 #: ../../../docs/source/working-with-sessions/whats-in-a-session.md:15
 msgid ""
 "`interchange/`, a folder which holds the raw audio and MIDI files (whether "
 "imported or recorded)"
-msgstr ""
+msgstr "`interchange/`：存放原始音频和 MIDI 文件（无论是导入的还是录制的）的文件夹"
 
 #: ../../../docs/source/working-with-sessions/whats-in-a-session.md:17
 #, python-brace-format
 msgid ""
 "`export/`, a folder which contains any files created by the [Session \\> "
 "Export]{.kbd .menu} function"
-msgstr ""
+msgstr "`export/`：存放由 [Session \\> Export]{.kbd .menu} 功能创建的任何文件的文件夹"
 
 #: ../../../docs/source/working-with-sessions/whats-in-a-session.md:19
 msgid ""
 "`peaks/`, a folder which contains waveform renderings of all audio files in "
 "the session"
-msgstr ""
+msgstr "`peaks/`：存放会话中所有音频文件波形渲染缓存的文件夹"
 
 #: ../../../docs/source/working-with-sessions/whats-in-a-session.md:21
 msgid ""
 "`analysis/`, a folder which contains transient and pitch information of each"
 " audio file that has been analysed"
-msgstr ""
+msgstr "`analysis/`：存放已分析音频文件的瞬态和音高信息的文件夹"
 
 #: ../../../docs/source/working-with-sessions/whats-in-a-session.md:23
 #, python-brace-format
@@ -92,13 +93,14 @@ msgid ""
 " Waste Basket]{.kbd .menu}, see [Cleaning Up Sessions](@@cleaning-up-"
 "sessions))"
 msgstr ""
+"`dead sounds/`：存放 Ardour 检测到会话中不再使用的声音文件的文件夹（在执行 [Session \\> Clean-up \\> Clean-up Unused Sources]{.kbd .menu} 操作后移入，可通过 [Flush Waste Basket]{.kbd .menu} 彻底清除，详见[清理会话](@@cleaning-up-sessions)）"
 
 #: ../../../docs/source/working-with-sessions/whats-in-a-session.md:29
 msgid ""
 "A session combines some setup information (such as audio and MIDI routing, "
 "musical tempo & meter, timecode synchronization, etc.) with one or more "
 "Tracks and Buses, and all the Regions and Plug-Ins they contain."
-msgstr ""
+msgstr "会话将一些配置信息（例如音频和 MIDI 路由、音乐速度和拍号、时间码同步等）与一条或多条音轨、总线以及它们包含的所有区域和插件组合在一起。"
 
 #: ../../../docs/source/working-with-sessions/whats-in-a-session.md:33
 msgid ""
@@ -108,3 +110,4 @@ msgid ""
 " cannot be supported (e.g. the old way of storing region fades) will be "
 "skipped entirely."
 msgstr ""
+"Ardour 支持载入旧版本程序创建的会话文件，已知最旧的版本是 2009 年发布的 2.8。除极少数例外情况外，Ardour 会载入这些文件中的全部会话数据；无法支持的数据（例如旧版区域淡化的存储方式）会被直接跳过。"

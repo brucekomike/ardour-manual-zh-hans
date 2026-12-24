@@ -23,22 +23,22 @@ msgstr ""
 #: ../../../docs/source/audio-midi-setup.md:1
 #: ../../../docs/source/audio-midi-setup.md:2
 msgid "Audio/MIDI Setup"
-msgstr ""
+msgstr "音频/MIDI 设置"
 
 #: ../../../docs/source/audio-midi-setup.md:3
 #, python-brace-format
 msgid "{#audiomidi-setup .clear}"
-msgstr ""
+msgstr "{#audiomidi-setup .clear}"
 
 #: ../../../docs/source/audio-midi-setup.md:11
 msgid ""
 "This window exposes the different audio options to be used by Ardour for the"
 " current work session, for hardware and software and is made of:"
-msgstr ""
+msgstr "此窗口展示 Ardour 在当前工作会话中用于硬件和软件的各项音频选项，包含以下部分："
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid "Audio System"
-msgstr ""
+msgstr "音频系统"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 #, python-brace-format
@@ -50,78 +50,79 @@ msgid ""
 ".menu}. Advanced users on all platforms may also use [NetJack]{.kbd .menu} "
 "which provides network audio I/O."
 msgstr ""
+"根据操作系统的不同，Ardour 可以使用不同的音频系统；例如在 Linux 上，[ ALSA]{.abbr title=\"Advanced Linux Sound Architecture\"}、PulseAudio 和 [JACK]{.abbr title=\"JACK Audio Connection Kit\"} 均可用。在 Mac OS X 上通常使用 [CoreAudio]{.kbd .menu}。各平台的高级用户也可以使用 [NetJack]{.kbd .menu} 来提供网络音频 I/O。"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid "Input Device"
-msgstr ""
+msgstr "输入设备"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid ""
 "The selector should show all available interfaces provided by the audio "
 "system above and which are capable of capturing audio."
-msgstr ""
+msgstr "此选择器会显示上述音频系统提供的所有支持音频采集的可用接口。"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid "Output Device"
-msgstr ""
+msgstr "输出设备"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid ""
 "The selector should show all available interfaces provided by the audio "
 "system above and which are capable of playing audio."
-msgstr ""
+msgstr "此选择器会显示上述音频系统提供的所有支持音频播放的可用接口。"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid "Sample Rate"
-msgstr ""
+msgstr "采样率"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid ""
 "The selector will allow to select from any sample rate supported by the "
 "device selected above it."
-msgstr ""
+msgstr "此选择器允许从上方所选设备支持的任意采样率中进行选择。"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid "Buffer Size"
-msgstr ""
+msgstr "缓冲区大小"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid ""
 "The size of the buffer used by the audio interface can be adjusted to allow "
 "for either lower latency, or lower CPU usage and higher latency."
-msgstr ""
+msgstr "可以调整音频接口使用的缓冲区大小，以在更低延迟或更低 CPU 占用与更高延迟之间进行权衡。"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid "Periods"
-msgstr ""
+msgstr "周期"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid ""
 "Number of frames between each hardware interrupt (analog-digital or digital-"
 "analog conversion)."
-msgstr ""
+msgstr "每次硬件中断（模数或数模转换）之间的帧数。"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid "Hardware Monitoring"
-msgstr ""
+msgstr "硬件监听"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid ""
 "This section allows choosing whether Ardour or auidio hardware should be "
 "handling recording monitoring."
-msgstr ""
+msgstr "此部分用于选择由 Ardour 还是音频硬件来处理录音监听。"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid "Advanced Settings"
-msgstr ""
+msgstr "高级设置"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid "This section contains several lower-level settings listed below."
-msgstr ""
+msgstr "此部分包含下方列出的若干底层设置。"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid "MIDI System"
-msgstr ""
+msgstr "MIDI 系统"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 #, python-brace-format
@@ -132,32 +133,33 @@ msgid ""
 "MIDI backend and prevent Ardour from being exposed to external MIDI ports "
 "while allowing to route MIDI events inside the program."
 msgstr ""
+"用于选择 MIDI 驱动程序。在 macOS 上为 [CoreMIDI]{.kbd .menu}。在 Linux 上，可在 ALSA sequencer 和 ALSA raw devices 之间选择。选择“None”会禁用与外部 MIDI 后端的连接，防止 Ardour 暴露给外部 MIDI 端口，同时仍允许在程序内部路由 MIDI 事件。"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid "Setup & Calibration"
-msgstr ""
+msgstr "设置与校准"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid ""
 "This button runs a semi-automated guided process to obtain precise hardware "
 "latency measurements for available MIDI ports."
-msgstr ""
+msgstr "此按钮会运行一个半自动引导流程，以获取可用 MIDI 端口的精确硬件延迟测量值。"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid "Hardware Input/Output Latency"
-msgstr ""
+msgstr "硬件输入/输出延迟"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid ""
 "Specify the hardware delay in samples for precise latency compensation."
-msgstr ""
+msgstr "以采样数为单位指定硬件延迟，以实现精确的延迟补偿。"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid "Calibrate Audio"
-msgstr ""
+msgstr "校准音频"
 
 #: ../../../docs/source/audio-midi-setup.md:14
 msgid ""
 "This button runs a semi-automated guided process to obtain precise hardware "
 "latency measurements for available audio ports."
-msgstr ""
+msgstr "此按钮会运行一个半自动引导流程，以获取可用音频端口的精确硬件延迟测量值。"

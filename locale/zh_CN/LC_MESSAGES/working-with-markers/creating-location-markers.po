@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:1
 msgid "Location Markers"
-msgstr ""
+msgstr "位置标记"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:2
 #, python-brace-format
@@ -32,7 +31,7 @@ msgid ""
 "navigation in a session, e.g. where this or that instrument should "
 "start/stop playing. Custom markers can be created at any position in a "
 "session."
-msgstr ""
+msgstr "[位置标记]{.dfn}显示在时间线顶部的[位置标记](@@ruler)标尺中。它们有多种用途，最常见的是在会话中导航，例如标记某个乐器开始或停止演奏的位置。可以在会话中的任意位置创建自定义标记。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:8
 #, python-brace-format
@@ -42,42 +41,42 @@ msgid ""
 "the session, appear automatically once any content has been added to the "
 "session (either recorded or imported). The end marker automatically shifts "
 "to the right once more material gets added."
-msgstr ""
+msgstr "定义会话长度的 [start]{.dfn style=\"background-color:limegreen;\"} 和 [end]{.dfn style=\"background-color:limegreen;\"} 标记会在向会话添加任何内容（录制或导入）后自动出现。随着更多素材的添加，结束标记会自动向右移动。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:14
 msgid "Creating Location Markers"
-msgstr ""
+msgstr "创建位置标记"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:16
 msgid ""
 "There are multiple ways to create custom markers at the current playhead "
 "position:"
-msgstr ""
+msgstr "有多种方式可以在当前播放头位置创建自定义标记："
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:19
 #, python-brace-format
 msgid "using the keyboard shortcut (default is [Tab]{.kbd})"
-msgstr ""
+msgstr "使用键盘快捷键（默认为 [Tab]{.kbd}）"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:20
 #, python-brace-format
 msgid ""
 "using the [Transport \\> Markers \\> Add Mark from Playhead]{.kbd .menu} "
 "menu."
-msgstr ""
+msgstr "使用 [Transport \\> Markers \\> Add Mark from Playhead]{.kbd .menu} 菜单。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:23
 msgid ""
 "Adding a marker at an arbitrary location on the timeline (i.e. not at the "
 "playhead position) can also be done either by:"
-msgstr ""
+msgstr "也可以通过以下任一方式在时间线的任意位置（即非播放头位置）添加标记："
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:26
 #, python-brace-format
 msgid ""
 "[right]{.kbd .mouse} clicking in the Location Marker ruler, and selecting "
 "[Add \\> Location Marker]{.kbd .menu}"
-msgstr ""
+msgstr "在位置标记标尺上 [right]{.kbd .mouse} 单击，并选择 [Add \\> Location Marker]{.kbd .menu}"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:28
 #, python-brace-format
@@ -85,18 +84,18 @@ msgid ""
 "using the [Ranges & Marks List](@@the-ranges-and-marks-lists), clicking [New"
 " Marker]{.kbd .menu} and using the [clock widget](@@editing-clocks) to set "
 "its position."
-msgstr ""
+msgstr "使用[范围与标记列表](@@the-ranges-and-marks-lists)，单击 [New Marker]{.kbd .menu} 并使用[时钟组件](@@editing-clocks)设置其位置。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:32
 msgid "Moving Location Markers"
-msgstr ""
+msgstr "移动位置标记"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:34
 #, python-brace-format
 msgid ""
 "[Left]{.kbd .mouse}-clicking and dragging moves a single marker to a new "
 "location on the timeline."
-msgstr ""
+msgstr "[Left]{.kbd .mouse} 单击并拖动可将单个标记移至时间线上的新位置。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:37
 #, python-brace-format
@@ -104,108 +103,108 @@ msgid ""
 "It is possible to move multiple markers by the same distance. [Left]{.kbd "
 ".mouse .mod1}-clicking each marker creates a selection of markers that can "
 "be dragged left or right together."
-msgstr ""
+msgstr "也可以将多个标记同时移动相同的距离。使用 [Left]{.kbd .mouse .mod1} 单击每个标记可创建标记选区，随后可将其一起向左或向右拖动。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:41
 msgid "Renaming Location Markers"
-msgstr ""
+msgstr "重命名位置标记"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:43
 msgid "There are three ways to rename a location marker:"
-msgstr ""
+msgstr "有三种方式可以重命名位置标记："
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:45
 msgid ""
 "Double-click on a marker opens a dialog where a new name can be submitted."
-msgstr ""
+msgstr "双击标记会打开一个对话框，在其中输入并提交新名称。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:47
 #, python-brace-format
 msgid ""
 "Right-clicking on a marker and selecting [Rename....]{.kbd .menu} opens a "
 "dialog where a new name can be submitted."
-msgstr ""
+msgstr "右键单击标记并选择 [Rename....]{.kbd .menu} 会打开一个对话框，在其中输入并提交新名称。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:49
 #, python-brace-format
 msgid ""
 "Editing and confirming the name by pressing [Enter]{.kbd .button} in an "
 "entry box in the *Ranges & Marks* sidebar."
-msgstr ""
+msgstr "在*范围与标记*侧边栏的输入框中编辑名称并按 [Enter]{.kbd .button} 键确认。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:52
 msgid "Removing Location Markers"
-msgstr ""
+msgstr "移除位置标记"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:54
 msgid "There are three ways to remove a location marker:"
-msgstr ""
+msgstr "有三种方式可以移除位置标记："
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:56
 #, python-brace-format
 msgid "Hovering the marker and pressing [Enter]{.kbd .button}."
-msgstr ""
+msgstr "将鼠标悬停在标记上并按 [Enter]{.kbd .button} 键。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:57
 #, python-brace-format
 msgid "Right-clicking on a marker and selecting [Remove]{.kbd .menu}."
-msgstr ""
+msgstr "右键单击标记并选择 [Remove]{.kbd .menu}。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:58
 #, python-brace-format
 msgid ""
 "Clicking the [x]{.kbd .button} for a marker of choice in the *Ranges & "
 "Marks* sidebar."
-msgstr ""
+msgstr "在*范围与标记*侧边栏中单击目标标记对应的 [x]{.kbd .button} 按钮。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:61
 msgid "More Options"
-msgstr ""
+msgstr "更多选项"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:63
 msgid ""
 "The context (right-click) menu for location markers has more options than "
 "the ones mentioned above:"
-msgstr ""
+msgstr "位置标记的上下文（右键）菜单还包含除上述选项外的更多操作："
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:66
 msgid "Locate to Here"
-msgstr ""
+msgstr "定位到此处"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:66
 msgid "Moves the playhead to the selected marker."
-msgstr ""
+msgstr "将播放头移动至所选标记处。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:66
 msgid "Play from Here"
-msgstr ""
+msgstr "从此处播放"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:66
 msgid "Moves the playhead to the selected marker and starts playback."
-msgstr ""
+msgstr "将播放头移动至所选标记处并开始播放。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:66
 msgid "Move Mark to Playhead"
-msgstr ""
+msgstr "将标记移动至播放头"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:66
 msgid ""
 "This changes the position of the selected marker to that of the playhead."
-msgstr ""
+msgstr "将所选标记的位置更改为当前播放头的位置。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:66
 msgid "Create Range to next Marker"
-msgstr ""
+msgstr "创建到下一个标记的范围"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:66
 msgid ""
 "This creates a pair of range markers between the selected marker and the "
 "next one to the right on the timeline."
-msgstr ""
+msgstr "在所选标记与时间线上其右侧下一个标记之间创建一对范围标记。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:66
 msgid "Promote to Time Origin"
-msgstr ""
+msgstr "设为时间原点"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:66
 msgid ""
@@ -213,30 +212,30 @@ msgid ""
 "mostly useful when the *Display delta to origin marker* clock mode is "
 "enabled to display the difference between current playhead position and the "
 "origin time. Absolute time stays unaffected."
-msgstr ""
+msgstr "将所选范围标记的位置设为原点时间。启用*显示相对原点标记的差值*时钟模式时，这主要用于显示当前播放头位置与原点时间之间的差值。绝对时间不受影响。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:72
 msgid "Hide"
-msgstr ""
+msgstr "隐藏"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:72
 msgid ""
 "This hides the selected marker from the ruler until the user chooses to "
 "unhide it."
-msgstr ""
+msgstr "将所选标记从标尺中隐藏，直至用户选择取消隐藏。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:72
 msgid "Rename..."
-msgstr ""
+msgstr "重命名…"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:72
 msgid "This opens a dialog to rename the marker."
-msgstr ""
+msgstr "打开用于重命名标记的对话框。"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:72
 msgid "Lock"
-msgstr ""
+msgstr "锁定"
 
 #: ../../../docs/source/working-with-markers/creating-location-markers.md:72
 msgid "This prevents a marker from being accidentally moved elsewhere."
-msgstr ""
+msgstr "防止标记被意外移动到其他位置。"

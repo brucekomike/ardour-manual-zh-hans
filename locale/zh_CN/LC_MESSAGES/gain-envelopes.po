@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/gain-envelopes.md:1
 msgid "Gain Envelopes"
-msgstr ""
+msgstr "增益包络"
 
 #: ../../../docs/source/gain-envelopes.md:7
 #, python-brace-format
@@ -31,6 +31,7 @@ msgid ""
 "form of automated gain change that is embedded in the region. The gain "
 "envelope remains associated with the region when it is moved or copied."
 msgstr ""
+"在 Ardour 中，每个音频[区域]{.dfn}都有一条[增益包络]{.dfn}。它是一种嵌入在区域内的自动化增益变化。移动或复制区域时，增益包络会始终随区域保留。"
 
 #: ../../../docs/source/gain-envelopes.md:11
 #, python-brace-format
@@ -44,6 +45,7 @@ msgid ""
 "ends at `0dB`; the control points can be moved up and down to change the "
 "amount of gain at that point."
 msgstr ""
+"区域增益包络仅在绘制（Draw）和编辑（Edit）模式下可见。单击绘制工具会显示所有区域上的全部增益包络，表现为每个区域起点和终点带有方形点（[控制点]{.dfn}）的折线。纵轴表示增益，区域顶部为 `+6dB`，底部为 `-inf dB`（静音）。默认情况下，折线起止于 `0dB`；可以上下拖动控制点以更改该点的增益量。"
 
 #: ../../../docs/source/gain-envelopes.md:20
 msgid ""
@@ -52,15 +54,16 @@ msgid ""
 "fader gain [automation](@@automation), region-gain is not smoothed to "
 "prevent zipper-noise or amplitude modulation."
 msgstr ""
+"播放期间，增益会连续、精确地沿着控制点之间的线条变化，并相应调整该区域的增益。与推子增益[自动化](@@automation)不同，区域增益不会进行平滑处理来避免拉链噪声或幅度调制。"
 
 #: ../../../docs/source/gain-envelopes.md:25
 msgid "Manipulating Gain Envelopes"
-msgstr ""
+msgstr "操作增益包络"
 
 #: ../../../docs/source/gain-envelopes.md:26
 #, python-brace-format
 msgid "{#manipulating-gain-envelopes style=\"clear: both\"}"
-msgstr ""
+msgstr "{#manipulating-gain-envelopes style=\"clear: both\"}"
 
 #: ../../../docs/source/gain-envelopes.md:28
 msgid ""
@@ -71,13 +74,14 @@ msgid ""
 "the envelope; it will appear *on the line* at the X-axis of the mouse\\'s "
 "current position in the region."
 msgstr ""
+"默认包络为中性（`0dB`）且处于禁用状态（灰色线条）。在绘制模式下拖动任意现有控制点或添加新控制点都会自动启用该包络。在区域内没有控制点的任意位置单击，即可向包络添加控制点；该点会出现在鼠标当前 X 轴位置处的*线条上*。"
 
 #: ../../../docs/source/gain-envelopes.md:35
 #, python-brace-format
 msgid ""
 "Region gain envelope can be disabed for selected regions via [Region \\> "
 "Gain \\> Envelope Active]{.kbd .menu}."
-msgstr ""
+msgstr "可以通过 [Region \\> Gain \\> Envelope Active]{.kbd .menu} 为所选区域禁用区域增益包络。"
 
 #: ../../../docs/source/gain-envelopes.md:43
 #, python-brace-format
@@ -88,3 +92,4 @@ msgid ""
 "[Delete]{.kbd}, or [Right]{.kbd .mod3 .mouse} clicking a control point "
 "deletes it."
 msgstr ""
+"添加控制点后，可以[左键]{.kbd .mouse}单击并拖动到所需位置。将鼠标悬停在控制点上会以 dB 为单位显示其当前电平。[左键]{.kbd .mouse}单击控制点并按 [Delete]{.kbd}，或按住修饰键[右键]{.kbd .mod3 .mouse}单击控制点即可将其删除。"

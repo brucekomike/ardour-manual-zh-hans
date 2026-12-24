@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,27 +21,27 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:1
 msgid "Grid Controls"
-msgstr ""
+msgstr "网格控制"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:2
 msgid ""
 "![Snap & "
 "Grid](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/toolbar-"
 "grid.png)"
-msgstr ""
+msgstr "![吸附与网格](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/toolbar-grid.png)"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:2
 msgid "Snap & Grid"
-msgstr ""
+msgstr "吸附与网格"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:4
 msgid "Snap"
-msgstr ""
+msgstr "吸附"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:5
 #, python-brace-format
 msgid "{#grid_controls-snap}"
-msgstr ""
+msgstr "{#grid_controls-snap}"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:7
 #, python-brace-format
@@ -51,7 +50,7 @@ msgid ""
 "jump to positions determined by the nearest snap setting when the mouse is "
 "close enough to this snap point. Snapping is sometimes (improperly) referred"
 " to as magnetism."
-msgstr ""
+msgstr "[吸附]{.dfn}会在鼠标足够靠近吸附点时，使区域拖动及其他鼠标操作跳转到由最近吸附设置确定的位置。吸附有时被（不准确地）称为“磁吸”。"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:12
 msgid ""
@@ -59,36 +58,36 @@ msgid ""
 "editor-snap). Those include the Snap Threshold which determines how close "
 "the mouse has to be to a snap anchor to induce a snap, and the snap anchors "
 "themselves, among:"
-msgstr ""
+msgstr "吸附选项在[首选项](@@preferences#preferences-editor-snap)中设置，其中包括决定鼠标距吸附锚点多近时触发吸附的“吸附阈值”（Snap Threshold），以及吸附锚点本身，例如："
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:17
 msgid "Markers"
-msgstr ""
+msgstr "标记"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:18
 msgid "Region Sync points"
-msgstr ""
+msgstr "区域同步点"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:19
 msgid "Region Starts"
-msgstr ""
+msgstr "区域起点"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:20
 msgid "Region Ends"
-msgstr ""
+msgstr "区域终点"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:21
 msgid "Grid."
-msgstr ""
+msgstr "网格。"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:23
 msgid "Grid"
-msgstr ""
+msgstr "网格"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:24
 #, python-brace-format
 msgid "{#grid_controls-grid}"
-msgstr ""
+msgstr "{#grid_controls-grid}"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:26
 msgid ""
@@ -98,7 +97,7 @@ msgid ""
 "signature](@@tempo-and-meter), so changing the tempo or time signature will "
 "rescale the grid, while absolute grid settings (*Timecode*, etc...) won\\'t "
 "be affected."
-msgstr ""
+msgstr "*网格*有助于在时间线上直观地定位对象。它会按下载菜单所选间隔绘制竖线。音乐网格设置（*Bar* 至 *Sextuplets*）显然取决于[速度与拍号](@@tempo-and-meter)，因此修改速度或拍号会重新缩放网格；而绝对时间网格设置（*Timecode* 等）不受影响。"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:33
 #, python-brace-format
@@ -110,98 +109,98 @@ msgid ""
 "lasts 1/80th min, so 0.75 sec. If the time signature is 3/4, there are 3 "
 "beats in a bar so a bar lasts for 3 × 0.75 = 2.25 sec. Choosing *1/8 Note* "
 "as the grid setting will draw grid lines every 0.75 ÷ 1/4 × 1/8 = 0.375 sec."
-msgstr ""
+msgstr "关于此处的拍号说明：拍号由两个数字组成。上方数字决定每小节有多少拍，下方数字决定一拍代表何种音符时值（例如 *4* 表示四分音符）。在 80 [bpm]{.abbr title=\"beats per minute\"} 下，一拍持续 1/80 分钟，即 0.75 秒。若拍号为 3/4，则每小节 3 拍，一小节持续 3 × 0.75 = 2.25 秒。若将网格设为 *1/8 Note*，则每隔 0.75 ÷ 1/4 × 1/8 = 0.375 秒绘制一条网格线。"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:42
 msgid "The grid density can be either based on musical time:"
-msgstr ""
+msgstr "网格密度可基于音乐时间："
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:44
 msgid "*No Grid*: hides the Grid"
-msgstr ""
+msgstr "*No Grid*：隐藏网格"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:45
 msgid ""
 "*Bar*: shows one grid line per bar (e.g, in 4/4 at 120bpm, one line every 2 "
 "seconds)"
-msgstr ""
+msgstr "*Bar*：每小节显示一条网格线（例如 4/4 拍、120bpm 时每 2 秒一条）"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:47
 msgid ""
 "*1/4*: shows one grid line per quarter bar, or 4 grid lines per bar (e.g, in"
 " 4/4 at 120bpm, one line every .5 seconds)"
-msgstr ""
+msgstr "*1/4*：每四分之一小节显示一条网格线，即每小节 4 条（例如 4/4 拍、120bpm 时每 0.5 秒一条）"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:49
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:54
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:58
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:62
 msgid "*\\...*"
-msgstr ""
+msgstr "*\\...*"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:50
 msgid ""
 "*1/128*: shows one grid line per 128^th^ bar, or 128 grid lines per bar"
-msgstr ""
+msgstr "*1/128*：每 1/128 小节显示一条网格线，即每小节 128 条"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:52
 msgid "*Triplets*: groups the ternary divisions of time:"
-msgstr ""
+msgstr "*Triplets*：按三等分划分时间："
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:53
 msgid "*1/3 (8th triplet)*: shows one grid line per third bar"
-msgstr ""
+msgstr "*1/3 (8th triplet)*：每三分之一小节显示一条网格线"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:55
 msgid "*1/24 (64th triplet)*: shows one grid line per 24^th^ bar"
-msgstr ""
+msgstr "*1/24 (64th triplet)*：每 1/24 小节显示一条网格线"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:56
 msgid "*Quintuplets*: groups the 1/5^th^ divisions of time:"
-msgstr ""
+msgstr "*Quintuplets*：按五等分划分时间："
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:57
 msgid "*1/5 (8th quintuplet)*: shows one grid line per fifth bar"
-msgstr ""
+msgstr "*1/5 (8th quintuplet)*：每五分之一小节显示一条网格线"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:59
 msgid "*1/20 (32th quintuplet)*: shows one grid line per 20^th^ bar"
-msgstr ""
+msgstr "*1/20 (32th quintuplet)*：每 1/20 小节显示一条网格线"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:60
 msgid "*Septuplets*: groups the 1/7^th^ divisions of time:"
-msgstr ""
+msgstr "*Septuplets*：按七等分划分时间："
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:61
 msgid "*1/7 (8th septuplet)*: shows one grid line per seventh bar"
-msgstr ""
+msgstr "*1/7 (8th septuplet)*：每七分之一小节显示一条网格线"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:63
 msgid "*1/28 (32th septuplet)*: shows one grid line per 28^th^ bar"
-msgstr ""
+msgstr "*1/28 (32th septuplet)*：每 1/28 小节显示一条网格线"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:65
 msgid "Or absolute time:"
-msgstr ""
+msgstr "或基于绝对时间："
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:67
 msgid "*Timecode*: shows one grid every [frame](@@on-clock-and-time)"
-msgstr ""
+msgstr "*Timecode*：每[帧](@@on-clock-and-time)显示一条网格线"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:68
 msgid "*MinSec*: shows one grid line every thousandth of a second"
-msgstr ""
+msgstr "*MinSec*：每千分之一秒显示一条网格线"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:69
 msgid "*CD Frames*: shows one grid line per CD Frame (1/75^th^ second)"
-msgstr ""
+msgstr "*CD Frames*：每 CD 帧（1/75 秒）显示一条网格线"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:71
 msgid ""
 "Alternatively, Ardour can disable the usual musical/non-musical time grid "
 "and make the current playhead position the only snappable target. To do "
 "that, select the \\\"Playhead\\\" item in the drop-down list."
-msgstr ""
+msgstr "另外，Ardour 还可以禁用常规的音乐/非音乐时间网格，只将当前播放头位置作为唯一可吸附目标。要执行此操作，请在下拉列表中选择“Playhead”。"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:75
 msgid ""
@@ -212,11 +211,11 @@ msgid ""
 "[Preferences](@@preferences#preferences-editor-snap) parameter. As a "
 "consequence, when the Grid is in the Snap anchors, it is possible that items"
 " snap in-between the grid lines sometimes. That's expected behavior."
-msgstr ""
+msgstr "网格由编辑画布中的垂直线组成。缩得太远时网格可能会变得过于密集或稀疏。Ardour 会根据缩放级别及[首选项](@@preferences#preferences-editor-snap)中的 *Approximate Grid/Ruler granularity (pixels)* 参数，尽量避免显示“过多”或“过少”的网格线。因此，当吸附锚点包含网格时，对象有时可能会吸附到两条可见网格线之间的位置，这是预期行为。"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:84
 msgid "Syncing Regions to the Grid"
-msgstr ""
+msgstr "将区域同步到网格"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:86
 #, python-brace-format
@@ -226,18 +225,18 @@ msgid ""
 "point]{.dfn} in the region, by selecting the region(s) and pressing "
 "[V]{.kbd}. This will set the sync point to the current [edit point](@@edit-"
 "point-control)."
-msgstr ""
+msgstr "默认情况下，两种吸附模式都以区域的起点作为参考。可以通过选中区域并按 [V]{.kbd} 在区域中设置[同步点]{.dfn}来改变此行为，这会将同步点设在当前的[编辑点](@@edit-point-control)处。"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:92
 msgid "Keyboard modifiers"
-msgstr ""
+msgstr "键盘修饰键"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:94
 #, python-brace-format
 msgid ""
 "Snapping can be temporarily disabled by using a keyboard modifier while "
 "editing, []{.kbd .mod2n} by default."
-msgstr ""
+msgstr "编辑时按住键盘修饰键（默认为 []{.kbd .mod2n}）可临时禁用吸附。"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:97
 msgid ""
@@ -246,10 +245,10 @@ msgid ""
 " the Snap options, and the grid is set to *Bars*, using this keyboard "
 "modifier while dragging will snap at every bar relative to the region\\'s "
 "beginning (or sync point) instead of the absolute musical bars."
-msgstr ""
+msgstr "也可以临时将吸附设为相对模式，即吸附位置相对于被拖动对象的当前位置计算。例如，若吸附选项包含网格且网格设为 *Bars*，拖动时按住此修饰键会相对于区域起点（或同步点）按每小节间隔吸附，而不是吸附到绝对小节线。"
 
 #: ../../../docs/source/ardours-interface/the-grid-controls.md:104
 msgid ""
 "The keyboard modifiers are defined in the "
 "[Preferences](@@preferences#preferences-editor-modifiers)."
-msgstr ""
+msgstr "键盘修饰键在[首选项](@@preferences#preferences-editor-modifiers)中定义。"

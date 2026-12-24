@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:1
 msgid "Devices Using Mackie/Logic Control Protocol"
-msgstr ""
+msgstr "使用 Mackie/Logic 控制协议的设备"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:2
 #, python-brace-format
@@ -34,10 +34,13 @@ msgid ""
 "extenders), Behringer devices in Mackie/Logic mode, and Steinberg CMC "
 "devices."
 msgstr ""
+"本节介绍如何在 Ardour 中配置和使用支持 [Mackie Control protocol]{.dfn} (MCP) 或 [Logic Contr"
+"ol protocol]{.dfn} 的 MIDI 控制面。经过测试并确认可正常工作的设备包括 SSL Nucleus、Mackie Control P"
+"ro（及扩展器）、处于 Mackie/Logic 模式的 Behringer 设备以及 Steinberg CMC 设备。"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:9
 msgid "Enabling Mackie Control in Ardour"
-msgstr ""
+msgstr "在 Ardour 中启用 Mackie Control"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:11
 #, python-brace-format
@@ -46,6 +49,8 @@ msgid ""
 "the [Mackie]{.kbd .option} option and click on the [Show Protocol "
 "Settings]{.kbd .menu} button to see the setup dialog:"
 msgstr ""
+"转到 [Edit \\> Preferences \\> Control Surfaces]{.kbd .menu}，勾选 [Mackie]{.kbd .o"
+"ption} 选项，然后点击 [Show Protocol Settings]{.kbd .menu} 按钮打开设置对话框："
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:15
 msgid ""
@@ -53,10 +58,12 @@ msgid ""
 "Dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/mackie-"
 "control-protocol-settings.png)"
 msgstr ""
+"![Mackie Control 设置对话框](https://raw.githubusercontent.com/Ardour/manual/refs"
+"/heads/master/source/images/mackie-control-protocol-settings.png)"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:15
 msgid "The Mackie Control SetupDialog"
-msgstr ""
+msgstr "Mackie Control 设置对话框"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:18
 msgid ""
@@ -64,20 +71,22 @@ msgid ""
 "[What to do if your device is not listed](@@what-to-do-if-your-device-is-"
 "not-listed))."
 msgstr ""
+"从顶部的选择器中选择所用设备的类型（[设备未在列表中时如何处理](@@what-to-do-if-your-device-is-not-listed)）"
+"。"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:22
 msgid "Update the controls description"
-msgstr ""
+msgstr "更新控制说明"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:24
 msgid ""
 "Once your setup is complete, click \\\"OK\\\" to close the dialog. Now click"
 " on the enable checkbox for \\\"Mackie Control\\\"."
-msgstr ""
+msgstr "完成设置后，点击\\\"OK\\\"关闭对话框。现在勾选\\\"Mackie Control\\\"的启用复选框。"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:27
 msgid "Devices using ipMIDI"
-msgstr ""
+msgstr "使用 ipMIDI 的设备"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:29
 msgid ""
@@ -86,10 +95,12 @@ msgid ""
 "able to talk to each other automatically so long as your control surface and"
 " computer are both connected to the same network."
 msgstr ""
+"如果设备使用 ipMIDI（如 SSL Nucleus），则无需连接 MIDI 端口——只要控制面和计算机处于同一网络中，Ardour 和控制面就会自动"
+"通信。"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:34
 msgid "Connecting control surface and Ardour MIDI ports"
-msgstr ""
+msgstr "连接控制面和 Ardour 的 MIDI 端口"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:36
 msgid ""
@@ -100,16 +111,19 @@ msgid ""
 "Ardour\\'s Mackie Control in and out ports to the MIDI ports leading to and "
 "coming from the control surface."
 msgstr ""
+"在使用通过标准 MIDI 线缆或 USB 线缆通信的 Mackie Control 设备之前，应先确保 [MIDI 环境已配置好](@@configur"
+"ing-midi)。如果使用普通 MIDI（标准 MIDI 线缆或 USB 线缆），需要将 Ardour 的 Mackie Control 输入和输出端"
+"口连接到与控制面相连的 MIDI 端口。"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:43
 msgid ""
 "When you have made these connections once, Ardour will recreate them for you"
 " in the future, as long as you leave Mackie Control enabled."
-msgstr ""
+msgstr "一旦建立这些连接，只要保持 Mackie Control 处于启用状态，Ardour 以后会自动重新创建它们。"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:46
 msgid "Customizing your control surface"
-msgstr ""
+msgstr "自定义控制面"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:48
 msgid ""
@@ -117,15 +131,17 @@ msgid ""
 "[action](@@list-of-menu-actions) present in Ardour\\'s GUI. Please check "
 "your control surface page for suggestions."
 msgstr ""
+"每个全局 Mackie Control 按钮都可以绑定到 Ardour GUI 中的任意[动作](@@list-of-menu-actions)。请参阅"
+"对应控制面页面以获取建议。"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:52
 msgid "Preparing your device for use with Ardour"
-msgstr ""
+msgstr "准备设备以配合 Ardour 使用"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:54
 msgid ""
 "Most interfaces will require some configuration to send and respond to MCP."
-msgstr ""
+msgstr "大多数设备都需要进行一些配置才能发送和响应 MCP。"
 
 #: ../../../docs/source/using-control-surfaces/devices-using-mackielogic-control-protocol.md:57
 msgid ""
@@ -133,3 +149,5 @@ msgid ""
 "Pro Tools is the only DAW that still requires HUI. The rest of world uses "
 "Mackie Control Protocol. Ardour does not support HUI at this time."
 msgstr ""
+"设置控制面时，请*不要*使用\\\"Pro Tools\\\"模式。Pro Tools 是唯一仍要求使用 HUI 的 DAW；其他 DAW 均使用 Mackie"
+" Control Protocol。Ardour 目前不支持 HUI。"

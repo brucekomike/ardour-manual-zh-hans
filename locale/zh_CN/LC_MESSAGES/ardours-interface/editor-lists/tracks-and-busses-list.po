@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:1
 msgid "The Tracks and Busses List"
-msgstr ""
+msgstr "音轨与总线列表"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:2
 msgid ""
@@ -30,108 +29,108 @@ msgid ""
 "order reflects the order in the editor, and track or bus names can be "
 "dragged-and-dropped in the editor list to re-order them in the editor. The "
 "columns in the list represent the following:"
-msgstr ""
+msgstr "此列表显示会话中存在的音轨和总线。列表顺序反映编辑器中的顺序，可在编辑器列表中拖放音轨或总线名称来调整它们在编辑器中的顺序。列表各列含义如下："
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid "V"
-msgstr ""
+msgstr "V"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid ""
 "Whether the track or bus is visible; they can be hidden, in which case they "
 "will still play, but just not be visible in the editor; this can be useful "
 "for keeping the display uncluttered."
-msgstr ""
+msgstr "音轨或总线是否可见；可以隐藏它们，隐藏后仍会正常播放，只是不在编辑器中显示，这有助于保持界面整洁。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid "C"
-msgstr ""
+msgstr "C"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid ""
 "Whether the track is visiable on the Cue page, in which case it can be used "
 "for non-linear sequencing in the Cue window, but any content in the track "
 "visible in the Editor window will not be played."
-msgstr ""
+msgstr "音轨是否在乐段页上可见；可见时可用于乐段窗口中的非线性音序编排，但该音轨在编辑器窗口中可见的任何内容将不会被播放。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid "A"
-msgstr ""
+msgstr "A"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid ""
 "Whether the track or bus is active; inactive tracks will not play, and will "
 "not consume any CPU."
-msgstr ""
+msgstr "音轨或总线是否处于活动状态；非活动音轨不会播放，也不会占用 CPU。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid "I"
-msgstr ""
+msgstr "I"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid ""
 "For MIDI tracks, whether the MIDI input is enabled; this dictates whether "
 "MIDI data from the track\\'s input ports will be passed through the track."
-msgstr ""
+msgstr "对于 MIDI 音轨，表示是否启用了 MIDI 输入；这决定来自音轨输入端口的 MIDI 数据是否会通过该音轨。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid "R"
-msgstr ""
+msgstr "R"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid "Whether the track is record-enabled."
-msgstr ""
+msgstr "音轨是否已预备录音。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid "RS"
-msgstr ""
+msgstr "RS"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid ""
 "Whether the track is record safe; a record safe track cannot be armed for "
 "recording, to protect against a mistake."
-msgstr ""
+msgstr "音轨是否处于录音保护状态；处于录音保护状态的音轨无法预备录音，以防误操作。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid "M"
-msgstr ""
+msgstr "M"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid "Whether the track is muted."
-msgstr ""
+msgstr "音轨是否已静音。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid "S"
-msgstr ""
+msgstr "S"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid "Track solo state."
-msgstr ""
+msgstr "音轨独奏状态。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid "SI"
-msgstr ""
+msgstr "SI"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid "Track solo-isolated state."
-msgstr ""
+msgstr "音轨独奏隔离状态。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid "SS"
-msgstr ""
+msgstr "SS"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:7
 msgid "Solo safe state."
-msgstr ""
+msgstr "独奏保护状态。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:20
 msgid ""
 "Each icon in these columns can be clicked to toggle the track/bus state, "
 "which is a very fast way to set multiple tracks/busses state at once."
-msgstr ""
+msgstr "单击这些列中的每个图标即可切换音轨/总线状态，这是批量快速设置多个音轨/总线状态的便捷方法。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/tracks-and-busses-list.md:23
 msgid ""
 "As with the region list, hovering the mouse pointer over a column heading "
 "shows a tool-tip which can be handy to remember what the columns are for."
-msgstr ""
+msgstr "与区域列表一样，将鼠标指针悬停在列标题上会显示工具提示，便于记住各列的用途。"

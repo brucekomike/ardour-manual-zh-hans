@@ -22,14 +22,14 @@ msgstr ""
 
 #: ../../../docs/source/working-with-sessions/renaming-a-session.md:1
 msgid "Renaming a Session"
-msgstr ""
+msgstr "重命名会话"
 
 #: ../../../docs/source/working-with-sessions/renaming-a-session.md:2
 #, python-brace-format
 msgid ""
 "Using the [Session \\> Rename]{.kbd .menu} menu allows to give the session a"
 " new name. A dialog will appear asking for the new one."
-msgstr ""
+msgstr "使用 [Session \\> Rename]{.kbd .menu} 菜单可以为会话指定新名称。随后会弹出对话框要求输入新名称。"
 
 #: ../../../docs/source/working-with-sessions/renaming-a-session.md:5
 msgid ""
@@ -37,7 +37,7 @@ msgid ""
 " folder and relevant contents are renamed. If the session was not saved "
 "before a rename operation, it will be saved automatically and then renaming "
 "will continue."
-msgstr ""
+msgstr "此操作**不会**创建新的会话文件夹——现有的会话文件夹及相关内容会被直接重命名。如果在重命名之前会话尚未保存，系统会先自动保存，然后再继续重命名。"
 
 #: ../../../docs/source/working-with-sessions/renaming-a-session.md:10
 #, python-brace-format
@@ -46,3 +46,4 @@ msgid ""
 "copy of the session folder and its contents. All it does is create a new "
 "session file."
 msgstr ""
+"Ardour 的 [Session \\> Save As]{.kbd .menu} 操作也不会创建会话文件夹及其内容的新副本，它只是创建一个新的会话文件。"

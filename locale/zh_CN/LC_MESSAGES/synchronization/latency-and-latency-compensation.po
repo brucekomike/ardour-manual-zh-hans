@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:1
 msgid "Latency and Latency-Compensation"
-msgstr ""
+msgstr "延迟与延迟补偿"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:2
 #, python-brace-format
@@ -33,19 +32,20 @@ msgid ""
 "synchronization all sources of latency need to be taken into account and "
 "compensated for."
 msgstr ""
+"[[延迟]{.dfn}](http://en.wikipedia.org/wiki/Latency_%28audio%29)是系统对给定刺激的响应时间。造成系统总延迟的因素有很多。为了实现精确的时间同步，必须考虑并补偿所有延迟来源。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:8
 msgid "Sources of Latency"
-msgstr ""
+msgstr "延迟来源"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:10
 msgid "Sound propagation through the air"
-msgstr ""
+msgstr "声音在空气中的传播"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:11
 #, python-brace-format
 msgid "{#sound-propagation}"
-msgstr ""
+msgstr "{#sound-propagation}"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:13
 msgid ""
@@ -55,15 +55,16 @@ msgid ""
 "of about 1--2 ms, due to the propagation time of the sound between the "
 "instrument and the player\\'s ear."
 msgstr ""
+"由于声音是流体中的机械扰动，它的传播[速度](http://en.wikipedia.org/wiki/Speed_of_sound)相对较慢，约为 340 m/s。因此，原声吉他或钢琴会产生约 1--2 ms 的延迟，这源于声音从乐器传播到演奏者耳朵所需的时间。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:19
 msgid "Digital-to-Analog and Analog-to-Digital conversion"
-msgstr ""
+msgstr "数模转换与模数转换"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:20
 #, python-brace-format
 msgid "{#dac-adc}"
-msgstr ""
+msgstr "{#dac-adc}"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:22
 msgid ""
@@ -73,15 +74,16 @@ msgid ""
 "perform, so their contribution to the total latency may be considerable on "
 "otherwise very low-latency systems. Conversion delay is usually below 1 ms."
 msgstr ""
+"电信号传播得非常快（接近光速量级），因此在此语境下其传播时间可以忽略不计。但模拟域与数字域之间的转换需要相对较长的时间，因此在本身延迟极低的系统中，它对总延迟的贡献可能相当可观。转换延迟通常低于 1 ms。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:29
 msgid "Digital Signal Processing"
-msgstr ""
+msgstr "数字信号处理"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:30
 #, python-brace-format
 msgid "{#dsp}"
-msgstr ""
+msgstr "{#dsp}"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:32
 msgid ""
@@ -90,15 +92,16 @@ msgid ""
 "considerations. This is usually the main cause of latency when using a "
 "computer and the one that can be predicted and optimized."
 msgstr ""
+"数字处理器通常按数据块处理音频，数据块的大小取决于算法需求以及性能与成本的权衡。这是使用计算机时产生延迟的主要原因，也是可以预测和优化的部分。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:37
 msgid "Computer I/O Architecture"
-msgstr ""
+msgstr "计算机 I/O 架构"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:38
 #, python-brace-format
 msgid "{#io-arch}"
-msgstr ""
+msgstr "{#io-arch}"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:40
 msgid ""
@@ -107,15 +110,16 @@ msgid ""
 "outside to the CPU and back, contending in the process with some other parts"
 " of the system vying for the same resources (CPU time, bus bandwidth, etc.)"
 msgstr ""
+"计算机是通用处理器，而不是专用数字音频处理器。这意味着音频数据在从外部进入 CPU 再返回的过程中需要跨越许多环节，并在此期间与系统中争抢相同资源（CPU 时间、总线带宽等）的其他部分竞争。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:46
 msgid "The Latency Chain"
-msgstr ""
+msgstr "延迟链"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:47
 #, python-brace-format
 msgid "{#latency-chain}"
-msgstr ""
+msgstr "{#latency-chain}"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:49
 msgid ""
@@ -123,6 +127,7 @@ msgid ""
 "backend. While many of the concepts are true, the specifics may be "
 "different."
 msgstr ""
+"注意：本文档其余部分假设音频后端使用 jackd。虽然其中许多概念同样适用，但具体细节可能有所不同。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:53
 #, python-brace-format
@@ -131,10 +136,11 @@ msgid ""
 "chain](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/latency-"
 "chain.png){.invert-in-dark}"
 msgstr ""
+"![延迟链](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/latency-chain.png){.invert-in-dark}"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:53
 msgid "Latency chain"
-msgstr ""
+msgstr "延迟链"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:55
 msgid ""
@@ -143,6 +149,7 @@ msgid ""
 "important point is that latency is always additive and a sum of many "
 "independent factors."
 msgstr ""
+"这些数值是典型 PC 上的示例。使用专业设备和经过优化的系统时，总往返延迟通常更低。关键在于延迟总是可叠加的，是多个独立因素的总和。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:60
 #, python-brace-format
@@ -155,6 +162,7 @@ msgid ""
 "latency]{.dfn}: the time necessary for a certain audio event to be captured,"
 " processed and played back."
 msgstr ""
+"处理延迟通常分为[采集延迟]{.dfn}（数字化后的音频可供数字处理所需的时间，通常为一个音频周期）和[回放延迟]{.dfn}（处理后的音频以数字形式就绪所需的时间）。在实际使用中，重要的是两者之和，称为[往返延迟]{.dfn}：某个音频事件从被采集、处理到回放所需的总时间。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:68
 #, python-brace-format
@@ -168,6 +176,7 @@ msgid ""
 "[xrun]{.dfn} (short for buffer over- or under-run) will make its appearance "
 "more often, leaving its merry trail of clicks, pops and crackles."
 msgstr ""
+"需要注意的是，Ardour 中的处理延迟是可以权衡选择的。它可以在硬件（音频设备、CPU 和总线速度）以及音频驱动允许的范围内降低。更低的延迟会增加系统负载，因为系统必须以更高的频率处理更小的音频数据块。延迟越低，系统就越容易错过处理期限，令人头疼的 [xrun]{.dfn}（缓冲区上溢或下溢的简称）就会越频繁地出现，并带来咔嗒声、爆音和噼啪声。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:78
 #, python-brace-format
@@ -177,15 +186,16 @@ msgid ""
 "FireWire interfaces the bus clocking and buffering can add some "
 "milliseconds."
 msgstr ""
+"对于集成声卡或 [PCI]{.abbr title=\"Periphal Component Interface\"} 音频设备，数字 I/O 延迟通常可以忽略不计；但对于 USB 或 FireWire 接口，总线时钟和缓冲可能会增加几毫秒的延迟。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:83
 msgid "Low Latency Use Cases"
-msgstr ""
+msgstr "低延迟使用场景"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:84
 #, python-brace-format
 msgid "{#ll-use-cases}"
-msgstr ""
+msgstr "{#ll-use-cases}"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:86
 #, python-brace-format
@@ -199,14 +209,15 @@ msgid ""
 "between applications more often, which incur a significant overhead. This "
 "results in a much higher system load and an increased chance of xruns."
 msgstr ""
+"低延迟**并非**在所有情况下都是理想选择。它会带来一些缺点：最明显的是功耗增加，因为 CPU 需要处理大量小型音频数据块，长期处于活跃状态而无法进入省电模式（随之而来的是风扇噪声）。由于信号链中的每个应用程序都必须在每个音频周期内运行，低延迟系统会在应用程序之间更频繁地发生[上下文切换]{.dfn}，从而产生显著的开销。这会导致系统负载大幅上升，并增加出现 xrun 的概率。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:96
 msgid "For a few applications, low latency is critical:"
-msgstr ""
+msgstr "对于以下少数应用场景，低延迟至关重要："
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:98
 msgid "Playing virtual instruments"
-msgstr ""
+msgstr "演奏虚拟乐器"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:100
 msgid ""
@@ -215,15 +226,16 @@ msgid ""
 "organists, whom we believe to be awesome latency-compensation organic "
 "systems.)"
 msgstr ""
+"按下琴键与乐器发声之间的较大延迟会打乱大多数演奏者的节奏（教堂管风琴手除外——我们相信他们本身就是了不起的生物延迟补偿系统）。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:105
 msgid "Software audio monitoring"
-msgstr ""
+msgstr "软件音频监听"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:106
 #, python-brace-format
 msgid "{#software-monitoring}"
-msgstr ""
+msgstr "{#software-monitoring}"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:108
 msgid ""
@@ -231,15 +243,16 @@ msgid ""
 "bones and headphones, even small latencies can be very disturbing and "
 "manifest as a tinny, irritating sound."
 msgstr ""
+"如果歌手同时通过两条不同路径（颅骨传导和耳机）听到自己的声音，即使很小的延迟也会非常干扰听感，并表现为尖锐刺耳的金属感声音。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:112
 msgid "Live effects"
-msgstr ""
+msgstr "实时效果"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:113
 #, python-brace-format
 msgid "{#live-fx}"
-msgstr ""
+msgstr "{#live-fx}"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:115
 msgid ""
@@ -248,10 +261,11 @@ msgid ""
 "latency might be tolerable, if the direct sound is not routed through the "
 "computer."
 msgstr ""
+"当把计算机用作压缩或 EQ 等串联效果的效果机架时，低延迟非常重要。对于混响效果，如果直达声没有经过计算机路由，稍微高一点的延迟通常可以接受。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:120
 msgid "Live mixing"
-msgstr ""
+msgstr "现场混音"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:122
 msgid ""
@@ -259,6 +273,7 @@ msgid ""
 "that is a combination of the above: monitoring on stage, effects processing "
 "and EQ."
 msgstr ""
+"一些音响工程师使用计算机进行现场演出混音。这本质上是上述几种场景的组合：舞台监听、效果处理和 EQ。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:126
 msgid ""
@@ -266,6 +281,7 @@ msgid ""
 "mastering, etc. latency is not important, since it can easily be compensated"
 " for."
 msgstr ""
+"在许多其他情况下，例如回放、录音、叠加录音、混音、母带处理等，延迟并不重要，因为它可以很容易地得到补偿。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:130
 msgid ""
@@ -274,16 +290,18 @@ msgid ""
 "the sound coming from the speaker. The same is true when recording with a "
 "count in."
 msgstr ""
+"进一步解释这一说法：在混音或母带处理时，人们并不在乎按下播放按钮到扬声器发声之间隔了 10ms 还是 100ms。使用预备拍录音时也是如此。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:135
 msgid "Latency compensation"
-msgstr ""
+msgstr "延迟补偿"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:137
 msgid ""
 "During tracking it is important that the sound that is currently being "
 "played back is internally aligned with the sound that is being recorded."
 msgstr ""
+"在录音期间，确保当前正在回放的声音与正在录制的声音在内部保持对齐非常重要。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:140
 #, python-brace-format
@@ -296,6 +314,7 @@ msgid ""
 " we know that playback has latency, the incoming audio can be delayed by the"
 " same amount to line things up again."
 msgstr ""
+"这就是延迟补偿发挥作用的地方。在 DAW 中有两种补偿延迟的方法：[预读]{.dfn}和[滞后写入]{.dfn}。DAW 会相对于播放头略微提前开始播放，这样当声音在片刻后到达扬声器时，就恰好与正在录制的素材对齐。由于我们知道回放存在延迟，也可以将输入音频延迟相同的时长，从而使二者重新对齐。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:148
 msgid ""
@@ -305,6 +324,7 @@ msgid ""
 "audio signal that is heard on the speakers (and is not where Ardour reads "
 "files from disk)."
 msgstr ""
+"第二种方法在时间码和走带同步方面容易出现各种实现问题。Ardour 使用预读方式进行延迟补偿。Ardour 时钟上显示的时间对应的是扬声器中听到的音频信号（而不是 Ardour 从磁盘读取文件的位置）。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:154
 #, python-brace-format
@@ -317,22 +337,25 @@ msgid ""
 "`00:00:00:00`{.sample} properly but not all systems/software/hardware that "
 "you may inter-operate with may behave the same."
 msgstr ""
+"顺便一提，这也是许多工程从时间码 `01:00:00:00`{.sample} 开始的原因之一。在补偿输出延迟时，DAW 需要读取会话起始位置之前的数据，以便当时间码到达 `01:00:00:00`{.sample} 时音频能够准时抵达输出端。Ardour 能够正确处理 `00:00:00:00`{.sample} 的情况，但与你协同工作的其他系统、软件或硬件未必都能如此。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:162
 msgid "Latency Compensation And Clock Sync"
-msgstr ""
+msgstr "延迟补偿与时钟同步"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:164
 msgid ""
 "To achieve sample accurate timecode synchronization, the latency introduced "
 "by the audio setup needs to be known and compensated for."
 msgstr ""
+"要实现采样级精度的时间码同步，必须了解并补偿音频设备配置所引入的延迟。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:167
 msgid ""
 "In order to compensate for latency, JACK or JACK applications need to know "
 "exactly how long a certain signal needs to be read-ahead or delayed:"
 msgstr ""
+"为了补偿延迟，JACK 或 JACK 应用程序需要精确知道某个信号需要预读或延迟多长时间："
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:171
 #, python-brace-format
@@ -341,28 +364,32 @@ msgid ""
 "Compensation](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/jack-"
 "latency-excerpt.png){.invert-in-dark}"
 msgstr ""
+"![JACK 延迟补偿](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/jack-latency-excerpt.png){.invert-in-dark}"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:171
 msgid "Jack LatencyCompensation"
-msgstr ""
+msgstr "JACK 延迟补偿"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:174
 msgid ""
 "In the figure above, clients A and B need to be able to answer the following"
 " two questions:"
 msgstr ""
+"在上图中，客户端 A 和 B 需要能够回答以下两个问题："
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:177
 msgid ""
 "How long has it been since the data read from port Ai or Bi arrived at the "
 "edge of the JACK graph (capture)?"
 msgstr ""
+"从端口 Ai 或 Bi 读取的数据距离到达 JACK 图边缘（采集端）已经过了多长时间？"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:179
 msgid ""
 "How long will it be until the data written to port Ao or Bo arrives at the "
 "edge of the JACK graph (playback)?"
 msgstr ""
+"写入端口 Ao 或 Bo 的数据还需要多长时间才能到达 JACK 图边缘（回放端）？"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:182
 #, python-brace-format
@@ -376,10 +403,11 @@ msgid ""
 "On a general purpose computer system the only way to accurately learn about "
 "the total (additional) latency is to measure it."
 msgstr ""
+"JACK 提供了一个 [API]{.abbr title=\"Application Programming Interface\"}，允许应用程序确定上述问题的答案。然而，JACK 无法获知由计算机架构、操作系统和声卡引入的额外延迟。这些值可以通过 JACK 命令行参数 [-I]{.kbd .input} 和 [-O]{.kbd .input} 来指定；它们因系统而异，但在同一系统上是恒定的。在通用计算机系统上，准确获知总（额外）延迟的唯一方法就是进行测量。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:192
 msgid "Calibrating JACK Latency"
-msgstr ""
+msgstr "校准 JACK 延迟"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:194
 #, python-brace-format
@@ -389,6 +417,7 @@ msgid ""
 " sub-sample accuracy. JACK itself includes a variant of this tool called "
 "[jack_iodelay]{.dfn}."
 msgstr ""
+"Linux DSP 专家 Fons Adriaensen 编写了一个名为 [jack_delay]{.dfn} 的工具，可以以亚采样精度准确测量闭环音频链路的往返延迟。JACK 本身包含该工具的一个变体，名为 [jack_iodelay]{.dfn}。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:199
 msgid ""
@@ -396,6 +425,7 @@ msgid ""
 "the known latency of JACK itself and suggests values for jackd\\'s audio-"
 "backend parameters."
 msgstr ""
+"jack_iodelay 可以测量系统的总延迟，减去 JACK 本身已知的延迟，并给出 jackd 音频后端参数的建议值。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:203
 msgid ""
@@ -403,16 +433,18 @@ msgid ""
 " them again after a round trip through the whole chain, and measuring the "
 "difference in phase so it can estimate with great accuracy the time taken."
 msgstr ""
+"jack\\_\\[io\\]delay 的工作原理是发出一些相当刺耳的测试音，在它们走完整条链路并往返后重新采集，然后测量相位差，从而非常精确地估算出所耗时间。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:208
 msgid "The loop can be closed in a number of ways:"
-msgstr ""
+msgstr "可以通过以下几种方式闭合环路："
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:210
 msgid ""
 "Putting a speaker close to a microphone. This is rarely done, as air "
 "propagation latency is well known so there is no need to measure it."
 msgstr ""
+"将扬声器靠近麦克风放置。这种方法很少使用，因为空气传播延迟是已知的，没有必要进行测量。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:212
 #, python-brace-format
@@ -422,29 +454,30 @@ msgid ""
 "the input/output used. A digital loop will not factor in the [AD/DA]{.abbr "
 "title=\"Analog to Digital, Digital to Analog\"} converter latency."
 msgstr ""
+"使用跳线将音频接口的输出连接到其输入。这可以是模拟环路或数字环路，取决于所用输入/输出的类型。数字环路不会计入 [AD/DA]{.abbr title=\"Analog to Digital, Digital to Analog\"} 转换器延迟。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:218
 msgid "Once the loop has been closed, one must:"
-msgstr ""
+msgstr "闭合环路后，必须执行以下步骤："
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:220
 msgid "Launch jackd with the configuration to test."
-msgstr ""
+msgstr "使用待测试的配置启动 jackd。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:221
 #, python-brace-format
 msgid "Launch [jack_delay]{.kbd .input} on the command line."
-msgstr ""
+msgstr "在命令行中启动 [jack_delay]{.kbd .input}。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:222
 msgid ""
 "Make the appropriate connections between the jack ports so the loop is "
 "closed."
-msgstr ""
+msgstr "在 JACK 端口之间建立适当的连接以闭合环路。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:224
 msgid "Adjust the playback and capture levels in the mixer."
-msgstr ""
+msgstr "在混音器中调整回放和采集电平。"
 
 #: ../../../docs/source/synchronization/latency-and-latency-compensation.md:226
 msgid ""
@@ -454,3 +487,4 @@ msgid ""
 "is possible to recalibrate the latency at the start of each session and each"
 " time an xrun occurs."
 msgstr ""
+"在 Linux 上，USB 音频接口的延迟并不是恒定的。它可能在接口重新连接、系统重启甚至发生 xrun 时发生变化。这是由 Linux USB 协议栈中的缓冲处理机制导致的。作为变通方法，可以在每次会话开始时以及每次发生 xrun 后重新校准延迟。"

@@ -22,13 +22,13 @@ msgstr ""
 
 #: ../../../docs/source/editing-and-arranging/sections.md:1
 msgid "Sections"
-msgstr ""
+msgstr "段落"
 
 #: ../../../docs/source/editing-and-arranging/sections.md:2
 msgid ""
 "Sections represent significant self-contained parts of the timeline. Common "
 "examples of a section are a verse, a chorus, or a bridge in a song."
-msgstr ""
+msgstr "段落（Sections）代表时间线上重要的自包含部分。常见例子如歌曲中的主歌、副歌或桥段。"
 
 #: ../../../docs/source/editing-and-arranging/sections.md:6
 #, python-brace-format
@@ -37,39 +37,40 @@ msgid ""
 "example](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/arrangement-"
 "example.png){style=\"width:100%;\"}"
 msgstr ""
+"![编排示例](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/arrangement-example.png){style=\"width:100%;\"}"
 
 #: ../../../docs/source/editing-and-arranging/sections.md:6
 msgid "Arrangementexample"
-msgstr ""
+msgstr "编排示例"
 
 #: ../../../docs/source/editing-and-arranging/sections.md:9
 msgid "Sections are represented in two ways in the editor window:"
-msgstr ""
+msgstr "在编辑器窗口中，段落通过以下两种方式呈现："
 
 #: ../../../docs/source/editing-and-arranging/sections.md:11
 msgid "The [Arrangement timeline ruler](@@arrangement-ruler)"
-msgstr ""
+msgstr "[编排时间线标尺](@@arrangement-ruler)"
 
 #: ../../../docs/source/editing-and-arranging/sections.md:12
 msgid "The [Arrangement sidebar tab](@@arrangement-list)"
-msgstr ""
+msgstr "[编排侧栏选项卡](@@arrangement-list)"
 
 #: ../../../docs/source/editing-and-arranging/sections.md:14
 #, python-brace-format
 msgid "There are also several commands in the main [Edit]{.kbd .menu} menu:"
-msgstr ""
+msgstr "主 [Edit]{.kbd .menu} 菜单中也提供了多条相关命令："
 
 #: ../../../docs/source/editing-and-arranging/sections.md:16
 msgid "Cut/Paste Range Section to Edit Point"
-msgstr ""
+msgstr "Cut/Paste Range Section to Edit Point（剪切/粘贴范围段落到编辑点）"
 
 #: ../../../docs/source/editing-and-arranging/sections.md:17
 msgid "Copy/Paste Range Section to Edit Point"
-msgstr ""
+msgstr "Copy/Paste Range Section to Edit Point（复制/粘贴范围段落到编辑点）"
 
 #: ../../../docs/source/editing-and-arranging/sections.md:18
 msgid "Delete Range Section"
-msgstr ""
+msgstr "Delete Range Section（删除范围段落）"
 
 #: ../../../docs/source/editing-and-arranging/sections.md:20
 msgid ""
@@ -79,3 +80,4 @@ msgid ""
 "ripples all tracks at the edit point. It\\'s also possible to repeatedly "
 "copy and paste an existing section."
 msgstr ""
+"当 Ardour 将一个范围作为段落处理时，它会跨越所有音轨剪切或复制音频和 MIDI 数据及其自动化（无论隐藏还是可见），以及标记和未使用的播放列表。粘贴已剪切或复制的数据时，会在编辑点处对所有音轨执行波纹编辑。也可以重复多次粘贴已有段落。"

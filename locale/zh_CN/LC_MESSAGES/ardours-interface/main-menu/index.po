@@ -28,7 +28,7 @@ msgstr "主菜单"
 msgid ""
 "The [Main Menu]{.dfn} allows the user to interact with Ardour and may appear"
 " daunting at first. Below is a reference of all the menus and submenus."
-msgstr ""
+msgstr "[主菜单]{.dfn}供用户与 Ardour 交互，初看可能有些庞杂。以下是所有菜单和子菜单的参考。"
 
 #: ../../../docs/source/ardours-interface/main-menu/index.md:6
 msgid ""
@@ -37,11 +37,11 @@ msgid ""
 " can be found on the [Defaults Keyboard Bindings](@@default-shortcuts) page,"
 " and every menu in Ardour can be reassigned to an user defined key binding, "
 "or used via [OSC](@@controlling-ardour-with-osc) with a control surface."
-msgstr ""
+msgstr "这些菜单中的大多数（几乎所有常用项）都有键盘快捷键，使操作更轻松快捷。这些快捷键的汇总可在[默认键盘绑定](@@default-shortcuts)页面找到；Ardour 中的每个菜单都可以重新分配自定义按键绑定，或通过 [OSC](@@controlling-ardour-with-osc) 配合控制界面使用。"
 
 #: ../../../docs/source/ardours-interface/main-menu/index.md:13
 #, python-brace-format
 msgid ""
 "Some menu items placement may depend on the OS, e.g. the \\\"About\\\" "
 "window may not be in the [Help]{.kbd .menu} menu on Mac systems."
-msgstr ""
+msgstr "部分菜单项的位置取决于操作系统，例如在 Mac 系统上，“About”窗口可能不在 [Help]{.kbd .menu} 菜单中。"

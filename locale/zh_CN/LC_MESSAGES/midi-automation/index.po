@@ -25,10 +25,10 @@ msgstr "MIDI 自动化"
 
 #: ../../../docs/source/midi-automation/index.md:2
 msgid "ADD CONTENT PLEASE"
-msgstr ""
+msgstr "待补充内容"
 
 #: ../../../docs/source/midi-automation/index.md:4
 msgid ""
 "MIDI automation works in a similar way to regular [audio "
 "automation](@@automation), but has a few key differences."
-msgstr ""
+msgstr "MIDI 自动化的工作方式与常规[音频自动化](@@automation)类似，但有几个关键区别。"

@@ -22,21 +22,21 @@ msgstr ""
 
 #: ../../../docs/source/working-with-plugins.md:1
 msgid "Working With Plugins"
-msgstr ""
+msgstr "使用插件"
 
 #: ../../../docs/source/working-with-plugins.md:2
 #, python-brace-format
 msgid ""
 "[Plugins]{.dfn} are bits of software that get loaded by Ardour in order to:"
-msgstr ""
+msgstr "[插件]{.dfn}是由 Ardour 载入的软件模块，用于："
 
 #: ../../../docs/source/working-with-plugins.md:5
 msgid "Create various audio or MIDI effects"
-msgstr ""
+msgstr "创建各种音频或 MIDI 效果"
 
 #: ../../../docs/source/working-with-plugins.md:6
 msgid "Generate audio by functioning as \\\"software instruments\\\""
-msgstr ""
+msgstr "作为“软件乐器”生成音频"
 
 #: ../../../docs/source/working-with-plugins.md:8
 msgid ""
@@ -45,19 +45,20 @@ msgid ""
 "distributed from ardour.org). The sources for plugins are many and varied; "
 "see [here](@@getting-more-plugins) for some information on how to get them."
 msgstr ""
+"插件通常由第三方编写，不过也有少数[随 Ardour 附带](@@bundled-plugins)（其中一部分仅在 ardour.org 发布的官方构建中提供）。插件来源十分丰富；请参阅[此处](@@getting-more-plugins)了解获取方法。"
 
 #: ../../../docs/source/working-with-plugins.md:14
 msgid "Ardour supports a variety of different plugin standards:"
-msgstr ""
+msgstr "Ardour 支持多种不同的插件标准："
 
 #: ../../../docs/source/working-with-plugins.md:16
 #, python-brace-format
 msgid "[LADSPA]{.abbr title=\"Linux Audio Developers' Simple Plugin API\"}"
-msgstr ""
+msgstr "[LADSPA]{.abbr title=\"Linux Audio Developers' Simple Plugin API\"}"
 
 #: ../../../docs/source/working-with-plugins.md:16
 msgid "An early, simple, lightweight plugin [API]{.abbr title=\"Application"
-msgstr ""
+msgstr "一种早期、简单、轻量的插件 [API]{.abbr title=\"Application"
 
 #: ../../../docs/source/working-with-plugins.md:20
 #, python-brace-format
@@ -70,10 +71,11 @@ msgid ""
 " plugins can provide their own GUI | | [VST]{.abbr title=\"Virtual Studio "
 "Technology\"} | Plugins using Steinberg\\'s VST2 and VST3 plugin standard. |"
 msgstr ""
+"| [LV2]{.abbr title=\"LADSPA Version 2\"} | 可扩展、功能齐全的插件 API，支持音频和 [MIDI]{.abbr title=\"Musical Instrument Digital Interface\"}；插件可以提供自己的 [GUI]{.abbr title=\"Graphical User Interface\"}，也可以使用 Ardour 提供的界面。 | | [AU]{.abbr title=\"Audio Unit\"} | 仅限 OS X，功能齐全，支持音频和 MIDI，插件可以提供自己的 GUI | | [VST]{.abbr title=\"Virtual Studio Technology\"} | 使用 Steinberg VST2 和 VST3 插件标准的插件。 |"
 
 #: ../../../docs/source/working-with-plugins.md:24
 msgid "Adding/Removing/Copying Plugins"
-msgstr ""
+msgstr "添加/移除/复制插件"
 
 #: ../../../docs/source/working-with-plugins.md:26
 #, python-brace-format
@@ -83,3 +85,4 @@ msgid ""
 "as well. These techniques are covered on the [Processor Box](@@processor-"
 "box) page."
 msgstr ""
+"在 Ardour 中，插件只是另一种类型的[处理器]{.dfn}，因此添加/移除/复制/移动处理器的操作方式同样适用于插件。这些技巧在[处理器框](@@processor-box)页面中有详细介绍。"

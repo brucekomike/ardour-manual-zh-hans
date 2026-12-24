@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws/stem-exports.md:1
 msgid "Stem Exports"
-msgstr ""
+msgstr "分轨导出"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws/stem-exports.md:8
 #, python-brace-format
@@ -33,6 +33,7 @@ msgid ""
 "is one of the most common methods of interchange because it works between "
 "all DAWs."
 msgstr ""
+"[分轨导出]{.dfn}通过单独导出每条音轨（包含静音部分以保持同步）来在不同系统和程序之间传输文件。除实际的音频/MIDI 外，所有其他数据都会丢失。这是最常见的交换方式之一，因为它通用于所有 DAW。"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws/stem-exports.md:14
 #, python-brace-format
@@ -44,6 +45,7 @@ msgid ""
 "its own file, instead of all channels being mixed together into a single "
 "file."
 msgstr ""
+"通过 [Session \\> Export \\> Stem Export...]{.kbd .menu} 菜单打开的 [Stem Export]{.kbd .window} 窗口与[导出对话框](@@export-dialog)非常相似，只是“Channels”选项卡略有不同：在此处，每个选中的通道（音轨或总线）都会导出为独立文件，而不是将所有通道混合进单个文件。"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws/stem-exports.md:21
 #, python-brace-format
@@ -52,9 +54,10 @@ msgid ""
 "processing]{.kbd .option}, be exported with the effects/processors applied, "
 "so that the destination system does not need those effects plugins."
 msgstr ""
+"勾选 [Apply track/bus processing]{.kbd .option} 后，导出的音轨或总线将包含效果/处理器的处理结果，从而使目标系统无需拥有相同的效果插件。"
 
 #: ../../../docs/source/working-with-sessions/interchange-with-other-daws/stem-exports.md:26
 msgid ""
 "The toolbar in the Stem Export window also provides a quick way to select "
 "either audio or MIDI tracks or busses."
-msgstr ""
+msgstr "分轨导出窗口的工具栏还提供了快速选择音频或 MIDI 音轨或总线的便捷方式。"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/adding-pre-existing-material/copying-versus-linking.md:1
 msgid "Copying Versus Linking"
-msgstr ""
+msgstr "复制与链接"
 
 #: ../../../docs/source/adding-pre-existing-material/copying-versus-linking.md:2
 #, python-brace-format
@@ -30,40 +30,40 @@ msgid ""
 "[Copying]{.dfn} and [linking]{.dfn} are two different methods of using "
 "existing audio files on the computer (or network file system) within a "
 "session. They differ in one key aspect:"
-msgstr ""
+msgstr "[复制]{.dfn}和[链接]{.dfn}是在会话中使用计算机（或网络文件系统）上现有音频文件的两种不同方式，二者在一个关键方面存在区别："
 
 #: ../../../docs/source/adding-pre-existing-material/copying-versus-linking.md:6
 msgid "Copying"
-msgstr ""
+msgstr "复制"
 
 #: ../../../docs/source/adding-pre-existing-material/copying-versus-linking.md:8
 msgid ""
 "An existing media file is copied to the session\\'s audio folder, and if "
 "necessary converted into the session\\'s native format."
-msgstr ""
+msgstr "现有媒体文件会被复制到会话的音频文件夹中，并在必要时转换为会话的原生格式。"
 
 #: ../../../docs/source/adding-pre-existing-material/copying-versus-linking.md:11
 msgid ""
 "For audio files, the format can be chosen (e.g. WAVE or Broadcast WAVE). "
 "Audio files will also be converted to the session sample rate if necessary "
 "(which can take several minutes for larger files)."
-msgstr ""
+msgstr "对于音频文件，可以选择格式（例如 WAVE 或 Broadcast WAVE）。如有必要，音频文件还会被转换为会话采样率（大文件可能需要几分钟）。"
 
 #: ../../../docs/source/adding-pre-existing-material/copying-versus-linking.md:15
 msgid ""
 "MIDI files will already be in SMF format, and are simply copied into the "
 "session\\'s MIDI folder."
-msgstr ""
+msgstr "MIDI 文件本身已是 SMF 格式，因此会直接复制到会话的 MIDI 文件夹中。"
 
 #: ../../../docs/source/adding-pre-existing-material/copying-versus-linking.md:18
 msgid "Linking"
-msgstr ""
+msgstr "链接"
 
 #: ../../../docs/source/adding-pre-existing-material/copying-versus-linking.md:20
 msgid ""
 "A link to an existing media file somewhere on the disk is used as the source"
 " for a region, but the data is **not copied or modified** in any way."
-msgstr ""
+msgstr "直接将磁盘某处现有媒体文件的链接作为区域的源，数据本身**不会被复制或以任何方式修改**。"
 
 #: ../../../docs/source/adding-pre-existing-material/copying-versus-linking.md:24
 #, python-brace-format
@@ -73,31 +73,32 @@ msgid ""
 " unavailable, and any changes to it from elsewhere will affect the session. "
 "A backup of the session directory will miss linked files."
 msgstr ""
+"虽然链接有助于节省磁盘空间，但也意味着会话[不再是自包含的]{.dfn}。如果外部文件被移动，它将变得不可用；在别处对其所做的任何修改也会影响本会话。备份会话目录时也会遗漏被链接的文件。"
 
 #: ../../../docs/source/adding-pre-existing-material/copying-versus-linking.md:29
 #, python-brace-format
 msgid ""
 "The [Copy file to session]{.kbd .option} option in the Import dialog window "
 "allows to choose to copy or link files into the session:"
-msgstr ""
+msgstr "导入对话框中的 [Copy file to session]{.kbd .option} 选项允许选择是将文件复制到会话还是链接到会话："
 
 #: ../../../docs/source/adding-pre-existing-material/copying-versus-linking.md:32
 #, python-brace-format
 msgid "[Copy file to session]{.kbd .option}"
-msgstr ""
+msgstr "[Copy file to session]{.kbd .option}"
 
 #: ../../../docs/source/adding-pre-existing-material/copying-versus-linking.md:32
 msgid "This file will be imported in the audio/MIDI folder of the session."
-msgstr ""
+msgstr "该文件将被导入到会话的 audio/MIDI 文件夹中。"
 
 #: ../../../docs/source/adding-pre-existing-material/copying-versus-linking.md:32
 #, python-brace-format
 msgid "[Copy file to session]{.kbd .optoff}"
-msgstr ""
+msgstr "[Copy file to session]{.kbd .optoff}"
 
 #: ../../../docs/source/adding-pre-existing-material/copying-versus-linking.md:32
 msgid "This file won\\'t be copied."
-msgstr ""
+msgstr "该文件不会被复制。"
 
 #: ../../../docs/source/adding-pre-existing-material/copying-versus-linking.md:37
 #, python-brace-format
@@ -106,3 +107,4 @@ msgid ""
 "\\> Always copy imported files]{.kbd .menu}. If it is enabled, linking a "
 "file will not be possible."
 msgstr ""
+"此外还有一个全局首选项 [Edit \\> Preferences \\> General \\> Session \\> Always copy imported files]{.kbd .menu}。如果启用该选项，将无法链接文件。"

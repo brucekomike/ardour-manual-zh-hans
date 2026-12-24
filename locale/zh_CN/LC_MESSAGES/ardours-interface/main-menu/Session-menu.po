@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,345 +21,345 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:1
 msgid "The Session Menu"
-msgstr ""
+msgstr "Session 菜单"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:2
 #, python-brace-format
 msgid ""
 "The [Session]{.kbd .menu} menu groups together everything related to the "
 "session and the file operations."
-msgstr ""
+msgstr "[Session]{.kbd .menu} 菜单汇总了所有与会话及文件操作相关的命令。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:7
 msgid "New..."
-msgstr ""
+msgstr "New..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:7
 msgid "Creates a [new](@@newopen-session-dialog) session"
-msgstr ""
+msgstr "创建[新](@@newopen-session-dialog)会话"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:10
 msgid "Open..."
-msgstr ""
+msgstr "Open..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:10
 msgid "Opens an existing session"
-msgstr ""
+msgstr "打开现有会话"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:12
 msgid "Recent..."
-msgstr ""
+msgstr "Recent..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:12
 msgid "Opens a list of recent sessions that can be opened"
-msgstr ""
+msgstr "打开最近会话列表以便重新打开"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:15
 msgid "Close"
-msgstr ""
+msgstr "Close"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:15
 msgid "Closes the current session (but not Ardour)"
-msgstr ""
+msgstr "关闭当前会话（但不退出 Ardour）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:17
 msgid "Save"
-msgstr ""
+msgstr "Save"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:17
 msgid "Saves the current session"
-msgstr ""
+msgstr "保存当前会话"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:19
 msgid "Save As..."
-msgstr ""
+msgstr "Save As..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:19
 msgid "Saves to a new session (with options)"
-msgstr ""
+msgstr "另存为新会话（含选项）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:21
 msgid "Rename..."
-msgstr ""
+msgstr "Rename..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:21
 msgid "Changes the name of the session"
-msgstr ""
+msgstr "更改会话名称"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:23
 msgid "Snapshot (& keep working on current version)..."
-msgstr ""
+msgstr "Snapshot (& keep working on current version)..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:23
 msgid ""
 "Create a [Snapshot](@@snapshots) but any subsequent change will be saved to "
 "this session"
-msgstr ""
+msgstr "创建[快照](@@snapshots)，但后续更改仍保存在当前会话中"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:26
 msgid "Snapshot (& switch to new version)..."
-msgstr ""
+msgstr "Snapshot (& switch to new version)..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:26
 msgid ""
 "Same thing, and any subsequent change will be saved to this new snapshot "
 "session"
-msgstr ""
+msgstr "同样创建快照，但后续更改将保存在这个新的快照会话中"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:29
 msgid "Save Template..."
-msgstr ""
+msgstr "Save Template..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:29
 msgid ""
 "Saves the session as a [template](@@session-templates), without the audio"
-msgstr ""
+msgstr "将会话保存为[模板](@@session-templates)（不含音频文件）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:33
 msgid "Archive..."
-msgstr ""
+msgstr "Archive..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:33
 msgid ""
 "Exports the session as a [compressed file](@@backup-and-sharing-of-sessions)"
 " for archiving or sharing purposes, optionally compressing the audio to FLAC"
-msgstr ""
+msgstr "将会话导出为用于归档或共享的[压缩文件](@@backup-and-sharing-of-sessions)，可选择将音频压缩为 FLAC"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:38
 msgid "Add Track, Bus or VCA..."
-msgstr ""
+msgstr "Add Track, Bus or VCA..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:38
 #, python-brace-format
 msgid ""
 "Adds a [new track/bus/VCA](@@adding-tracks-busses-and-vcas) to the session, "
 "same as the [Track \\> Add Track, Bus or VCA...]{.kbd .menu}"
-msgstr ""
+msgstr "向会话添加[新音轨/总线/VCA](@@adding-tracks-busses-and-vcas)，与 [Track \\> Add Track, Bus or VCA...]{.kbd .menu} 相同"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:43
 msgid "Import"
-msgstr ""
+msgstr "Import"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:43
 msgid ""
 "Opens the [Import](@@adding-pre-existing-material) windows, to add media to "
 "the session"
-msgstr ""
+msgstr "打开[导入](@@adding-pre-existing-material)窗口，向会话添加媒体文件"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:47
 msgid "Import PT session"
-msgstr ""
+msgstr "Import PT session"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:47
 msgid ""
 "Import a ProTools© session file. Not everything in the original session can "
 "be imported."
-msgstr ""
+msgstr "导入 ProTools© 会话文件。原会话中的并非所有内容都能完整导入。"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:50
 msgid "Open Video..."
-msgstr ""
+msgstr "Open Video..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:50
 msgid "Imports a [video file](@@video-timeline-and-monitoring) in the session"
-msgstr ""
+msgstr "向会话导入[视频文件](@@video-timeline-and-monitoring)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:54
 msgid "Remove Video"
-msgstr ""
+msgstr "Remove Video"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:54
 msgid "Removes the video part of the session (the video timeline disappears)"
-msgstr ""
+msgstr "移除会话中的视频部分（视频时间线随之消失）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:57
 msgid "Loudness Assistant..."
-msgstr ""
+msgstr "Loudness Assistant..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:57
 msgid ""
 "Shows the Loudness Analyzer and Normalizer, allowing an in-depth analysis of"
 " the master bus\\' volume for the final export"
-msgstr ""
+msgstr "显示响度分析与归一化器，可在最终导出前对主总线音量进行深入分析"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:61
 msgid "Export"
-msgstr ""
+msgstr "Export"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:63
 msgid "Quick Audio Export..."
-msgstr ""
+msgstr "Quick Audio Export..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:63
 msgid ""
 "[Export](@@quick-audio-export) a selection or the entire session to audio "
 "with just a few settings"
-msgstr ""
+msgstr "仅需少量设置即可将选区或整个会话[导出](@@quick-audio-export)为音频"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:67
 msgid "Export to Audio File(s)..."
-msgstr ""
+msgstr "Export to Audio File(s)..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:67
 msgid "[Export](@@mixdown) all or part of the session in audio form"
-msgstr ""
+msgstr "将会话的全部或部分[导出](@@mixdown)为音频文件"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:70
 msgid "Stem export..."
-msgstr ""
+msgstr "Stem export..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:70
 msgid ""
 "[Exports each track](@@export-dialog) as its own audio file (for e.g. DAW "
 "interchange)"
-msgstr ""
+msgstr "[将每条音轨分别导出](@@export-dialog)为独立音频文件（例如用于 DAW 间交换）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:73
 msgid "Export to Video File"
-msgstr ""
+msgstr "Export to Video File"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:73
 msgid "Exports the session to a [video file](@@workflow-amp-operations)"
-msgstr ""
+msgstr "将会话导出为[视频文件](@@workflow-amp-operations)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:76
 msgid "□ Properties"
-msgstr ""
+msgstr "□ Properties"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:76
 msgid ""
 "Shows the [Session Properties](@@session-properties) dialog, allowing to "
 "fine-tune the parameters of the current session"
-msgstr ""
+msgstr "显示[会话属性](@@session-properties)对话框，微调当前会话的各项参数"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:81
 msgid "Monitor Section"
-msgstr ""
+msgstr "Monitor Section"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:83
 msgid "□ Use Monitor Section"
-msgstr ""
+msgstr "□ Use Monitor Section"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:83
 msgid ""
 "Shortcut for the homonymous session property, adds a [Monitor "
 "Section](@@monitor-section) to the Mixer"
-msgstr ""
+msgstr "同名会话属性的快捷方式，在混音器中添加[监听区](@@monitor-section)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:87
 msgid "□ Mute"
-msgstr ""
+msgstr "□ Mute"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:87
 msgid ""
 "Shortcut for the global monitor \\\"Mute\\\" control also available in the "
 "mixer\\'s Monitor Section"
-msgstr ""
+msgstr "全局监听“Mute”控制的快捷方式（也可在混音器的监听区中找到）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:91
 msgid "□ Dim"
-msgstr ""
+msgstr "□ Dim"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:91
 msgid ""
 "Shortcut for the global monitor \\\"Dim\\\" control also available in the "
 "mixer\\'s Monitor Section"
-msgstr ""
+msgstr "全局监听“Dim”控制的快捷方式（也可在混音器的监听区中找到）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:94
 msgid "□ Mono"
-msgstr ""
+msgstr "□ Mono"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:94
 msgid ""
 "Shortcut for the global monitor \\\"Mono\\\" control also available in the "
 "mixer\\'s Monitor Section"
-msgstr ""
+msgstr "全局监听“Mono”控制的快捷方式（也可在混音器的监听区中找到）"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:98
 msgid "Metadata"
-msgstr ""
+msgstr "Metadata"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:100
 msgid "Edit Metadata..."
-msgstr ""
+msgstr "Edit Metadata..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:100
 msgid ""
 "Opens the [Metadata](@@metadata) window, where information about the session"
 " can be saved"
-msgstr ""
+msgstr "打开[元数据](@@metadata)窗口，可在其中保存会话相关元数据信息"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:103
 msgid "Import Metadata..."
-msgstr ""
+msgstr "Import Metadata..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:103
 msgid "Creates the metadata by extracting them from another session"
-msgstr ""
+msgstr "通过从其他会话提取元数据来创建当前会话的元数据"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:106
 msgid "Clean-Up"
-msgstr ""
+msgstr "Clean-Up"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:108
 msgid "Bring all media into session folder"
-msgstr ""
+msgstr "Bring all media into session folder"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:108
 msgid ""
 "Copies all the media files imported from outside the session folder in that "
 "folder, see [Cleaning up Sessions](@@cleaning-up-sessions)"
-msgstr ""
+msgstr "将所有从会话文件夹外部导入的媒体文件复制到会话文件夹内，请参阅[清理会话](@@cleaning-up-sessions)"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:112
 msgid "Rebuild Peak Files"
-msgstr ""
+msgstr "Rebuild Peak Files"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:112
 msgid "Reinitializes the buffered images representing the audio files"
-msgstr ""
+msgstr "重新生成表示音频波形的缓冲峰值文件"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:115
 msgid "Clean-up Unused Sources..."
-msgstr ""
+msgstr "Clean-up Unused Sources..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:115
 msgid ""
 "Quarantines all the media files not used in the session to a specific sub-"
 "folder of the session"
-msgstr ""
+msgstr "将会话中未使用的所有媒体文件隔离至会话的特定子文件夹中"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:118
 msgid "Clean-up Unused Regions..."
-msgstr ""
+msgstr "Clean-up Unused Regions..."
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:118
 msgid "Deletes the regions that are not used in the session"
-msgstr ""
+msgstr "删除会话中未使用的区域"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:121
 msgid "Flush Wastebasket"
-msgstr ""
+msgstr "Flush Wastebasket"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:121
 msgid "Deletes those quarantined files"
-msgstr ""
+msgstr "永久删除那些被隔离的文件"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:123
 msgid "Lock"
-msgstr ""
+msgstr "Lock"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:123
 msgid ""
 "Locks the session by showing an Unlock window that (until clicked) blocks "
 "every action on Ardour\\'s window"
-msgstr ""
+msgstr "锁定会话，显示一个解锁窗口；在点击解锁前会阻止对 Ardour 窗口的一切操作"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:127
 msgid "Quit"
-msgstr ""
+msgstr "Quit"
 
 #: ../../../docs/source/ardours-interface/main-menu/Session-menu.md:127
 msgid "Exits Ardour. Prompts for saving the session if it has been modified."
-msgstr ""
+msgstr "退出 Ardour。如果会话有未保存的修改，会提示保存。"

@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,80 +21,80 @@ msgstr ""
 
 #: ../../../docs/source/video-timeline/operations.md:1
 msgid "Workflow and Operations"
-msgstr ""
+msgstr "工作流与操作"
 
 #: ../../../docs/source/video-timeline/operations.md:2
 msgid "Overview of Operations"
-msgstr ""
+msgstr "操作概述"
 
 #: ../../../docs/source/video-timeline/operations.md:4
 #, python-brace-format
 msgid "[Session \\> Open Video...]{.kbd .menu}"
-msgstr ""
+msgstr "[Session \\> Open Video...]{.kbd .menu}"
 
 #: ../../../docs/source/video-timeline/operations.md:4
 msgid "Add/replace a video to/on the timeline"
-msgstr ""
+msgstr "在时间线上添加/替换视频"
 
 #: ../../../docs/source/video-timeline/operations.md:4
 #, python-brace-format
 msgid "[Window \\> Video Monitor]{.kbd .menu}"
-msgstr ""
+msgstr "[Window \\> Video Monitor]{.kbd .menu}"
 
 #: ../../../docs/source/video-timeline/operations.md:4
 msgid "Open/close external video monitor window"
-msgstr ""
+msgstr "打开/关闭外部视频监视器窗口"
 
 #: ../../../docs/source/video-timeline/operations.md:4
 #, python-brace-format
 msgid "[View \\> Video Monitor \\> ...]{.kbd .menu}"
-msgstr ""
+msgstr "[View \\> Video Monitor \\> ...]{.kbd .menu}"
 
 #: ../../../docs/source/video-timeline/operations.md:4
 msgid "Various settings of the video monitor"
-msgstr ""
+msgstr "视频监视器的各项设置"
 
 #: ../../../docs/source/video-timeline/operations.md:4
 #, python-brace-format
 msgid "[Session \\> Export \\> Export to Video File...]{.kbd .menu}"
-msgstr ""
+msgstr "[Session \\> Export \\> Export to Video File...]{.kbd .menu}"
 
 #: ../../../docs/source/video-timeline/operations.md:4
 msgid "Export session and multiplex with video-file"
-msgstr ""
+msgstr "导出会话并与视频文件混流"
 
 #: ../../../docs/source/video-timeline/operations.md:4
 #, python-brace-format
 msgid "[Left]{.kbd .mouse}-drag the video in the timeline"
-msgstr ""
+msgstr "[左键]{.kbd .mouse}拖动时间线上的视频"
 
 #: ../../../docs/source/video-timeline/operations.md:4
 msgid "Re-align video and move \\'locked\\' audio-regions along"
-msgstr ""
+msgstr "重新对齐视频并一并移动已“锁定”的音频区域"
 
 #: ../../../docs/source/video-timeline/operations.md:4
 #, python-brace-format
 msgid "Context-menu on the video-timeline: [Lock]{.kbd .optoff}"
-msgstr ""
+msgstr "视频时间线右键菜单：[Lock]{.kbd .optoff}"
 
 #: ../../../docs/source/video-timeline/operations.md:4
 msgid "Prevent accidental drags"
-msgstr ""
+msgstr "防止误拖动"
 
 #: ../../../docs/source/video-timeline/operations.md:4
 #, python-brace-format
 msgid ""
 "Audio region context menu: [*Name_Of_The_Region* \\> Position \\> Lock to "
 "video]{.kbd .menu}"
-msgstr ""
+msgstr "音频区域右键菜单：[*Name_Of_The_Region* \\> Position \\> Lock to video]{.kbd .menu}"
 
 #: ../../../docs/source/video-timeline/operations.md:12
 msgid "Mark audio region(s) to be moved along with the video."
-msgstr ""
+msgstr "标记音频区域，使其随视频一同移动。"
 
 #: ../../../docs/source/video-timeline/operations.md:14
 msgid "Adding a video"
-msgstr ""
+msgstr "添加视频"
 
 #: ../../../docs/source/video-timeline/operations.md:16
 msgid ""
@@ -103,16 +102,16 @@ msgid ""
 "import mode and optionally selecting an audio track to extract. Only one "
 "video can be present in the session, so opening a video when one is already "
 "opened results in replacing the video."
-msgstr ""
+msgstr "添加视频分为两步：选择视频文件，然后选择导入模式并可选地指定要提取的音频轨。一个会话中只能存在一个视频，因此当已有视频时打开新视频会替换原有视频。"
 
 #: ../../../docs/source/video-timeline/operations.md:21
 msgid "Launching the video server (optional)"
-msgstr ""
+msgstr "启动视频服务器（可选）"
 
 #: ../../../docs/source/video-timeline/operations.md:22
 #, python-brace-format
 msgid "{#launching-the-video-server-optional .clear}"
-msgstr ""
+msgstr "{#launching-the-video-server-optional .clear}"
 
 #: ../../../docs/source/video-timeline/operations.md:31
 #, python-brace-format
@@ -124,26 +123,27 @@ msgid ""
 "more complex operations, e.g. connecting to a remote video server instead of"
 " a local one."
 msgstr ""
+"导入视频会使 Ardour 自动启动视频服务器。如果在[首选项](@@preferences#preferences-video)的 [Video]{.kbd .menu} 部分勾选了 [Show video Server Startup Dialog]{.kbd .option}，则会显示 [Launch Video Server]{.kbd .menu} 窗口，允许执行更复杂的操作（例如连接到远程视频服务器而非本地服务器）。"
 
 #: ../../../docs/source/video-timeline/operations.md:39
 msgid "Selecting a file"
-msgstr ""
+msgstr "选择文件"
 
 #: ../../../docs/source/video-timeline/operations.md:40
 #, python-brace-format
 msgid "{#selecting-a-file .clear}"
-msgstr ""
+msgstr "{#selecting-a-file .clear}"
 
 #: ../../../docs/source/video-timeline/operations.md:48
 msgid ""
 "This step is rather straight-forward. The panel on the right side allows to "
 "seek through the video and displays basic file information. It is also "
 "useful to check if the video format/codec is supported."
-msgstr ""
+msgstr "这一步非常直观。右侧面板允许浏览定位视频并显示基本文件信息，也可用于检查视频格式/编解码器是否受支持。"
 
 #: ../../../docs/source/video-timeline/operations.md:52
 msgid "The lower part of the window shows some options:"
-msgstr ""
+msgstr "窗口下方显示以下选项："
 
 #: ../../../docs/source/video-timeline/operations.md:54
 #, python-brace-format
@@ -152,6 +152,7 @@ msgid ""
 "monitor (Harvid). This can also be done later by using the [Window \\> Video"
 " Monitor]{.kbd .menu} menu which is binded to [V]{.kbd .mod2} by default."
 msgstr ""
+"[Open Video Monitor Window]{.kbd .option} 用于自动显示视频监视器（Harvid）。也可以稍后通过默认绑定为 [V]{.kbd .mod2} 的 [Window \\> Video Monitor]{.kbd .menu} 菜单打开。"
 
 #: ../../../docs/source/video-timeline/operations.md:58
 #, python-brace-format
@@ -161,25 +162,26 @@ msgid ""
 "Having the session and video framerate at the same value allows their sync "
 "not to drift off."
 msgstr ""
+"[Adjust Session Framerate to Match Video Framerate]{.kbd .option} 也可稍后在[会话属性](@@session-properties)中设置。保持会话帧率与视频帧率一致可防止同步发生漂移。"
 
 #: ../../../docs/source/video-timeline/operations.md:63
 msgid "Import options"
-msgstr ""
+msgstr "导入选项"
 
 #: ../../../docs/source/video-timeline/operations.md:64
 #, python-brace-format
 msgid "{#import-options .clear}"
-msgstr ""
+msgstr "{#import-options .clear}"
 
 #: ../../../docs/source/video-timeline/operations.md:73
 msgid ""
 "This step analyzes the video file in more detail and offers import options:"
-msgstr ""
+msgstr "此步骤会更详细地分析视频文件并提供导入选项："
 
 #: ../../../docs/source/video-timeline/operations.md:76
 #, python-brace-format
 msgid "[Import/Transcode Video to Session]{.kbd .menu}"
-msgstr ""
+msgstr "[Import/Transcode Video to Session]{.kbd .menu}"
 
 #: ../../../docs/source/video-timeline/operations.md:76
 #, python-brace-format
@@ -190,6 +192,7 @@ msgid ""
 "(external disk, or network storage of the video server on a different "
 "machine) by using the [Output File:]{.kbd .menu} field."
 msgstr ""
+"这是默认选项。视频将以适合时间线和视频监视器的格式/编解码器导入并保存在会话文件夹内。也可以通过 [Output File:]{.kbd .menu} 字段选择会话文件夹以外的位置（外部磁盘或另一台机器上视频服务器的网络存储）。"
 
 #: ../../../docs/source/video-timeline/operations.md:76
 #, python-brace-format
@@ -197,28 +200,29 @@ msgid ""
 "[Reference from Current Location (Previously Transcoded Files Only)]{.kbd "
 ".menu}"
 msgstr ""
+"[Reference from Current Location (Previously Transcoded Files Only)]{.kbd .menu}"
 
 #: ../../../docs/source/video-timeline/operations.md:76
 msgid ""
 "Only useful for opening files that were previously encoded (are already in a"
 " good format/codec for Ardour). Should be used with care."
-msgstr ""
+msgstr "仅适用于打开先前已编码（已采用适合 Ardour 的格式/编解码器）的文件，请谨慎使用。"
 
 #: ../../../docs/source/video-timeline/operations.md:76
 #, python-brace-format
 msgid "[Do not Import Video (Audio Import Only)]{.kbd .menu}"
-msgstr ""
+msgstr "[Do not Import Video (Audio Import Only)]{.kbd .menu}"
 
 #: ../../../docs/source/video-timeline/operations.md:76
 msgid "Useful for extracting audio only."
-msgstr ""
+msgstr "仅在需要提取音频时有用。"
 
 #: ../../../docs/source/video-timeline/operations.md:82
 msgid ""
 "By default the video is imported using the original width/height. If it is a"
 " large video (e.g. Full HD), it makes sense to scale it down to decrease the"
 " CPU load and disk I/O required to decode and play the file."
-msgstr ""
+msgstr "默认情况下，视频按原始宽高导入。如果是高分辨率视频（如 Full HD），建议缩小尺寸以降低解码和播放所需的 CPU 负载与磁盘 I/O。"
 
 #: ../../../docs/source/video-timeline/operations.md:86
 #, python-brace-format
@@ -230,6 +234,7 @@ msgid ""
 "[mpeg2]{.dfn}---a denser compression algorithm than the [mjpeg]{.dfn} codec "
 "used by Ardour)."
 msgstr ""
+"通常，低分辨率、低画质的预览画面就足以用于配乐和音效编辑。默认比特率（kbit/sec）设为每像素 0.7 bit（作为对比，普通 DVD 约为 5000 kbit/s；在 PAL 分辨率下约为每像素 0.5 bit，但 DVD 使用的 [mpeg2]{.dfn} 压缩算法比 Ardour 使用的 [mjpeg]{.dfn} 更紧凑）。"
 
 #: ../../../docs/source/video-timeline/operations.md:93
 #, python-brace-format
@@ -237,7 +242,7 @@ msgid ""
 "The [Extract Audio:]{.kbd .menu} offers options regarding the Audio part of "
 "the stream, allowing to either not extract audio, or to choose which audio "
 "stream to add to the session."
-msgstr ""
+msgstr "选单 [Extract Audio:]{.kbd .menu} 提供与流中音频部分相关的选项，允许不提取音频或选择要添加到会话的音频流。"
 
 #: ../../../docs/source/video-timeline/operations.md:97
 msgid ""
@@ -245,17 +250,18 @@ msgid ""
 "generators-and-slaves), those can be extracted and used to sync the video by"
 " checking the option below."
 msgstr ""
+"提取任何音频时，如果其中包含 [LTC 时间码](@@timecode-generators-and-slaves)，可勾选下方选项将其提取出来并用于同步视频。"
 
 #: ../../../docs/source/video-timeline/operations.md:101
 msgid "Working with A/V"
-msgstr ""
+msgstr "音视频协同工作"
 
 #: ../../../docs/source/video-timeline/operations.md:103
 msgid ""
 "Working with A/V in Ardour is similar to working in a pure audio setup, "
 "except for the presence of a video timeline in the [ruler](@@ruler) zone, "
 "and a Xjadeo video window, showing a preview of the result."
-msgstr ""
+msgstr "在 Ardour 中处理音视频与纯音频环境类似，只是在[标尺](@@ruler)区域多了一条视频时间线，以及一个用于预览结果的 Xjadeo 视频窗口。"
 
 #: ../../../docs/source/video-timeline/operations.md:113
 msgid ""
@@ -264,22 +270,23 @@ msgid ""
 "available on its "
 "[website](http://xjadeo.sourceforge.net/xjadeo.html#heading8)."
 msgstr ""
+"Xjadeo 窗口支持一些用户交互，如显示 OSD 信息或更改缩放级别。Xjadeo 的文档可在其[网站](http://xjadeo.sourceforge.net/xjadeo.html#heading8)查阅。"
 
 #: ../../../docs/source/video-timeline/operations.md:118
 msgid "Exporting Video"
-msgstr ""
+msgstr "导出视频"
 
 #: ../../../docs/source/video-timeline/operations.md:119
 #, python-brace-format
 msgid "{#export}"
-msgstr ""
+msgstr "{#export}"
 
 #: ../../../docs/source/video-timeline/operations.md:127
 msgid ""
 "The video export will take audio from the current Ardour session and "
 "multiplex it with a video file. The soundtrack of the video is taken from an"
 " audio export of Ardour\\'s master bus."
-msgstr ""
+msgstr "视频导出会取用当前 Ardour 会话的音频并与视频文件混流。视频音轨来自 Ardour 主总线的音频导出结果。"
 
 #: ../../../docs/source/video-timeline/operations.md:131
 msgid ""
@@ -289,6 +296,7 @@ msgid ""
 " fall back to the imported proxy-video which is currently in use on the "
 "timeline. Any existing audio tracks on this video file are stripped."
 msgstr ""
+"可以任意选择视频文件。若要高质量导出，应使用原始视频文件（即导入时间线之前的源文件）。如果能找到该文件，Ardour 默认会使用它；否则会回退到当前时间线上的代理视频。原视频文件中已有的所有音频轨都会被剥离。"
 
 #: ../../../docs/source/video-timeline/operations.md:137
 msgid ""
@@ -297,13 +305,14 @@ msgid ""
 " video. (Note: this process may fail with non-standard pixel aspect ratios)."
 " If Ardour\\'s session range is shorter, the video will be cut accordingly."
 msgstr ""
+"范围选择允许裁剪或延长视频。如果会话时长超过视频时长，会在视频前或后补加黑帧（注意：在非标准像素宽高比下此过程可能失败）。如果 Ardour 会话范围更短，视频会相应裁剪。"
 
 #: ../../../docs/source/video-timeline/operations.md:143
 msgid ""
 "Audio sample rate and normalization are options for Ardour\\'s audio "
 "exporter. The remaining settings are options that are directly passed on to "
 "ffmpeg."
-msgstr ""
+msgstr "音频采样率和归一化选项适用于 Ardour 的音频导出器，其余设置会直接传递给 ffmpeg。"
 
 #: ../../../docs/source/video-timeline/operations.md:147
 msgid ""
@@ -314,6 +323,7 @@ msgid ""
 "not be used with AC-3 audio codec, etc. If in doubt, one of the built-in "
 "presets should be used."
 msgstr ""
+"文件格式由所选扩展名决定（.avi、.mov、.flv、.ogv、.webm 等）。注意：并非所有格式、编解码器和设置的组合都符合规范。例如，flv 文件要求采样率为 22.1 kHz 或 44.1 kHz，mpeg 容器不能使用 AC-3 音频编解码器等。如果不确定，建议使用内置预设之一。"
 
 #: ../../../docs/source/video-timeline/operations.md:154
 msgid ""
@@ -326,3 +336,4 @@ msgid ""
 "Nevertheless this video exporter comes in handy to do quick snapshots, "
 "intermediates, dailies or online videos."
 msgstr ""
+"不建议将 Ardour 的视频导出器用于最终母带！虽然 Ardour 使用的 ffmpeg 本身能生成高质量文件，但该导出界面缺少许多可调参数。我们推荐使用 [winff](http://www.biggmatt.com/winff/)、[devede](http://www.rastersoft.com/programas/devede.html) 或 [dvdauthor](http://dvdauthor.sourceforge.net/) 进行混流和母带处理。不过，该视频导出器非常适合制作快速快照、中间片、样片或在线视频。"

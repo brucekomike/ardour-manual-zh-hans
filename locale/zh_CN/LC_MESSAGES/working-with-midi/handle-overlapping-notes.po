@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:1
 msgid "Handling Overlapping Notes"
-msgstr ""
+msgstr "处理重叠音符"
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:2
 msgid ""
@@ -34,6 +33,7 @@ msgid ""
 "controller such as a keyboard, but remarkably easy to trigger when editing "
 "in a DAW---simply overlapping two instances of the same note will do it."
 msgstr ""
+"每个 MIDI 音符都由 NoteOn 和 NoteOff 两条消息组成，各自包含音符编号和通道信息（也包含力度，但此处不涉及）。MIDI 标准规定，在第一个 NoteOn 对应的 NoteOff 发出之前，不得在同一通道上为同一音符编号发送第二个 NoteOn。使用键盘等物理 MIDI 控制器几乎不会触发这种情况，但在 DAW 中编辑时却非常容易发生——只需让两个相同音符重叠即可。"
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:11
 #, python-brace-format
@@ -43,73 +43,74 @@ msgid ""
 "property and can be modified from [Session \\> Properties \\> Misc \\> MIDI "
 "Options]{.kbd .menu}."
 msgstr ""
+"Ardour 提供了多种处理同一音符重叠的选项。具体采用哪种方式是按会话设置的，可在 [Session \\> Properties \\> Misc \\> MIDI Options]{.kbd .menu} 中修改。"
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
 msgid "never allow them"
-msgstr ""
+msgstr "绝不允许重叠"
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
 msgid "Edits that would create note overlaps are not allowed"
-msgstr ""
+msgstr "不允许执行会导致音符重叠的编辑。"
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
 msgid "don\\'t do anything in particular"
-msgstr ""
+msgstr "不做特殊处理"
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
 msgid ""
 "Ardour leaves overlapping notes alone---the behaviour of a MIDI receiver "
 "(plugin or hardware) is undefined"
-msgstr ""
+msgstr "Ardour 保留重叠音符——此时 MIDI 接收端（插件或硬件）的行为未定义。"
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
 msgid "replace any overlapped existing note"
-msgstr ""
+msgstr "替换被重叠的现有音符"
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
 msgid ""
 "When one note is moved to overlap another, remove the one that wasn\\'t "
 "being moved"
-msgstr ""
+msgstr "当移动一个音符使其与另一个音符重叠时，移除未移动的那个音符。"
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
 msgid "shorten the overlapped existing note"
-msgstr ""
+msgstr "缩短被重叠的现有音符"
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
 msgid ""
 "When one note is moved to overlap another, shorten the one that wasn\\'t "
 "moved so that there is no overlap"
-msgstr ""
+msgstr "当移动一个音符使其与另一个音符重叠时，缩短未移动的那个音符以消除重叠。"
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
 msgid "shorten the overlapping new note"
-msgstr ""
+msgstr "缩短正在重叠的新音符"
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
 msgid ""
 "When one note is moved to overlap another, shorten the one that was moved so"
 " that there is no overlap"
-msgstr ""
+msgstr "当移动一个音符使其与另一个音符重叠时，缩短被移动的那个音符以消除重叠。"
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
 msgid "replace both overlapping notes with a single note"
-msgstr ""
+msgstr "用单个音符替换两个重叠音符"
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:16
 msgid ""
 "When one note is moved to overlap another, merge them both to form one "
 "(longer) note"
-msgstr ""
+msgstr "当移动一个音符使其与另一个音符重叠时，将两者合并为一个（更长的）音符。"
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:25
 msgid ""
 "Changing the option in use will not retroactively make changes---it will "
 "only affect new note overlaps created while the option remains chosen."
-msgstr ""
+msgstr "更改当前所选选项不会追溯修改已有音符，只会影响在选中该选项期间新创建的音符重叠。"
 
 #: ../../../docs/source/working-with-midi/handle-overlapping-notes.md:28
 msgid ""
 "Ardour does not check for note overlaps across tracks or even across "
 "regions. Dealing with the consequences is up to the user."
-msgstr ""
+msgstr "Ardour 不会检查跨音轨或跨区域的音符重叠，需由用户自行处理由此产生的结果。"

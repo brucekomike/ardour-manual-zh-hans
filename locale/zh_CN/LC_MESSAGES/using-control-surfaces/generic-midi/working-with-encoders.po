@@ -22,30 +22,30 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:1
 msgid "Generic MIDI and Encoders"
-msgstr ""
+msgstr "通用 MIDI 与编码器"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:2
 msgid ""
 "Encoders are showing up more frequently on controllers. However, they use "
 "the same MIDI events as Continuous Controllers and they have no standard way"
 " of sending that information as MIDI events."
-msgstr ""
+msgstr "编码器在控制器上越来越常见。不过，它们与连续控制器（CC）使用相同的 MIDI 事件，且没有标准方式将编码器信息作为 MIDI 事件发送。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:6
 msgid ""
 "Encoders that send the same continuous values as a pot would are not "
 "discussed here as they are already supported by `ctl`."
-msgstr ""
+msgstr "发送与电位器相同连续数值的编码器不在本页讨论范围内，因为 `ctl` 已经支持它们。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:9
 msgid ""
 "Encoders as this page talks about them send direction and offset that the "
 "DAW will add to or subtract from the current value."
-msgstr ""
+msgstr "本页讨论的编码器发送的是方向和偏移量，DAW 会将其加到当前值上或从当前值中减去。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:12
 msgid "The 4 kinds of 7 bit encoders supported are:"
-msgstr ""
+msgstr "支持的 4 种 7 位编码器为："
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:14
 msgid ""
@@ -54,6 +54,8 @@ msgid ""
 "channel=\"1\" enc-r=\"13\" …` The offset value is formed as `0svvvvvv`. "
 "Where s is the sign or direction and vvvvvv is the number of ticks turned."
 msgstr ""
+"enc-r：相对符号位。如果最高有效位置位，则偏移量为正；低 6 位为偏移量。`<Binding channel=\"1\" enc-r=\"13\" …` 偏"
+"移值格式为 `0svvvvvv`，其中 s 是符号或方向，vvvvvv 是转动的刻度数。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:19
 msgid ""
@@ -64,6 +66,9 @@ msgid ""
 "The offset value is formed as `0svvvvvv`. Where s is the sign or direction "
 "and vvvvvv is the number of ticks turned."
 msgstr ""
+"enc-l：相对符号位 2\\\"。如果最高有效位未置位，则偏移量为正；低 6 位为偏移量。与 enc-r 相同，但转动方向相反。Mackie Contro"
+"l Protocol 使用此方式。`<Binding channel=\"1\" enc-l=\"13\" …` 偏移值格式为 `0svvvvvv`，其中 s "
+"是符号或方向，vvvvvv 是转动的刻度数。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:26
 msgid ""
@@ -71,6 +76,8 @@ msgid ""
 " 64 and negative offsets are sent as 2s complement negative numbers. This is"
 " a signed 7 bit int. `<Binding channel=\"1\" enc-2=\"13\" …`"
 msgstr ""
+"enc-2：相对二进制补码。正偏移按正常值 1 到 64 发送，负偏移以二进制补码负数发送，是有符号 7 位整数。`<Binding channel=\""
+"1\" enc-2=\"13\" …`"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:30
 msgid ""
@@ -78,6 +85,8 @@ msgid ""
 "and negative offsets are sent as 64 minus offset. 64 is zero, 65 is +1, 63 "
 "is -1. `<Binding channel=\"1\" enc-b=\"13\" …`"
 msgstr ""
+"enc-b：相对二进制偏移。正偏移以偏移量加 64 发送，负偏移以 64 减偏移量发送。64 表示 0，65 表示 +1，63 表示 -1。`<Bind"
+"ing channel=\"1\" enc-b=\"13\" …`"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:34
 msgid ""
@@ -85,26 +94,26 @@ msgid ""
 "incorrectly. It is not really possible to auto detect which one the "
 "controller is using. Trial and error is the only way if the specification of"
 " the controller is not known."
-msgstr ""
+msgstr "如果选错了类型，正向或负向其中一侧会工作不正常。实际上无法自动检测控制器使用的是哪一种；如果不知道控制器的规格，只能通过逐一尝试来确定。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:39
 msgid ""
 "Many controllers have more than one choice as well, check the manual for the"
 " surface."
-msgstr ""
+msgstr "许多控制器也提供多种模式选择，请查阅控制面手册。"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:42
 msgid "14 bit encoders are also supported with:"
-msgstr ""
+msgstr "同样支持以下 14 位编码器："
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:44
 msgid ""
 "rpn-delta - The value is expected to be a signed 14bit value that is added "
 "to the current value. For use with encoders"
-msgstr ""
+msgstr "rpn-delta - 该值应为有符号 14 位值，会加到当前值上，用于编码器"
 
 #: ../../../docs/source/using-control-surfaces/generic-midi/working-with-encoders.md:46
 msgid ""
 "nrpn-delta - The value is expected to be a signed 14bit value that is added "
 "to the current value. For use with encoders"
-msgstr ""
+msgstr "nrpn-delta - 该值应为有符号 14 位值，会加到当前值上，用于编码器"

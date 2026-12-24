@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,25 +21,25 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:1
 msgid "Rulers"
-msgstr ""
+msgstr "标尺"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:2
 #, python-brace-format
 msgid ""
 "![Ardour\\'s "
 "Ruler](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/ruler.png){style=\"width:100%;\"}"
-msgstr ""
+msgstr "![Ardour 标尺](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/ruler.png){style=\"width:100%;\"}"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:2
 msgid "Ardour's Ruler"
-msgstr ""
+msgstr "Ardour 标尺"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:4
 #, python-brace-format
 msgid ""
 "The [ruler]{.dfn} scales the session along time, allows navigating, and can "
 "be marked for different uses."
-msgstr ""
+msgstr "[标尺]{.dfn}按时间刻度展示会话、辅助导航，并可针对不同用途添加标记。"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:7
 #, python-brace-format
@@ -49,7 +48,7 @@ msgid ""
 "timeline will bring the playhead at this location in time. Also, using the "
 "mouse\\'s scrollwheel while hovering the ruler will zoom in or out ([⇑]{.kbd"
 " .mouse}/[⇓]{.kbd .mouse} )."
-msgstr ""
+msgstr "其主要用途之一是移动播放头：单击时间线上的任意位置即可将播放头移至该时间点。此外，将鼠标悬停在标尺上并使用滚轮可放大或缩小视图（[⇑]{.kbd .mouse}/[⇓]{.kbd .mouse}）。"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:12
 #, python-brace-format
@@ -57,48 +56,48 @@ msgid ""
 "The ruler is made of a succession of rows, each having a special role "
 "related to time. Adding or removing rows can be done by [right]{.kbd .mouse}"
 " clicking anywhere in the ruler\\'s header on the left, and ticking any of:"
-msgstr ""
+msgstr "标尺由一系列行组成，每行承担与时间相关的特定功能。要添加或移除行，可在左侧标尺表头任意位置[right]{.kbd .mouse}击，并勾选以下任意一项："
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 #, python-brace-format
 msgid "[Mins:Secs]{.dfn}"
-msgstr ""
+msgstr "[Mins:Secs]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 msgid "scaling the session with the Mins:Secs:mSec notation"
-msgstr ""
+msgstr "以 分:秒:毫秒 表示法刻度会话"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 #, python-brace-format
 msgid "[Timecode]{.dfn}"
-msgstr ""
+msgstr "[Timecode]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 msgid "scaling the session with the Hours:Mins:Secs:Frames notation"
-msgstr ""
+msgstr "以 时:分:秒:帧 表示法刻度会话"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 #, python-brace-format
 msgid "[Samples]{.dfn}"
-msgstr ""
+msgstr "[Samples]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 msgid "scaling the session with the sample number notation"
-msgstr ""
+msgstr "以采样序号表示法刻度会话"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 #, python-brace-format
 msgid "[Bars:Beats]{.dfn}"
-msgstr ""
+msgstr "[Bars:Beats]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 msgid "slicing the time according to the time signature"
-msgstr ""
+msgstr "根据拍号划分时间"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 #, python-brace-format
 msgid "[Time Signature]{.dfn}"
-msgstr ""
+msgstr "[Time Signature]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 #, python-brace-format
@@ -106,12 +105,12 @@ msgid ""
 "shows the time signature. It can be changed along the timeline, by [Right-"
 "click]{.kbd .mouse} \\> [New Time Signature]{.kbd .menu}. The Bars:Beats "
 "ruler will reflect the change."
-msgstr ""
+msgstr "显示拍号。可通过 [Right-click]{.kbd .mouse} \\> [New Time Signature]{.kbd .menu} 在时间线上更改拍号。Bars:Beats 标尺会随之更新。"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 #, python-brace-format
 msgid "[Tempo]{.dfn}"
-msgstr ""
+msgstr "[Tempo]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 #, python-brace-format
@@ -119,53 +118,53 @@ msgid ""
 "shows the BPM. It can be changed along the timeline, by [Right-click]{.kbd "
 ".mouse} \\> [New Tempo]{.kbd .menu}. The Bars:Beats ruler will reflect the "
 "change."
-msgstr ""
+msgstr "显示 BPM。可通过 [Right-click]{.kbd .mouse} \\> [New Tempo]{.kbd .menu} 在时间线上更改速度。Bars:Beats 标尺会随之更新。"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 #, python-brace-format
 msgid "[Range Markers]{.dfn}"
-msgstr ""
+msgstr "[Range Markers]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 msgid "allow to create and modify ranges directly on the Ruler."
-msgstr ""
+msgstr "允许直接在标尺上创建和修改范围。"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 #, python-brace-format
 msgid "[Location Markers]{.dfn}"
-msgstr ""
+msgstr "[Location Markers]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 msgid ""
 "is meant to receive any kind of marker, user generated or from Ardour "
 "itself."
-msgstr ""
+msgstr "用于放置各类标记，无论是用户创建还是 Ardour 自动生成的标记。"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 #, python-brace-format
 msgid "[Arrangement]{.dfn}"
-msgstr ""
+msgstr "[Arrangement]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 msgid "allows creating range sections like a verse, a chorus, a bridge etc."
-msgstr ""
+msgstr "用于创建范围段落，例如主歌、副歌、桥段等。"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 #, python-brace-format
 msgid "[Video Timeline]{.dfn}"
-msgstr ""
+msgstr "[Video Timeline]{.dfn}"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:17
 msgid ""
 "shows thumbnails of the [video](@@video-timeline-and-monitoring) in the "
 "timeline"
-msgstr ""
+msgstr "在时间线上显示[视频](@@video-timeline-and-monitoring)缩略图"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:30
 msgid ""
 "Most rulers allow placing markers to serve a specific purpose: mark a point "
 "in time, define a loop range, or something else entirely."
-msgstr ""
+msgstr "大多数标尺都允许放置用于特定用途的标记：标出时间点、定义循环范围或其他用途。"
 
 #: ../../../docs/source/ardours-interface/the-ruler.md:33
 msgid ""
@@ -173,4 +172,4 @@ msgid ""
 "Markers](@@working-with-markers), additional information on Time Signature, "
 "Tempo, Bars:Beats, and Timecode is available in the [Tempo and Time "
 "Signature](@@tempo-and-meter) chapter."
-msgstr ""
+msgstr "关于标记的大多数操作在[使用标记](@@working-with-markers)中介绍；关于拍号、速度、小节:拍和时间码的更多信息，请参阅[速度与拍号](@@tempo-and-meter)章节。"

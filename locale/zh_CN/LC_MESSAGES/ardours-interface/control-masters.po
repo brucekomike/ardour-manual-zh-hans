@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/control-masters.md:1
 msgid "VCA Mixer Strips"
-msgstr ""
+msgstr "VCA 混音器声道条"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:7
 #, python-brace-format
@@ -34,7 +33,7 @@ msgid ""
 " single fader to control the group level while also allowing to easily "
 "adjust the relative levels inside the group. For large projects, this can "
 "make mixing much easier to control."
-msgstr ""
+msgstr "尽管音轨/总线[编组](@@the-track-and-bus-group-list)对增益、独奏、静音等提供了一定程度的成组控制，但传统调音台长期以来都配备编组主控通道（“[VCA]{.abbr title=\"Voltage-Controlled Amplifier\"}”），既能用单个推子控制整组电平，又方便调整组内各通道的相对电平。对于大型项目，这能显著简化混音控制。"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:15
 #, python-brace-format
@@ -42,108 +41,108 @@ msgid ""
 "Ardour implements those [VCAs]{.dfn} in a way that allows to use either or "
 "both of the conventions used on different traditional consoles for combining"
 " multiple masters:"
-msgstr ""
+msgstr "Ardour 实现的 [VCA]{.dfn} 支持不同传统调音台上用于组合多个主控的两种惯例之一或两者并用："
 
 #: ../../../docs/source/ardours-interface/control-masters.md:19
 msgid "Nest VCAs (VCA 2 controls VCA 1 etc.)"
-msgstr ""
+msgstr "嵌套 VCA（VCA 2 控制 VCA 1 等）"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:20
 msgid "Chain VCAs (VCA 1 and VCA 2 both control track or bus *N*)"
-msgstr ""
+msgstr "串联 VCA（VCA 1 和 VCA 2 同时控制音轨或总线 *N*）"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:22
 msgid "Description of the VCAs"
-msgstr ""
+msgstr "VCA 简介"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:24
 msgid "A VCA strip is made of (from top to bottom in the screenshot):"
-msgstr ""
+msgstr "VCA 声道条由以下部分组成（按截图中从上到下的顺序）："
 
 #: ../../../docs/source/ardours-interface/control-masters.md:26
 msgid "Number of the VCA"
-msgstr ""
+msgstr "VCA 编号"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:27
 #, python-brace-format
 msgid ""
 "[X]{.kbd .menu} button: Allows to hide the VCA strip. Left clicking this "
 "button toggles the exclusive visibility of the tracks connected to this VCA"
-msgstr ""
+msgstr "[X]{.kbd .menu} 按钮：用于隐藏 VCA 声道条。左键单击此按钮可切换连接到此 VCA 的音轨的独占可见性"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:30
 msgid "Name button"
-msgstr ""
+msgstr "名称按钮"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:31
 #, python-brace-format
 msgid "[M]{.kbd .menu}: mutes the VCA, [S]{.kbd .menu}: solos the VCA"
-msgstr ""
+msgstr "[M]{.kbd .menu}：静音该 VCA；[S]{.kbd .menu}：独奏该 VCA"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:32
 msgid "Level meter: allows to adjust the level of the VCA"
-msgstr ""
+msgstr "电平表：用于调整 VCA 的电平"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:33
 #, python-brace-format
 msgid "[\\~vca\\~]{.kbd .menu}: a VCA button to optionally connect to another VCA"
-msgstr ""
+msgstr "[\\~vca\\~]{.kbd .menu}：VCA 按钮，可用于选择连接到另一个 VCA"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:36
 msgid "Right-clicking the name button shows a context menus comprised of:"
-msgstr ""
+msgstr "右键单击名称按钮会显示包含以下选项的上下文菜单："
 
 #: ../../../docs/source/ardours-interface/control-masters.md:38
 msgid "Rename"
-msgstr ""
+msgstr "Rename"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:38
 msgid "Renames the VCA"
-msgstr ""
+msgstr "重命名该 VCA"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:38
 msgid "Color..."
-msgstr ""
+msgstr "Color..."
 
 #: ../../../docs/source/ardours-interface/control-masters.md:38
 msgid ""
 "Changes the color of the VCA button in the tracks connected to this one"
-msgstr ""
+msgstr "更改连接到此 VCA 的音轨中对应 VCA 按钮的颜色"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:38
 msgid "Drop All Slaves"
-msgstr ""
+msgstr "Drop All Slaves"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:38
 msgid ""
 "Deletes all connections to this VCA, i.e. no tracks are controlled by this "
 "VCA anymore"
-msgstr ""
+msgstr "删除到此 VCA 的所有连接，使不再有任何音轨受此 VCA 控制"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:38
 msgid "Remove"
-msgstr ""
+msgstr "Remove"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:38
 msgid "Deletes this VCA"
-msgstr ""
+msgstr "删除此 VCA"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:45
 msgid "Connecting to a VCA strip"
-msgstr ""
+msgstr "连接到 VCA 声道条"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:52
 msgid ""
 "Connecting a track/bus/VCA to a VCA is as simple as clicking the VCA button "
 "that appears on any mixer strip under the main fader and choosing the VCA to"
 " connect to."
-msgstr ""
+msgstr "将音轨/总线/VCA 连接到某个 VCA 非常简单：单击任意混音器声道条主推子下方的 VCA 按钮，然后选择要连接的 VCA 即可。"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:56
 msgid ""
 "The VCA button only shows up in mixer strips when at least one VCA exists, "
 "i.e., a VCA must be created *before* connecting tracks to it."
-msgstr ""
+msgstr "仅当会话中至少存在一个 VCA 时，混音器声道条中才会显示 VCA 按钮；也就是说，必须*先*创建 VCA，才能将音轨连接到它。"
 
 #: ../../../docs/source/ardours-interface/control-masters.md:59
 #, python-brace-format
@@ -154,4 +153,4 @@ msgid ""
 "Disconnecting a VCA from a track is done by unchecking this VCA in the list "
 "that pops up, or clicking [Unassign All]{.kbd .menu} to disconnect from all "
 "VCAs at once."
-msgstr ""
+msgstr "单击 VCA 按钮会显示会话中的所有 VCA，可勾选任意一个或多个 VCA 将其链接到该音轨，使该音轨同时受多个 VCA 控制。此时音轨上会显示多个按钮。要断开音轨与某个 VCA 的连接，可在弹出的列表中取消勾选该 VCA，或单击 [Unassign All]{.kbd .menu} 一次性断开所有 VCA。"

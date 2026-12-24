@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/i-o-plugins.md:1
 msgid "I/O Plugins"
-msgstr ""
+msgstr "I/O 插件"
 
 #: ../../../docs/source/i-o-plugins.md:2
 msgid ""
@@ -31,6 +31,7 @@ msgid ""
 "devices. Pre-plugins run before Ardour does any processing, post-plugins run"
 " after Ardour has done all processing."
 msgstr ""
+"I/O 插件用于在常规 Ardour 会话之外处理音频，或连接到 DAW 中通常无法直接访问的信号源（例如 NDI 设备的输出）。前置插件（pre-plugins）在 Ardour 执行任何处理之前运行，后置插件（post-plugins）在 Ardour 完成全部处理之后运行。"
 
 #: ../../../docs/source/i-o-plugins.md:7
 msgid ""
@@ -41,6 +42,7 @@ msgid ""
 "Aux In port on a mixing console or an input port on a multi-effects digital "
 "pedalboard."
 msgstr ""
+"一个常见用例是湿声录音：将若干插件直接应用到物理输入上，然后将处理后的信号路由到 Ardour 中的任意数量音轨或总线。这很像先用一串吉他效果器处理信号，再送入混音器的 Aux In 端口或数字综合效果器的输入端口。"
 
 #: ../../../docs/source/i-o-plugins.md:14
 msgid ""
@@ -53,6 +55,7 @@ msgid ""
 "concerned, they are almost like JACK audio server clients running alongside "
 "Ardour."
 msgstr ""
+"使用 I/O 插件进行前处理的优势在于，它比总线更轻量。很大程度上是因为总线拥有可自动化的参数（如推子和声像位置，以及插件参数）；即使没有实际自动化，计算参数自动化也会增加 CPU 负载。而 I/O 插件不可自动化，因此不会产生此类计算开销。对 Ardour 而言，它们几乎就像与 Ardour 并行运行的 JACK 音频服务器客户端。"
 
 #: ../../../docs/source/i-o-plugins.md:23
 msgid ""
@@ -61,6 +64,7 @@ msgid ""
 "devices, or loading an instance of the NDI Output plugin to send audio from "
 "Ardour over IP to a receiver for broadcasting."
 msgstr ""
+"另一个用例是载入 NDI Input 插件作为前处理插件，以采集并混合来自 NDI 设备的信号源；或者载入 NDI Output 插件，将 Ardour 的音频通过 IP 发送给接收端用于广播。"
 
 #: ../../../docs/source/i-o-plugins.md:28
 #, python-brace-format
@@ -69,20 +73,21 @@ msgid ""
 "plugin](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/io-"
 "plugins-ndi-input.png){.hdimage}"
 msgstr ""
+"![作为前处理 I/O 插件载入的 NDI Input 插件](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/io-plugins-ndi-input.png){.hdimage}"
 
 #: ../../../docs/source/i-o-plugins.md:28
 msgid "NDI Input plugin loaded as a pre-processing I/Oplugin"
-msgstr ""
+msgstr "作为前处理 I/O 插件载入的 NDI Input 插件"
 
 #: ../../../docs/source/i-o-plugins.md:31
 msgid ""
 "It\\'s also possible to use the post-processing section to load plugins for "
 "room correction or signal analysis (VU meters, spectrum analyzers etc.)."
-msgstr ""
+msgstr "也可以使用后处理部分来载入房间声学校正或信号分析插件（VU 电平表、频谱分析仪等）。"
 
 #: ../../../docs/source/i-o-plugins.md:35
 msgid "Adding I/O plugins"
-msgstr ""
+msgstr "添加 I/O 插件"
 
 #: ../../../docs/source/i-o-plugins.md:37
 #, python-brace-format
@@ -90,6 +95,7 @@ msgid ""
 "New I/O plugins can be added in the [I/O Plugins]{.kbd .title} dialog "
 "([Window \\> I/O Plugins]{.kbd .menu})."
 msgstr ""
+"可以在 [I/O Plugins]{.kbd .title} 对话框（[Window \\> I/O Plugins]{.kbd .menu}）中添加新的 I/O 插件。"
 
 #: ../../../docs/source/i-o-plugins.md:40
 #, python-brace-format
@@ -98,16 +104,17 @@ msgid ""
 "dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/io-"
 "plugins-empty-slots.png){.hdimage}"
 msgstr ""
+"![I/O Plugins 对话框中的空槽位](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/io-plugins-empty-slots.png){.hdimage}"
 
 #: ../../../docs/source/i-o-plugins.md:40
 msgid "Empty slots in the I/O Pluginsdialog"
-msgstr ""
+msgstr "I/O Plugins 对话框中的空槽位"
 
 #: ../../../docs/source/i-o-plugins.md:43
 msgid ""
 "Right-clicking opens the same menu for plugin selection available for mixer "
 "channel strips:"
-msgstr ""
+msgstr "右键单击会打开与混音器声道条相同的插件选择菜单："
 
 #: ../../../docs/source/i-o-plugins.md:46
 #, python-brace-format
@@ -116,21 +123,22 @@ msgid ""
 "dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/io-"
 "plugins-right-click-menu.png){.hdimage}"
 msgstr ""
+"![I/O Plugins 对话框中的右键菜单](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/io-plugins-right-click-menu.png){.hdimage}"
 
 #: ../../../docs/source/i-o-plugins.md:46
 msgid "Right-click menu in the I/O Pluginsdialog"
-msgstr ""
+msgstr "I/O Plugins 对话框中的右键菜单"
 
 #: ../../../docs/source/i-o-plugins.md:49
 #, python-brace-format
 msgid "Double-clicking opens the [Plugin Selector]{.kbd .title} dialog."
-msgstr ""
+msgstr "双击会打开 [Plugin Selector]{.kbd .title} 对话框。"
 
 #: ../../../docs/source/i-o-plugins.md:51
 msgid ""
 "Once a plugin has been selected and added, it shows in either Pre- or Post-"
 "process section depending on your choice."
-msgstr ""
+msgstr "选择并添加插件后，它会根据你的选择显示在 Pre-process 或 Post-process 部分中。"
 
 #: ../../../docs/source/i-o-plugins.md:54
 #, python-brace-format
@@ -140,14 +148,15 @@ msgid ""
 "plugins-one-plugin-added.png){.hdimage alt=\"ACE Compressor added to the "
 "pre- section\"}"
 msgstr ""
+"![添加到 Pre-process 部分的 ACE Compressor](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/io-plugins-one-plugin-added.png){.hdimage alt=\"ACE Compressor added to the pre- section\"}"
 
 #: ../../../docs/source/i-o-plugins.md:54
 msgid "ACE Compressor added to the Pre-processsection"
-msgstr ""
+msgstr "添加到 Pre-process 部分的 ACE Compressor"
 
 #: ../../../docs/source/i-o-plugins.md:58
 msgid "Routing I/O plugins"
-msgstr ""
+msgstr "路由 I/O 插件"
 
 #: ../../../docs/source/i-o-plugins.md:60
 msgid ""
@@ -155,7 +164,7 @@ msgid ""
 "is also available in mixer channel strips. The button above the plugin name "
 "opens a drop-down menu for quickly choosing an input port. The button below "
 "opens the drop-down menu for choosing the output port."
-msgstr ""
+msgstr "I/O 插件设置输入和输出的界面与混音器声道条相同。插件名称上方的按钮打开用于快速选择输入端口的下拉菜单，下方的按钮打开用于选择输出端口的下拉菜单。"
 
 #: ../../../docs/source/i-o-plugins.md:65
 #, python-brace-format
@@ -164,10 +173,11 @@ msgid ""
 "plugin](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/io-"
 "plugins-choose-output.png){.hdimage}"
 msgstr ""
+"![为 I/O 插件选择输出](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/io-plugins-choose-output.png){.hdimage}"
 
 #: ../../../docs/source/i-o-plugins.md:65
 msgid "Choosing output for an I/Oplugin"
-msgstr ""
+msgstr "为 I/O 插件选择输出"
 
 #: ../../../docs/source/i-o-plugins.md:68
 #, python-brace-format
@@ -176,6 +186,7 @@ msgid ""
 "easily created in the [Recorder]{.kbd .title} window by clicking the "
 "[+]{.kbd .key} button and then setting a new for that track."
 msgstr ""
+"此外，也可以在 [Recorder]{.kbd .title} 窗口中轻松创建自动连接到某个 I/O 插件的新音轨：单击 [+]{.kbd .key} 按钮并设置该音轨。"
 
 #: ../../../docs/source/i-o-plugins.md:72
 #, python-brace-format
@@ -184,10 +195,11 @@ msgid ""
 "plugin](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/io-"
 "plugins-new-track-from-io-plugin.png){.hdimage}"
 msgstr ""
+"![连接到 I/O 插件的新音轨](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/io-plugins-new-track-from-io-plugin.png){.hdimage}"
 
 #: ../../../docs/source/i-o-plugins.md:72
 msgid "New track connected to an I/Oplugin"
-msgstr ""
+msgstr "连接到 I/O 插件的新音轨"
 
 #: ../../../docs/source/i-o-plugins.md:75
 #, python-brace-format
@@ -196,6 +208,7 @@ msgid ""
 "process plugins are listed on dedicated tabs ([I/O Pre]{.kbd .tab} and [I/O "
 "Post]{.kbd .tab}), separately from all other ports."
 msgstr ""
+"在 [Audio Connections]{.kbd .window} 对话框中，前置和后置处理插件的端口会分别列在专用选项卡（[I/O Pre]{.kbd .tab} 和 [I/O Post]{.kbd .tab}）中，与其他所有端口分开。"
 
 #: ../../../docs/source/i-o-plugins.md:79
 #, python-brace-format
@@ -204,7 +217,8 @@ msgid ""
 "dialog](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/io-"
 "plugins-in-audio-connections.png){.hdimage}"
 msgstr ""
+"![Audio Connections 对话框中的 I/O 插件](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/io-plugins-in-audio-connections.png){.hdimage}"
 
 #: ../../../docs/source/i-o-plugins.md:79
 msgid "I/O Plugins in the Audio Connectionsdialog"
-msgstr ""
+msgstr "Audio Connections 对话框中的 I/O 插件"

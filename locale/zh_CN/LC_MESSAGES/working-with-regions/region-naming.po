@@ -22,24 +22,24 @@ msgstr ""
 
 #: ../../../docs/source/working-with-regions/region-naming.md:1
 msgid "Region Naming"
-msgstr ""
+msgstr "区域命名"
 
 #: ../../../docs/source/working-with-regions/region-naming.md:2
 #, python-brace-format
 msgid "[Region names]{.dfn} are initially derived from either:"
-msgstr ""
+msgstr "[区域名称]{.dfn}最初源自以下两者之一："
 
 #: ../../../docs/source/working-with-regions/region-naming.md:4
 msgid "the name of the track for which they were recorded, or"
-msgstr ""
+msgstr "录制该区域所在音轨的名称，或"
 
 #: ../../../docs/source/working-with-regions/region-naming.md:5
 msgid "the name of the embedded/imported file they represent."
-msgstr ""
+msgstr "其所代表的嵌入/导入文件的名称。"
 
 #: ../../../docs/source/working-with-regions/region-naming.md:7
 msgid "Whole File Region Names"
-msgstr ""
+msgstr "整文件区域名称"
 
 #: ../../../docs/source/working-with-regions/region-naming.md:9
 #, python-brace-format
@@ -50,6 +50,7 @@ msgid ""
 "file]{.dfn}. This region will have the name of the track/playlist/original "
 "file, followed by a \\\"-\\\", then a number plus a dot and then a number."
 msgstr ""
+"整文件区域并非音频文件本身，而是代表某个音频文件完整范围的区域。每次进行新录音或向会话导入新文件时，都会创建一个代表[整个音频文件]{.dfn}的新区域。该区域的名称由音轨/播放列表/原文件名称，加上“-”、数字、点号和另一个数字组成。"
 
 #: ../../../docs/source/working-with-regions/region-naming.md:16
 #, python-brace-format
@@ -60,6 +61,7 @@ msgid ""
 "playlist will be called `Didgeridoo-1`{.sample}. The next one will be "
 "`Didgeridoo-2`{.sample} and so on."
 msgstr ""
+"对于[录制的区域]{.dfn}，每次新录音时数字都会递增。例如，如果有一条名为 `Didgeridoo`{.sample} 的音轨，该播放列表中第一个录制的整文件区域将命名为 `Didgeridoo-1`{.sample}，下一个为 `Didgeridoo-2`{.sample}，以此类推。"
 
 #: ../../../docs/source/working-with-regions/region-naming.md:22
 #, python-brace-format
@@ -67,7 +69,7 @@ msgid ""
 "For [imported regions]{.dfn}, the region name will be based on the original "
 "file name, but with any final suffix (e.g. \\\".wav\\\" or \\\".aiff\\\") "
 "removed."
-msgstr ""
+msgstr "对于[导入的区域]{.dfn}，区域名称基于原文件名，但会去掉末尾的扩展名（如“.wav”或“.aiff”）。"
 
 #: ../../../docs/source/working-with-regions/region-naming.md:26
 msgid ""
@@ -76,10 +78,11 @@ msgid ""
 "[Editor\\'s region list](@@the-region-list) where they act as an organizing "
 "mechanism for regions that are derived from them."
 msgstr ""
+"通常，整文件区域不会被直接插入音轨或播放列表，插入的是从它们衍生出的区域。整文件版本存放在[编辑器的区域列表](@@the-region-list)中，作为管理衍生区域的组织机制。"
 
 #: ../../../docs/source/working-with-regions/region-naming.md:31
 msgid "Normal Region Names"
-msgstr ""
+msgstr "普通区域名称"
 
 #: ../../../docs/source/working-with-regions/region-naming.md:33
 #, python-brace-format
@@ -92,10 +95,11 @@ msgid ""
 "then the region in the track will appear with the name "
 "`Bach:Invention3.1`{.sample}."
 msgstr ""
+"当区域被插入音轨和播放列表时，其初始名称末尾会带有一个[版本号]{.dfn}，例如 `.1`{.sample}。对于录制的区域，若整文件区域为 `Hang drum-1`{.sample}，则音轨中的区域显示为 `Hang drum-1.1`{.sample}；对于导入的区域，若整文件区域为 `Bach:Invention3`{.sample}，则音轨中的区域显示为 `Bach:Invention3.1`{.sample}。"
 
 #: ../../../docs/source/working-with-regions/region-naming.md:41
 msgid "Copied Region Names"
-msgstr ""
+msgstr "复制的区域名称"
 
 #: ../../../docs/source/working-with-regions/region-naming.md:43
 #, python-brace-format
@@ -110,10 +114,11 @@ msgid ""
 " shorter regions named `Hang drum-1.6`{.sample} and `Hang "
 "drum-1.7`{.sample}."
 msgstr ""
+"复制或分割区域会创建基于同一原文件的新区域。因此它们共享相同的基础名称（如上例中的 `Hang drum-1`{.sample}），但版本号会每次递增。使用 [left]{.kbd .mod1 .mouse} 拖动复制 `Hang drum-1.4`{.sample} 会创建名为 `Hang drum-1.5`{.sample} 的新区域；按 [S]{.kbd} 键分割 `Hang drum-1.5`{.sample} 会移除 `Hang drum-1.5`{.sample} 并生成两个较短的区域 `Hang drum-1.6`{.sample} 和 `Hang drum-1.7`{.sample}。"
 
 #: ../../../docs/source/working-with-regions/region-naming.md:53
 msgid "Renaming Regions"
-msgstr ""
+msgstr "重命名区域"
 
 #: ../../../docs/source/working-with-regions/region-naming.md:55
 #, python-brace-format
@@ -124,3 +129,4 @@ msgid ""
 "it probably should not). Ardour will add a version number in the future if "
 "needed (e.g. if the region is copied or sliced)."
 msgstr ""
+"随时都可以通过区域上下文菜单重命名区域：[ [right]{.kbd .mouse} click \\> *name_of_the_region* \\> Rename\\... ]{.kbd .menu}。新名称无需包含版本号（实际上最好不要包含）。后续如有需要（例如复制或切片该区域时），Ardour 会自动添加版本号。"

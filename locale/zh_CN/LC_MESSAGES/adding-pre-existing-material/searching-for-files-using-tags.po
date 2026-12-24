@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:1
 msgid "Searching for Files Using Tags"
-msgstr ""
+msgstr "使用标签搜索文件"
 
 #: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:2
 #, python-brace-format
@@ -33,6 +33,7 @@ msgid ""
 "searchable [database]{.dfn} so that they can quickly be searched for to "
 "retrieve sounds based on the tags that have been assigned to them."
 msgstr ""
+"[标签]{.dfn}是与数据文件关联的一小段信息或元数据。具体来说，标签是与特定声音文件相关的文本、关键词或术语。Ardour 可以将这些标签存入可搜索的[数据库]{.dfn}中，以便日后快速按标签检索声音。"
 
 #: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:9
 #, python-brace-format
@@ -43,10 +44,11 @@ msgid ""
 "the file paths that they are associated with, are stored in a file called "
 "`sfdb`{.sample} in the Ardour user folder."
 msgstr ""
+"例如，如果为某个声音分配了 [120bpm]{.kbd .input} 标签，日后搜索该标签时，该文件就会出现在搜索列表中。标签独立于文件名及文件的其他属性。标签及其关联的文件路径保存在 Ardour 用户文件夹中的 `sfdb`{.sample} 文件里。"
 
 #: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:15
 msgid "Creating and adding tags"
-msgstr ""
+msgstr "创建和添加标签"
 
 #: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:17
 #, python-brace-format
@@ -55,12 +57,13 @@ msgid ""
 " .menu} dialog, selecting the file in the browser, and typing new tags into "
 "the tag area in the soundfile information box on the right."
 msgstr ""
+"要为某个文件添加标签，请打开 [Session \\> Import]{.kbd .menu} 对话框，在浏览器中选中该文件，然后在右侧声音文件信息框的标签区域中输入新标签。"
 
 #: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:22
 msgid ""
 "Tags are stored when the input box loses focus, there is no need to "
 "explicitly save them."
-msgstr ""
+msgstr "输入框失去焦点时标签会自动保存，无需手动保存。"
 
 #: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:25
 #, python-brace-format
@@ -70,10 +73,11 @@ msgid ""
 "can be separated from the previous ones by a comma ([,]{.kbd .input}), with "
 "or without spaces."
 msgstr ""
+"要为文件添加多个标签，可以按 [Enter]{.kbd} 键换行输入新标签，也可以用逗号（[,]{.kbd .input}）分隔标签（逗号前后可加空格也可不加）。"
 
 #: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:30
 msgid "Searching for files by tag"
-msgstr ""
+msgstr "按标签搜索文件"
 
 #: ../../../docs/source/adding-pre-existing-material/searching-for-files-using-tags.md:32
 #, python-brace-format
@@ -83,3 +87,4 @@ msgid ""
 "appear in the results window. Selected files can be auditioned and marked "
 "with additional tags if required."
 msgstr ""
+"按特定标签搜索是在同一对话框的 [Search Tags]{.kbd .menu} 选项卡中完成的。带有相关标签的文件会出现在结果窗口中。可以试听选中的文件，也可以根据需要为其添加更多标签。"

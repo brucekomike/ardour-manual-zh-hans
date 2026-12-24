@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:1
 msgid "Using the Novation Launch Control XL"
-msgstr ""
+msgstr "使用 Novation Launch Control XL"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:2
 msgid ""
@@ -30,6 +30,8 @@ msgid ""
 "encoders, and various keys like track selection, muting, soloing, and arming"
 " a track for recording."
 msgstr ""
+"Novation Launch Control XL 是一款紧凑型控制面，配备 8 个推子、24 个编码器，以及音轨选择、静音、独奏和预备录音等各种按键"
+"。"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:6
 #, python-brace-format
@@ -38,20 +40,23 @@ msgid ""
 "XL](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/novation-"
 "launch-control-xl.svg){.invert-in-dark style=\"width:75%;\"}"
 msgstr ""
+"![Novation Launch Control XL](https://raw.githubusercontent.com/Ardour/manua"
+"l/refs/heads/master/source/images/novation-launch-control-xl.svg){.invert-in"
+"-dark style=\"width:75%;\"}"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:6
 msgid "Novation Launch ControlXL"
-msgstr ""
+msgstr "Novation Launch ControlXL"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:10
 msgid ""
 "Please refer to the Launch Control XL user manual for specifics on operating"
 " your controller."
-msgstr ""
+msgstr "有关操作控制器的具体说明，请参阅 Launch Control XL 用户手册。"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:13
 msgid "Connecting the Launch Control XL"
-msgstr ""
+msgstr "连接 Launch Control XL"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:15
 msgid ""
@@ -60,6 +65,8 @@ msgid ""
 " system and will appear in any of the lists of possible MIDI ports in "
 "Ardour."
 msgstr ""
+"将 Launch Control XL 的 USB 线缆插入计算机上的 USB2 或 USB3 端口。操作系统会自动识别该设备，它也会出现在 Ardou"
+"r 的可用 MIDI 端口列表中。"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:20
 #, python-brace-format
@@ -69,6 +76,9 @@ msgid ""
 "[Enable]{.kbd .option} checkbox opposite to \\\"Novation Launch Control "
 "XL\\\" to activate Ardour\\'s Launch Control XL support."
 msgstr ""
+"要将 Launch Control XL 连接到 Ardour，请打开 [Preferences]{.kbd .window} 对话框，然后点击 [Co"
+"ntrol Surfaces]{.kbd}。勾选\\\"Novation Launch Control XL\\\"对应的 [Enable]{.kbd .opt"
+"ion} 复选框以启用 Ardour 的 Launch Control XL 支持。"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:25
 #, python-brace-format
@@ -77,6 +87,7 @@ msgid ""
 "the newly opened window select the device in the drop-down lists for "
 "incoming and outgoing MIDI events."
 msgstr ""
+"启用设备后，点击 [Show Protocol Settings]{.kbd}，在新打开的窗口中分别为输入和输出 MIDI 事件的下拉列表选择该设备。"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:29
 msgid ""
@@ -85,10 +96,12 @@ msgid ""
 " your session has been saved, the connections will be made automatically in "
 "this and other future sessions."
 msgstr ""
+"选择输入和输出端口后，Launch Control XL 即可使用。此操作只需执行一次：连接好这些端口并保存会话后，在当前及以后的会话中都会自动建立连接"
+"。"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:34
 msgid "Behavior and Configuration"
-msgstr ""
+msgstr "行为与配置"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:36
 msgid ""
@@ -99,58 +112,60 @@ msgid ""
 "the user interface exposes only one setting: making the 8th fader control "
 "the master bus."
 msgstr ""
+"Launch Control XL 原本是为 Ableton Live 设计的，因此具有用于控制混音器的 Mix 模式和用于控制各种设备的 Device"
+" 模式。所以在 Ardour 中，开箱即用仅提供部分功能。绝大多数受支持的功能不可配置，用户界面仅暴露一项设置：让第 8 个推子控制主总线。"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:43
 msgid "Features supported out of the box are:"
-msgstr ""
+msgstr "开箱即用的功能包括："
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:45
 msgid "Faders"
-msgstr ""
+msgstr "推子"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:45
 msgid "Control faders of 8 tracks at the same time"
-msgstr ""
+msgstr "同时控制 8 条音轨的推子"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:45
 msgid "Track selection"
-msgstr ""
+msgstr "音轨选择"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:45
 msgid ""
 "In the Mix mode, these buttons shifts the track focus by one track allowing "
 "to control e.g. track 2..9 or 3..10 rather than the default 1..8."
-msgstr ""
+msgstr "在 Mix 模式下，这些按钮每次将音轨焦点移动一条音轨，例如从默认的 1..8 切换到 2..9 或 3..10。"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:45
 #, python-brace-format
 msgid "[Mute]{.kbd .button} button"
-msgstr ""
+msgstr "[Mute]{.kbd .button} 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:45
 msgid ""
 "Switches the Track Control row of buttons to toggle the *mute* status of "
 "tracks"
-msgstr ""
+msgstr "将 Track Control 行按钮切换为控制音轨的*静音*状态"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:49
 #, python-brace-format
 msgid "[Solo]{.kbd .button} button"
-msgstr ""
+msgstr "[Solo]{.kbd .button} 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:49
 msgid ""
 "Switches the Track Control row of buttons to toggle the *solo* status of "
 "tracks"
-msgstr ""
+msgstr "将 Track Control 行按钮切换为控制音轨的*独奏*状态"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:50
 #, python-brace-format
 msgid "[Arm]{.kbd .button} button"
-msgstr ""
+msgstr "[Arm]{.kbd .button} 按钮"
 
 #: ../../../docs/source/using-control-surfaces/Launch_Control_XL.md:50
 msgid ""
 "Switches the Track Control row of buttons to toggle the *record-arm* status "
 "of tracks"
-msgstr ""
+msgstr "将 Track Control 行按钮切换为控制音轨的*预备录音*状态"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:1
 msgid "Backup and Sharing of Sessions"
-msgstr ""
+msgstr "备份与共享会话"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:2
 #, python-brace-format
@@ -34,13 +34,14 @@ msgid ""
 "location, which can be altered via [Edit \\> Preferences \\> General \\> "
 "Session]{.kbd .menu}."
 msgstr ""
+"Ardour 会话存储在计算机文件系统上的单个文件夹中。这使得[备份]{.dfn}非常简单：任何能够备份文件夹的工具都可以用来备份会话。会话的位置在创建时指定——默认位于默认会话目录中，可通过 [Edit \\> Preferences \\> General \\> Session]{.kbd .menu} 修改。"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:9
 msgid ""
 "The single folder approach also makes sharing a project easy. Simply copy "
 "the session folder (onto a storage device, or across a network) and another "
 "Ardour user (on any platform) will be able to use it."
-msgstr ""
+msgstr "单文件夹结构也让共享工程变得很容易。只需将该会话文件夹复制到存储设备或通过网络传输，其他任何平台上的 Ardour 用户都可以直接使用。"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:13
 #, python-brace-format
@@ -53,10 +54,11 @@ msgid ""
 "session folder, the [[Session \\> Clean-up \\> Bring all media into session "
 "folder]{.kbd .menu} menu](@@cleaning-up-sessions) can be used."
 msgstr ""
+"这两种情况都有一个需要注意的地方：如果用户在导入时未勾选 [Session \\> Import \\> Copy to Session]{.kbd .optoff}，会话可能会引用位于会话文件夹外部的媒体文件。备份包含外部链接文件的会话并不会将那些外部文件一并复制。要将这些外部文件汇总到会话文件夹内，可以使用 [[Session \\> Clean-up \\> Bring all media into session folder]{.kbd .menu} 菜单](@@cleaning-up-sessions)。"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:22
 msgid "Using the dedicated Zip/Archive Current Session tool"
-msgstr ""
+msgstr "使用专用的 Zip/Archive Current Session 工具"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:24
 msgid ""
@@ -64,10 +66,11 @@ msgid ""
 "window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/archive-"
 "session.png)"
 msgstr ""
+"![Zip/Archive Current Session 窗口](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/archive-session.png)"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:24
 msgid "The Zip/Archive Current Session window"
-msgstr ""
+msgstr "Zip/Archive Current Session 窗口"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:26
 #, python-brace-format
@@ -75,6 +78,7 @@ msgid ""
 "The [Zip/Archive Current Session]{.kbd .menu} tool is located in the [ File "
 "\\> Archive...]{.kbd .menu} menu."
 msgstr ""
+"[Zip/Archive Current Session]{.kbd .menu} 工具位于 [ File \\> Archive...]{.kbd .menu} 菜单中。"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:29
 #, python-brace-format
@@ -85,92 +89,93 @@ msgid ""
 "audio, MIDI, plugin-settings,\\... and the currently active session. Ardour "
 "can also extract those bundles ([Session \\> Open...]{.kbd .menu})."
 msgstr ""
+"它可以将当前会话中所有有用的内容打包成单个文件，便于共享或备份，并方便地压缩为会话归档（具体为 tar.xz 格式的压缩包），其中包含所有音频、MIDI、插件设置等以及当前活动的会话。Ardour 也可以解压打开这些归档包（[Session \\> Open...]{.kbd .menu}）。"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:36
 msgid "As opposed to zipping the entire session-folder manually,"
-msgstr ""
+msgstr "与手动压缩整个会话文件夹相比："
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:38
 msgid ""
 "the session-archive only contains the current session-snapshot and only "
 "files which are used"
-msgstr ""
+msgstr "会话归档仅包含当前会话快照以及实际用到的文件"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:40
 msgid "externally referenced files are included in the archive."
-msgstr ""
+msgstr "外部引用的文件也会被一并打包进归档。"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:42
 msgid "The window shows the following options:"
-msgstr ""
+msgstr "该窗口提供以下选项："
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
 #, python-brace-format
 msgid "[Archive Name]{.dfn}"
-msgstr ""
+msgstr "[Archive Name]{.dfn}（归档名称）"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
 msgid ""
 "The name of the archive file, defaulting to the name of the session followed"
 " by the date and time"
-msgstr ""
+msgstr "归档文件的名称，默认为会话名称加上日期和时间"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
 msgid "a dropdown extension selector"
-msgstr ""
+msgstr "扩展名下拉选择器"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
 msgid ""
 "allowing to choose between different kind or compressed archive file types"
-msgstr ""
+msgstr "用于选择不同类型的压缩归档文件格式"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
 #, python-brace-format
 msgid "[Target directory/folder]{.dfn}"
-msgstr ""
+msgstr "[Target directory/folder]{.dfn}（目标目录/文件夹）"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
 msgid "defining where in the filesystem the archive file will be generated"
-msgstr ""
+msgstr "定义归档文件在文件系统中的生成位置"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
 #, python-brace-format
 msgid "[Audio Compression]{.dfn}"
-msgstr ""
+msgstr "[Audio Compression]{.dfn}（音频压缩）"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
 msgid ""
 "a dropdown menu allowing to compress the audio files themselves by using an "
 "audio-tailored compression format, more on that below"
-msgstr ""
+msgstr "下拉菜单，允许使用专为音频设计的压缩格式对音频文件本身进行压缩，详见下文"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
 #, python-brace-format
 msgid "[Exclude unused audio sources]{.dfn}"
-msgstr ""
+msgstr "[Exclude unused audio sources]{.dfn}（排除未使用的音频源）"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:44
 msgid ""
 "a checkbox to drop every audio that is in the session, but not actually used"
 " in the editor"
-msgstr ""
+msgstr "复选框，用于剔除会话中存在但编辑器中实际未使用的所有音频文件"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:52
 #, python-brace-format
 msgid "The [Audio Compression]{.kbd .menu} selection accepts any of:"
-msgstr ""
+msgstr "[Audio Compression]{.kbd .menu} 可选择以下任一项："
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:54
 msgid "None"
-msgstr ""
+msgstr "None（无）"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:55
 msgid "FLAC 16bit"
-msgstr ""
+msgstr "FLAC 16bit"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:56
 msgid "FLAC 24bit"
-msgstr ""
+msgstr "FLAC 24bit"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:58
 #, python-brace-format
@@ -185,6 +190,7 @@ msgid ""
 "floating-point data at the cost of a bigger file size. Notice also that "
 "converting to FLAC automatically normalizes the audio."
 msgstr ""
+"将音频源编码为 [FLAC]{.abbr title=\"Free Lossless Audio Codec\"} 可以大幅减小会话体积。不过需要注意，FLAC 是定点格式；如果会话中的音频是浮点格式，转换时会因采样值取整而损失极少量信息，尽管通常人耳无法察觉。选择“*None*”则不会将音频压缩为 FLAC，从而完整保留浮点数据，但代价是文件体积更大。另请注意，转换为 FLAC 会自动对音频进行归一化。"
 
 #: ../../../docs/source/working-with-sessions/backup-and-sharing-of-sessions.md:69
 #, python-brace-format
@@ -194,3 +200,4 @@ msgid ""
 "any unused take or reference material out of the backup, reducing the "
 "archive\\'s global file size."
 msgstr ""
+"启用 [Exclude unused audio sources]{.kbd .option} 选项可仅保留会话中实际用到的文件，有助于在备份时剔除未使用的录音条或参考素材，从而减小归档文件的整体体积。"

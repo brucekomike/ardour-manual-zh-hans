@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:1
 msgid "Track and Bus Groups"
-msgstr ""
+msgstr "音轨与总线编组"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:2
 #, python-brace-format
@@ -33,12 +33,13 @@ msgid ""
 "microphone recordings of a single source (an acoustic guitar, perhaps, or a "
 "drum kit)."
 msgstr ""
+"可以将音轨和总线放入[编组]{.dfn}中。编组成员可以共享各种设置，这非常适合管理联系紧密的音轨——例如用多支麦克风录制同一音源（如木吉他或鼓组）的多条音轨。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:13
 msgid ""
 "Tracks and busses can be grouped in various ways. In the editor window, a "
 "track\\'s controls might look like the adjacent image."
-msgstr ""
+msgstr "音轨和总线有多种编组方式。在编辑器窗口中，音轨控件可能如邻图所示。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:16
 #, python-brace-format
@@ -46,16 +47,16 @@ msgid ""
 "The green tab to the left of the track header indicates that this track is "
 "in a group called `Fred`{.sample}. These tabs can be dragged to add adjacent"
 " tracks to a group."
-msgstr ""
+msgstr "音轨头左侧的绿色标签表示该音轨属于名为 `Fred`{.sample} 的编组。拖动这些标签可以将相邻音轨加入编组。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:20
 msgid "Create New Groups"
-msgstr ""
+msgstr "创建新编组"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:22
 #, python-brace-format
 msgid "There are several ways to [create groups]{.dfn} for tracks and busses:"
-msgstr ""
+msgstr "有以下几种方式可以为音轨和总线[创建编组]{.dfn}："
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:24
 #, python-brace-format
@@ -65,6 +66,7 @@ msgid ""
 "members, or one that starts with the currently selected tracks, or record-"
 "enabled tracks, or soloed tracks."
 msgstr ""
+"在编组选项卡上执行 [Right]{.kbd .mouse} 单击并使用其中的 [Create...]{.kbd .menu} 选项。可以创建空编组，也可以直接以当前选中的音轨、已预备录音的音轨或已独奏的音轨作为初始成员创建编组。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:28
 #, python-brace-format
@@ -74,6 +76,7 @@ msgid ""
 " groups will add the track or bus to that group. The menu also allows "
 "creating a new group."
 msgstr ""
+"或者点击音轨头上的 [g]{.kbd .menu} 按钮打开编组菜单。菜单中列出了所有可用编组，选择其中一个即可将该音轨或总线加入该编组；该菜单也允许创建新编组。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:32
 #, python-brace-format
@@ -82,10 +85,11 @@ msgid ""
 " a [plus (+)]{.kbd .menu} button at the bottom of the list that can be "
 "clicked on to create a new group."
 msgstr ""
+"最后，[音轨与总线编组列表](@@the-track-and-bus-group-list)底部有一个 [plus (+)]{.kbd .menu} 按钮，点击即可创建新编组。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:37
 msgid "Remove Groups"
-msgstr ""
+msgstr "移除编组"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:39
 #, python-brace-format
@@ -94,6 +98,7 @@ msgid ""
 ".menu} from the menu removes it. Removing a group does *not* remove the "
 "members of a group."
 msgstr ""
+"在[编组选项卡]{.dfn}上右键单击（上下文单击）并选择 [Remove Group]{.kbd .menu} 即可移除编组。移除编组*不会*移除编组中的成员。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:43
 #, python-brace-format
@@ -102,10 +107,11 @@ msgid ""
 "list](@@the-track-and-bus-group-list) and then pressing the [minus (−)]{.kbd"
 " .menu} button at the bottom of the list."
 msgstr ""
+"也可以在[音轨与总线编组列表](@@the-track-and-bus-group-list)中选中编组，然后点击列表底部的 [minus (−)]{.kbd .menu} 按钮将其移除。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:47
 msgid "Add/Remove Tracks and Busses From a Group"
-msgstr ""
+msgstr "从编组中添加/移除音轨和总线"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:49
 #, python-brace-format
@@ -114,16 +120,17 @@ msgid ""
 "available groups. Selecting one of these groups adds the track or bus to "
 "that group. Selecting [No Group]{.kbd .menu} removes it."
 msgstr ""
+"点击 [g]{.kbd .menu} 按钮会显示可用编组列表。选择其中某个编组即可将音轨或总线加入该编组；选择 [No Group]{.kbd .menu} 则可将其移出。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:53
 msgid ""
 "Alternatively, a group tab can be dragged to add or remove tracks from the "
 "group."
-msgstr ""
+msgstr "此外，也可以拖动编组选项卡来向编组添加或移除音轨。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:56
 msgid "Activate/Deactivate Groups via the Group Tab"
-msgstr ""
+msgstr "通过编组选项卡启用/停用编组"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:58
 msgid ""
@@ -132,10 +139,11 @@ msgid ""
 "will share its configured properties across its members. Tabs for disabled "
 "groups are coloured grey."
 msgstr ""
+"单击编组选项卡可在活动与非活动状态之间切换该编组。非活动编组在编辑其成员时不会产生联动效果；活动编组则会在成员之间共享其已配置的属性。被停用的编组选项卡显示为灰色。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:63
 msgid "Modify Group Properties"
-msgstr ""
+msgstr "修改编组属性"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:71
 #, python-brace-format
@@ -144,10 +152,11 @@ msgid ""
 "its tab and choosing [Edit Group...]{.kbd .menu}. This opens the track/bus "
 "group dialog, which is also used when creating new groups."
 msgstr ""
+"要编辑编组属性，请在其选项卡上执行 [right]{.kbd .mouse} 单击并选择 [Edit Group...]{.kbd .menu}。这会打开音轨/总线编组对话框（创建新编组时使用的也是同一个对话框）。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:75
 msgid "Group Color"
-msgstr ""
+msgstr "编组颜色"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:77
 #, python-brace-format
@@ -157,10 +166,11 @@ msgid ""
 "color does *not* affect the color of the group members unless the shared "
 "[Color]{.kbd .menu} property is enabled."
 msgstr ""
+"点击颜色选择按钮可更改编组颜色，这会影响编辑器和混音器窗口中该编组选项卡的颜色。除非启用了共享的 [Color]{.kbd .menu} 属性，否则不会影响编组成员本身的颜色。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:82
 msgid "Shared Properties"
-msgstr ""
+msgstr "共享属性"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:84
 #, python-brace-format
@@ -173,6 +183,7 @@ msgid ""
 "will result in the second track having a gain of −4 dB (the *difference* of "
 "the gains remains the same)."
 msgstr ""
+"[Gain]{.kbd .option} 表示各音轨推子会同步保持完全相同的值；[Relative]{.kbd .option} 表示增益更改会相对于各成员当前值进行等量偏移。例如，如果编组中有两条启用了相对增益共享的音轨，推子分别位于 −3 dB 和 −1 dB，将第一条音轨改为 −6 dB 后，第二条音轨会变为 −4 dB（两者增益*差值*保持不变）。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:92
 #, python-brace-format
@@ -185,6 +196,7 @@ msgid ""
 "simply mean that all member tracks or busses will share the same settings in"
 " these respects."
 msgstr ""
+"[[Muting]{.kbd .option}](@@bus-controls)、[[Soloing]{.kbd .option}](@@bus-controls)、[[record enable]{.kbd .option}](@@audio-track-controls#audiotrack-record)、[[active state]{.kbd .option}](@@the-tracks-and-busses-list)、[[color]{.kbd .option}](@@track-color) 和 [[monitoring]{.kbd .option}](@@monitoring) 的含义都非常直观，分别表示所有成员音轨或总线在这些方面共享相同设置。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:100
 #, python-brace-format
@@ -195,10 +207,11 @@ msgid ""
 "editing operations are applied to all currently selected regions, this is "
 "the way to make edits apply across all tracks in the group."
 msgstr ""
+"[Selection]{.kbd .option} 表示如果在某条成员音轨上选中或取消选中了某个区域，其他成员音轨上的[对应区域](@@corresponding-regions-selection)也会同步被选中或取消选中。由于区域编辑操作会作用于所有当前选中的区域，这是实现跨整个编组同步编辑的方式。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:107
 msgid "Overriding grouped status"
-msgstr ""
+msgstr "临时覆盖编组状态"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:109
 #, python-brace-format
@@ -208,6 +221,7 @@ msgid ""
 "Enable, In & Out monitoring controls, or fader, will invert the sense of "
 "sharing of that control."
 msgstr ""
+"可以临时覆盖编组中任意属性的共享状态。在单击已编组通道的 Mute、Record Enable、In & Out 监听控件或推子时按住 []{.kbd .mod3} 键，会反转该控件的共享语义。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:114
 #, python-brace-format
@@ -220,114 +234,115 @@ msgid ""
 "Record Enable button will enable or disable the record enable status of all "
 "channels in the same group."
 msgstr ""
+"例如，如果某通道属于共享了“Record Enable”的活动编组，对其 Record Enable 按钮执行 []{.kbd .mod3}+单击只会切换该通道自身的预备录音状态；如果某通道属于非活动编组或未共享“Record Enable”的活动编组，对其 Record Enable 按钮执行 []{.kbd .mod3}+单击则会同时启用或禁用整个编组内所有通道的预备录音状态。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:122
 msgid "Group Tab Context Menu"
-msgstr ""
+msgstr "编组选项卡上下文菜单"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:124
 msgid ""
 "Context-clicking on the group tab offers a further menu of group-related "
 "actions."
-msgstr ""
+msgstr "在编组选项卡上右键单击（上下文单击）会提供更多与编组相关的操作菜单。"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "Create a New Group"
-msgstr ""
+msgstr "Create a New Group（创建新编组）"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "create a new group"
-msgstr ""
+msgstr "创建一个新编组"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "Create New Group from..."
-msgstr ""
+msgstr "Create New Group from...（从…创建新编组）"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "create a new group and automatically add ..."
-msgstr ""
+msgstr "创建一个新编组并自动添加…"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "Selected"
-msgstr ""
+msgstr "Selected（已选中）"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "all currently selected tracks and busses"
-msgstr ""
+msgstr "所有当前选中的音轨和总线"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "Rec-enabled"
-msgstr ""
+msgstr "Rec-enabled（已预备录音）"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "all currently record-enabled tracks"
-msgstr ""
+msgstr "所有当前已预备录音的音轨"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "Soloed"
-msgstr ""
+msgstr "Soloed（已独奏）"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "all currently soloed tracks and busses"
-msgstr ""
+msgstr "所有当前已独奏的音轨和总线"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "Collect Group"
-msgstr ""
+msgstr "Collect Group（归拢编组）"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid ""
 "moves all the member tracks so that they are together in the editor window"
-msgstr ""
+msgstr "移动所有成员音轨，使其在编辑器窗口中集中排列在一起"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "Remove Group"
-msgstr ""
+msgstr "Remove Group（移除编组）"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "removes the group (and only the group, not its members)."
-msgstr ""
+msgstr "移除该编组（仅移除编组本身，不移除成员）"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "Add New Subgroup Bus"
-msgstr ""
+msgstr "Add New Subgroup Bus（添加新子编组总线）"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid ""
 "creates a bus (giving it the name of the group) and connects the output of "
 "each member to the new bus."
-msgstr ""
+msgstr "创建一个总线（以编组名称命名），并将每个成员的输出连接到该新总线"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "Add New Aux Bus"
-msgstr ""
+msgstr "Add New Aux Bus（添加新辅助总线）"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid ""
 "adds a bus and gives each member a send to that bus. There are two options "
 "for this, specifying whether the sends should be placed pre- or post-fader."
-msgstr ""
+msgstr "添加一个总线并为每个成员创建一个指向该总线的发送。提供两个选项，分别指定发送位于推子前还是推子后"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "Fit to Window"
-msgstr ""
+msgstr "Fit to Window（适应窗口）"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "will zoom the member tracks so that they fill the editor window."
-msgstr ""
+msgstr "缩放成员音轨，使其填满编辑器窗口"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "Enable All Groups"
-msgstr ""
+msgstr "Enable All Groups（启用所有编组）"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "makes all group active, including any hidden groups."
-msgstr ""
+msgstr "激活所有编组，包括隐藏编组"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "Disable All Groups"
-msgstr ""
+msgstr "Disable All Groups（禁用所有编组）"
 
 #: ../../../docs/source/working-with-tracks/track-and-bus-groups.md:127
 msgid "makes all groups inactive, including any hidden groups."
-msgstr ""
+msgstr "停用所有编组，包括隐藏编组"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-tracks/bus-controls.md:1
 msgid "Bus Controls"
-msgstr ""
+msgstr "总线控件"
 
 #: ../../../docs/source/working-with-tracks/bus-controls.md:2
 #, python-brace-format
@@ -31,29 +31,31 @@ msgid ""
 "section](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/typical-"
 "bus-controls.png){alt=\"bus controls\"}"
 msgstr ""
+"![总线头区域](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/typical-bus-controls.png){alt=\"bus controls\"}"
 
 #: ../../../docs/source/working-with-tracks/bus-controls.md:2
 msgid "A bus headersection"
-msgstr ""
+msgstr "总线头区域"
 
 #: ../../../docs/source/working-with-tracks/bus-controls.md:5
 msgid ""
 "The bus\\' header is very similar to the [audio track header](@@audio-track-"
 "controls), minus :"
-msgstr ""
+msgstr "总线头与[音频音轨头](@@audio-track-controls)非常相似，只是少了："
 
 #: ../../../docs/source/working-with-tracks/bus-controls.md:8
 msgid ""
 "the playlist button, as a bus doesn\\'t have any playlists or regions by "
 "itself, it is only a pipe to route audio or midi through"
-msgstr ""
+msgstr "播放列表按钮——因为总线本身不包含任何播放列表或区域，它只是一条用于路由音频或 MIDI 的通道"
 
 #: ../../../docs/source/working-with-tracks/bus-controls.md:10
 msgid "the record button, for the same reason."
-msgstr ""
+msgstr "录音按钮——原因同上。"
 
 #: ../../../docs/source/working-with-tracks/bus-controls.md:12
 msgid ""
 "For more information about the bus concept, see [Understanding basic "
 "concepts](@@understanding-basic-concepts-and-terminology#busses)."
 msgstr ""
+"有关总线概念的更多信息，请参阅[理解基本概念](@@understanding-basic-concepts-and-terminology#busses)。"

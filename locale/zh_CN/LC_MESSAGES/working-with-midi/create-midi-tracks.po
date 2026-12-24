@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/working-with-midi/create-midi-tracks.md:1
 msgid "Creating MIDI Tracks"
-msgstr ""
+msgstr "创建 MIDI 音轨"
 
 #: ../../../docs/source/working-with-midi/create-midi-tracks.md:2
 #, python-brace-format
@@ -31,6 +30,7 @@ msgid ""
 "Tracks, Busses and VCAs](@@adding-tracks-busses-and-vcas)). However, there "
 "are a few things that are unique to creating MIDI tracks."
 msgstr ""
+"创建 [MIDI 音轨]{.dfn}的方法与创建其他音轨基本相同（参阅[添加音轨、总线和 VCA](@@adding-tracks-busses-and-vcas)），但有以下几点是 MIDI 音轨特有的。"
 
 #: ../../../docs/source/working-with-midi/create-midi-tracks.md:6
 #, python-brace-format
@@ -41,6 +41,7 @@ msgid ""
 "[Instrument]{.kbd .menu} combobox while disabling the [Configuration]{.kbd "
 ".menu} and [Record Mode]{.kbd .menu} comboboxes."
 msgstr ""
+"使用 [Add Track/Bus/VCA]{.kbd .menu} 对话框添加 MIDI 音轨时，应在左侧 [Template/Type]{.kbd .menu} 列表中选中 [MIDI Tracks]{.kbd .menu}。这会启用 [Instrument]{.kbd .menu} 下拉框，并禁用 [Configuration]{.kbd .menu} 和 [Record Mode]{.kbd .menu} 下拉框。"
 
 #: ../../../docs/source/working-with-midi/create-midi-tracks.md:12
 #, python-brace-format
@@ -50,3 +51,4 @@ msgid ""
 "if the track is intended to drive an external device then [-none-]{.kbd "
 ".menu} should be selected instead."
 msgstr ""
+"[Instrument]{.kbd .menu} 下拉框用于为待创建的音轨选择一个根据 MIDI 数据生成音频的插件；如果该音轨用于驱动外部设备，则应选择 [-none-]{.kbd .menu}。"

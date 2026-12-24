@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/exporting/export-dialog.md:1
 msgid "Export Dialog"
-msgstr ""
+msgstr "导出对话框"
 
 #: ../../../docs/source/exporting/export-dialog.md:2
 #, python-brace-format
@@ -33,15 +32,16 @@ msgid ""
 "This can be done either using [Session \\> Export \\> Export to Audio "
 "file(s)...]{.kbd .menu}."
 msgstr ""
+"在 Ardour 中完成工作后，需要生成一个或多个音频文件，用于刻录 CD/DVD、上传到流媒体平台或发送给他人/其他软件进一步处理。这可通过 [Session \\> Export \\> Export to Audio file(s)...]{.kbd .menu} 完成。"
 
 #: ../../../docs/source/exporting/export-dialog.md:14
 msgid "File Format"
-msgstr ""
+msgstr "文件格式"
 
 #: ../../../docs/source/exporting/export-dialog.md:15
 #, python-brace-format
 msgid "{#export-file_format}"
-msgstr ""
+msgstr "{#export-file_format}"
 
 #: ../../../docs/source/exporting/export-dialog.md:17
 msgid ""
@@ -49,64 +49,64 @@ msgid ""
 "More than one format can be enabled here, in which case each will be "
 "exported in turn. Ardour is supplied with a list of export formats, "
 "including:"
-msgstr ""
+msgstr "此标签页包含导出音频文件格式的相关控件。可在此同时启用多种格式，它们将依次导出。Ardour 自带一系列导出格式，包括："
 
 #: ../../../docs/source/exporting/export-dialog.md:22
 msgid "Amazon Music"
-msgstr ""
+msgstr "Amazon Music"
 
 #: ../../../docs/source/exporting/export-dialog.md:23
 msgid "Apple Music"
-msgstr ""
+msgstr "Apple Music"
 
 #: ../../../docs/source/exporting/export-dialog.md:24
 msgid "BWAV 24bit"
-msgstr ""
+msgstr "BWAV 24bit"
 
 #: ../../../docs/source/exporting/export-dialog.md:25
 msgid "BWAV 32float"
-msgstr ""
+msgstr "BWAV 32float"
 
 #: ../../../docs/source/exporting/export-dialog.md:26
 msgid "CD (Red Book)"
-msgstr ""
+msgstr "CD (Red Book)"
 
 #: ../../../docs/source/exporting/export-dialog.md:27
 msgid "FLAC 24 bit"
-msgstr ""
+msgstr "FLAC 24 bit"
 
 #: ../../../docs/source/exporting/export-dialog.md:28
 msgid "MP3 (extreme)"
-msgstr ""
+msgstr "MP3 (extreme)"
 
 #: ../../../docs/source/exporting/export-dialog.md:29
 msgid "MP3 (medium)"
-msgstr ""
+msgstr "MP3 (medium)"
 
 #: ../../../docs/source/exporting/export-dialog.md:30
 msgid "MP3 (standard)"
-msgstr ""
+msgstr "MP3 (standard)"
 
 #: ../../../docs/source/exporting/export-dialog.md:31
 #: ../../../docs/source/exporting/export-dialog.md:49
 msgid "Ogg/Vorbis"
-msgstr ""
+msgstr "Ogg/Vorbis"
 
 #: ../../../docs/source/exporting/export-dialog.md:32
 msgid "Ring Tone"
-msgstr ""
+msgstr "铃声"
 
 #: ../../../docs/source/exporting/export-dialog.md:33
 msgid "Soundcloud and Spotify"
-msgstr ""
+msgstr "Soundcloud and Spotify"
 
 #: ../../../docs/source/exporting/export-dialog.md:34
 msgid "Wav (Tagged)"
-msgstr ""
+msgstr "Wav (Tagged)"
 
 #: ../../../docs/source/exporting/export-dialog.md:35
 msgid "YouTube and Deezer"
-msgstr ""
+msgstr "YouTube and Deezer"
 
 #: ../../../docs/source/exporting/export-dialog.md:37
 #, python-brace-format
@@ -116,45 +116,46 @@ msgid ""
 "clicking the [Edit]{.kbd .menu} or [New]{.kbd .menu} buttons to the right of"
 " the drop-down list of formats."
 msgstr ""
+"可以通过单击格式下拉列表右侧的 [Edit]{.kbd .menu} 或 [New]{.kbd .menu} 按钮打开 [\\\"Edit Export Format Profile\\\"](@@export-format-profiles) 对话框，以编辑现有格式或创建新格式。"
 
 #: ../../../docs/source/exporting/export-dialog.md:42
 msgid ""
 "Presets can also be created, consisting of one or more formats. Ardour "
 "provides some ready-made presets, too:"
-msgstr ""
+msgstr "还可以创建由一种或多种格式组成的预设。Ardour 也提供了一些现成预设："
 
 #: ../../../docs/source/exporting/export-dialog.md:45
 msgid "CD + Ogg/Vorbis + FLAC"
-msgstr ""
+msgstr "CD + Ogg/Vorbis + FLAC"
 
 #: ../../../docs/source/exporting/export-dialog.md:46
 msgid "CD only"
-msgstr ""
+msgstr "CD only"
 
 #: ../../../docs/source/exporting/export-dialog.md:47
 msgid "DVD-A only"
-msgstr ""
+msgstr "DVD-A only"
 
 #: ../../../docs/source/exporting/export-dialog.md:48
 msgid "FLAC"
-msgstr ""
+msgstr "FLAC"
 
 #: ../../../docs/source/exporting/export-dialog.md:50
 msgid "Ogg/Vorbis + FLAC"
-msgstr ""
+msgstr "Ogg/Vorbis + FLAC"
 
 #: ../../../docs/source/exporting/export-dialog.md:51
 msgid "Streaming"
-msgstr ""
+msgstr "流媒体"
 
 #: ../../../docs/source/exporting/export-dialog.md:53
 msgid "The location"
-msgstr ""
+msgstr "输出位置"
 
 #: ../../../docs/source/exporting/export-dialog.md:54
 #, python-brace-format
 msgid "{#export-location}"
-msgstr ""
+msgstr "{#export-location}"
 
 #: ../../../docs/source/exporting/export-dialog.md:56
 #, python-brace-format
@@ -165,34 +166,35 @@ msgid ""
 "into the user\\'s workflow, and providing a clean way to keep the export "
 "folders from being cluttered with poorly named files."
 msgstr ""
+"除指定 Ardour 将生成的文件保存到*何处*外，窗口的[位置]{.dfn}区域还提供了丰富的命名规则选项，以便融入你的工作流，避免导出文件夹中充斥命名混乱的文件。"
 
 #: ../../../docs/source/exporting/export-dialog.md:62
 msgid "The name of the file(s) can optionally be made of:"
-msgstr ""
+msgstr "文件名可由以下可选部分组成："
 
 #: ../../../docs/source/exporting/export-dialog.md:64
 msgid "The session or snapshot\\'s name"
-msgstr ""
+msgstr "会话或快照名称"
 
 #: ../../../docs/source/exporting/export-dialog.md:65
 msgid "A custom label (i.e., any text)"
-msgstr ""
+msgstr "自定义标签（即任意文本）"
 
 #: ../../../docs/source/exporting/export-dialog.md:66
 msgid "A revision number"
-msgstr ""
+msgstr "修订号"
 
 #: ../../../docs/source/exporting/export-dialog.md:67
 msgid "The name of the timespan (see below)"
-msgstr ""
+msgstr "时间段名称（见下文）"
 
 #: ../../../docs/source/exporting/export-dialog.md:68
 msgid "A date (in multiple formats)"
-msgstr ""
+msgstr "日期（支持多种格式）"
 
 #: ../../../docs/source/exporting/export-dialog.md:69
 msgid "A time (also in multiple format)."
-msgstr ""
+msgstr "时间（同样支持多种格式）"
 
 #: ../../../docs/source/exporting/export-dialog.md:71
 msgid ""
@@ -200,16 +202,16 @@ msgid ""
 "with the same name, Ardour shows a yellow warning line in the bottom of the "
 "window, and a button to list all the files that would be erased and "
 "replaced."
-msgstr ""
+msgstr "如上方截图所示，当写入文件可能覆盖已有同名文件时，Ardour 会在窗口底部显示黄色警告行，并提供按钮以列出所有将被覆盖替换的文件。"
 
 #: ../../../docs/source/exporting/export-dialog.md:76
 msgid "Overwriting Files"
-msgstr ""
+msgstr "覆盖文件"
 
 #: ../../../docs/source/exporting/export-dialog.md:77
 #, python-brace-format
 msgid "{#export-overwrite}"
-msgstr ""
+msgstr "{#export-overwrite}"
 
 #: ../../../docs/source/exporting/export-dialog.md:79
 #, python-brace-format
@@ -219,6 +221,7 @@ msgid ""
 " the window. Clicking the [List files]{.kbd} button next to the message will"
 " display the list of file that will be overwritten."
 msgstr ""
+"Ardour 会检查导出是否会覆盖现有文件。如发现同名文件，窗口右下角会显示警告；单击消息旁的 [List files]{.kbd} 按钮即可查看将被覆盖的文件列表。"
 
 #: ../../../docs/source/exporting/export-dialog.md:84
 #, python-brace-format
@@ -227,19 +230,20 @@ msgid ""
 "overwritten](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-"
 "overwrite-files.png){.hdimage}"
 msgstr ""
+"![将被覆盖的文件列表](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-overwrite-files.png){.hdimage}"
 
 #: ../../../docs/source/exporting/export-dialog.md:84
 msgid "List of files to beoverwritten"
-msgstr ""
+msgstr "将被覆盖的文件列表"
 
 #: ../../../docs/source/exporting/export-dialog.md:87
 msgid "Analyze exported audio"
-msgstr ""
+msgstr "分析导出音频"
 
 #: ../../../docs/source/exporting/export-dialog.md:88
 #, python-brace-format
 msgid "{#export-analyze}"
-msgstr ""
+msgstr "{#export-analyze}"
 
 #: ../../../docs/source/exporting/export-dialog.md:90
 #, python-brace-format
@@ -248,10 +252,11 @@ msgid ""
 "window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-"
 "report-analysis.png){.hdimage width=\"50%\"}"
 msgstr ""
+"![导出报告/分析窗口](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-report-analysis.png){.hdimage width=\"50%\"}"
 
 #: ../../../docs/source/exporting/export-dialog.md:90
 msgid "The Export Report/Analysiswindow"
-msgstr ""
+msgstr "导出报告/分析窗口"
 
 #: ../../../docs/source/exporting/export-dialog.md:93
 #, python-brace-format
@@ -259,75 +264,75 @@ msgid ""
 "Checking [Analyze Exported Audio]{.kbd .option} shows the Export "
 "Report/Analysis window. This provides a lot of useful information about the "
 "exported file:"
-msgstr ""
+msgstr "勾选 [Analyze Exported Audio]{.kbd .option} 会打开导出报告/分析窗口，其中提供有关导出文件的多项实用信息："
 
 #: ../../../docs/source/exporting/export-dialog.md:97
 msgid "the file name and location"
-msgstr ""
+msgstr "文件名与位置"
 
 #: ../../../docs/source/exporting/export-dialog.md:98
 msgid "its format"
-msgstr ""
+msgstr "格式"
 
 #: ../../../docs/source/exporting/export-dialog.md:99
 msgid "its channel count"
-msgstr ""
+msgstr "声道数"
 
 #: ../../../docs/source/exporting/export-dialog.md:100
 msgid "its sample rate"
-msgstr ""
+msgstr "采样率"
 
 #: ../../../docs/source/exporting/export-dialog.md:101
 msgid "its duration and timecode."
-msgstr ""
+msgstr "时长与时间码。"
 
 #: ../../../docs/source/exporting/export-dialog.md:103
 #, python-brace-format
 msgid ""
 "It also allows to [Play]{.kbd .menu} the file, and the [ Open Folder]{.kbd "
 ".menu} button gives a quick access to the place where it has been created."
-msgstr ""
+msgstr "还可以单击 [Play]{.kbd .menu} 播放该文件，或单击 [ Open Folder]{.kbd .menu} 快速打开文件所在文件夹。"
 
 #: ../../../docs/source/exporting/export-dialog.md:107
 msgid ""
 "The most prominent feature though, are the two generated views of the audio "
 "file in time (waveform) and frequency (sonograph) domain, and the loudness "
 "analysis, giving:"
-msgstr ""
+msgstr "最突出的功能是生成的时域（波形）与频域（声谱图）双视图，以及响度分析，包含："
 
 #: ../../../docs/source/exporting/export-dialog.md:111
 msgid "the Peak value"
-msgstr ""
+msgstr "峰值"
 
 #: ../../../docs/source/exporting/export-dialog.md:112
 msgid "the True Peak value (to take inter sample peaks into account)"
-msgstr ""
+msgstr "真峰值（考虑采样间峰值）"
 
 #: ../../../docs/source/exporting/export-dialog.md:113
 msgid "the Normalization Gain (if it has been applied)"
-msgstr ""
+msgstr "归一化增益（如已应用）"
 
 #: ../../../docs/source/exporting/export-dialog.md:114
 msgid "the Integrated Loudness"
-msgstr ""
+msgstr "综合响度"
 
 #: ../../../docs/source/exporting/export-dialog.md:115
 msgid "the loudness range"
-msgstr ""
+msgstr "响度范围"
 
 #: ../../../docs/source/exporting/export-dialog.md:116
 msgid ""
 "a graph of the multiplicity of the peaks at the different loudness levels."
-msgstr ""
+msgstr "不同响度电平下峰值分布的图表。"
 
 #: ../../../docs/source/exporting/export-dialog.md:119
 msgid "Time Span"
-msgstr ""
+msgstr "时间段"
 
 #: ../../../docs/source/exporting/export-dialog.md:120
 #, python-brace-format
 msgid "{#export-timespan}"
-msgstr ""
+msgstr "{#export-timespan}"
 
 #: ../../../docs/source/exporting/export-dialog.md:122
 #, python-brace-format
@@ -336,10 +341,11 @@ msgid ""
 "tab](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-"
 "dialog-timespan.png){.hdimage}"
 msgstr ""
+"![时间段标签页](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-dialog-timespan.png){.hdimage}"
 
 #: ../../../docs/source/exporting/export-dialog.md:122
 msgid "The Time Span tab"
-msgstr ""
+msgstr "时间段标签页"
 
 #: ../../../docs/source/exporting/export-dialog.md:124
 msgid ""
@@ -348,6 +354,7 @@ msgid ""
 "from the start marker to the end marker. Any loop or range present in the "
 "session can be chosen, or a combination thereof."
 msgstr ""
+"此标签页用于选择要导出的时间线范围。默认启用 \\\"session\\\"——即从起始标记导出到结束标记的整个会话。也可以选择会话中的任意循环或范围，或它们的组合。"
 
 #: ../../../docs/source/exporting/export-dialog.md:129
 #, python-brace-format
@@ -359,15 +366,16 @@ msgid ""
 "individually on a per time span basis, with the [RT]{.kbd .option} checkbox "
 "next to each time span."
 msgstr ""
+"实时复选框允许按实际播放速度导出音频，而不是以自由运行模式尽可能快地渲染文件，从而避免某些插件（如混响等）出现异常行为。可以通过顶部的 [Realtime Export]{.kbd .option} 全局启用，也可通过各时间段旁的 [RT]{.kbd .option} 复选框单独启用。"
 
 #: ../../../docs/source/exporting/export-dialog.md:136
 msgid "Channels"
-msgstr ""
+msgstr "声道"
 
 #: ../../../docs/source/exporting/export-dialog.md:137
 #, python-brace-format
 msgid "{#export-channels}"
-msgstr ""
+msgstr "{#export-channels}"
 
 #: ../../../docs/source/exporting/export-dialog.md:139
 #, python-brace-format
@@ -376,13 +384,14 @@ msgid ""
 "tab](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-"
 "dialog-channels.png){.hdimage}"
 msgstr ""
+"![声道标签页](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/export-dialog-channels.png){.hdimage}"
 
 #: ../../../docs/source/exporting/export-dialog.md:139
 msgid "The Channels tab"
-msgstr ""
+msgstr "声道标签页"
 
 #: ../../../docs/source/exporting/export-dialog.md:141
 msgid ""
 "This tab decides which outputs (tracks or busses) should be sent to the "
 "exported file. By default, only the Master Bus is sent."
-msgstr ""
+msgstr "此标签页决定将哪些输出（音轨或总线）发送到导出文件。默认情况下仅发送主总线。"

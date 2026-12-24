@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/setting-up-your-system/mouse.md:1
 msgid "The Right Mouse"
-msgstr ""
+msgstr "选择合适的鼠标"
 
 #: ../../../docs/source/setting-up-your-system/mouse.md:2
 #, python-brace-format
@@ -31,10 +31,11 @@ msgid ""
 "with a [scroll wheel]{.dfn}. While it can be used with a two button mouse or"
 " touchpad, at least two key operations will not be (easily) available:"
 msgstr ""
+"Ardour 专为配备[滚轮]{.dfn}的[三键鼠标]{.dfn}而设计，配合使用效果最佳。虽然也可以用双键鼠标或触控板操作，但至少有两项关键操作将无法（方便地）使用："
 
 #: ../../../docs/source/setting-up-your-system/mouse.md:7
 msgid "time-constrained region copying"
-msgstr ""
+msgstr "受时间约束的区域复制"
 
 #: ../../../docs/source/setting-up-your-system/mouse.md:8
 #, python-brace-format
@@ -43,16 +44,17 @@ msgid ""
 "bindings](@@generic-midi-learn) created by \\\"learning\\\" them from "
 "incoming MIDI data"
 msgstr ""
+"通过从传入的 MIDI 数据中“学习”而创建的 [[MIDI]{.abbr title=\"Musical   Instrument Digital Interface\"} 绑定](@@generic-midi-learn)"
 
 #: ../../../docs/source/setting-up-your-system/mouse.md:12
 msgid ""
 "It is strongly encouraged to invest in a three-button mouse. A good quality "
 "mouse (especially one with a weighted, latchable scroll wheel) will make the"
 " use of Ardour vastly more efficient. They are cheap, and time is not."
-msgstr ""
+msgstr "强烈建议配一只三键鼠标。一只品质良好的鼠标（尤其是带配重、可切换阻尼滚轮的鼠标）能让 Ardour 的使用效率大幅提升。鼠标很便宜，但时间很宝贵。"
 
 #: ../../../docs/source/setting-up-your-system/mouse.md:17
 msgid ""
 "For information on how to use the mouse in Ardour, see [Using the "
 "mouse](@@using-the-mouse)."
-msgstr ""
+msgstr "有关如何在 Ardour 中使用鼠标的说明，请参阅[使用鼠标](@@using-the-mouse)。"

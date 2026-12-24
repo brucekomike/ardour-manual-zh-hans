@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:1
 msgid "Mono Panner"
-msgstr ""
+msgstr "单声道声像器"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:2
 #, python-brace-format
@@ -30,11 +29,11 @@ msgid ""
 "The default [mono panner]{.dfn} distributes 1 input to 2 outputs. Its "
 "behaviour is controlled by a single parameter, the [position]{.dfn}. By "
 "default, the panner is centered."
-msgstr ""
+msgstr "默认的[单声道声像器]{.dfn}将 1 个输入分配到 2 个输出，其行为由单一参数[位置]{.dfn}控制。默认情况下，声像器居中。"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:6
 msgid "Mono Panner User Interface"
-msgstr ""
+msgstr "单声道声像器界面"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:13
 msgid ""
@@ -42,140 +41,141 @@ msgid ""
 "interface. The difference is that the L/R labels in the lower half of the "
 "mono panner do not move because there is no \\\"width\\\" to control."
 msgstr ""
+"单声道声像器的外观与[立体声声像器](@@stereo-panner)非常相似，区别在于单声道声像器下半部分的 L/R 标签不会移动，因为没有可控制的“宽度”。"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:18
 #, python-brace-format
 msgid ""
 "On the adjacent picture, the panner is centered, as shown by the central "
 "position of the slider, called [position indicator]{.dfn}."
-msgstr ""
+msgstr "在配图中，声像器处于居中位置，如滑块（即[位置指示器]{.dfn}）所在位置所示。"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:21
 msgid "Using the mouse"
-msgstr ""
+msgstr "使用鼠标"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:23
 msgid ""
 "To change the position smoothly, press the right button and drag anywhere "
 "within the panner. *Note: grabbing the position indicator is not needed in "
 "order to drag.*"
-msgstr ""
+msgstr "要平滑调整位置，按下右键并在声像器内任意位置拖动即可。*注意：拖动时无需精确抓住位置指示器。*"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:27
 msgid "Reset to defaults"
-msgstr ""
+msgstr "重置为默认值"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:27
 #, python-brace-format
 msgid "Click [right]{.kbd .mod3 .mouse}"
-msgstr ""
+msgstr "单击 [right]{.kbd .mod3 .mouse}"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:27
 msgid "Change to a \\\"hard left\\\""
-msgstr ""
+msgstr "切换至“极左”"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:27
 #, python-brace-format
 msgid "Double click [right]{.kbd .mouse} in the left side of the panner"
-msgstr ""
+msgstr "在声像器左侧双击 [right]{.kbd .mouse}"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:27
 msgid "Change to a \\\"hard right\\\""
-msgstr ""
+msgstr "切换至“极右”"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:27
 #, python-brace-format
 msgid "Double click [right]{.kbd .mouse} in the right side of the panner"
-msgstr ""
+msgstr "在声像器右侧双击 [right]{.kbd .mouse}"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:27
 msgid "Set the position to center"
-msgstr ""
+msgstr "将位置设为居中"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:27
 #, python-brace-format
 msgid "Double Click [right]{.kbd .mouse} in the middle of the panner"
-msgstr ""
+msgstr "在声像器中部双击 [right]{.kbd .mouse}"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:34
 msgid "Keyboard bindings"
-msgstr ""
+msgstr "键盘快捷键"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:36
 msgid ""
 "When the pointer is within a mono panner user interface, the following "
 "keybindings are available to operate on that panner:"
-msgstr ""
+msgstr "当指针位于单声道声像器界面内时，可使用以下快捷键操作："
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:39
 #, python-brace-format
 msgid "[←]{.kbd} / [←]{.kbd .mod1}"
-msgstr ""
+msgstr "[←]{.kbd} / [←]{.kbd .mod1}"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:39
 msgid "move position 1° / 5° to the left"
-msgstr ""
+msgstr "向左移动 1° / 5°"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:39
 #, python-brace-format
 msgid "[→]{.kbd} / [→]{.kbd .mod1}"
-msgstr ""
+msgstr "[→]{.kbd} / [→]{.kbd .mod1}"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:39
 msgid "move position 1° / 5° to the right"
-msgstr ""
+msgstr "向右移动 1° / 5°"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:39
 #, python-brace-format
 msgid "[0]{.kbd}"
-msgstr ""
+msgstr "[0]{.kbd}"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:39
 msgid "reset position to center"
-msgstr ""
+msgstr "将位置重置为居中"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:45
 msgid "Using the scroll wheel/touch scroll"
-msgstr ""
+msgstr "使用鼠标滚轮/触控滚动"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:47
 msgid ""
 "When the pointer is within a mono panner user interface, the scroll wheel "
 "may be used as follows:"
-msgstr ""
+msgstr "当指针位于单声道声像器界面内时，可按以下方式使用滚轮："
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:50
 #, python-brace-format
 msgid "[⇑]{.kbd .mouse} or [⇐]{.kbd .mouse}"
-msgstr ""
+msgstr "[⇑]{.kbd .mouse} 或 [⇐]{.kbd .mouse}"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:50
 msgid "move position to the left by 1°"
-msgstr ""
+msgstr "向左移动 1°"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:50
 #, python-brace-format
 msgid "[⇑]{.kbd .mod1 .mouse} or [⇐]{.kbd .mod1 .mouse}"
-msgstr ""
+msgstr "[⇑]{.kbd .mod1 .mouse} 或 [⇐]{.kbd .mod1 .mouse}"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:50
 msgid "move position to the left by 5°"
-msgstr ""
+msgstr "向左移动 5°"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:50
 #, python-brace-format
 msgid "[⇓]{.kbd .mouse} or [⇒]{.kbd .mouse}"
-msgstr ""
+msgstr "[⇓]{.kbd .mouse} 或 [⇒]{.kbd .mouse}"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:50
 msgid "move position to the right by 1°"
-msgstr ""
+msgstr "向右移动 1°"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:50
 #, python-brace-format
 msgid "[⇓]{.kbd .mod1 .mouse} or [⇒]{.kbd .mod1 .mouse}"
-msgstr ""
+msgstr "[⇓]{.kbd .mod1 .mouse} 或 [⇒]{.kbd .mod1 .mouse}"
 
 #: ../../../docs/source/mixing/panning/mono_panner.md:50
 msgid "move position to the right by 5°"
-msgstr ""
+msgstr "向右移动 5°"

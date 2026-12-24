@@ -22,11 +22,11 @@ msgstr ""
 
 #: ../../../docs/source/insert-remove-time.md:1
 msgid "Insert/Remove Time"
-msgstr ""
+msgstr "插入/移除时间"
 
 #: ../../../docs/source/insert-remove-time.md:2
 msgid "Insert Time"
-msgstr ""
+msgstr "插入时间"
 
 #: ../../../docs/source/insert-remove-time.md:4
 #, python-brace-format
@@ -34,7 +34,7 @@ msgid ""
 "The [Insert Time]{.dfn} window allows to insert blank space in the timeline,"
 " on the selected track(s). It is accessed through the [Track \\> Insert "
 "Time]{.kbd .menu} menu."
-msgstr ""
+msgstr "[插入时间]{.dfn}窗口允许在所选音轨的时间线上插入空白时间。可通过 [Track \\> Insert Time]{.kbd .menu} 菜单打开。"
 
 #: ../../../docs/source/insert-remove-time.md:8
 #, python-brace-format
@@ -43,48 +43,49 @@ msgid ""
 "window](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/insert-"
 "time.png){width=\"50%\"}"
 msgstr ""
+"![Insert Time 窗口](https://raw.githubusercontent.com/Ardour/manual/refs/heads/master/source/images/insert-time.png){width=\"50%\"}"
 
 #: ../../../docs/source/insert-remove-time.md:8
 msgid "The Insert Time window"
-msgstr ""
+msgstr "Insert Time 窗口"
 
 #: ../../../docs/source/insert-remove-time.md:10
 msgid ""
 "The Insert Time window not only allows to set the time inserted, but also "
 "some fine-tuning options:"
-msgstr ""
+msgstr "Insert Time 窗口不仅可以设置要插入的时长，还提供了一些微调选项："
 
 #: ../../../docs/source/insert-remove-time.md:13
 msgid "Insert Time starting at:"
-msgstr ""
+msgstr "Insert Time starting at:"
 
 #: ../../../docs/source/insert-remove-time.md:13
 msgid ""
 "Sets the point in the session where the time will be added. By default, it "
 "is the playhead\\'s position"
-msgstr ""
+msgstr "设置会话中开始插入时间的位置。默认为播放头所在位置。"
 
 #: ../../../docs/source/insert-remove-time.md:13
 msgid "Time to insert:"
-msgstr ""
+msgstr "Time to insert:"
 
 #: ../../../docs/source/insert-remove-time.md:13
 msgid "Duration of the blank space inserted"
-msgstr ""
+msgstr "插入的空白时间长度"
 
 #: ../../../docs/source/insert-remove-time.md:13
 msgid "Intersected regions should:"
-msgstr ""
+msgstr "Intersected regions should:"
 
 #: ../../../docs/source/insert-remove-time.md:13
 msgid ""
 "A choice as to what happens to regions that exists at the Insert Time set "
 "above. See below."
-msgstr ""
+msgstr "选择如何处理位于上述插入时间点上的现有区域。详见下文。"
 
 #: ../../../docs/source/insert-remove-time.md:13
 msgid "Apply to all the track\\'s playlists"
-msgstr ""
+msgstr "Apply to all the track's playlists"
 
 #: ../../../docs/source/insert-remove-time.md:13
 msgid ""
@@ -92,10 +93,11 @@ msgid ""
 "insertion can happen either only on the active playlist or on all the "
 "playlists of this track."
 msgstr ""
+"由于音轨可以有多个[播放列表](@@understanding-playlists)，插入操作可以仅作用于当前活动播放列表，也可以作用于该音轨的所有播放列表。"
 
 #: ../../../docs/source/insert-remove-time.md:18
 msgid "Move markers"
-msgstr ""
+msgstr "Move markers"
 
 #: ../../../docs/source/insert-remove-time.md:18
 #, python-brace-format
@@ -104,10 +106,11 @@ msgid ""
 "option and the two subjacent ones allow to shift the time position of those "
 "markers."
 msgstr ""
+"由于[标记](@@working-with-markers)可以被[锁定]{.kbd .option}，此选项及其下方两个选项用于决定是否同步平移这些标记的时间位置。"
 
 #: ../../../docs/source/insert-remove-time.md:19
 msgid "Move tempo and meter changes"
-msgstr ""
+msgstr "Move tempo and meter changes"
 
 #: ../../../docs/source/insert-remove-time.md:19
 msgid ""
@@ -116,6 +119,7 @@ msgid ""
 "moving the tempo markers while e.g. keeping the MIDI regions unaffected can "
 "create oddities."
 msgstr ""
+"用于在会话中改变速度的[速度与拍号](@@tempo-and-meter)标记也可以在此过程中一并平移。不过，移动速度标记却保持 MIDI 区域不变等组合操作可能会产生意外结果。"
 
 #: ../../../docs/source/insert-remove-time.md:22
 #, python-brace-format
@@ -128,60 +132,61 @@ msgid ""
 "which moves the playhead to the time field value, useful if the field has "
 "been manually edited to better visualize the insertion point."
 msgstr ""
+"两个时间输入框都带有实用的右键菜单，支持复制/粘贴时间以及在[时钟模式](@@editing-clocks)之间切换显示。Insert Time 字段还提供 [Set from Playhead]{.kbd .menu}（从播放头获取插入时间，即默认行为）和 [Locate to This Time]{.kbd .menu}（将播放头移至该时间字段的值，便于在手动编辑后直观查看插入点）。"
 
 #: ../../../docs/source/insert-remove-time.md:31
 msgid ""
 "The \\\"Intersected regions should\\\" dropdown allows to select what "
 "happens to regions that cross the insertion position:"
-msgstr ""
+msgstr "“Intersected regions should”下拉菜单用于选择如何处理跨越插入位置的区域："
 
 #: ../../../docs/source/insert-remove-time.md:34
 #, python-brace-format
 msgid "[stay in position]{.dfn} *(default)*"
-msgstr ""
+msgstr "[stay in position]{.dfn} *（默认）*"
 
 #: ../../../docs/source/insert-remove-time.md:36
 msgid ""
 "The crossed regions are not affected by the time insertion. Only regions "
 "after the insertion point are moved."
-msgstr ""
+msgstr "被跨越的区域不受插入时间的影响，只有插入点之后的区域会被向后移动。"
 
 #: ../../../docs/source/insert-remove-time.md:36
 #, python-brace-format
 msgid "[move]{.dfn}"
-msgstr ""
+msgstr "[move]{.dfn}"
 
 #: ../../../docs/source/insert-remove-time.md:36
 msgid "The crossed regions are shifted in time."
-msgstr ""
+msgstr "被跨越的区域也会整体向后平移。"
 
 #: ../../../docs/source/insert-remove-time.md:36
 #, python-brace-format
 msgid "[be split]{.dfn}"
-msgstr ""
+msgstr "[be split]{.dfn}"
 
 #: ../../../docs/source/insert-remove-time.md:36
 msgid ""
 "The crossed regions are split, and the section after the time insertion "
 "point is shifted in time."
-msgstr ""
+msgstr "被跨越的区域会被拆分，位于插入点之后的部分会向后平移。"
 
 #: ../../../docs/source/insert-remove-time.md:40
 msgid ""
 "This last mode allows a *brute force* insertion, creating a blank space in "
 "all the selected tracks, and replacing multiple operations."
-msgstr ""
+msgstr "最后一种模式允许进行“强力”插入，一次性在所有所选音轨中留出空白空间，省去多次分步操作。"
 
 #: ../../../docs/source/insert-remove-time.md:43
 msgid ""
 "Note: One interesting option is, if a range selection (created with in "
 "[Range Mode](@@toolbox)) exists, it is used as the default parameters in the"
 " window, instead of the playhead, for both the start time and duration."
-msgstr ""
+msgstr "提示：如果当前存在范围选区（在[范围模式](@@toolbox)下创建），其起点和时长会被自动用作该窗口的默认参数，而不是使用播放头位置。"
 
 #: ../../../docs/source/insert-remove-time.md:48
 msgid "Remove Time"
-msgstr ""
+msgstr "移除时间"
 
 #: ../../../docs/source/insert-remove-time.md:50
 #, python-brace-format
@@ -191,8 +196,9 @@ msgid ""
 " very similar. Only the *\\\"Intersected regions should\\\"* option is not "
 "present."
 msgstr ""
+"通过 [Track \\> Remove Time]{.kbd .menu} 菜单打开的[移除时间]{.dfn}窗口与上一个窗口非常相似，选项也基本相同，只是没有 *“Intersected regions should”* 选项。"
 
 #: ../../../docs/source/insert-remove-time.md:55
 msgid ""
 "The range selection note above can be especially useful in this context."
-msgstr ""
+msgstr "上述关于范围选区的提示在此场景下尤为实用。"

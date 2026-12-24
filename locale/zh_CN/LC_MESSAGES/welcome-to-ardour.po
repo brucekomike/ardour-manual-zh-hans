@@ -83,7 +83,7 @@ msgid ""
 "Sample accurate sync and shared transport control with video playback tools "
 "allows Ardour to provide a fast and natural environment for creating and "
 "editing soundtracks for film and video projects."
-msgstr "借助采样精度同步，以及与视频播放工具共享传输控制，Ardour 为影视项目的配乐创作和编辑提供快捷、自然的工作环境。"
+msgstr "借助采样精度同步，以及与视频播放工具共享走带控制，Ardour 为影视项目的配乐创作和编辑提供快捷、自然的工作环境。"
 
 # AI-assisted draft; human review required.
 #: ../../../docs/source/welcome-to-ardour.md:29

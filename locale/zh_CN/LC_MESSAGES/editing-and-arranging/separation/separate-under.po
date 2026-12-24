@@ -23,7 +23,7 @@ msgstr ""
 #: ../../../docs/source/editing-and-arranging/separation/separate-under.md:1
 #: ../../../docs/source/editing-and-arranging/separation/separate-under.md:2
 msgid "Separate Under"
-msgstr ""
+msgstr "分离下方区域"
 
 #: ../../../docs/source/editing-and-arranging/separation/separate-under.md:4
 #, python-brace-format
@@ -35,6 +35,7 @@ msgid ""
 ".menu} menu will split the lower region so that it no longer overlaps the "
 "upper region at all."
 msgstr ""
+"当一个区域覆盖在另一个区域上方，且希望切开下方区域，使其直接紧邻上方重叠区域的两端而不产生重叠时，[Separate Under]{.dfn} 工具非常省时。选中上方区域后，执行 [Edit \\> Separate \\> Separate Under]{.kbd .menu} 菜单即可分割下方区域，使其不再与上方区域重叠。"
 
 #: ../../../docs/source/editing-and-arranging/separation/separate-under.md:20
 msgid ""
@@ -42,10 +43,11 @@ msgid ""
 "operation is equivalent to [Trim to Next or Trim to Previous](@@trimming-"
 "regions), depending on which end is covered."
 msgstr ""
+"如果上方区域仅覆盖下方区域的一端，则此操作等效于 [Trim to Next 或 Trim to Previous](@@trimming-regions)，具体取决于被覆盖的是哪一端。"
 
 #: ../../../docs/source/editing-and-arranging/separation/separate-under.md:24
 msgid "Separate Using Range"
-msgstr ""
+msgstr "使用范围分离"
 
 #: ../../../docs/source/editing-and-arranging/separation/separate-under.md:26
 #, python-brace-format
@@ -56,3 +58,4 @@ msgid ""
 "one if the range only covers part of the region. This makes it easy to "
 "generate regions that correspond precisely to a range."
 msgstr ""
+"循环范围或插录范围也可用于切割区域。使用 [Edit \\> Separate \\> Separate Using Loop/Punch Range]{.kbd .menu} 后，被范围覆盖的所选区域会在范围两端（若范围仅覆盖区域的一部分，则仅在对应一端）被切开。这可以轻松生成与范围精确匹配的区域。"

@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:1
 msgid "Timecode Generators and Slaves"
-msgstr ""
+msgstr "时间码生成器与从属端"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:2
 #, python-brace-format
@@ -32,6 +31,7 @@ msgid ""
 "Time Code\"}, and [MIDI Clock]{.dfn}, as well as [JACK-transport]{.dfn}, a "
 "JACK-specific timecode implementation."
 msgstr ""
+"Ardour 支持三种常见的时间码格式：[[LTC]{.dfn}]{.abbr title=\"Linear/Longitudinal Time Code\"}、[[MTC]{.dfn}]{.abbr title=\"MIDI Time Code\"} 和 [MIDI Clock]{.dfn}，以及 JACK 专用的时间码实现 [JACK-transport]{.dfn}。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:7
 #, python-brace-format
@@ -43,15 +43,16 @@ msgid ""
 "Ardour can also [translate]{.dfn} timecode. e.g create LTC timecode from "
 "incoming MTC."
 msgstr ""
+"Ardour 可以生成时间码，从而充当时间码[主控]{.dfn}，向其他应用程序提供时间码信息。Ardour 也可以[从属]{.dfn}于外部时间码源，此时播放头会跟随输入的时间码。将从属模式与生成器模式结合使用时，Ardour 还可以[转换]{.dfn}时间码，例如根据输入的 MTC 生成 LTC 时间码。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:14
 msgid "Ardour Timecode Configuration"
-msgstr ""
+msgstr "Ardour 时间码配置"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:15
 #, python-brace-format
 msgid "{#tc-configuration}"
-msgstr ""
+msgstr "{#tc-configuration}"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:17
 #, python-brace-format
@@ -61,12 +62,14 @@ msgid ""
 "selected timecode affects the timecode ruler in the main window as well as "
 "the clock itself."
 msgstr ""
+"每个 Ardour 会话都有特定的时间码帧率设置，在 [会话 \\> 属性 \\> 时间码]{.kbd .menu} 中配置。所选时间码会影响主窗口中的时间码标尺以及时钟本身。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:22
 msgid ""
 "Note that some timecode formats do not support all of Ardour\\'s available "
 "fps settings. MTC is limited to 24, 25, 29.97 and 30 fps."
 msgstr ""
+"注意，部分时间码格式并不支持 Ardour 提供的所有 fps 设置。MTC 仅限于 24、25、29.97 和 30 fps。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:25
 msgid ""
@@ -75,15 +78,16 @@ msgid ""
 "is beyond the scope of this manual, but Wikipedia\\'s entry on "
 "[Telecine](http://en.wikipedia.org/wiki/Telecine) may be a good start."
 msgstr ""
+"视频上拉模式会改变 Ardour 的有效采样率，以便将电影原声音轨从一种帧率转换为另一种帧率。该概念超出本手册的范围，但维基百科的 [Telecine](http://en.wikipedia.org/wiki/Telecine) 词条是一个不错的起点。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:30
 msgid "Ardour Timecode Generator Configuration"
-msgstr ""
+msgstr "Ardour 时间码生成器配置"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:31
 #, python-brace-format
 msgid "{#tc-gen-configuration}"
-msgstr ""
+msgstr "{#tc-gen-configuration}"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:33
 msgid ""
@@ -93,6 +97,7 @@ msgid ""
 "synced to its own cycle and cannot do varispeed---it will always be synced "
 "to a hardware clock or another JACK master."
 msgstr ""
+"配置非常简单：只需将其开启即可。MTC 和 MIDI-Clock 生成器没有任何选项。LTC 生成器具有可配置的输出电平。JACK-transport 无法被*生成*；JACK 本身始终同步到其自身周期，且不支持变速——它始终同步到硬件时钟或另一个 JACK 主控。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:39
 #, python-brace-format
@@ -101,12 +106,14 @@ msgid ""
 "Preferences \\> MIDI Preferences]{.kbd .menu} (for MTC, MC) and [Edit \\> "
 "Preferences \\> Transport Preferences]{.kbd .menu} (for LTC)."
 msgstr ""
+"时间码生成器的相关设置位于 [编辑 \\> 首选项 \\> MIDI 首选项]{.kbd .menu}（针对 MTC、MC）和 [编辑 \\> 首选项 \\> 走带首选项]{.kbd .menu}（针对 LTC）。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:43
 msgid ""
 "The timecode is sent to jack-ports `ardour:MTC out`, `ardour:MIDI clock out`"
 " and `ardour:LTC-out`. Multiple generators can be active simultaneously."
 msgstr ""
+"时间码会发送到 JACK 端口 `ardour:MTC out`、`ardour:MIDI clock out` 和 `ardour:LTC-out`。多个生成器可以同时处于活动状态。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:47
 msgid ""
@@ -114,6 +121,7 @@ msgid ""
 "compensation. This is due to the fact the Ardour MIDI ports are not yet "
 "latency compensated."
 msgstr ""
+"注意，截至 2014 年 1 月，只有 LTC 生成器支持延迟补偿，原因是 Ardour 的 MIDI 端口尚未实现延迟补偿。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:51
 #, python-brace-format
@@ -122,6 +130,7 @@ msgid ""
 "between Ardour\\'s internal time and the timecode sent. Currently only the "
 "LTC generator honors this offset."
 msgstr ""
+"在 [会话 \\> 属性]{.kbd .menu} 中，可以定义 Ardour 内部时间与发送的时间码之间的偏移量。目前只有 LTC 生成器会应用此偏移量。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:55
 msgid ""
@@ -130,15 +139,16 @@ msgid ""
 "frame) and 30 fps are well defined by specifications (such as SMPTE-12M, EU "
 "and the MIDI standard)."
 msgstr ""
+"LTC 和 MTC 均仅限于 30 fps。使用高于此值的帧率将禁用生成器。在这两种情况下，也只有 24、25、29.97df（丢帧）和 30 fps 在规范（如 SMPTE-12M、EU 和 MIDI 标准）中有明确定义。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:60
 msgid "MTC Generator"
-msgstr ""
+msgstr "MTC 生成器"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:61
 #, python-brace-format
 msgid "{#mtc-gen}"
-msgstr ""
+msgstr "{#mtc-gen}"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:63
 #, python-brace-format
@@ -148,15 +158,16 @@ msgid ""
 "[quarter frames]{.dfn} are sent when the transport is rolling and the "
 "transport speed is within 93% and 107%."
 msgstr ""
+"[MTC 生成器]{.dfn}没有选项。每当走带重新定位或改变状态（启动/停止）时，Ardour 都会发送完整的 MTC 帧。当走带正在运行且速度介于 93% 到 107% 之间时，会发送 MTC [四分之一帧]{.dfn}。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:68
 msgid "LTC Generator"
-msgstr ""
+msgstr "LTC 生成器"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:69
 #, python-brace-format
 msgid "{#ltc-gen}"
-msgstr ""
+msgstr "{#ltc-gen}"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:71
 #, python-brace-format
@@ -165,6 +176,7 @@ msgid ""
 "the [Preferences \\> Transport]{.kbd .menu} dialog. By default it is set to "
 "-18 dBFS, which corresponds to 0dBu in an EBU calibrated system."
 msgstr ""
+"[LTC 生成器]{.dfn}输出信号的电平可在 [首选项 \\> 走带]{.kbd .menu} 对话框中配置。默认设为 -18 dBFS，在按 EBU 校准的系统中相当于 0dBu。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:75
 msgid ""
@@ -172,6 +184,7 @@ msgid ""
 "when the transport is stopped. This mode is intended to drive analog tape "
 "machines which unspool the tape if no LTC timecode is received."
 msgstr ""
+"LTC 生成器还有一个附加选项，可在走带停止时继续发送时间码。此模式用于驱动模拟磁带机——如果收不到 LTC 时间码，这些磁带机会松开磁带。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:79
 msgid ""
@@ -181,15 +194,16 @@ msgid ""
 "phenomenon](http://en.wikipedia.org/wiki/Gibbs_phenomenon#Signal_processing_explanation))"
 " for high speeds."
 msgstr ""
+"无论 Ardour 的走带速度如何，都会发送 LTC。即使在极慢的速度（\\<5%）下也能精确生成，高速时仅受声卡的采样率和滤波器限制（参见 [Gibbs 现象](http://en.wikipedia.org/wiki/Gibbs_phenomenon#Signal_processing_explanation)）。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:85
 msgid "Ardour Slave Configuration"
-msgstr ""
+msgstr "Ardour 从属端配置"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:86
 #, python-brace-format
 msgid "{#slave-config}"
-msgstr ""
+msgstr "{#slave-config}"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:88
 #, python-brace-format
@@ -200,42 +214,43 @@ msgid ""
 "between Internal and the configured timecode source which is chosen in [Edit"
 " \\> Preferences \\> Transport]{.kbd .menu}."
 msgstr ""
+"可以通过 Ardour 主时钟右侧的按钮切换时间码源。默认设置为[内部]{.kbd .menu}，此时 Ardour 会忽略所有外部时间码。该按钮用于在内部与 [编辑 \\> 首选项 \\> 走带]{.kbd .menu} 中所选的时间码源之间切换。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:94
 #, python-brace-format
 msgid ""
 "When Ardour is [chasing]{.dfn} (synchronizing to) an external timecode "
 "source, the following cases need to be distinguished:"
-msgstr ""
+msgstr "当 Ardour [跟踪]{.dfn}（同步到）外部时间码源时，需要区分以下情况："
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:97
 msgid "the timecode source shares the clock"
-msgstr ""
+msgstr "时间码源共享时钟"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:98
 msgid "the timecode source is independent (no wordclock sync)"
-msgstr ""
+msgstr "时间码源独立（无字时钟同步）"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:100
 msgid "and"
-msgstr ""
+msgstr "以及"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:102
 msgid "the timecode source uses the same FPS setting as Ardour"
-msgstr ""
+msgstr "时间码源使用与 Ardour 相同的 FPS 设置"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:103
 msgid "the timecode source runs at different frames-per-second"
-msgstr ""
+msgstr "时间码源以不同的帧率运行"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:105
 msgid ""
 "In both cases the first option is preferred: clock sync + same FPS setting."
-msgstr ""
+msgstr "在这两种情况下，都首选第一种选项：时钟同步 + 相同 FPS 设置。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:108
 msgid "Frames-per-second"
-msgstr ""
+msgstr "每秒帧数"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:110
 #, python-brace-format
@@ -246,6 +261,7 @@ msgid ""
 "configured with the checkbox [Edit \\> Preferences \\> Transport \\> Match "
 "session video frame rate to external timecode]{.kbd .option}."
 msgstr ""
+"如果帧率不匹配，Ardour 可以重新计算并映射帧，也可以在从属模式激活时自动更改已配置的 FPS（[会话 \\> 属性]{.kbd .menu}）。该行为通过复选框 [编辑 \\> 首选项 \\> 走带 \\> 使会话视频帧率匹配外部时间码]{.kbd .option} 进行配置。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:117
 msgid ""
@@ -256,6 +272,7 @@ msgid ""
 "flash red, and Ardour will convert between the external timecode standard "
 "and the session standard."
 msgstr ""
+"启用后，会话视频帧率将更改为与所选外部时间码源一致。禁用后，会话视频帧率不会更改为匹配所选外部时间码源；主时钟中的帧率指示会闪烁红光，且 Ardour 会在外部时间码标准和会话标准之间进行转换。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:124
 #, python-brace-format
@@ -273,10 +290,11 @@ msgid ""
 "However, some vendors use that rate---despite it being against the specs---"
 "because the variant of using exactly 29.97 fps yields zero timecode drift."
 msgstr ""
+"29.97 丢帧时间码是另一种特殊情况。虽然 SMPTE 12M-1999 规范将 29.97df 指定为 30000/1001 fps，但并非所有硬件设备都遵循该标准。复选框 [锁定到 29.9700 fps 而不是 30000/1001]{.kbd .option} 允许为这些设备启用兼容模式。启用后，假定外部时间码源使用 29.970000 fps 而不是 30000/1001。SMPTE 12M-1999 将 29.97df 指定为 30000/1001。该[规范]{.abbr title=\"specification\"}还提到，丢帧时间码在 24 小时周期内有 -86 ms 的累积误差。丢帧时间码正好可以补偿 30 \\* 0.9990（即 29.970000）的 NTSC 彩色帧率，但这*并非*实际帧率。然而，尽管不符合规范，部分厂商仍会使用该帧率，因为恰好使用 29.97 fps 的变体可实现零时间码漂移。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:139
 msgid "Clock Sync Lock"
-msgstr ""
+msgstr "时钟同步锁定"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:141
 msgid ""
@@ -285,6 +303,7 @@ msgid ""
 "in sample-sync with the audio hardware (and JACK), Ardour needs to run at "
 "varispeed to adjust for the discrepancy."
 msgstr ""
+"如[关于时钟与时间](@@on-clock-and-time)一章所述，时间码和时钟是相互独立的。如果外部时间码源未与音频硬件（以及 JACK）保持采样同步，Ardour 就需要以变速模式运行以调整这一差异。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:146
 #, python-brace-format
@@ -294,6 +313,7 @@ msgid ""
 "the selected external timecode source shares sync (Black & Burst, Wordclock,"
 " etc) with the audio interface."
 msgstr ""
+"复选框 [外部时间码已同步锁定]{.kbd .option} 允许根据实际配置选择相应行为。启用后，表示所选外部时间码源与音频接口共享同步信号（Black & Burst、字时钟等）。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:151
 msgid ""
@@ -301,10 +321,11 @@ msgid ""
 " and keep playing at speed 1.0 instead of vari-speed adjusting to compensate"
 " for drift."
 msgstr ""
+"换句话说：如果启用该选项，Ardour 将仅执行初始同步，并保持以 1.0 倍速播放，而不会通过变速调整来补偿漂移。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:155
 msgid "MIDI Clock"
-msgstr ""
+msgstr "MIDI Clock"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:157
 #, python-brace-format
@@ -314,21 +335,22 @@ msgid ""
 "Tick. There is no concept of sample-locking for MIDI clock signals. Ardour "
 "will vari-speed if necessary to chase the incoming signal."
 msgstr ""
+"[MIDI Clock]{.dfn} 不是时间码格式，而是基于速度的时间。绝对参考点以每分钟拍数（BPM）以及小节、拍和 Tick 表示。MIDI 时钟信号没有采样锁定的概念。必要时，Ardour 会变速以跟踪输入信号。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:162
 msgid ""
 "Note that the MIDI Clock source must be connected to the `ardour:MIDI clock "
 "in` port."
-msgstr ""
+msgstr "注意，MIDI Clock 源必须连接到 `ardour:MIDI clock in` 端口。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:165
 msgid "LTC---Linear Timecode"
-msgstr ""
+msgstr "LTC---线性时间码"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:166
 #, python-brace-format
 msgid "{#ltc}"
-msgstr ""
+msgstr "{#ltc}"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:168
 #, python-brace-format
@@ -337,6 +359,7 @@ msgid ""
 "It will auto-detect the frame rate and start locking to the signal once two "
 "consecutive LTC frames have been received."
 msgstr ""
+"[LTC]{.dfn} 从属端在 JACK 音频端口上解码输入的 LTC 信号。它会自动检测帧率，并在收到两个连续的 LTC 帧后开始锁定到该信号。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:172
 msgid ""
@@ -344,6 +367,7 @@ msgid ""
 "Port-connections are restored for each session and the preference dialog "
 "offers an option to select it for all sessions."
 msgstr ""
+"输入的时间码信号需要到达 `ardour:LTC-in` 端口。每个会话都会恢复端口连接，并且首选项对话框提供了一个用于为所有会话选择该端口的选项。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:176
 msgid ""
@@ -353,6 +377,7 @@ msgid ""
 "TV standard used. Only for Film (24fps) does the LTC-Frame directly match "
 "the video Frame boundaries."
 msgstr ""
+"Ardour 的走带根据 SMPTE 12M-1999 规范与 LTC 帧的起止位置对齐，这意味着根据所用电视标准的不同，LTC 帧的第一位会对齐到视频帧的不同行。只有在电影（24fps）标准下，LTC 帧才直接匹配视频帧边界。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:188
 #, python-brace-format
@@ -360,6 +385,7 @@ msgid ""
 "Ardour supports vari-speed and backwards playback but will only follow speed"
 " changes if the [sync locked]{.kbd .optoff} option is disabled."
 msgstr ""
+"Ardour 支持变速和倒放，但仅在禁用 [sync locked]{.kbd .optoff} 选项时才会跟随速度变化。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:191
 msgid ""
@@ -367,6 +393,7 @@ msgid ""
 "received Timecode as well as the delta between the incoming signal and "
 "Ardour\\'s transport position."
 msgstr ""
+"当 Ardour 跟踪 LTC 时，主走带时钟会显示接收到的时间码，以及输入信号与 Ardour 走带位置之间的差值。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:195
 #, python-brace-format
@@ -374,19 +401,20 @@ msgid ""
 "A global offset between incoming timecode and Ardour\\'s transport can be "
 "configured in [Session \\> Properties]{.kbd .menu}."
 msgstr ""
+"可以在 [会话 \\> 属性]{.kbd .menu} 中配置输入时间码与 Ardour 走带之间的全局偏移量。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:198
 msgid "The user-bits in the received LTC frame are ignored."
-msgstr ""
+msgstr "接收到的 LTC 帧中的用户位会被忽略。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:200
 msgid "MTC---MIDI Timecode"
-msgstr ""
+msgstr "MTC---MIDI 时间码"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:201
 #, python-brace-format
 msgid "{#midi-timecode}"
-msgstr ""
+msgstr "{#midi-timecode}"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:203
 #, python-brace-format
@@ -396,6 +424,7 @@ msgid ""
 "transport will only start rolling once a complete sequence of 8 quarter "
 "frames has been received."
 msgstr ""
+"Ardour 的 MTC 从属端会解析到达 `ardour:MTC in` 端口的[完整时间码消息]{.dfn}以及 MTC [四分之一帧消息]{.dfn}。只有在接收到完整的 8 个四分之一帧序列后，走带才会开始运行。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:208
 #, python-brace-format
@@ -403,6 +432,7 @@ msgid ""
 "Ardour supports vari-speed and backwards playback but will only follow MTC "
 "speed changes if the [sync locked]{.kbd .optoff} option is disabled."
 msgstr ""
+"Ardour 支持变速和倒放，但仅在禁用 [sync locked]{.kbd .optoff} 选项时才会跟随 MTC 速度变化。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:211
 msgid ""
@@ -410,10 +440,11 @@ msgid ""
 "received timecode as well as the delta between the incoming signal and "
 "Ardour\\'s transport position."
 msgstr ""
+"当 Ardour 跟踪 MTC 时，主走带时钟会显示接收到的时间码，以及输入信号与 Ardour 走带位置之间的差值。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:215
 msgid "JACK Transport"
-msgstr ""
+msgstr "JACK Transport"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:217
 msgid ""
@@ -422,12 +453,14 @@ msgid ""
 "JACK transport states (stopped/rolling). No port connections need to be made"
 " for JACK Transport to work."
 msgstr ""
+"当从属于 JACK 时，Ardour 的走带将与 JACK Transport 完全一致。与其他从属模式不同，Ardour 可以用于控制 JACK 走带状态（停止/运行）。JACK Transport 无需建立任何端口连接即可工作。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:222
 msgid ""
 "JACK Transport does not support vari-speed, nor offsets. Ardour does not "
 "chase the timecode but is always in perfect sample-sync with it."
 msgstr ""
+"JACK Transport 不支持变速，也不支持偏移。Ardour 不会跟踪时间码，而是始终与其保持精确的采样同步。"
 
 #: ../../../docs/source/synchronization/timecode-generators-and-slaves.md:225
 #, python-brace-format
@@ -438,3 +471,4 @@ msgid ""
 "Time Master]{.kbd .option} configures Ardour to act as translator from "
 "timecode to BBT information."
 msgstr ""
+"JACK Transport 还包含以小节:拍:Tick 和 BPM 表示的基于速度的时间信息。但是，同一时间只能有一个 JACK 应用程序提供该信息。复选框 [会话 \\> 属性 \\> JACK 时间主控]{.kbd .option} 可将 Ardour 配置为将时间码转换为 BBT 信息。"

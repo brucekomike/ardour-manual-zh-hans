@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:1
 msgid "SSL Nucleus"
-msgstr ""
+msgstr "SSL Nucleus"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:2
 msgid ""
@@ -34,10 +34,13 @@ msgid ""
 "and makes a nice 16 fader surface without the need to somehow attach an "
 "extender to your main surface."
 msgstr ""
+"Solid State Logic 的 Nucleus 是一款 16 推子 Mackie Control 设备，配备众多按钮、独立电平表、两块 LCD "
+"显示屏及其他功能。该设备价格不菲（撰文时约 5000 美元），且有些 Ardour 开发者对其部分[设计特点](#design)（或缺失）存有保留意见。"
+"不过它仍是一款非常灵活的设备，无需为主控面额外连接扩展器即可提供 16 个推子。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:10
 msgid "Pre-configuring the Nucleus"
-msgstr ""
+msgstr "预配置 Nucleus"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:12
 msgid ""
@@ -45,6 +48,8 @@ msgid ""
 "well-known DAWs. At the time of writing it does not include one for Ardour "
 "(or related products such as Harrison Mixbus)."
 msgstr ""
+"Nucleus 出厂附带了若干知名 DAW 的\\\"配置文件\\\"（profiles），但撰文时尚不包含 Ardour（或 Harrison Mixbus "
+"等相关产品）的配置。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:16
 msgid ""
@@ -59,10 +64,15 @@ msgid ""
 "access to another system to load the profile. We will provide notes on the "
 "profile settings at a future time.*"
 msgstr ""
+"我们准备了一份配置文件，让尽可能多的按钮发送 Mackie Control 消息，以最大限度发挥其在 Ardour（及 Mixbus）中的作用。你可以下"
+"载[该配置文件](https://community.ardour.org/files/ArdourNucleusProfile.zip)，并使用 SS"
+"L 的 Nucleus Remote 应用中的 `Edit Profiles` 按钮载入到 Nucleus。请务必在当前活动的 DAW 层选择该配置，以"
+"获得最佳效果。*注意：遗憾的是，Nucleus Remote 应用仅支持 macOS 和 Windows，Linux 用户需要借助其他系统载入配置文件。"
+"后续我们将补充配置文件设置的说明。*"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:28
 msgid "Connecting the Nucleus"
-msgstr ""
+msgstr "连接 Nucleus"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:30
 msgid ""
@@ -73,6 +83,8 @@ msgid ""
 "that any connected devices (computers, control surfaces, tablets etc.) can "
 "participate."
 msgstr ""
+"与大多数 Mackie Control 设备不同，Nucleus 通过以太网连接收发构成 Mackie Control 协议的 MIDI 消息。具体而言"
+"，它使用一种名为\\\"ipMIDI\\\"的技术，在局域网内\\\"广播\\\" MIDI 消息，使所有已连接设备（计算机、控制面、平板等）都能参与通信。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:37
 msgid ""
@@ -81,6 +93,8 @@ msgid ""
 "\\\"virtual\\\" MIDI ports on your computer. You, the user, tells the DAW "
 "which ports to connect to, and ipMIDI takes care of the rest."
 msgstr ""
+"迄今为止，其他所有支持 Nucleus 的 DAW 都依赖名为\\\"ipMIDI\\\"的第三方 MIDI 驱动，该驱动在计算机上创建若干\\\"虚拟\\\" MID"
+"I 端口。用户需要告诉 DAW 连接哪些端口，其余交由 ipMIDI 处理。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:42
 msgid ""
@@ -89,6 +103,8 @@ msgid ""
 "communicate with the Nucleus. This makes setting it up a bit easier than "
 "most other systems."
 msgstr ""
+"Ardour 内置了 ipMIDI 支持，无需任何第三方软件包，也无需手动指定要连接的\\\"端口\\\"即可与 Nucleus 通信，这使得设置比大多数其他系"
+"统更简单。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:47
 msgid ""
@@ -103,10 +119,14 @@ msgid ""
 "driver), then you can ignore the ipMIDI driver entirely, and let Ardour "
 "connect directly with no configuration."
 msgstr ""
+"除非……你为了在其他 DAW 中使用 Nucleus 已经安装了 ipMIDI 驱动。如果 ipMIDI 被配置为创建任何\\\"端口\\\"，Ardour 自"
+"带的 ipMIDI 支持将无法工作。因此我们同时提供两种通信方式：如果你经常在其他 DAW 中使用 Nucleus 并希望保留 ipMIDI 的永久配置"
+"——没问题，可以让 Ardour 使用已有的 ipMIDI 驱动；如果你不在其他 DAW 中使用 Nucleus（也未安装 ipMIDI 驱动），则完全"
+"可以忽略它，让 Ardour 免配置直连。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:58
 msgid "Connecting via Ardour\\'s own ipMIDI support"
-msgstr ""
+msgstr "通过 Ardour 内置 ipMIDI 支持连接"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:60
 msgid ""
@@ -115,6 +135,8 @@ msgid ""
 " nerds.de, it **MUST** be configured to offer **ZERO** ports before using "
 "this method."
 msgstr ""
+"仅适用于未安装和配置第三方 ipMIDI 驱动的计算机。如果已安装 nerds.de 提供的 macOS 或 Windows ipMIDI 驱动，使用此"
+"方法前**必须**将其配置为提供 **0** 个端口。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:65
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:86
@@ -122,6 +144,8 @@ msgid ""
 "Open `Preferences > Control Surfaces`. Ensure that the Mackie protocol is "
 "enabled, then double-click on it to open the Mackie Control setup dialog."
 msgstr ""
+"打开 `Preferences > Control Surfaces`。确保启用了 Mackie 协议，然后双击它打开 Mackie Control 设"
+"置对话框。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:69
 msgid ""
@@ -130,52 +154,54 @@ msgid ""
 "number to use (it should almost always be left at the default value of "
 "21928)."
 msgstr ""
+"确保所选设备为\\\"SSL Nucleus\\\"。对话框下方应显示一个数字选择器，用于定义所使用的 ipMIDI 端口号（几乎所有情况下都应保持默认值 21"
+"928）。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:74
 msgid ""
 "Communication is automatically established with the Nucleus and you need do "
 "nothing more."
-msgstr ""
+msgstr "此时应会自动与 Nucleus 建立通信，无需任何其他操作。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:77
 msgid ""
 "If this does not work, then make sure your network cables are properly "
 "connected, and that you are **not** running other ipMIDI software on the "
 "computer."
-msgstr ""
+msgstr "如果无法工作，请确认网线连接正常，且计算机上**未**运行其他 ipMIDI 软件。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:81
 msgid "Connecting via 3rd party ipMIDI support"
-msgstr ""
+msgstr "通过第三方 ipMIDI 支持连接"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:83
 msgid ""
 "This is usable only on computers with 3rd party ipMIDI driver software "
 "installed and configured for (at least) 2 ports."
-msgstr ""
+msgstr "仅适用于已安装第三方 ipMIDI 驱动并配置了至少 2 个端口的计算机。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:90
 msgid ""
 "Ensure that the device selected is \\\"SSL Nucleus (via platform MIDI)\\\". "
 "The dialog should show four combo/dropdown selectors, labelled "
 "(respectively):"
-msgstr ""
+msgstr "确保所选设备为\\\"SSL Nucleus (via platform MIDI)\\\"。对话框应显示四个下拉选择器，标签依次为："
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:94
 msgid "`Main Surface receives via`"
-msgstr ""
+msgstr "`Main Surface receives via`"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:95
 msgid "`Main Surface sends via`"
-msgstr ""
+msgstr "`Main Surface sends via`"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:96
 msgid "`1st extender receives via`"
-msgstr ""
+msgstr "`1st extender receives via`"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:97
 msgid "`1st extender sends via`"
-msgstr ""
+msgstr "`1st extender sends via`"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:99
 msgid ""
@@ -183,22 +209,24 @@ msgid ""
 "port 2\\\" and \\\"ipMIDI port 2\\\" for each of the 4 combo/dropdown "
 "selectors."
 msgstr ""
+"请为这 4 个下拉选择器依次选择\\\"ipMIDI port 1\\\"、\\\"ipMIDI port 1\\\"、\\\"ipMIDI port 2\\\"和\\\"ipMI"
+"DI port 2\\\"。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:102
 msgid "Communication should be automatically established with the Nucleus."
-msgstr ""
+msgstr "此时应会自动与 Nucleus 建立通信。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:104
 msgid ""
 "If this does not work, then make sure your network cables are properly "
 "connected, and that you are running the appropriate ipMIDI driver and have "
 "configured it for 2 (or more) ports."
-msgstr ""
+msgstr "如果无法工作，请确认网线连接正常，并确保已运行相应的 ipMIDI 驱动且配置了 2 个（或更多）端口。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:108
 #, python-brace-format
 msgid "[Nucleus Design Discussion]{#design}"
-msgstr ""
+msgstr "[Nucleus 设计讨论]{#design}"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:110
 msgid ""
@@ -209,135 +237,137 @@ msgid ""
 "and situation, but we would like to point out a number of design features of"
 " the Nucleus that might change your opinion."
 msgstr ""
+"你阅读本节可能是想了解 Nucleus 是否适合你的工作流。我们无法给出绝对答案，因为这取决于你的具体工作流程和环境，但我们想指出 Nucleus 的一"
+"些设计特点，供你参考。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:117
 msgid "Cons"
-msgstr ""
+msgstr "缺点"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
 msgid "No Master Faster"
-msgstr ""
+msgstr "无主推子"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
 msgid ""
 "It is not possible to control the level of the Master bus or Monitor "
 "section. Really don\\'t know what SSL was thinking here."
-msgstr ""
+msgstr "无法控制主总线或监听区的电平。真不知道 SSL 当时是怎么想的。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
 msgid "No dedicated rec-enable buttons"
-msgstr ""
+msgstr "无专用预备录音按钮"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
 msgid ""
 "You have to press the \\\"Rec\\\" button and convert the per-strip "
 "\\\"Select\\\" buttons into rec-enables"
-msgstr ""
+msgstr "必须按下\\\"Rec\\\"按钮，将各声道条的\\\"Select\\\"按钮临时转换为预备录音按钮。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
 msgid "No dedicated automation buttons"
-msgstr ""
+msgstr "无专用自动化按钮"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
 msgid ""
 "You have to press the \\\"Auto\\\" button and convert the first 4 vpots into"
 " 4 automation-related buttons, losing your current view of the session."
-msgstr ""
+msgstr "必须按下\\\"Auto\\\"按钮，将前 4 个 vpot 临时转换为 4 个自动化相关按钮，这会中断当前会话视图。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
 msgid "No buttons with Mackie-defined \\\"Marker\\\" functionality"
-msgstr ""
+msgstr "无 Mackie 定义的\\\"Marker\\\"功能按钮"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
 msgid ""
 "Mackie\\'s design intentions for the interoperation of the Marker, rewind "
 "and ffwd buttons requires profile editing in order to function properly."
-msgstr ""
+msgstr "Mackie 设计的 Marker、rewind 和 ffwd 按钮联动需要编辑配置文件才能正常工作。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
 msgid "No \\\"Dyn\\\" button"
-msgstr ""
+msgstr "无\\\"Dyn\\\"按钮"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:119
 msgid ""
 "This is hard to assign in an edited profile. To be fair, other Mackie "
 "Control devices also lack this button."
-msgstr ""
+msgstr "在编辑后的配置文件中很难分配此功能。不过公平地说，其他 Mackie Control 设备也缺少此按钮。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:127
 msgid "Pros"
-msgstr ""
+msgstr "优点"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
 msgid "Single cable connectivity"
-msgstr ""
+msgstr "单线缆连接"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
 msgid "No need for multiple MIDI cables to get 16 faders"
-msgstr ""
+msgstr "无需多条 MIDI 线缆即可获得 16 个推子"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
 msgid "Broadcast connectivity"
-msgstr ""
+msgstr "广播式连接"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
 msgid "Connecting to multiple computers does not require recabling"
-msgstr ""
+msgstr "连接多台计算机无需重新布线"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
 msgid "16 faders from a single box"
-msgstr ""
+msgstr "单机提供 16 个推子"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
 msgid "No need to figure out how to keep extenders together"
-msgstr ""
+msgstr "无需操心如何拼接扩展器"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
 msgid "Meters separated from displays"
-msgstr ""
+msgstr "电平表与显示屏分离"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
 msgid ""
 "Contrast with the Mackie Control Universal Pro, where meters interfere with "
 "the display"
-msgstr ""
+msgstr "相比之下，Mackie Control Universal Pro 的电平表会干扰显示屏阅读"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
 msgid "DAW profiles"
-msgstr ""
+msgstr "DAW 配置文件"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:129
 msgid "Easy to flip profiles for use by different DAWs."
-msgstr ""
+msgstr "方便在不同 DAW 之间切换配置。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:137
 msgid "Ambiguous"
-msgstr ""
+msgstr "见仁见智"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:139
 msgid "Ability to make buttons generate USB keyboard events"
-msgstr ""
+msgstr "可让按钮生成 USB 键盘事件"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:139
 msgid ""
 "The extent to which this is useful reflects the target DAWs inability to "
 "manage all of its functionality via Mackie Control"
-msgstr ""
+msgstr "这一功能的实用程度，反过来反映了目标 DAW 无法完全通过 Mackie Control 管理全部功能"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:139
 msgid "Sophisticated \\\"profile\\\" editing"
-msgstr ""
+msgstr "复杂的\\\"配置文件\\\"编辑"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:139
 msgid ""
 "It is nice to be able to reassign the functionality of most buttons, but "
 "this is only necessary because of the relatively few global buttons on the "
 "surface."
-msgstr ""
+msgstr "能够重新分配大多数按钮的功能固然不错，但这恰恰是因为控制面上的全局按钮相对较少才变得必要。"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:139
 msgid "Builtin analog signal path"
-msgstr ""
+msgstr "内置模拟信号通路"
 
 #: ../../../docs/source/using-control-surfaces/mackie-control-protocol/ssl-nucleus.md:139
 msgid ""
@@ -353,3 +383,7 @@ msgid ""
 "working analog/digital signal path for their computers. But who is going to "
 "spend \\$5000 on a Nucleus that doesn\\'t have this already?"
 msgstr ""
+"SSL 显然希望用户通过 Nucleus 自带的双声道输出通路回放计算机音频，甚至可能也使用其输入通路。这组信号通路的控制占据了控制面上相当大的空间，这"
+"些空间原本可用于主推子或更多 Mackie Control 按钮。其 USB 音频设备需要专有驱动，因此 Linux 用户无法使用，macOS/Wind"
+"ows 用户也必须安装驱动（如今这对 USB 音频设备来说很不寻常）。模拟通路无疑也显著增加了 Nucleus 的成本。对于尚无可用模拟/数字音频通路的"
+"用户来说这本身没问题，但有谁会花 5000 美元买一台 Nucleus 却还没有音频接口呢？"

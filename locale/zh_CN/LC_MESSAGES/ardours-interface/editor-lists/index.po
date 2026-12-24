@@ -29,7 +29,7 @@ msgid ""
 "The Editor and the Cue windows have an optional area called [Editor "
 "list]{.dfn}. It contains multiple lists: tracks and busses, sources, "
 "regions, reusable clips, various markers etc."
-msgstr ""
+msgstr "编辑器和乐段窗口有一个名为[编辑器列表]{.dfn}的可选区域。它包含多个列表：音轨与总线、源文件、区域、可复用剪辑、各种标记等。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/index.md:11
 #, python-brace-format
@@ -37,20 +37,20 @@ msgid ""
 "The Editor list is not shown by default when you run Ardour for the first "
 "time. It can be hidden or shown using [View \\> Show Editor List]{.kbd "
 ".menu} menu command."
-msgstr ""
+msgstr "首次运行 Ardour 时，编辑器列表默认处于隐藏状态。可以使用 [View \\> Show Editor List]{.kbd .menu} 菜单命令将其隐藏或显示。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/index.md:15
 msgid ""
 "This area appears on the right side of the window. The left-hand border of "
 "the list can be dragged to show more columns where appropriate "
 "(alternatively, you can scroll the bottom scrollbar to see more)."
-msgstr ""
+msgstr "该区域位于窗口右侧。可以拖动列表的左边界以在需要时显示更多列（也可以滚动底部的滚动条查看更多内容）。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/index.md:19
 msgid ""
 "The Cue window displays only a part of all possible lists --- ones that make"
 " sense for this non-linear sequencer: Clips, Tracks, Sources, and Regions."
-msgstr ""
+msgstr "乐段窗口仅显示所有可用列表的一部分——即适用于该非线性音序器的列表：剪辑、音轨、源文件和区域。"
 
 #: ../../../docs/source/ardours-interface/editor-lists/index.md:23
 msgid ""
@@ -58,4 +58,4 @@ msgid ""
 "list and switch to it, click on the part of the button that contains a "
 "triangle icon pointing downwards. To switch to an already selected list, "
 "click the main part of the button."
-msgstr ""
+msgstr "可以在两个不同的列表之间快速切换。要选择并切换到某个列表，单击按钮中带有向下三角形图标的部分；要切换回已选中的列表，单击按钮的主要部分。"
