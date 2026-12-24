@@ -1,4 +1,4 @@
-name: Build multilingual Ardour manual
+name: Build and deploy multilingual Ardour manual to GitHub Pages
 
 on:
   push:
@@ -7,8 +7,15 @@ on:
   pull_request:
   workflow_dispatch:
 
+# Needed by the native GitHub Pages actions (configure/upload/deploy-pages).
 permissions:
   contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -40,8 +47,33 @@ jobs:
             --output build/site \
             --base-path /ardour-manual-zh-hans
 
+      - name: Ensure .nojekyll exists
+        run: touch build/site/.nojekyll
+
       - name: Upload site artifact
         uses: actions/upload-artifact@v4
         with:
           name: ardour-manual-multilingual-site
           path: build/site
+
+      - name: Setup Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

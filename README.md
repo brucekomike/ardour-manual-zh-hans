@@ -72,8 +72,16 @@ first selected version in a partial build) in Simplified Chinese for supported
 Chinese browser locales, and in English otherwise. A version/language chooser
 remains available if JavaScript is disabled.
 
-The GitHub Actions workflow runs the same build and uploads the static site as
-an artifact. It does not deploy Pages yet.
+The GitHub Actions workflow runs the same build, writes `.nojekyll` and the
+`furo-embeded` dark-theme `version-landing.html` root page, and deploys to
+GitHub Pages via `actions/configure-pages`, `actions/upload-pages-artifact`,
+and `actions/deploy-pages` (skipped on pull requests). To enable Pages in the
+repository settings with `gh` CLI (modeled after `om/furo-embeded`):
+
+```sh
+bin/enable-gh-pages.sh --repo OWNER/REPO          # dry run
+bin/enable-gh-pages.sh --repo OWNER/REPO --apply  # enable Pages (workflow mode)
+```
 
 ## Licensing
 

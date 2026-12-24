@@ -4,7 +4,6 @@
 from __future__ import annotations
 
 import argparse
-import html
 import json
 import os
 import subprocess
@@ -84,76 +83,58 @@ def build_version(
 
 
 def write_landing_page(output: Path, versions: list[dict[str, str]]) -> None:
+    """Render the root landing page using the furo-embeded version-landing template."""
+    from jinja2 import Environment, FileSystemLoader, select_autoescape
+
     output.mkdir(parents=True, exist_ok=True)
     default_version = next(
         (item for item in versions if item["slug"] == "latest"), versions[0]
     )
-    redirect_prefix = json.dumps(f"{default_version['slug']}/").replace("<", "\\u003c")
-    version_rows = []
-    for version in versions:
-        slug = html.escape(version["slug"], quote=True)
-        title = html.escape(version["title"])
-        language_links = " ".join(
-            f'<a href="{slug}/{locale}/index.html">{label}</a>'
-            for locale, label in (("en", "English"), ("zh_CN", "简体中文"))
-        )
-        version_rows.append(
-            f"<tr><th scope=\"row\">{title}</th><td>{language_links}</td></tr>"
-        )
+    landing_config = {
+        "title": "Ardour Manual",
+        "description": (
+            "Select the manual version and language to open. "
+            "This page lists the versions included in this build."
+        ),
+        "fallback_language": "en",
+        "redirect_seconds": 5,
+        "languages": [
+            {"code": "en", "name": "English", "browser_tags": ["en"]},
+            {
+                "code": "zh_CN",
+                "name": "简体中文",
+                "browser_tags": ["zh-CN", "zh-Hans", "zh-Hans-CN", "zh-SG", "zh-MY"],
+            },
+        ],
+        "default_title": default_version["title"],
+        "default_urls": {
+            "en": f"{default_version['slug']}/en/index.html",
+            "zh_CN": f"{default_version['slug']}/zh_CN/index.html",
+        },
+        "versions": [
+            {
+                "name": item["title"],
+                "ref": item["branch"],
+                "url": f"{item['slug']}/en/index.html",
+                "language_urls": {
+                    "en": f"{item['slug']}/en/index.html",
+                    "zh_CN": f"{item['slug']}/zh_CN/index.html",
+                },
+            }
+            for item in versions
+        ],
+    }
 
-    landing_page = f"""<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ardour Manual — choose a version</title>
-  <style>
-    body {{ font: 16px/1.5 system-ui, sans-serif; margin: 3rem auto; max-width: 52rem; padding: 0 1.25rem; }}
-    table {{ border-collapse: collapse; width: 100%; }}
-    th, td {{ border-bottom: 1px solid #bbb; padding: .8rem; text-align: left; }}
-    td a {{ margin-right: 1.25rem; }}
-  </style>
-</head>
-<body>
-  <h1>Ardour Manual</h1>
-  <p>Select the manual version and language to open. This page lists the versions included in this build.</p>
-  <table>
-    <thead><tr><th scope="col">Version</th><th scope="col">Language</th></tr></thead>
-    <tbody>{''.join(version_rows)}</tbody>
-  </table>
-  <script>
-    (() => {{
-      const languages = navigator.languages?.length
-        ? navigator.languages
-        : [navigator.language || ""];
-      let destinationLanguage = "en";
-
-      for (const language of languages) {{
-        const parts = language.replaceAll("_", "-").toLowerCase().split("-");
-        if (parts[0] === "en") {{
-          destinationLanguage = "en";
-          break;
-        }}
-        if (parts[0] !== "zh") continue;
-
-        const script = parts.find((part) => part === "hans" || part === "hant");
-        const region = parts.slice(1).find((part) => /^[a-z]{{2}}$/.test(part));
-        if (script === "hant" || (!script && ["tw", "hk", "mo"].includes(region))) {{
-          continue;
-        }}
-        if (script === "hans" || !region || ["cn", "sg", "my"].includes(region)) {{
-          destinationLanguage = "zh_CN";
-          break;
-        }}
-      }}
-
-      window.location.replace({redirect_prefix} + destinationLanguage + "/index.html");
-    }})();
-  </script>
-</body>
-</html>
-"""
+    template_dir = CONF_DIRECTORY / "_templates"
+    env = Environment(
+        loader=FileSystemLoader(str(template_dir)),
+        autoescape=select_autoescape(["html", "xml"]),
+    )
+    template = env.get_template("version-landing.html")
+    landing_page = template.render(version_landing=landing_config)
     (output / "index.html").write_text(landing_page, encoding="utf-8")
+    # Prevent GitHub Pages Jekyll from ignoring _static/ and _sources/.
+    (output / ".nojekyll").write_text("", encoding="utf-8")
 
 
 def main() -> int:
