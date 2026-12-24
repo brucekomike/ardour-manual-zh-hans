@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/editor-lists/index.md:1
 msgid "Editor and Cue Lists"
-msgstr ""
+msgstr "编辑器与乐段列表"
 
 #: ../../../docs/source/ardours-interface/editor-lists/index.md:2
 #, python-brace-format

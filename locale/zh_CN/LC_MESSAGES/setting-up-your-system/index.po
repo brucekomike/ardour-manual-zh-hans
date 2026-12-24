@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/setting-up-your-system/index.md:1
 msgid "System Specific Setup"
-msgstr ""
+msgstr "系统特定设置"
 
 #: ../../../docs/source/setting-up-your-system/index.md:2
 msgid ""

@@ -1,0 +1,17 @@
+{%- extends "!page.html" -%}
+
+{%- block footer -%}
+{{ super() }}
+{%- if builder != 'epub' -%}
+<div class="footer-contribute">
+  <ul>
+    <li>
+      <a href="{{ docs_source_url }}">Upstream manual source</a>
+    </li>
+    <li>
+      <a href="https://github.com/brucekomike/furo-embeded">Theme: furo-embeded</a>
+    </li>
+  </ul>
+</div>
+{%- endif -%}
+{%- endblock footer -%}

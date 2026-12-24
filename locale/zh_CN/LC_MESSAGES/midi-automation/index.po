@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/midi-automation/index.md:1
 msgid "MIDI Automation"
-msgstr ""
+msgstr "MIDI 自动化"
 
 #: ../../../docs/source/midi-automation/index.md:2
 msgid "ADD CONTENT PLEASE"

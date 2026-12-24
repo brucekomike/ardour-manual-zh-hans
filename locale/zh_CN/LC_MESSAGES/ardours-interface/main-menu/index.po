@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/ardours-interface/main-menu/index.md:1
 msgid "Main Menu"
-msgstr ""
+msgstr "主菜单"
 
 #: ../../../docs/source/ardours-interface/main-menu/index.md:2
 #, python-brace-format

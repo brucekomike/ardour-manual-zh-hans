@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/reference/index.md:1
 msgid "Pro Audio Reference and Translation Resources"
-msgstr ""
+msgstr "专业音频参考与翻译资源"
 
 #: ../../../docs/source/reference/index.md:3
 msgid ""

@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,7 +21,7 @@ msgstr ""
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/index.md:1
 msgid "Open Sound Control (OSC)"
-msgstr ""
+msgstr "开放声音控制 (OSC)"
 
 #: ../../../docs/source/using-control-surfaces/controlling-ardour-with-osc/index.md:2
 #, python-brace-format

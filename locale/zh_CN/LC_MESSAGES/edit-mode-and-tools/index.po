@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -22,4 +21,4 @@ msgstr ""
 
 #: ../../../docs/source/edit-mode-and-tools/index.md:1
 msgid "Edit Mode and Tools"
-msgstr ""
+msgstr "编辑模式与工具"

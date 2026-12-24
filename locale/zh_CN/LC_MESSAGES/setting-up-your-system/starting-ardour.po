@@ -4,7 +4,6 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Ardour Manual\n"
@@ -19,43 +18,52 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.19.0\n"
+"X-Translation-Status: AI-assisted draft; human review required\n"
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:1
 msgid "Starting Ardour"
-msgstr ""
+msgstr "启动 Ardour"
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:2
 msgid "How to Launch Ardour"
-msgstr ""
+msgstr "如何启动 Ardour"
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:3
 #, python-brace-format
 msgid "{#how-to-start}"
-msgstr ""
+msgstr "{#how-to-start}"
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:5
 #, python-brace-format
 msgid ""
 "There are several ways of [starting Ardour]{.dfn}, which may vary depending "
 "on which platform it is being used on:"
-msgstr ""
+msgstr "[启动 Ardour]{.dfn}有多种方式，具体取决于所使用的平台："
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:8
 msgid ""
 "by double-clicking the Ardour icon in the platform\\'s file manager (e.g. "
 "Nautilus on Linux, Finder on OS X)"
-msgstr ""
+msgstr "在操作系统的文件管理器中双击 Ardour 图标（例如 Linux 上的 Nautilus、OS X 上的 Finder）"
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:10
 msgid ""
 "by double-clicking on an Ardour session file in the platform\\'s file "
 "manager"
-msgstr ""
+msgstr "在操作系统的文件管理器中双击 Ardour 会话文件"
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:12
 msgid "on Linux, Ardour can also be started via the command line (see below)"
-msgstr ""
+msgstr "在 Linux 上，也可以通过命令行启动 Ardour（见下文）"
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:14
 #, python-brace-format
 msgid ""
@@ -64,7 +72,10 @@ msgid ""
 "will not be asked again, but the choices thus made can always be modified "
 "via the [Edit \\> Preferences]{.kbd .menu} dialog."
 msgstr ""
+"首次运行 Ardour 时，会显示一个专门的对话框，询问有关系统设置的几个问题。这些问题之后不会再被询问，但所做的选择随时可以通过 [编辑 \\> "
+"首选项]{.kbd .menu} 对话框进行修改。"
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:19
 #, python-brace-format
 msgid ""
@@ -76,7 +87,13 @@ msgid ""
 "[QjackCtl](https://qjackctl.sourceforge.io/) or "
 "[Cadence](http://kxstudio.linuxaudio.org/Applications:Cadence)."
 msgstr ""
+"如果需要使用 JACK，通常建议在运行 Ardour *之前*先启动它。虽然这并非绝对必要，但这样可以提供更多关于 JACK "
+"运行的控制权和选项。可以通过终端的 [CLI]{.abbr title=\"Command Line Interface\"} 启动 "
+"JACK，也可以使用 [GUI]{.abbr title=\"Graphical User Interface\"} 程序（如 "
+"[QjackCtl](https://qjackctl.sourceforge.io/) 或 "
+"[Cadence](http://kxstudio.linuxaudio.org/Applications:Cadence)）来启动。"
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:27
 #, python-brace-format
 msgid ""
@@ -85,49 +102,60 @@ msgid ""
 ".menu} dialog. See [New/Open Session Dialog](@@newopen-session-dialog) for a"
 " description of those dialogs."
 msgstr ""
+"如果在打开 Ardour 时未指定现有会话，它将显示 [会话 \\> 新建...]{.kbd .menu} 对话框和 [音频/MIDI 设置]{.kbd"
+" .menu} 对话框。有关这些对话框的说明，请参阅 [新建/打开会话对话框](@@newopen-session-dialog)。"
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:32
 msgid "Starting Ardour From the Command Line (Linux)"
-msgstr ""
+msgstr "从命令行启动 Ardour（Linux）"
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:33
 #, python-brace-format
 msgid "{#from-cli}"
-msgstr ""
+msgstr "{#from-cli}"
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:35
 msgid ""
 "Like (almost) any other program on Linux, Ardour can be started on the "
 "command line. Type the following command in a terminal window, adjust the "
 "path for your version of the program:"
-msgstr ""
+msgstr "与 Linux 上的（几乎）所有其他程序一样，Ardour 可以在命令行中启动。在终端窗口中输入以下命令，并根据你的程序版本调整路径："
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:39
 #, python-brace-format
 msgid "[/opt/Ardour-8.6.0/bin/ardour8]{.kbd .cmd .lin}"
-msgstr ""
+msgstr "[/opt/Ardour-8.6.0/bin/ardour8]{.kbd .cmd .lin}"
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:41
 msgid "To start Ardour with an existing session, use:"
-msgstr ""
+msgstr "要使用现有会话启动 Ardour，请使用："
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:43
 #, python-brace-format
 msgid "[/opt/Ardour-8.6.0/bin/ardour8 */path/to/session*]{.kbd .cmd .lin}"
-msgstr ""
+msgstr "[/opt/Ardour-8.6.0/bin/ardour8 */path/to/session*]{.kbd .cmd .lin}"
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:45
 msgid ""
 "Replace /path/to/session with the actual path of the session. Either the "
 "session folder or any session file inside the folder can be specified, "
 "including snapshots."
-msgstr ""
+msgstr "将 /path/to/session 替换为会话的实际路径。可以指定会话文件夹，也可以指定该文件夹内的任何会话文件（包括快照）。"
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:49
 msgid "To start Ardour with a new, named session, use:"
-msgstr ""
+msgstr "要使用新的命名会话启动 Ardour，请使用："
 
+# AI-assisted draft; human review required.
 #: ../../../docs/source/setting-up-your-system/starting-ardour.md:51
 #, python-brace-format
 msgid "[/opt/Ardour-8.6.0/bin/ardour8 -N */path/to/session*]{.kbd .cmd .lin}"
-msgstr ""
+msgstr "[/opt/Ardour-8.6.0/bin/ardour8 -N */path/to/session*]{.kbd .cmd .lin}"
